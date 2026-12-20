@@ -1,0 +1,37 @@
+id: MT13
+cluster: C03
+undermind_search: https://app.undermind.ai/projects/b753659b-2940-45c4-8f04-2975f6b68bba?path=/Megatrends+Atlas/C03+Sociedad+megatrends+evidence+and+indicators
+framework_indicator_2026_12_18: Relación empleo-población (ILOSTAT)
+atlas_data_es:
+- 'Capa por país (directa): Relación empleo-población (%), 2025 — OIT (estimación modelada) vía Banco
+  Mundial (WDI) · código WDI SL.EMP.TOTL.SP.ZS · 183 países'
+not_measured_es: La relación empleo-población no mide calidad, horas ni salario del trabajo.
+updates: []
+references:
+- role: data
+  author: Richard Horne
+  year: 2024
+  title: Employment and social trends by region
+  venue: World Employment and Social Outlook
+  doi: 10.1002/wow3.204
+  url: https://doi.org/10.1002/wow3.204
+  finding_es: En 2024 el empleo volvió a niveles de 2019 en casi todas las regiones.
+  verified: true
+- role: data
+  author: M. Goos
+  year: 2014
+  title: 'Explaining Job Polarization: Routine-Biased Technological Change and Offshoring'
+  venue: The American Economic Review
+  doi: 10.1257/aer.104.8.2509
+  url: https://doi.org/10.1257/aer.104.8.2509
+  finding_es: 'Polarización: los empleos de salario medio caen y suben los de salario alto y bajo.'
+  verified: true
+- role: debate
+  author: D. Guarascio
+  year: 2025
+  title: 'Robots vs. Workers: Evidence From a Meta‐Analysis'
+  venue: Journal of Economic Surveys
+  doi: 10.1111/joes.12699
+  url: https://doi.org/10.1111/joes.12699
+  finding_es: 'Meta-análisis: los robots tienen un efecto pequeño sobre el empleo total.'
+  verified: true

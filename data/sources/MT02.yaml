@@ -1,0 +1,39 @@
+id: MT02
+cluster: C04
+undermind_search: https://app.undermind.ai/projects/b753659b-2940-45c4-8f04-2975f6b68bba?path=/Megatrends+Atlas/C01+Planeta+Tierra+megatrends+evidence+and+indicators
+framework_indicator_2026_12_18: Renovables en la generación eléctrica (Energy Institute / Ember vía OWID)
+atlas_data_es:
+- 'Capa por país (directa): Electricidad renovable (%), 2024 — Ember y Energy Institute vía Our World
+  in Data · 205 países'
+not_measured_es: La participación renovable en electricidad no es la de toda la energía (transporte, calor).
+  Que suba no prueba que bajen las emisiones.
+updates: []
+references:
+- role: data
+  author: N. Haegel
+  year: 2025
+  title: 'Global Progress Toward Renewable Electricity: Tracking the Role of Solar (Version 5)'
+  venue: IEEE Journal of Photovoltaics
+  doi: 10.1109/jphotov.2025.3604876
+  url: https://doi.org/10.1109/jphotov.2025.3604876
+  finding_es: En 2024 la solar sumó 461 TWh, pero la demanda total creció 1.293 TWh.
+  verified: true
+- role: measurement
+  author: Dolf Gielen
+  year: 2019
+  title: The role of renewable energy in the global energy transformation
+  venue: Energy Strategy Reviews
+  doi: 10.1016/j.esr.2019.01.006
+  url: https://doi.org/10.1016/j.esr.2019.01.006
+  finding_es: Costos, redes e inversión marcan el ritmo de la transición.
+  verified: true
+- role: scenario
+  author: A. Aghahosseini
+  year: 2023
+  title: Energy system transition pathways to meet the global electricity demand for ambitious climate
+    targets and cost competitiveness
+  venue: Applied Energy
+  doi: 10.1016/j.apenergy.2022.120401
+  url: https://doi.org/10.1016/j.apenergy.2022.120401
+  finding_es: Trayectorias hacia electricidad 100 % renovable en 2050, según supuestos.
+  verified: true

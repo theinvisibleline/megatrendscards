@@ -1,0 +1,43 @@
+id: MT09
+cluster: C02
+undermind_search: https://app.undermind.ai/projects/b753659b-2940-45c4-8f04-2975f6b68bba?path=/Megatrends+Atlas/C02+Demografia+megatrends+evidence+and+indicators
+framework_indicator_2026_12_18: Esperanza de vida al nacer (ONU WPP)
+atlas_data_es:
+- 'Capa por país (directa): Esperanza de vida al nacer (años), 2024 — ONU WPP vía Banco Mundial (WDI)
+  · código WDI SP.DYN.LE00.IN · 206 países'
+not_measured_es: La esperanza de vida resume la mortalidad actual; no es la vida de un recién nacido ni
+  los años sanos.
+updates: []
+references:
+- role: data
+  author: GBD 2023 Demographics Collaborators
+  year: 2025
+  title: 'Global age-sex-specific all-cause mortality and life expectancy estimates for 204 countries
+    and territories and 660 subnational locations, 1950–2023: a demographic analysis for the Global Burden
+    of Disease Study 2023'
+  venue: Lancet (London, England)
+  doi: 10.1016/s0140-6736(25)01330-3
+  url: https://doi.org/10.1016/s0140-6736(25)01330-3
+  finding_es: 'Mujeres: de 51,2 años (1950) a 76,3 (2023); hombres: de 47,9 a 71,5.'
+  verified: true
+- role: data
+  author: GBD 2023 Diseases and Injuries Collaborators
+  year: 2025
+  title: 'Burden of 375 diseases and injuries, risk-attributable burden of 88 risk factors, and healthy
+    life expectancy in 204 countries and territories, including 660 subnational locations, 1990–2023:
+    a systematic analysis for the Global Burden of Disease Study 2023'
+  venue: Lancet (London, England)
+  doi: 10.1016/s0140-6736(25)01637-x
+  url: https://doi.org/10.1016/s0140-6736(25)01637-x
+  finding_es: La carga de enfermedades no transmisibles sube con la edad de la población.
+  verified: true
+- role: scenario
+  author: GBD 2021 Forecasting Collaborators
+  year: 2024
+  title: 'Burden of disease scenarios for 204 countries and territories, 2022–2050: a forecasting analysis
+    for the Global Burden of Disease Study 2021'
+  venue: Lancet (London, England)
+  doi: 10.1016/s0140-6736(24)00685-8
+  url: https://doi.org/10.1016/s0140-6736(24)00685-8
+  finding_es: 'Pronóstico GBD: 78,2 años en 2050.'
+  verified: true

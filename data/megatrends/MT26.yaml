@@ -1,0 +1,114 @@
+id: MT26
+cluster: C06
+order_in_cluster: 1
+status: approved
+approved: '2026-12-19'
+name:
+  en: Political power
+  es: Poder político
+question:
+  en: How much democracy can be lost without elections stopping?
+  es: ¿Cuánta democracia puede perderse sin dejar de celebrar elecciones?
+image:
+  en: A white institutional microphone carries a “PUBLIC VOICE” plate and a lit green indicator. A metal
+    cover slides slowly up until it covers the whole grille, while the light stays green. The voice is
+    still switched on, but it can no longer be heard.
+  es: Un micrófono institucional blanco lleva la placa «PUBLIC VOICE» y un piloto verde encendido. Una
+    cubierta metálica sube despacio hasta tapar toda la rejilla, mientras la luz sigue en verde. La voz
+    sigue habilitada, pero ya no se oye.
+highlight:
+  en: 'Democracy rarely falls in one blow: it is hollowed out from within. Elections go on and the microphone
+    stays on, but the press, the judges and the opposition lose ground until people’s voices no longer
+    count.'
+  es: 'La democracia rara vez cae de golpe: se vacía por dentro. Las elecciones siguen y el micrófono
+    sigue encendido, pero la prensa, los jueces y la oposición pierden espacio hasta que la voz de la
+    gente deja de contar.'
+definition:
+  en: Democracy advanced for decades and is now retreating in many countries.
+  es: La democracia avanzó durante décadas y ahora retrocede en muchos países.
+indicator:
+  en:
+    name: Population living in democracies
+    source: V-Dem via OWID
+  es:
+    name: Población que vive en democracias
+    source: V-Dem vía OWID
+context:
+  en: 'Democracy advanced for decades: after the Cold War, more countries than ever held free elections.
+    Today it is retreating in many places, often without coups, from within.'
+  es: 'La democracia avanzó durante décadas: tras la Guerra Fría, más países que nunca celebraban elecciones
+    libres. Hoy retrocede en muchos lugares, a menudo sin golpes, desde dentro.'
+why_it_matters:
+  en: 'The decline is gradual: pressured media, judges without independence, a harassed opposition. Measured
+    by people, 74% of the world’s population lived in autocracies in 2025 (V-Dem).'
+  es: 'El retroceso es gradual: medios presionados, jueces sin independencia, oposición acosada. Medido
+    por personas, el 74 % de la población mundial vivía en autocracias en 2025 (V-Dem).'
+what_it_measures:
+  en: 'The percentage of the world’s population living in democracies, according to V-Dem’s regime classification
+    (liberal and electoral democracies versus electoral and closed autocracies). The map shows a different
+    measure by country: V-Dem’s electoral democracy index (0 to 1).'
+  es: 'El porcentaje de la población mundial que vive en democracias, según la clasificación de regímenes
+    de V-Dem (democracias liberales y electorales frente a autocracias electorales y cerradas). El mapa
+    muestra otra medida por país: el índice de democracia electoral de V-Dem (0 a 1).'
+how_to_read:
+  en: Measuring democracy requires expert judgement. Counting countries or counting people gives different
+    pictures.
+  es: Medir la democracia exige juicio experto. Contar países o contar personas da cuadros distintos.
+limitation:
+  en: Counting countries and counting people give different pictures; measuring democracy requires expert
+    judgement.
+  es: Contar países y contar personas da cuadros distintos; medir la democracia exige juicio experto.
+situation:
+  en: 'In 2025, V-Dem’s population-weighted Liberal Democracy Index returned to its 1978 level, and there
+    are more autocracies than democracies: 92 against 87 at the end of 2025 (V-Dem, Democracy Report 2026).
+    Freedom of expression is what is declining most. Even so, 18 countries were undergoing democratisation
+    in 2025.'
+  es: 'En 2025, el índice de democracia liberal de V-Dem, ponderado por población, volvió al nivel de
+    1978, y hay más autocracias que democracias: 92 frente a 87 a fines de 2025 (V-Dem, Democracy Report
+    2026). La libertad de expresión es lo que más retrocede. Aun así, en 2025 había 18 países en proceso
+    de democratización.'
+accelerators:
+  en:
+  - Leaders who concentrate power from within
+  - Polarisation and disinformation
+  - Coups and repression
+  es:
+  - Líderes que concentran poder desde dentro
+  - Polarización y desinformación
+  - Golpes de Estado y represión
+brakes:
+  en:
+  - Citizen mobilisation and a free press
+  - Independent courts and elections
+  - Democratic transitions after the fall of authoritarian regimes
+  es:
+  - Movilización ciudadana y prensa libre
+  - Tribunales y elecciones independientes
+  - Transiciones democráticas tras la caída de regímenes autoritarios
+open_questions:
+  en:
+  - Can this authoritarian wave be reversed?
+  - How does AI affect elections?
+  - Which democracies hold up best, and why?
+  es:
+  - ¿Es reversible esta ola autoritaria?
+  - ¿Cómo afecta la IA a las elecciones?
+  - ¿Qué democracias resisten mejor y por qué?
+editorial_notes_es:
+- Clúster aprobado por David (19-12-2026).
+- Pregunta nueva aprobada.
+- 'Acelera y Frena intercambiados con el criterio de David: la carta define la megatendencia como el retroceso
+  de la democracia; los líderes que concentran poder la empujan y la prensa libre la frena.'
+- 'Situación: «cayó a 0,39 sobre 1, ocho centésimas menos en una década» no lo pude verificar con la serie
+  publicada; se reemplaza por cifras del Democracy Report 2026 de V-Dem (datos de 2025): nivel de 1978
+  para la persona promedio, 92 autocracias frente a 87 democracias. «Parecido al de mediados de los 80»
+  era de la edición anterior.'
+- 'Situación: «la libertad de expresión es lo que más retrocede» lo dice V-Dem (2026). Se quita «las protestas
+  y movimientos ciudadanos siguen activos», sin fuente, y se usan los países que se democratizan.'
+- 'Por qué importa: «en 2023 solo el 29 % vivía en democracias» se actualiza al 74 % en autocracias (2025,
+  V-Dem).'
+- 'Decisión aprobada (19-12-2026): «Qué mide» describe la población que vive en democracias, como el indicador,
+  y aclara que el mapa muestra el índice de democracia electoral.'
+- 'Revisión cruzada de GPT (aprobada por David, 19-12-2026): MT26-01 (son 18 países en democratización,
+  no «una docena»: error mío corregido; V-Dem, Democracy Report 2026), MT26-02 (la comparación con 1978
+  usa el índice de democracia liberal) y MT26-03.'

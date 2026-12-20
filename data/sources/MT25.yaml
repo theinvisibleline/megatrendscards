@@ -1,0 +1,47 @@
+id: MT25
+cluster: C05
+undermind_search: https://app.undermind.ai/projects/b753659b-2940-45c4-8f04-2975f6b68bba?path=/Megatrends+Atlas/C05+Economia+megatrends+evidence+and+indicators
+framework_indicator_2026_12_18: Comercio como % del PIB mundial (Banco Mundial / OMC)
+atlas_data_es:
+- 'Capa por país (directa): Comercio (% del PIB), 2025 — Banco Mundial y OCDE (WDI) · código WDI NE.TRD.GNFS.ZS
+  · 177 países'
+not_measured_es: 'El comercio sobre PIB no mide bloques: le afectan los precios y la cuenta doble de insumos.'
+updates: []
+references:
+- role: data
+  author: Pol Antràs
+  year: 2020
+  title: De-Globalisation? Global Value Chains in the Post-COVID-19 Age
+  venue: National Bureau of Economic Research
+  doi: 10.3386/w28115
+  url: https://doi.org/10.3386/w28115
+  finding_es: 'Comercio mundial: de 27 % (1970) a 59 % (2018) del PIB; después, «slowbalization».'
+  verified: true
+- role: data
+  author: G. Gopinath
+  year: 2024
+  title: 'Changing Global Linkages: A New Cold War?'
+  venue: IMF Working Papers
+  doi: 10.5089/9798400272745.001
+  url: https://doi.org/10.5089/9798400272745.001
+  finding_es: Tras la invasión de Ucrania, el comercio entre bloques cayó ~12 % frente al interno.
+  verified: true
+- role: debate
+  author: S. Jean
+  year: 2026
+  title: New Cold War? What New Cold War? Confronting the Geoeconomic Fragmentation Narrative with the
+    Data
+  venue: Revue d'économie financière
+  doi: 10.3917/e.ecofi.160.0025
+  url: https://doi.org/10.3917/e.ecofi.160.0025
+  finding_es: La fragmentación se concentra en Rusia y EE. UU.–China; no es general.
+  verified: true
+- role: scenario
+  author: Diego A. Cerdeiro
+  year: 2024
+  title: The Price of De-Risking Reshoring, Friend-Shoring, and Quality Downgrading
+  venue: IMF Working Papers
+  doi: 10.5089/9798400269646.001
+  url: https://doi.org/10.5089/9798400269646.001
+  finding_es: Un relocalizado extremo costaría 4,5 % del PIB mundial.
+  verified: true

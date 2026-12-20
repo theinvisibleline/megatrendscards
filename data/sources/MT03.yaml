@@ -1,0 +1,50 @@
+id: MT03
+cluster: C01
+undermind_search: https://app.undermind.ai/projects/b753659b-2940-45c4-8f04-2975f6b68bba?path=/Megatrends+Atlas/C01+Planeta+Tierra+megatrends+evidence+and+indicators
+framework_indicator_2026_12_18: Población con agua potable segura (ONU, ODS 6.1.1)
+atlas_data_es:
+- 'Capa por país (directa): Agua potable gestionada de forma segura (%), 2024 — OMS/UNICEF JMP vía Banco
+  Mundial (WDI) · código WDI SH.H2O.SMDW.ZS · 143 países'
+not_measured_es: Acceso a agua segura y escasez física son cosas distintas y pueden ir en direcciones
+  opuestas.
+updates: []
+references:
+- role: measurement
+  author: R. Bain
+  year: 2018
+  title: Establishing Sustainable Development Goal Baselines for Household Drinking Water, Sanitation
+    and Hygiene Services
+  venue: Water
+  doi: 10.3390/w10121711
+  url: https://doi.org/10.3390/w10121711
+  finding_es: Cómo se define «gestionada de forma segura» y sus vacíos de datos.
+  verified: true
+- role: debate
+  author: E. Greenwood
+  year: 2024
+  title: Mapping safe drinking water use in low- and middle-income countries
+  venue: Science
+  doi: 10.1126/science.adh9578
+  url: https://doi.org/10.1126/science.adh9578
+  finding_es: Un modelo estima 4.400 millones sin agua segura en países de ingreso bajo y medio, frente
+    a 2.000 millones del JMP.
+  verified: true
+- role: data
+  author: M. Kummu
+  year: 2016
+  title: 'The world’s road to water scarcity: shortage and stress in the 20th century and pathways towards
+    sustainability'
+  venue: Scientific Reports
+  doi: 10.1038/srep38495
+  url: https://doi.org/10.1038/srep38495
+  finding_es: La población con escasez pasó de 238 millones (1900s) a 3.800 millones (2000s).
+  verified: true
+- role: debate
+  author: Fitsume T. Wolkeba
+  year: 2024
+  title: Indicator metrics and temporal aggregations introduce ambiguities in water scarcity estimates
+  venue: Scientific Reports
+  doi: 10.1038/s41598-024-65155-5
+  url: https://doi.org/10.1038/s41598-024-65155-5
+  finding_es: Según el indicador, la escasez va de 1.200 a 1.900 millones de personas.
+  verified: true

@@ -1,0 +1,99 @@
+id: MT07
+cluster: C02
+order_in_cluster: 1
+status: approved
+approved: '2026-12-19'
+name:
+  en: Ageing
+  es: Envejecimiento
+question:
+  en: What will we do with the years we’ve gained?
+  es: ¿Qué haremos con los años que ganamos?
+image:
+  en: 'A set of dentures rests in a glass of water, as it does every night, and between its teeth holds
+    a pink pacifier. Both ends of life fit in the same glass: ever fewer pacifiers and ever more dentures.'
+  es: 'Una dentadura postiza reposa en un vaso de agua, como cada noche, y entre los dientes sostiene
+    un chupete rosado. Los dos extremos de la vida caben en el mismo vaso: cada vez menos chupetes y más
+    dentaduras.'
+highlight:
+  en: 'Living longer is an achievement, not a problem. The question is what we do with those years: who
+    provides care, who works, how pensions are paid and what place older people have in societies designed
+    for the young.'
+  es: 'Vivir más es un logro, no un problema. La pregunta es qué hacemos con esos años: quién cuida, quién
+    trabaja, cómo se pagan las pensiones y qué lugar tienen las personas mayores en sociedades pensadas
+    para los jóvenes.'
+definition:
+  en: 'Fewer children are born and we live longer: the world has more and more older people.'
+  es: 'Nacen menos niños y vivimos más: el mundo tiene cada vez más personas mayores.'
+indicator:
+  en:
+    name: Population aged 65 and over (%)
+    source: UN WPP / World Bank
+  es:
+    name: Población de 65 años o más (%)
+    source: ONU WPP / Banco Mundial
+context:
+  en: Fewer children are born and we live longer. Since 2019 there have been more people aged 65 and over
+    in the world than children under five, something that had never happened before.
+  es: Nacen menos niños y vivimos más años. Desde 2019 hay en el mundo más personas de 65 años o más que
+    niños menores de cinco, algo que nunca había pasado.
+why_it_matters:
+  en: The change redraws pensions, health, housing and work. Japan, Europe and much of Latin America and
+    East Asia are ageing fast; Africa remains young.
+  es: El cambio redibuja pensiones, salud, vivienda y trabajo. Japón, Europa y buena parte de América
+    Latina y Asia Oriental envejecen rápido; África sigue siendo joven.
+what_it_measures:
+  en: The percentage of the population aged 65 and over.
+  es: El porcentaje de la población que tiene 65 años o más.
+how_to_read:
+  en: 'A fixed age says nothing about health or dependency: we live longer, but the extra years are not
+    always spent in good health.'
+  es: 'Una edad fija no dice nada de salud ni de dependencia: vivimos más años, pero los años ganados
+    no siempre se viven con buena salud.'
+limitation:
+  en: Being 65 says nothing about health or dependency. Projections depend on their edition (vintage).
+  es: Tener 65 años no dice nada de salud ni de dependencia. Las proyecciones dependen de su edición (vintage).
+situation:
+  en: One in ten people in the world is aged 65 or over (10.4% in 2025), and since 2019 this group has
+    outnumbered children under five (UN, World Population Prospects 2024). Ageing is already extreme in
+    Japan, Europe, Korea and China, and is reaching Latin America fast. It changes pensions, health, work
+    and even the shape of cities.
+  es: Una de cada diez personas en el mundo tiene 65 años o más (10,4 % en 2025), y desde 2019 este grupo
+    supera en número a los menores de cinco años (ONU, World Population Prospects 2024). El envejecimiento
+    ya es extremo en Japón, Europa, Corea y China, y llega rápido a América Latina. Cambia las pensiones,
+    la salud, el trabajo y hasta la forma de las ciudades.
+accelerators:
+  en:
+  - Fertility below replacement level
+  - Longer lives
+  - Emigration of young people in some countries
+  es:
+  - Fecundidad por debajo del nivel de reemplazo
+  - Vidas más largas
+  - Emigración de jóvenes en algunos países
+brakes:
+  en:
+  - High fertility in sub-Saharan Africa
+  - Immigration of young people
+  - Surges in mortality concentrated among older people
+  es:
+  - Natalidad alta en África subsahariana
+  - Inmigración de personas jóvenes
+  - Aumentos de mortalidad concentrados en las personas mayores
+open_questions:
+  en:
+  - Who will care for so many older people?
+  - Can pensions be sustained?
+  - Will AI and robotics make up for the shortage of workers?
+  es:
+  - ¿Quién cuidará a tantas personas mayores?
+  - ¿Se pueden sostener las pensiones?
+  - ¿Compensarán la IA y la robótica la falta de trabajadores?
+editorial_notes_es:
+- 'Pregunta nueva aprobada (alternativa guardada: «¿Cómo será vivir en un mundo que envejece?»).'
+- 'Contexto y Situación: «desde 2018» corregido a «desde 2019»; «más de 65» pasa a «65 años o más»; se
+  fecha el 10,4 % (2025). Fuentes: ONU DESA, WPP 2024; Banco Mundial WDI SP.POP.65UP.TO.ZS (aprobado en
+  el documento de cambios).'
+- La imagen es fija, sin animación.
+- 'Revisión cruzada de GPT (aprobada por David, 19-12-2026): MT07-01 (no se puede afirmar mejor salud
+  a la misma edad en todo el mundo), MT07-02 y MT07-03.'

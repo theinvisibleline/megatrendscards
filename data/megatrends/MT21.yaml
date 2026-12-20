@@ -1,0 +1,117 @@
+id: MT21
+cluster: C05
+order_in_cluster: 1
+status: approved
+approved: '2026-12-19'
+name:
+  en: Shift of economic power
+  es: Desplazamiento del poder económico
+question:
+  en: How does the world order change when its economic centre shifts?
+  es: ¿Cómo cambia el orden mundial cuando cambia su centro económico?
+image:
+  en: 'A tufted leather armchair with a brass plaque, “SEAT OF WORLD POWER”, travels shrink-wrapped and
+    strapped down, with a “FRAGILE 易碎” sticker. It rides on an autonomous cargo robot whose screen alternates
+    “RELOCATING” and “搬迁” while the progress bar fills. Power doesn’t disappear: it gets packed up and
+    moved.'
+  es: 'Un sillón de cuero capitoné con una placa de latón, «SEAT OF WORLD POWER», viaja envuelto en film
+    plástico y sujeto con cinchas, con una pegatina «FRAGILE 易碎». Va sobre un robot de carga autónomo
+    cuya pantalla alterna «RELOCATING» y «搬迁» mientras la barra de progreso se llena. El poder no desaparece:
+    se embala y se muda.'
+highlight:
+  en: 'Industrialisation shifted the economic centre of gravity towards Europe and North America; today
+    it is moving towards Asia. A move like this doesn’t only change where things are produced: it changes
+    who sets the rules of trade, technology and diplomacy. China is the largest part of that shift, but
+    not the only one.'
+  es: 'La industrialización desplazó el centro de gravedad económico hacia Europa y Norteamérica; hoy
+    se mueve hacia Asia. Una mudanza así no cambia solo dónde se produce: cambia quién pone las reglas
+    del comercio, la tecnología y la diplomacia. China es la mayor parte de ese movimiento, pero no la
+    única.'
+definition:
+  en: The world economy’s centre of gravity is moving toward Asia.
+  es: El centro de gravedad de la economía mundial se mueve hacia Asia.
+indicator:
+  en:
+    name: Asia and Pacific share of world GDP (PPP)
+    source: IMF, World Economic Outlook
+  es:
+    name: Participación de Asia y el Pacífico en el PIB mundial (PPA)
+    source: FMI, World Economic Outlook
+context:
+  en: 'Industrialisation shifted the world economy’s centre of gravity towards Europe and North America.
+    Today it is moving towards Asia: the region already accounts for almost half of world GDP at purchasing
+    power parity.'
+  es: 'La industrialización desplazó el centro de gravedad de la economía mundial hacia Europa y Norteamérica.
+    Hoy se mueve hacia Asia: la región ya representa casi la mitad del PIB mundial a paridad de poder
+    adquisitivo.'
+why_it_matters:
+  en: The shift reorders trade, investment, supply chains and political power. There is no longer a single
+    centre, but several that compete with and need each other.
+  es: El cambio reordena el comercio, las inversiones, las cadenas de suministro y el poder político.
+    Ya no hay un solo centro, sino varios que compiten y se necesitan.
+what_it_measures:
+  en: 'The Asia and Pacific share of world GDP measured at purchasing power parity (PPP), which compares
+    production volumes at equivalent prices. The map shows a different measure by country: GDP per person.'
+  es: 'La participación de Asia y el Pacífico en el PIB mundial medido en paridad de poder adquisitivo
+    (PPA), que compara volúmenes de producción a precios equivalentes. El mapa muestra otra medida por
+    país: el PIB por persona.'
+how_to_read:
+  en: PPP allows prices to be compared across countries. The GDP share reflects the weight of the region’s
+    output without measuring political influence or individual well-being. It changes with each revision
+    of international prices.
+  es: La PPA permite comparar precios entre países. La cuota del PIB refleja el peso de la producción,
+    sin medir la influencia política ni el bienestar por persona. Cambia con cada revisión de precios
+    internacionales.
+limitation:
+  en: The global series is the Asia and Pacific share of world GDP at PPP (IMF); the map shows GDP per
+    person. The GDP share does not measure political influence.
+  es: La serie mundial es la participación de Asia y el Pacífico en el PIB mundial a PPA (FMI); el mapa,
+    PIB por persona. La cuota del PIB no mide influencia política.
+situation:
+  en: Asia and the Pacific already account for about 47% of world GDP at purchasing power parity, five
+    points more than a decade ago (IMF, October 2026 estimate). China and India explain most of it. The
+    world’s economic centre of gravity is moving east and south, and with it influence over trade, technology
+    and diplomacy.
+  es: Asia y el Pacífico representan ya cerca del 47 % del PIB mundial a paridad de poder adquisitivo,
+    cinco puntos más que hace una década (FMI, estimación de octubre de 2026). China e India explican
+    la mayor parte. El centro de gravedad económico del mundo se mueve hacia el este y el sur, y con él
+    la influencia en comercio, tecnología y diplomacia.
+accelerators:
+  en:
+  - Growth in India and Southeast Asia
+  - Chinese industry and technology
+  - Young populations and urbanisation in Asia
+  es:
+  - Crecimiento de India y el Sudeste Asiático
+  - Industria y tecnología chinas
+  - Poblaciones jóvenes y urbanización en Asia
+brakes:
+  en:
+  - Ageing and debt in China
+  - Tariffs on Asian goods and factories moving out of the region
+  - Faster growth in other regions
+  es:
+  - Envejecimiento y deuda en China
+  - Aranceles a la producción asiática y traslado de fábricas fuera de la región
+  - Crecimiento más rápido en otras regiones
+open_questions:
+  en:
+  - Will India be the next great engine?
+  - How does the international order change with this shift?
+  - What place will Latin America and Africa have?
+  es:
+  - ¿Será India el próximo gran motor?
+  - ¿Cómo cambia el orden internacional con este giro?
+  - ¿Qué lugar tendrán América Latina y África?
+editorial_notes_es:
+- Pregunta nueva aprobada.
+- 'Situación: frase aprobada «Asia y el Pacífico representan ya cerca del 47 % … (FMI, estimación de octubre
+  de 2026)»; «produce» pasa a «representa». Contexto: «China, India y el Sudeste Asiático producen casi
+  la mitad» pasa a «la región ya representa casi la mitad».'
+- 'Indicador y Limitación: la fuente pasa a FMI (WEO), que es la de la cifra aprobada; el sitio decía
+  Banco Mundial (WDI) y ONU. No atribuirlo al Banco Mundial.'
+- 'Párrafo destacado: nombra a China sin cifra, como se aprobó.'
+- 'Decisión aprobada (19-12-2026): el indicador sigue el dato aprobado (FMI) y el mapa queda como complemento
+  por país; «Qué mide» lo dice en una frase.'
+- 'Revisión cruzada de GPT (aprobada por David, 19-12-2026): MT21-01 (sin «dos siglos»), MT21-02 (Frena)
+  y MT21-03 (la PPA es un factor de conversión).'

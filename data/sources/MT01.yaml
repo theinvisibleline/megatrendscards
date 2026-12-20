@@ -1,0 +1,42 @@
+id: MT01
+cluster: C01
+undermind_search: https://app.undermind.ai/projects/b753659b-2940-45c4-8f04-2975f6b68bba?path=/Megatrends+Atlas/C01+Planeta+Tierra+megatrends+evidence+and+indicators
+framework_indicator_2026_12_18: Anomalía de temperatura global (NASA GISTEMP / NOAA)
+atlas_data_es:
+- 'Serie mundial: NASA GISTEMP v4 — anomalía de temperatura global (https://data.giss.nasa.gov/gistemp/)'
+- 'Capa por país (aproximación): CO₂ por persona (t), 2025 — Global Carbon Project vía Our World in Data
+  · 218 países'
+not_measured_es: Una sola cifra mundial no muestra los extremos, el océano ni el nivel del mar. Un año
+  por encima de 1,5 °C no es aún calentamiento sostenido de 1,5 °C.
+updates: []
+references:
+- role: data
+  author: P. Forster
+  year: 2026
+  title: 'Indicators of Global Climate Change 2025: annual update of key indicators of the state of the
+    climate system and human influence'
+  venue: Earth System Science Data
+  doi: 10.5194/essd-18-3889-2026
+  url: https://doi.org/10.5194/essd-18-3889-2026
+  finding_es: Calentamiento observado de 1,26 °C en 2016–2025 frente a 1850–1900; casi todo es de origen
+    humano.
+  verified: true
+- role: measurement
+  author: N. Lenssen
+  year: 2019
+  title: Improvements in the GISTEMP Uncertainty Model
+  venue: 'Journal of Geophysical Research: Atmospheres'
+  doi: 10.1029/2018jd029522
+  url: https://doi.org/10.1029/2018jd029522
+  finding_es: 'Incertidumbre de GISTEMP: unos ±0,05 °C en años recientes.'
+  verified: true
+- role: scenario
+  author: J. Kikstra
+  year: 2022
+  title: 'The IPCC Sixth Assessment Report WGIII climate assessment of mitigation pathways: from emissions
+    to global temperatures'
+  venue: Geoscientific Model Development
+  doi: 10.5194/gmd-15-9075-2022
+  url: https://doi.org/10.5194/gmd-15-9075-2022
+  finding_es: Trayectorias compatibles con París que tocan 1,5–1,6 °C entre 2035 y 2055.
+  verified: true

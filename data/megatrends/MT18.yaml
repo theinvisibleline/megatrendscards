@@ -1,0 +1,111 @@
+id: MT18
+cluster: C04
+order_in_cluster: 3
+status: approved
+approved: '2026-12-19'
+name:
+  en: Data revolution
+  es: Revolución de los datos
+question:
+  en: Who are your data working for?
+  es: ¿Para quién trabajan tus datos?
+image:
+  en: 'A honey dispenser like the ones on a hotel buffet: a honeycomb in a steel stand lets a thread of
+    honey fall into a jar labelled “PURE INSIGHT · 100% USER GENERATED”. In the animation, the jar slowly
+    fills. Something valuable, made by countless invisible hands, bottled by someone else.'
+  es: 'Un dispensador de miel como los de un bufé de hotel: un panal en un soporte de acero deja caer
+    un hilo de miel en un frasco con la etiqueta «PURE INSIGHT · 100% USER GENERATED». En la animación,
+    el frasco se va llenando poco a poco. Algo valioso, hecho por innumerables manos invisibles, que embotella
+    otro.'
+highlight:
+  en: 'Data are like honey: they nourish and produce real knowledge, but millions of people make them
+    without knowing it, and whoever holds the jar bottles them. The question is not whether data are useful,
+    but whom they serve.'
+  es: 'Los datos se parecen a la miel: alimentan y producen conocimiento real, pero los hacen millones
+    de personas sin saberlo y los envasa quien tiene el frasco. La pregunta no es si los datos sirven,
+    sino a quién sirven.'
+definition:
+  en: Almost everything we do leaves data, and whoever holds them gains power.
+  es: Casi todo lo que hacemos deja datos, y quien los tiene gana poder.
+indicator:
+  en:
+    name: Fixed broadband subscriptions (per 100 people)
+    source: ITU via World Bank
+  es:
+    name: Suscripciones a banda ancha fija (por cada 100 personas)
+    source: UIT vía Banco Mundial
+context:
+  en: 'Almost everything we do leaves data: purchases, journeys, messages, searches, heartbeats. The world’s
+    capacity to store information grew from 2.6 exabytes in 1986 to 4.6 zettabytes in 2014, and it keeps
+    growing.'
+  es: 'Casi todo lo que hacemos deja datos: compras, trayectos, mensajes, búsquedas, latidos. La capacidad
+    mundial de guardar información pasó de 2,6 exabytes en 1986 a 4,6 zettabytes en 2014, y sigue creciendo.'
+why_it_matters:
+  en: 'Data have become a raw material of the economy and a source of power: whoever holds them can predict,
+    sell, monitor or improve services. High-speed connections are the pipes they flow through.'
+  es: 'Los datos se convirtieron en materia prima de la economía y en fuente de poder: quien los tiene
+    puede predecir, vender, vigilar o mejorar servicios. La conexión de alta velocidad es la tubería por
+    la que fluyen.'
+what_it_measures:
+  en: Fixed broadband subscriptions per 100 inhabitants, as an approximation of each country’s data infrastructure.
+  es: Las suscripciones a banda ancha fija por cada 100 habitantes, como aproximación a la infraestructura
+    de datos de cada país.
+how_to_read:
+  en: It measures fixed connections, not mobile use or the amount of data. Data stored, created and transmitted
+    are different measures.
+  es: Mide conexiones fijas, no el uso móvil ni la cantidad de datos. Datos guardados, creados y transmitidos
+    son medidas distintas.
+limitation:
+  en: It measures fixed connections, not mobile use or the amount of data. Data stored, created and transmitted
+    are different measures.
+  es: Mide conexiones fijas, no el uso móvil ni la cantidad de datos. Datos guardados, creados y transmitidos
+    son medidas distintas.
+situation:
+  en: In 2025 there were about 20 fixed broadband subscriptions per 100 people, up from 11 in 2015 (ITU).
+    Almost everything we do leaves a data trail. In 2025, data centres used about 1.5% of the world’s
+    electricity, and the International Energy Agency expects their electricity use to nearly double by
+    2030, driven mainly by AI. Data are infrastructure, economic power and also risk.
+  es: En 2025 había unas 20 suscripciones de banda ancha fija por cada 100 personas, frente a 11 en 2015
+    (UIT). Casi todo lo que hacemos deja datos. En 2025, los centros de datos consumieron alrededor del
+    1,5 % de la electricidad mundial, y la Agencia Internacional de la Energía prevé que su consumo eléctrico
+    casi se duplique para 2030, sobre todo por la IA. Los datos son infraestructura, poder económico y
+    también riesgo.
+accelerators:
+  en:
+  - Fibre and faster mobile networks
+  - The cloud, sensors and the internet of things
+  - Demand from AI
+  es:
+  - Fibra óptica y redes móviles más rápidas
+  - Nube, sensores e internet de las cosas
+  - Demanda de la IA
+brakes:
+  en:
+  - The cost of deployment in rural areas
+  - Restrictions on data collection and transfers
+  - Cyberattacks that erode trust
+  es:
+  - Costo del despliegue en zonas rurales
+  - Restricciones a la recogida y transferencia de datos
+  - Ciberataques que frenan la confianza
+open_questions:
+  en:
+  - Who owns personal data?
+  - Can the power grid sustain so many data centres?
+  - Will the internet fragment by country?
+  es:
+  - ¿Quién es dueño de los datos personales?
+  - ¿Puede la red eléctrica sostener tantos centros de datos?
+  - ¿Se fragmentará internet por país?
+editorial_notes_es:
+- Pregunta aprobada.
+- 'Situación: «19 conexiones … el doble que hace diez años» corregido a «unas 20 … casi el doble» (20,1
+  en 2025 frente a 11,3 en 2015, UIT vía Banco Mundial; ×1,8).'
+- 'Situación: el 1,5 % y la duplicación hacia 2030 se atribuyen a la Agencia Internacional de la Energía
+  (Energy and AI, 2025). Confirmar las cifras exactas antes del montaje.'
+- 'Decisión aprobada (19-12-2026): el indicador se unifica en banda ancha fija, lo que muestra el mapa;
+  se descarta el «tráfico de internet por usuario (por verificar)». Recordatorio aprobado: el tráfico
+  de internet no equivale a datos personales recogidos.'
+- 'La imagen: la etiqueta «PURE INSIGHT · 100% USER GENERATED» está en el frasco, no en el panal.'
+- 'Revisión cruzada de GPT (aprobada por David, 19-12-2026): MT18-01 (AIE, Key Questions on Energy and
+  AI, 2026, con base 2025; resuelve el pendiente de la AIE), MT18-02 (fechado 2015–2025) y MT18-03.'

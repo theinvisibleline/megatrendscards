@@ -1,0 +1,115 @@
+id: MT24
+cluster: C05
+order_in_cluster: 4
+status: approved
+approved: '2026-12-19'
+name:
+  en: Poverty and new horizons
+  es: Pobreza y nuevos horizontes
+question:
+  en: Will what brought us this far be enough?
+  es: ¿Bastará lo que nos trajo hasta aquí?
+image:
+  en: 'A table set as for hotel room service: linen tablecloth, silver cutlery and an “ALL DAY MENU” card.
+    The cloche lifts slowly and the dish of the day is three one-dollar coins, which stand for the extreme
+    poverty line: three dollars a day in 2021 purchasing power. What for some is a tip is, for hundreds
+    of millions, more than they have for the whole day.'
+  es: 'Una mesa puesta como en el servicio a la habitación de un hotel: mantel de lino, cubiertos de plata
+    y una tarjeta de «ALL DAY MENU». La campana se levanta despacio y el plato del día son tres monedas
+    de un dólar, que simbolizan la línea de la pobreza extrema: tres dólares al día en poder adquisitivo
+    de 2021. Lo que para unos es una propina, para cientos de millones es más de lo que tienen para todo
+    el día.'
+highlight:
+  en: In 1990, just over four in ten people lived in extreme poverty; today it is one in ten, one of the
+    greatest achievements in history. But since the pandemic progress has stalled, and unless per capita
+    growth picks up, the World Bank projects that more people will live in extreme poverty in 2030 than
+    in 2026. What worked until now is no longer enough.
+  es: En 1990, algo más de cuatro de cada diez personas vivían en pobreza extrema; hoy es una de cada
+    diez, uno de los mayores logros de la historia. Pero desde la pandemia el avance se estancó, y si
+    el crecimiento por habitante no se acelera, el Banco Mundial prevé que en 2030 habrá más personas
+    en pobreza extrema que en 2026. Lo que funcionó hasta aquí ya no alcanza.
+definition:
+  en: Fewer and fewer people live in extreme poverty, but progress has slowed.
+  es: Cada vez menos personas viven en pobreza extrema, pero el avance se ha frenado.
+indicator:
+  en:
+    name: Population in extreme poverty (%)
+    source: World Bank PIP
+  es:
+    name: Población en pobreza extrema (%)
+    source: Banco Mundial PIP
+context:
+  en: 'In 1990, just over four in ten people lived in extreme poverty. Today it is around one in ten:
+    one of the greatest achievements in human history.'
+  es: 'En 1990, algo más de cuatro de cada diez personas vivían en pobreza extrema. Hoy es alrededor de
+    una de cada diez: uno de los mayores logros de la historia humana.'
+why_it_matters:
+  en: But progress slowed with the pandemic, inflation and conflict, and poverty is increasingly concentrated
+    in sub-Saharan Africa and fragile countries.
+  es: Pero el avance se frenó con la pandemia, la inflación y los conflictos, y la pobreza se concentra
+    cada vez más en África subsahariana y en países frágiles.
+what_it_measures:
+  en: 'The percentage of the population living on less than 3 dollars a day, at 2021 prices adjusted for
+    purchasing power: the World Bank’s extreme poverty line.'
+  es: 'El porcentaje de la población que vive con menos de 3 dólares al día, a precios de 2021 ajustados
+    por poder adquisitivo: la línea de pobreza extrema del Banco Mundial.'
+how_to_read:
+  en: The line changed in 2025; series using different lines should not be joined. Nor does it say how
+    far below the line people are.
+  es: La línea cambió en 2025; no se deben unir series con líneas distintas. Tampoco dice cuán por debajo
+    de la línea está la gente.
+limitation:
+  en: 'The poverty line changed in 2025 (3 dollars a day, 2021 PPP); series using different lines should
+    not be joined. The figure is also revised with each update: in March 2026, the same year 2024 showed
+    847 million.'
+  es: 'La línea de pobreza cambió en 2025 (3 dólares al día, PPA 2021); no se deben unir series con líneas
+    distintas. Además, la cifra se revisa con cada actualización: en marzo de 2026, el mismo año 2024
+    daba 847 millones.'
+situation:
+  en: More than 824 million people, one in ten, lived on less than 3 dollars a day in 2024 (World Bank).
+    The figure has barely moved since the pandemic. In 1990 it was just over four in ten; even so, poverty
+    is increasingly concentrated in sub-Saharan Africa and in countries in conflict.
+  es: Más de 824 millones de personas, una de cada diez, vivían con menos de 3 dólares al día en 2024
+    (Banco Mundial). La cifra apenas se ha movido desde la pandemia. En 1990 eran algo más de cuatro de
+    cada diez; aun así, la pobreza se concentra cada vez más en África subsahariana y en países en conflicto.
+accelerators:
+  en:
+  - Economic growth with jobs
+  - Cash transfers and social protection
+  - Basic education and health
+  es:
+  - Crecimiento económico con empleo
+  - Transferencias de dinero y protección social
+  - Educación y salud básica
+brakes:
+  en:
+  - Wars and fragile states
+  - Climate and price shocks
+  - Cuts to international aid
+  es:
+  - Guerras y Estados frágiles
+  - Choques climáticos y de precios
+  - Recortes de la ayuda internacional
+open_questions:
+  en:
+  - Can Africa repeat what Asia achieved?
+  - How will climate change affect the poorest?
+  - What will happen to aid after the 2025 cuts?
+  es:
+  - ¿Puede África repetir lo que logró Asia?
+  - ¿Cómo afectará el clima a los más pobres?
+  - ¿Qué pasará con la ayuda tras los recortes de 2025?
+editorial_notes_es:
+- Pregunta nueva aprobada.
+- 'Acelera y Frena intercambiados con el criterio de David: la carta define la megatendencia como la reducción
+  de la pobreza extrema; el crecimiento con empleo la empuja y las guerras la frenan.'
+- 'Situación: frase aprobada (824 millones en 2024, actualización de septiembre de 2026; «la cifra apenas
+  se ha movido desde la pandemia»). Se quita «unos 800 millones … cuatro puntos menos que hace una década»,
+  que no pude verificar con la línea de 3 dólares.'
+- 'Limitación: se añade la revisión aprobada (847 millones en la actualización de marzo de 2026).'
+- 'Párrafo destacado: usa la proyección a 2030 con su condición, citada en el documento de cambios (Banco
+  Mundial, nota de prensa del 26-10-2026).'
+- 'La imagen: «tres monedas de un dólar» es la línea de 3 dólares al día (PPA 2021).'
+- 'Revisión cruzada de GPT (aprobada por David, 19-12-2026): MT24-01 (43,4 % en 1990: «algo más de cuatro
+  de cada diez»), MT24-02 (proyección anclada a 2026) y MT24-03 (las monedas son un umbral de poder adquisitivo,
+  no efectivo).'

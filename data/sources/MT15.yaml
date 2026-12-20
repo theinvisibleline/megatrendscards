@@ -1,0 +1,45 @@
+id: MT15
+cluster: C03
+undermind_search: https://app.undermind.ai/projects/b753659b-2940-45c4-8f04-2975f6b68bba?path=/Megatrends+Atlas/C03+Sociedad+megatrends+evidence+and+indicators
+framework_indicator_2026_12_18: Huella material por persona (ONU, ODS 12.2.1)
+atlas_data_es:
+- 'Capa por país (aproximación): Consumo de los hogares por persona (US$ 2015), 2025 — Banco Mundial (WDI)
+  · código WDI NE.CON.PRVT.PC.KD · 163 países'
+not_measured_es: El mapa muestra consumo de los hogares. La huella material, el indicador del marco, asigna
+  al consumo lo que se extrae en otros países.
+updates:
+- date: '2026-12-18'
+  text_es: 'MT15 Consumo: serie mundial = huella material por persona (PNUMA, ODS 12.2.1, vía Our World
+    in Data), 2000–2022: de 9,0 a 13,8 t. El mapa sigue mostrando consumo de los hogares por persona como
+    aproximación.'
+  url: https://ourworldindata.org/grapher/material-footprint-per-capita
+references:
+- role: measurement
+  author: T. Wiedmann
+  year: 2013
+  title: The material footprint of nations
+  venue: Proceedings of the National Academy of Sciences
+  doi: 10.1073/pnas.1220362110
+  url: https://doi.org/10.1073/pnas.1220362110
+  finding_es: 'La huella material de las naciones: 10,5 toneladas por persona en 2008.'
+  verified: true
+- role: data
+  author: H. Schandl
+  year: 2024
+  title: 'Global material flows and resource productivity: The 2024 update'
+  venue: Journal of Industrial Ecology
+  doi: 10.1111/jiec.13593
+  url: https://doi.org/10.1111/jiec.13593
+  finding_es: La extracción crece más lento desde 2014, pero no baja en términos absolutos.
+  verified: true
+- role: scenario
+  author: S. Hatfield-Dodds
+  year: 2017
+  title: Assessing global resource use and greenhouse emissions to 2050, with ambitious resource efficiency
+    and climate mitigation policies
+  venue: Journal of Cleaner Production
+  doi: 10.1016/j.jclepro.2016.12.170
+  url: https://doi.org/10.1016/j.jclepro.2016.12.170
+  finding_es: Con tendencias actuales, el uso de materiales pasa de 84 a 184 mil millones de toneladas
+    en 2050.
+  verified: true

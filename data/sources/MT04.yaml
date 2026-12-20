@@ -1,0 +1,35 @@
+id: MT04
+cluster: C01
+undermind_search: https://app.undermind.ai/projects/b753659b-2940-45c4-8f04-2975f6b68bba?path=/Megatrends+Atlas/C01+Planeta+Tierra+megatrends+evidence+and+indicators
+framework_indicator_2026_12_18: Prevalencia de subalimentación (FAO, ODS 2.1.1)
+atlas_data_es:
+- 'Capa por país (directa): Subalimentación (%), 2024 — FAO vía Banco Mundial (WDI) · código WDI SN.ITK.DEFC.ZS
+  · 167 países'
+not_measured_es: La subalimentación mide la falta de calorías, no la calidad de la dieta ni toda la seguridad
+  alimentaria.
+updates: []
+references:
+- role: data
+  author: FAO et al.
+  year: 2023
+  title: The State of Food Security and Nutrition in the World 2023
+  url: https://www.semanticscholar.org/paper/6b714aa4a7c327a8126353b8a93bfa5a29696d9d
+  finding_es: El hambre quedó por encima del nivel previo a la pandemia.
+  verified: false
+- role: measurement
+  author: Andrew D. Jones
+  year: 2013
+  title: What are we assessing when we measure food security? A compendium and review of current metrics
+  venue: Advances in nutrition
+  doi: 10.3945/an.113.004119
+  url: https://doi.org/10.3945/an.113.004119
+  finding_es: Qué mide y qué no cada indicador de seguridad alimentaria.
+  verified: true
+- role: scenario
+  author: M. van Dijk
+  year: 2021
+  title: Systematic review and meta-analysis of global food security projections to 2050
+  doi: 10.21203/rs.3.rs-530565/v1
+  url: https://doi.org/10.21203/rs.3.rs-530565/v1
+  finding_es: Para 2050, la población en riesgo de hambre varía entre −91 % y +30 % según el escenario.
+  verified: true

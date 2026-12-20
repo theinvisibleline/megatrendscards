@@ -1,0 +1,39 @@
+id: MT08
+cluster: C02
+undermind_search: https://app.undermind.ai/projects/b753659b-2940-45c4-8f04-2975f6b68bba?path=/Megatrends+Atlas/C02+Demografia+megatrends+evidence+and+indicators
+framework_indicator_2026_12_18: Mujeres en parlamentos (%) (UIP / Banco Mundial)
+atlas_data_es:
+- 'Capa por país (directa): Mujeres en el parlamento (%), 2025 — Unión Interparlamentaria vía Banco Mundial
+  (WDI) · código WDI SG.GEN.PARL.ZS · 190 países'
+not_measured_es: 'Escaños no es poder: no mide influencia, gabinete ni políticas. La participación laboral
+  es otra dimensión.'
+updates: []
+references:
+- role: data
+  author: International IDEA
+  year: 2020
+  title: 'Taking stock of progress on gender equality using the Global State of Democracy Indices: Twenty-five
+    years since the Beijing World Conference on Women'
+  doi: 10.31752/idea.2020.9
+  url: https://doi.org/10.31752/idea.2020.9
+  finding_es: 'Mujeres en parlamentos: de 10 % (1995) a 24 % (2019).'
+  verified: true
+- role: measurement
+  author: Pamela Paxton
+  year: 2010
+  title: 'Growth in women''s political representation: A longitudinal exploration of democracy, electoral
+    system and gender quotas'
+  venue: European Journal of Political Research
+  doi: 10.1111/j.1475-6765.2009.01886.x
+  url: https://doi.org/10.1111/j.1475-6765.2009.01886.x
+  finding_es: Sistemas proporcionales y cuotas se asocian a más representación.
+  verified: true
+- role: debate
+  author: S. Klasen
+  year: 2019
+  title: What Explains Uneven Female Labor Force Participation Levels and Trends in Developing Countries?
+  venue: The World Bank Research Observer
+  doi: 10.1093/wbro/lkz005
+  url: https://doi.org/10.1093/wbro/lkz005
+  finding_es: La participación laboral femenina no sigue una curva universal.
+  verified: true

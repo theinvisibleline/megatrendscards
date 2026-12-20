@@ -1,0 +1,107 @@
+id: MT25
+cluster: C05
+order_in_cluster: 5
+status: approved
+approved: '2026-12-19'
+name:
+  en: Trade and fragmentation
+  es: Comercio y fragmentación
+question:
+  en: What is the price of trading among friends?
+  es: ¿Qué precio tiene comerciar entre amigos?
+image:
+  en: A white running shoe reads “MADE IN THE WORLD”, but it is cut in two, right between “MADE IN” and
+    “THE WORLD”. In the animation, the two halves slowly move apart and the phrase is left split. A product
+    made by the whole world no longer fits in a divided world.
+  es: Una zapatilla blanca de correr lleva escrito «MADE IN THE WORLD», pero está cortada en dos, justo
+    entre «MADE IN» y «THE WORLD». En la animación, las dos mitades se separan despacio hacia los lados
+    y la frase queda partida. Un producto hecho por todo el mundo ya no cabe en un mundo dividido.
+highlight:
+  en: For decades, trading with whoever produced most cheaply made everything more affordable. Now security
+    and rivalry between powers push countries to buy from friendly nations, even if it costs more. The
+    question is who pays that difference and what is lost when the world stops making things together.
+  es: Durante décadas, comerciar con quien produjera más barato hizo todo más accesible. Ahora la seguridad
+    y la rivalidad entre potencias empujan a comprar a los países amigos, aunque cueste más. La pregunta
+    es quién paga esa diferencia y qué se pierde cuando el mundo deja de fabricar en conjunto.
+definition:
+  en: Global trade is increasingly reorganising around geopolitical alliances.
+  es: El comercio mundial se reorganiza cada vez más en torno a alianzas geopolíticas.
+indicator:
+  en:
+    name: Trade in goods and services as a percentage of world GDP
+    source: World Bank, WDI
+  es:
+    name: Comercio de bienes y servicios como porcentaje del PIB mundial
+    source: Banco Mundial, WDI
+context:
+  en: 'Between 1960 and 2007, world trade grew faster on average than the world economy: factories spread
+    around the world, ships full of containers, global supply chains.'
+  es: 'Entre 1960 y 2007, el comercio mundial creció, en promedio, más rápido que la economía mundial:
+    fábricas repartidas por el mundo, barcos llenos de contenedores, cadenas de suministro globales.'
+why_it_matters:
+  en: Since the 2008 crisis that momentum has slowed, and wars, sanctions and rivalry between the United
+    States and China are pushing trade to reorganise around geopolitical alliances.
+  es: Desde la crisis de 2008 ese impulso se frenó, y guerras, sanciones y rivalidad entre Estados Unidos
+    y China empujan a reorganizar el comercio en torno a alianzas geopolíticas.
+what_it_measures:
+  en: Trade (exports plus imports of goods and services) as a percentage of GDP.
+  es: El comercio (exportaciones más importaciones de bienes y servicios) como porcentaje del PIB.
+how_to_read:
+  en: It is affected by commodity prices and counts inputs that cross borders several times. On its own,
+    it doesn’t measure the formation of blocs.
+  es: Lo afectan los precios de las materias primas y cuenta varias veces los insumos que cruzan fronteras.
+    No mide por sí solo la formación de bloques.
+limitation:
+  en: 'Trade as a share of GDP doesn’t measure blocs: it is affected by prices and the double counting
+    of inputs.'
+  es: 'El comercio sobre PIB no mide bloques: le afectan los precios y la cuenta doble de insumos.'
+situation:
+  en: 'Trade was equivalent to 57% of world GDP in 2024, compared with 58% in 2014 (World Bank). Tariffs,
+    technology controls and the search for “friendly” suppliers are rising: political alliances are playing
+    a growing role in the choice of trading partners.'
+  es: 'El comercio equivalió al 57 % del PIB mundial en 2024, frente al 58 % en 2014 (Banco Mundial).
+    Suben los aranceles, los controles a la tecnología y la búsqueda de proveedores «amigos»: las alianzas
+    políticas pesan cada vez más a la hora de elegir socios comerciales.'
+accelerators:
+  en:
+  - Tariffs and trade wars
+  - Controls on chips and critical minerals
+  - Relocation closer to home or among allied countries
+  es:
+  - Aranceles y guerras comerciales
+  - Controles a chips y minerales críticos
+  - Relocalización cerca de casa o entre países aliados
+brakes:
+  en:
+  - The cost of duplicating supply chains
+  - Digital services trade that crosses blocs
+  - Broad trade agreements and WTO rules
+  es:
+  - Costo de duplicar las cadenas de suministro
+  - Comercio de servicios digitales que cruza bloques
+  - Acuerdos comerciales amplios y reglas de la OMC
+open_questions:
+  en:
+  - Towards two economic blocs?
+  - Who gains from relocation?
+  - Will the WTO survive as referee?
+  es:
+  - ¿Hacia dos bloques económicos?
+  - ¿Quién gana con la relocalización?
+  - ¿Sobrevivirá la OMC como árbitro?
+editorial_notes_es:
+- Pregunta nueva aprobada.
+- 'Acelera y Frena rehechos con el criterio de David: la carta define la megatendencia como la reorganización
+  del comercio en bloques. Antes, los aranceles, los controles y la relocalización figuraban como frenos,
+  cuando son lo que la empuja. Frenos nuevos aprobados por David (19-12-2026).'
+- 'Situación: 57 % verificado y fechado (57,43 % en 2024 frente a 58,11 % en 2014, Banco Mundial NE.TRD.GNFS.ZS).
+  Ojo: el valor de 2025 de la misma serie salta a 69,7 %, un salto que parece un error de datos; no usarlo
+  hasta comprobarlo.'
+- 'Para el montaje (aprobado): el mapa y la serie cortan en 2024, porque el valor de 2025 (69,7 %) es
+  atípico y queda pendiente de aclaración.'
+- 'Recordatorio aprobado: la separación de la zapatilla es cualitativa; no representa una cifra de caída
+  del comercio entre bloques ni sugiere exactamente dos bloques.'
+- 'Revisión cruzada de GPT (aprobada por David, 19-12-2026): MT25-01 (se quita «cadenas más cortas»: la
+  evidencia muestra cadenas más largas por intermediarios), MT25-02 (fuente: solo Banco Mundial), MT25-03
+  (1960–2007), MT25-04 (fechado; la razón comercio/PIB no basta para diagnosticar el fin de la globalización),
+  MT25-05 (fragmentación parcial) y MT25-06 (2025 «atípico», no «erróneo»).'

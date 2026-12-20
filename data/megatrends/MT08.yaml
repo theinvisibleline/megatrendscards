@@ -1,0 +1,133 @@
+id: MT08
+cluster: C02
+order_in_cluster: 2
+status: approved
+approved: '2026-12-19'
+name:
+  en: Gender roles and diversity
+  es: Roles de género y diversidad
+question:
+  en: How far are we from power being shared equally?
+  es: ¿Cuánto falta para que el poder se reparta por igual?
+image:
+  en: A parliamentary bench in wood and green leather is engraved “EQUAL SHARE”, with one plaque reading
+    “WOMEN” and another “MEN”. In the animation, the brass divider slides from 13.1% to 27.5%, the share
+    of seats held by women in 2000 and in January 2026, and stops well short of the centre. The promise
+    is written in gold letters; the real share advances by centimetres.
+  es: Un banco de parlamento, de madera y cuero verde, lleva grabado «EQUAL SHARE», con una placa de «WOMEN»
+    y otra de «MEN». En la animación, el separador de latón pasa del 13,1 % al 27,5 %, la proporción de
+    escaños ocupados por mujeres en 2000 y en enero de 2026, y se detiene lejos del centro. La promesa
+    está escrita en letras doradas; el reparto real avanza a centímetros.
+highlight:
+  en: 'Equality is announced in large letters, but the sharing of power advances slowly. And change doesn’t
+    run in one direction only: while some countries expand rights for women and for sexual and gender
+    diversity, others cut them back.'
+  es: 'La igualdad se anuncia en letras grandes, pero el reparto del poder avanza despacio. Y el cambio
+    no va en una sola dirección: mientras unos países amplían derechos para las mujeres y la diversidad
+    sexual y de género, otros los recortan.'
+definition:
+  en: What is expected of women and men at work, at home and in power is changing, and recognition of
+    sexual and gender diversity is expanding, unevenly.
+  es: Cambia lo que se espera de mujeres y hombres en el trabajo, la casa y el poder, y se amplía, de
+    forma desigual, el reconocimiento de la diversidad sexual y de género.
+indicator:
+  en:
+    name: Women in parliaments (%)
+    source: IPU / World Bank
+  es:
+    name: Mujeres en parlamentos (%)
+    source: UIP / Banco Mundial
+context:
+  en: What is expected of women and men is changing at work, at home and in power. More women study, work
+    and vote; more men provide care.
+  es: Lo que se espera de mujeres y hombres está cambiando en el trabajo, en la casa y en el poder. Más
+    mujeres estudian, trabajan y votan; más hombres cuidan.
+why_it_matters:
+  en: 'Progress is real but uneven: the share of women in parliaments rose from 11.3% in 1995 to 27.5%
+    in 2026, almost two and a half times, while their participation in the labour market has barely moved
+    worldwide.'
+  es: 'El avance es real pero desigual: la proporción de mujeres en los parlamentos pasó del 11,3 % en
+    1995 al 27,5 % en 2026, casi dos veces y media, mientras su participación en el mercado laboral apenas
+    se ha movido en el mundo.'
+what_it_measures:
+  en: 'The share of parliamentary seats held by women. The IPU global figure covers all chambers. The
+    map shows a different measure by country: the World Bank’s, which covers only the lower or single
+    chamber.'
+  es: 'El porcentaje de escaños parlamentarios ocupados por mujeres. La cifra mundial de la UIP incluye
+    todas las cámaras. El mapa muestra otra medida por país: la del Banco Mundial, que cuenta solo la
+    cámara baja o única.'
+how_to_read:
+  en: 'Seats are not power: the figure doesn’t measure ministries, leadership or policy outcomes. It is
+    the most visible face of change.'
+  es: 'Escaños no es poder: no mide ministerios, liderazgo ni resultados de las políticas. Es la cara
+    más visible del cambio.'
+limitation:
+  en: 'Seats are not power: the figure doesn’t measure influence, cabinet posts or policies. Labour-market
+    participation is another dimension.'
+  es: 'Escaños no es poder: no mide influencia, gabinete ni políticas. La participación laboral es otra
+    dimensión.'
+situation:
+  en: Women hold 27.5% of parliamentary seats worldwide (IPU, January 2026), five points more than in
+    2016, but in the past year the gain was just 0.3 points. In 2024, women outnumbered men in higher
+    education worldwide, but the pay gap, unpaid care work and representation in power change slowly.
+    In 2000, no jurisdiction allowed same-sex marriage; by June 2025, 39 did, according to Pew. Yet in
+    May 2026, 65 UN member states criminalised consensual same-sex sexual acts, and in many countries
+    changing the gender marker on official documents still requires a medical diagnosis or surgery.
+  es: Las mujeres ocupan el 27,5 % de los escaños parlamentarios del mundo (UIP, enero de 2026), cinco
+    puntos más que en 2016, pero en el último año el avance fue de apenas 0,3 puntos. En 2024 había más
+    mujeres que hombres en la educación superior a escala mundial, pero la brecha salarial, el trabajo
+    de cuidados no pagado y la representación en el poder cambian despacio. En 2000 ninguna jurisdicción
+    permitía el matrimonio entre personas del mismo sexo; en junio de 2025 ya lo permitían 39, según Pew.
+    Pero en mayo de 2026, 65 Estados miembros de la ONU penalizaban los actos sexuales consentidos entre
+    personas del mismo sexo, y en muchos países cambiar el género en los documentos todavía exige un diagnóstico
+    médico o una intervención quirúrgica.
+accelerators:
+  en:
+  - Quotas and parity laws
+  - More women with higher education
+  - Social movements and changing values
+  - Court rulings and legislative reforms for equality
+  - LGBT+ movements and generational change in attitudes
+  es:
+  - Cuotas y leyes de paridad
+  - Más mujeres con estudios superiores
+  - Movimientos sociales y cambio de valores
+  - Fallos judiciales y reformas legislativas por la igualdad
+  - Movimientos LGBT+ y cambio generacional de actitudes
+brakes:
+  en:
+  - Conservative backlash and legal rollbacks
+  - Unshared care burden
+  - Political violence against women candidates
+  - Regressive laws and explicit bans
+  - Political use of gender identity as a wedge issue
+  es:
+  - Reacciones conservadoras y retrocesos legales
+  - Carga de cuidados no compartida
+  - Violencia política contra candidatas
+  - Leyes regresivas y prohibiciones explícitas
+  - Uso político de la identidad de género como tema de confrontación
+open_questions:
+  en:
+  - Will gains hold up against polarisation?
+  - How is care work shared?
+  - Will AI have a greater impact on jobs held mostly by women?
+  es:
+  - ¿Se sostendrán los avances ante la polarización?
+  - ¿Cómo se reparte el trabajo de cuidados?
+  - ¿Afectará la IA más a empleos feminizados?
+editorial_notes_es:
+- Nombre y definición nuevos aprobados («Roles de género y diversidad»).
+- 'Situación: se usa una sola serie, UIP todas las cámaras: 27,5 % (1-1-2026), 22,6 % en enero de 2016
+  (+4,9, «cinco puntos» se sostiene) y +0,3 puntos frente a 2025 (verificado en los informes de la UIP).'
+- 'Por qué importa: «casi se triplicó desde 1995» corregido: pasó de 11,3 % a 27,5 %, casi dos veces y
+  media (UIP; aprobado por David).'
+- 'Qué mide: «cámara baja o única» pasa a «todas las cámaras», para que coincida con la serie de la UIP
+  que se cita.'
+- 'Situación: se añade el dato complementario aprobado de diversidad sexual y de género (Pew Research
+  Center, Mignot y Velasco/Equaldex vía Our World in Data).'
+- 'Acelera y Frena: se añaden los factores aprobados en el documento de cambios.'
+- 'Revisión cruzada de GPT (aprobada por David, 19-12-2026): MT08-01 (13,1 % y 27,5 %; para el montaje,
+  el separador termina en 27,5 %), MT08-02 (mapa del Banco Mundial: solo cámara baja o única), MT08-03
+  (agregado mundial, UNESCO IESALC), MT08-04 (39 jurisdicciones, Pew) y MT08-05 (65 Estados, ILGA, mayo
+  de 2026; reemplaza «unos 60 países»). Se fecha «cinco puntos más que en 2016».'

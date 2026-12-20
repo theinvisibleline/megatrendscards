@@ -1,0 +1,45 @@
+id: MT29
+cluster: C06
+undermind_search: https://app.undermind.ai/projects/b753659b-2940-45c4-8f04-2975f6b68bba?path=/Megatrends+Atlas/C06+Politica+megatrends+evidence+and+indicators
+framework_indicator_2026_12_18: Muertes en conflictos armados (UCDP)
+atlas_data_es:
+- 'Capa por país (directa): Muertes en combate (personas), 2024 — UCDP vía Banco Mundial (WDI) · código
+  WDI VC.BTL.DETH · 41 países'
+not_measured_es: Las muertes en combate no miden drones ni ciberataques, y suelen estar subestimadas.
+updates: []
+references:
+- role: data
+  author: Shawn Davies
+  year: 2025
+  title: Organized violence 1989–2024, and the challenges of identifying civilian victims
+  venue: Journal of Peace Research
+  doi: 10.1177/00223433251345636
+  url: https://doi.org/10.1177/00223433251345636
+  finding_es: En 2024, 61 conflictos estatales y casi 160.000 muertes por violencia organizada.
+  verified: true
+- role: data
+  author: Shawn Davies
+  year: 2022
+  title: Organized violence 1989–2021 and drone warfare
+  venue: Journal of Peace Research
+  doi: 10.1177/00223433221108428
+  url: https://doi.org/10.1177/00223433221108428
+  finding_es: 1.983 ataques letales con drones en 26 países (2001–2021).
+  verified: true
+- role: measurement
+  author: N. Gleditsch
+  year: 2002
+  title: 'Armed Conflict 1946-2001: A New Dataset'
+  venue: Journal of Peace Research
+  doi: 10.1177/0022343302039005007
+  url: https://doi.org/10.1177/0022343302039005007
+  finding_es: El conjunto de datos UCDP/PRIO de conflictos armados desde 1946.
+  verified: true
+- role: debate
+  author: Paola Vesco
+  year: 2024
+  title: 'The underreported death toll of wars: a probabilistic reassessment from a structured expert
+    elicitation'
+  url: https://arxiv.org/abs/2409.08779
+  finding_es: El costo humano de las guerras está subregistrado.
+  verified: false

@@ -1,0 +1,116 @@
+id: MT02
+cluster: C04
+order_in_cluster: 1
+status: approved
+approved: '2026-12-19'
+name:
+  en: Energy transition
+  es: Transición energética
+question:
+  en: How fast can we leave coal, oil and gas behind?
+  es: ¿Qué tan rápido podemos dejar atrás el carbón, el petróleo y el gas?
+image:
+  en: 'A light bulb filled with oil carries a proud label: “↑ NOW 34% GREEN”. In the animation, the oil
+    level falls a little and the filament glows brighter, but the black is still there. Renewables are
+    growing, but fossil fuels still generate more than half of the world’s electricity.'
+  es: 'Una bombilla llena de petróleo lleva una etiqueta orgullosa: «↑ NOW 34% GREEN». En la animación,
+    el petróleo baja un poco y el filamento brilla más, pero el negro sigue ahí. Las renovables crecen,
+    pero los combustibles fósiles aún generan más de la mitad de la electricidad del mundo.'
+highlight:
+  en: 'For the first time in a century, renewables produce more electricity than coal. But demand keeps
+    growing and fossil fuels still generate more than half of the world’s electricity: the question is
+    not whether the transition is moving, but whether it is moving in time.'
+  es: 'Por primera vez en un siglo, las renovables producen más electricidad que el carbón. Pero la demanda
+    sigue creciendo y los fósiles todavía generan más de la mitad de la electricidad del mundo: la pregunta
+    no es si la transición avanza, sino si avanza a tiempo.'
+definition:
+  en: The shift from coal, oil and gas to clean sources such as the sun and wind.
+  es: El paso del carbón, el petróleo y el gas a fuentes limpias como el sol y el viento.
+indicator:
+  en:
+    name: Renewables in electricity generation
+    source: Energy Institute / Ember via OWID
+  es:
+    name: Renovables en la generación eléctrica
+    source: Energy Institute / Ember vía OWID
+context:
+  en: For a century, electricity came mainly from burning coal and gas. Today sun and wind are, in many
+    places, the cheapest way to produce it, and more renewable capacity was installed in 2025 than in
+    2024.
+  es: Durante un siglo la electricidad salió sobre todo de quemar carbón y gas. Hoy el sol y el viento
+    son, en muchos lugares, la forma más barata de producirla, y en 2025 se instaló más capacidad renovable
+    que en 2024.
+why_it_matters:
+  en: 'Demand is growing too: in 2025 global electricity demand rose by 849 TWh and solar generation increased
+    by 636 TWh. For the first time since 2020, low-carbon sources met all demand growth and fossil generation
+    fell slightly. The transition is not just about adding renewables; it’s about displacing fossil fuels
+    in grids, transport and heating.'
+  es: 'La demanda también crece: en 2025 la demanda mundial de electricidad aumentó 849 TWh y la generación
+    solar sumó 636 TWh. Por primera vez desde 2020, las fuentes bajas en carbono cubrieron todo el aumento
+    de la demanda y la generación fósil bajó ligeramente. La transición no es solo sumar renovables, es
+    que desplacen a los fósiles en redes, transporte y calor.'
+what_it_measures:
+  en: The share of renewables (hydro, solar, wind, bioenergy and others) in the electricity generated
+    worldwide.
+  es: La participación de las renovables (hidro, solar, eólica, bioenergía y otras) en la electricidad
+    que se genera en el mundo.
+how_to_read:
+  en: 'A rising share doesn’t prove emissions are falling: it measures electricity, not all energy, and
+    demand can grow faster than renewables.'
+  es: 'Que suba no prueba que bajen las emisiones: mide la electricidad, no toda la energía, y la demanda
+    puede crecer más rápido que las renovables.'
+limitation:
+  en: The renewable share of electricity is not the share of all energy (transport, heating). A rising
+    share doesn’t prove emissions are falling.
+  es: La participación renovable en electricidad no es la de toda la energía (transporte, calor). Que
+    suba no prueba que bajen las emisiones.
+situation:
+  en: 'Renewables generated 33.8% of the world’s electricity in 2025 and overtook coal (33%) for the first
+    time in more than a hundred years (Ember). Solar is growing faster than any other source, especially
+    in China, India and the Global South. But energy demand is growing too, coal is still the largest
+    single source and fossil fuels still generate 57% of electricity: the transition is advancing, but
+    it is not yet displacing enough.'
+  es: 'Las renovables generaron el 33,8 % de la electricidad del mundo en 2025 y superaron al carbón (33
+    %) por primera vez en más de cien años (Ember). La solar crece más rápido que cualquier otra fuente,
+    sobre todo en China, India y el Sur global. Pero la demanda de energía también crece, el carbón sigue
+    siendo la mayor fuente individual y los fósiles aún generan el 57 % de la electricidad: la transición
+    avanza, aunque todavía no desplaza lo suficiente.'
+accelerators:
+  en:
+  - Ever-cheaper solar panels and batteries
+  - Industrial policies in China, the EU and the US
+  - Energy security after the 2022 gas crisis
+  es:
+  - Paneles y baterías cada vez más baratos
+  - Políticas industriales en China, la UE y EE. UU.
+  - Seguridad energética tras la crisis del gas de 2022
+brakes:
+  en:
+  - Power grids and storage that can’t keep up
+  - Electricity demand growing faster than clean generation
+  - Tariffs and disputes over critical minerals
+  es:
+  - Redes eléctricas y almacenamiento que no dan abasto
+  - Demanda de electricidad que crece más rápido que la generación limpia
+  - Aranceles y disputas sobre minerales críticos
+open_questions:
+  en:
+  - Will grids be ready in time for so much new energy?
+  - Who will control the minerals of the transition?
+  - How do we electrify heavy industry and aviation?
+  es:
+  - ¿Llegarán las redes a tiempo para tanta energía nueva?
+  - ¿Quién controlará los minerales de la transición?
+  - ¿Cómo se electrifica la industria pesada y la aviación?
+editorial_notes_es:
+- 'Situación: «cerca de un tercio, 10 puntos más que hace una década» se actualiza a 2025: 33,8 % renovables
+  frente a 33,0 % carbón, primera vez en más de cien años (Ember, Global Electricity Review 2026). Fósiles:
+  57 % de la electricidad en 2025; el carbón sigue siendo la mayor fuente individual (Ember).'
+- 'Por qué importa: el dato de 2024 (solar +461 TWh frente a demanda +1.293 TWh) se reemplaza por el de
+  2025: demanda +849 TWh, solar +636 TWh, y las fuentes limpias (+887 TWh) cubrieron todo el aumento (Ember).'
+- 'Decisión aprobada (19-12-2026): la etiqueta de la bombilla pasa de «NOW 32% GREEN» (dato de 2024) a
+  «NOW 34% GREEN» (33,8 % en 2025, Ember) en el montaje. Anotado en el documento de cambios. La página
+  de prueba no se toca.'
+- 'Revisión cruzada de GPT (aprobada por David, 19-12-2026): MT02-01 (La imagen: sin la escala de diez
+  puntos; el resto no es todo fósil, también hay nuclear), MT02-02 («por primera vez desde 2020», Ember),
+  MT02-03 (2025 frente a 2024) y MT02-04 (Frena).'

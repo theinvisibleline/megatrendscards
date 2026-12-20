@@ -1,0 +1,50 @@
+id: MT17
+cluster: C04
+undermind_search: https://app.undermind.ai/projects/b753659b-2940-45c4-8f04-2975f6b68bba?path=/Megatrends+Atlas/C04+Tecnologia+megatrends+evidence+and+indicators
+framework_indicator_2026_12_18: Cómputo de entrenamiento de modelos notables (Epoch AI)
+atlas_data_es:
+- Sin dato conectado todavía. Ver fuentes candidatas en la evidencia.
+not_measured_es: El cómputo de entrenamiento es un insumo, no una medida de capacidad ni de uso. La adopción
+  necesita otra serie.
+updates:
+- date: '2026-12-18'
+  text_es: 'MT17 Inteligencia artificial: serie mundial = cómputo de entrenamiento del mayor modelo registrado
+    hasta cada año (log10 FLOP), Epoch AI vía Our World in Data; 2025 ≈ 10^26,7 FLOP. Sin mapa por país.'
+  url: https://ourworldindata.org/grapher/artificial-intelligence-training-computation
+references:
+- role: data
+  author: J. Sevilla
+  year: 2022
+  title: Compute Trends Across Three Eras of Machine Learning
+  venue: 2022 International Joint Conference on Neural Networks (IJCNN)
+  doi: 10.1109/ijcnn55064.2022.9891914
+  url: https://doi.org/10.1109/ijcnn55064.2022.9891914
+  finding_es: En la era del deep learning, el cómputo se duplica cada ~6 meses.
+  verified: true
+- role: data
+  author: Asif Alam
+  year: 2026
+  title: 'Scaling Frontier AI: Compute Growth and the Sequence of Physical and Economic Ceilings'
+  venue: IEEE Access
+  doi: 10.1109/access.2026.3737414
+  url: https://doi.org/10.1109/access.2026.3737414
+  finding_es: Los modelos récord crecen 4,6 veces al año en cómputo.
+  verified: true
+- role: debate
+  author: Anson Ho
+  year: 2024
+  title: Algorithmic progress in language models
+  venue: ArXiv
+  doi: 10.48550/arxiv.2403.05812
+  url: https://doi.org/10.48550/arxiv.2403.05812
+  finding_es: El progreso algorítmico reduce a la mitad el cómputo necesario cada 8,4 meses.
+  verified: false
+- role: scenario
+  author: Benjamin Cottier
+  year: 2024
+  title: The rising costs of training frontier AI models
+  venue: ArXiv
+  doi: 10.48550/arxiv.2405.21015
+  url: https://doi.org/10.48550/arxiv.2405.21015
+  finding_es: Extrapolando, un entrenamiento de 1.000 millones de dólares hacia 2027.
+  verified: false

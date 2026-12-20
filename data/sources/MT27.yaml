@@ -1,0 +1,48 @@
+id: MT27
+cluster: C06
+undermind_search: https://app.undermind.ai/projects/b753659b-2940-45c4-8f04-2975f6b68bba?path=/Megatrends+Atlas/C06+Politica+megatrends+evidence+and+indicators
+framework_indicator_2026_12_18: Ayuda oficial al desarrollo (% del INB) (OCDE)
+atlas_data_es:
+- 'Capa por país (aproximación): Ayuda oficial recibida (% del INB), 2023 — OCDE CAD vía Banco Mundial
+  (WDI) · código WDI DT.ODA.ODAT.GN.ZS · 133 países'
+not_measured_es: El mapa muestra ayuda recibida por los países. El indicador del marco es la ayuda dada
+  (% del INB donante).
+updates: []
+references:
+- role: data
+  author: OECD
+  year: 2026
+  title: ODA projections for 2026 and the near-term
+  venue: OECD Policy Briefs
+  doi: 10.1787/d7c74fa2-en
+  url: https://doi.org/10.1787/d7c74fa2-en
+  finding_es: La ayuda oficial cayó 23,3 % en 2025 y se proyecta otra caída de 6,9 % en 2026.
+  verified: true
+- role: data
+  author: S. Nomura
+  year: 2023
+  title: 'Insights from the COVID-19 pandemic: trends in development assistance committee countries’ aid
+    allocation, 2011–2021'
+  venue: Global Health Action
+  doi: 10.1080/16549716.2023.2258707
+  url: https://doi.org/10.1080/16549716.2023.2258707
+  finding_es: La ayuda/INB promedió ~0,375 % en 2011–2021.
+  verified: true
+- role: measurement
+  author: W. Hynes
+  year: 2013
+  title: 'The Evolution of Official Development Assistance: Achievements, Criticisms and a Way Forward'
+  doi: 10.1787/5k3v1dv3f024-en
+  url: https://doi.org/10.1787/5k3v1dv3f024-en
+  finding_es: Cómo evolucionó la definición de ayuda oficial al desarrollo.
+  verified: true
+- role: data
+  author: Felicity Vabulas
+  year: 2020
+  title: 'Cooperation under autonomy: Building and analyzing the Informal Intergovernmental Organizations
+    2.0 dataset'
+  venue: Journal of Peace Research
+  doi: 10.1177/0022343320943920
+  url: https://doi.org/10.1177/0022343320943920
+  finding_es: Los organismos informales crecen; los formales se estancan.
+  verified: true

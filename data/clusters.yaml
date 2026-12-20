@@ -1,0 +1,105 @@
+framework: DESTEP
+clusters:
+- id: C01
+  slug: planet-earth
+  name:
+    en: Planet Earth
+    es: Planeta Tierra
+  description:
+    en: 'The system that sustains us: climate, water, food, air and the life around us.'
+    es: 'El sistema que nos sostiene: clima, agua, alimento, aire y la vida que nos rodea.'
+  color:
+    day: '#00C46A'
+    night: '#2BFF88'
+  megatrends:
+  - MT01
+  - MT03
+  - MT04
+  - MT05
+  - MT06
+- id: C02
+  slug: demography
+  name:
+    en: Demography
+    es: Demografía
+  description:
+    en: How many we are, how long we live, where we live and how we move.
+    es: Cuántos somos, cuánto vivimos, dónde vivimos y cómo nos movemos.
+  color:
+    day: '#FF1F8E'
+    night: '#FF3EA5'
+  megatrends:
+  - MT07
+  - MT08
+  - MT09
+  - MT10
+  - MT11
+- id: C03
+  slug: society
+  name:
+    en: Society
+    es: Sociedad
+  description:
+    en: How we learn, work, consume and live together.
+    es: Cómo aprendemos, trabajamos, consumimos y convivimos.
+  color:
+    day: '#FFB800'
+    night: '#FFE14D'
+  megatrends:
+  - MT12
+  - MT13
+  - MT14
+  - MT15
+  - MT16
+- id: C04
+  slug: technology
+  name:
+    en: Technology
+    es: Tecnología
+  description:
+    en: The tools that expand what we can do, from clean energy to AI, and what can be done to us.
+    es: Las herramientas que amplían lo que podemos hacer, de la energía limpia a la IA, y lo que se puede
+      hacer con nosotros.
+  color:
+    day: '#1F6BFF'
+    night: '#4D9BFF'
+  megatrends:
+  - MT02
+  - MT17
+  - MT18
+  - MT19
+  - MT20
+- id: C05
+  slug: economy
+  name:
+    en: Economy
+    es: Economía
+  description:
+    en: Who produces, who gains and how fragile the system is.
+    es: Quién produce, quién gana y qué tan frágil es el sistema.
+  color:
+    day: '#00B8D4'
+    night: '#00F0FF'
+  megatrends:
+  - MT21
+  - MT22
+  - MT23
+  - MT24
+  - MT25
+- id: C06
+  slug: politics
+  name:
+    en: Politics
+    es: Política
+  description:
+    en: Who decides, how we cooperate and how we fight.
+    es: Quién decide, cómo se coopera y cómo se pelea.
+  color:
+    day: '#FF5A00'
+    night: '#FF7A2E'
+  megatrends:
+  - MT26
+  - MT27
+  - MT28
+  - MT29
+  - MT30

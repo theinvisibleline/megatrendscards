@@ -1,0 +1,46 @@
+id: MT11
+cluster: C02
+undermind_search: https://app.undermind.ai/projects/b753659b-2940-45c4-8f04-2975f6b68bba?path=/Megatrends+Atlas/C02+Demografia+megatrends+evidence+and+indicators
+framework_indicator_2026_12_18: Migrantes internacionales (% de la población) (ONU DESA)
+atlas_data_es:
+- 'Capa por país (directa): Migrantes internacionales (% de la población), 2024 — ONU DESA vía Banco Mundial
+  (WDI) · código WDI SM.POP.TOTL.ZS · 206 países'
+not_measured_es: Es un stock (quién vive fuera), no un flujo. No mide la migración climática.
+updates: []
+references:
+- role: data
+  author: IOM
+  year: 2026
+  title: World Migration Report 2026
+  venue: IOM World Migration Report
+  doi: 10.18356/9789292780647
+  url: https://doi.org/10.18356/9789292780647
+  finding_es: '304 millones de migrantes internacionales en 2024: el 3,7 % del mundo.'
+  verified: true
+- role: measurement
+  author: Ahmad Wali Ahmad-Yar
+  year: 2021
+  title: 'Anatomy of a Misfit: International Migration Statistics'
+  venue: Sustainability
+  doi: 10.3390/su13074032
+  url: https://doi.org/10.3390/su13074032
+  finding_es: Por qué las estadísticas migratorias no encajan entre países.
+  verified: true
+- role: scenario
+  author: Viviane Clement
+  year: 2021
+  title: Groundswell Part 2
+  doi: 10.1596/36248
+  url: https://doi.org/10.1596/36248
+  finding_es: Hasta 216 millones de migrantes climáticos internos en 2050, en seis regiones y un escenario
+    adverso.
+  verified: true
+- role: debate
+  author: Kerilyn Schewel
+  year: 2024
+  title: How well can we predict climate migration? A review of forecasting models
+  venue: Frontiers in Climate
+  doi: 10.3389/fclim.2023.1189125
+  url: https://doi.org/10.3389/fclim.2023.1189125
+  finding_es: Los modelos de migración climática sirven para comparar escenarios, no para contar personas.
+  verified: true

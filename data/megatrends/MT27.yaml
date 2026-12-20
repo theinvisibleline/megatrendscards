@@ -1,0 +1,125 @@
+id: MT27
+cluster: C06
+order_in_cluster: 2
+status: approved
+approved: '2026-12-19'
+name:
+  en: International cooperation
+  es: Cooperación internacional
+question:
+  en: How do we solve problems without borders with agreements that have them?
+  es: ¿Cómo resolvemos problemas sin fronteras con acuerdos que sí las tienen?
+image:
+  en: A transfusion bag labelled “AID” hangs almost empty, far below the red “PROMISED” mark. The blood
+    level drops a little more and each drop takes longer to fall. What was promised is written on the
+    scale; what arrives is not enough.
+  es: Una bolsa de transfusión con la etiqueta «AID» cuelga casi vacía, muy por debajo de la marca roja
+    «PROMISED». El nivel de sangre baja un poco más y cada gota tarda más en caer. Lo prometido está escrito
+    en la escala; lo que llega no alcanza.
+highlight:
+  en: 'Many developed countries pledged to devote 0.7% of their gross national income to development aid,
+    and in 2025 DAC donors as a group fell well short of that target. When promised aid doesn’t arrive,
+    it isn’t only money that is missing: the trust that common problems can be solved together is used
+    up too.'
+  es: 'Muchos países desarrollados se comprometieron a dedicar el 0,7 % de su ingreso nacional bruto a
+    la ayuda al desarrollo, y en 2025 los donantes del CAD quedaron, en conjunto, muy por debajo de esa
+    meta. Cuando la ayuda prometida no llega, no solo falta dinero: se gasta la confianza en que los problemas
+    comunes se pueden resolver juntos.'
+definition:
+  en: Problems are global, but agreeing is getting harder.
+  es: Los problemas son globales, pero ponerse de acuerdo es cada vez más difícil.
+indicator:
+  en:
+    name: Official development assistance (% of GNI)
+    source: OECD
+  es:
+    name: Ayuda oficial al desarrollo (% del INB)
+    source: OCDE
+context:
+  en: The big problems are global (climate, pandemics, migration, finance), but reaching agreement is
+    getting harder. Institutions created in 1945 are carrying a very different world.
+  es: Los grandes problemas son globales —clima, pandemias, migración, finanzas—, pero ponerse de acuerdo
+    es cada vez más difícil. Las instituciones creadas en 1945 cargan con un mundo muy distinto.
+why_it_matters:
+  en: Development aid is one of the pillars of cooperation, and for 2026 the OECD also expects net official
+    development assistance to fall. Informal alliances and agreements among a few, by contrast, are growing.
+  es: La ayuda al desarrollo es uno de los pilares de la cooperación, y para 2026 la OCDE prevé que también
+    disminuya la ayuda oficial neta. Crecen, en cambio, alianzas informales y acuerdos entre pocos.
+what_it_measures:
+  en: The official development assistance each donor country gives as a percentage of its gross national
+    income. The UN target is 0.7%.
+  es: La ayuda oficial al desarrollo que da cada país donante como porcentaje de su ingreso nacional bruto.
+    La meta de la ONU es 0,7 %.
+how_to_read:
+  en: Aid is a negotiated statistical definition, not a measure of benefit. Cooperation is not only aid.
+  es: La ayuda es una definición estadística negociada, no una medida de beneficio. Cooperación no es
+    solo ayuda.
+limitation:
+  en: The map shows the aid each donor gives as a % of its GNI, only for donors with comparable data.
+    A country shown in blank may also provide aid.
+  es: El mapa muestra la ayuda que da cada donante como % de su INB, solo para los donantes con datos
+    comparables. Un país en blanco también puede ser donante.
+situation:
+  en: In 2025, aid from DAC donors fell by 20.5%, to 180.1 billion dollars, according to final OECD data,
+    far below the 0.7% of national income agreed at the UN.
+  es: En 2025 la ayuda de los donantes del CAD cayó un 20,5 %, hasta 180.100 millones de dólares, según
+    los datos finales de la OCDE, muy por debajo del 0,7 % del ingreso nacional pactado en la ONU.
+accelerators:
+  en:
+  - Cuts to aid budgets
+  - Priority on defence spending
+  - Distrust of multilateralism
+  es:
+  - Recortes de presupuestos de ayuda
+  - Prioridad al gasto en defensa
+  - Desconfianza hacia el multilateralismo
+brakes:
+  en:
+  - Humanitarian crises and pandemics that force coordination
+  - Coordination between DAC donors and other providers, such as China and the Gulf countries
+  - Climate funds and development banks
+  es:
+  - Crisis humanitarias y pandemias que obligan a coordinarse
+  - Coordinación entre donantes del CAD y otros proveedores, como China y los países del Golfo
+  - Fondos climáticos y bancos de desarrollo
+open_questions:
+  en:
+  - Who will fill the gap left by the cuts?
+  - Will UN agencies survive without funding?
+  - Can climate cooperation advance in a divided world?
+  es:
+  - ¿Quién llenará el vacío que dejan los recortes?
+  - ¿Sobrevivirán las agencias de la ONU sin fondos?
+  - ¿Puede la cooperación climática avanzar en un mundo dividido?
+editorial_notes_es:
+- Clúster aprobado por David (19-12-2026), con el 0,26 %.
+- Pregunta aprobada (19-12-2026). El párrafo destacado cuenta lo que muestra la imagen, la ayuda prometida
+  que no llega, como pidió David.
+- 'Acelera y Frena intercambiados con el criterio de David: la carta define la megatendencia como la dificultad
+  creciente para ponerse de acuerdo; los recortes y la desconfianza la empujan.'
+- 'Situación: 0,25 % corregido a 0,26 % (OCDE, datos preliminares del 9-4-2026: 174.300 millones de dólares,
+  0,26 % del INB). Aprobado por David; corregido también en el documento de cambios.'
+- 'Datos finales (OCDE, 18-12-2026): la ayuda del CAD fue de 180.100 millones de dólares y cayó un 20,5
+  % en términos reales, «la mayor contracción de su historia». Reemplaza la caída preliminar de 23,1 %
+  (174.300 millones). En lo publicado no encontré el porcentaje final del INB, la caída final de EE. UU.
+  ni la lista final de países sobre el 0,7 %: esos tres datos quedan como preliminares y el texto lo dice.
+  Revisar antes del montaje.'
+- 'Situación: «EE. UU. desmanteló buena parte de su agencia de ayuda y varios donantes europeos recortaron»
+  se reemplaza por el dato de la OCDE: la ayuda de EE. UU. cayó 56,9 % (preliminar). Se añaden los cuatro
+  países que superaron el 0,7 % (preliminar).'
+- 'Situación: se quita «aparecen nuevos donantes del Sur», sin cifra verificada; queda como factor en
+  Frena.'
+- 'Por qué importa: 23,1 % pasa a 20,5 % (dato final); «se proyecta otra caída en 2026» verificado (OCDE,
+  junio de 2026: 0,23 % del INB proyectado).'
+- 'La imagen: «el nivel baja un 23 %» se dice sin cifra; la caída récord ya está en el texto. Para el
+  montaje: la animación baja un 23 % (dato preliminar); con el dato final sería un 20 %.'
+- 'Decisión de David (19-12-2026): la Situación usa solo los datos finales de la OCDE (18-12-2026), confirmados
+  en https://www.oecd.org/en/data/insights/data-explainers/2026/12/final-oecd-statistics-on-official-development-assistance-oda-and-other-resource-flows-to-developing-countries-in-2025.html:
+  180.100 millones de dólares y una caída de 20,5 % en términos reales. No se mezclan ediciones.'
+- 'Solo en esta nota, como datos preliminares (OCDE, 9-4-2026): 0,26 % del INB, 174.300 millones de dólares,
+  caída de 23,1 %; ayuda de EE. UU. −56,9 %; Dinamarca, Luxemburgo, Noruega y Suecia superaron el 0,7
+  %.'
+- 'Para el montaje (aprobado): la bolsa baja un 20 %, como la caída final.'
+- 'Revisión cruzada de GPT (aprobada por David, 19-12-2026): MT27-01 (no todos los países ricos asumieron
+  la meta; sin el 0,26 % preliminar), MT27-04 (la proyección de 2026 es de ayuda neta), MT27-05 (un país
+  en blanco puede ser donante) y MT27-06.'

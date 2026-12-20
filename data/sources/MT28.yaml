@@ -1,0 +1,43 @@
+id: MT28
+cluster: C06
+undermind_search: https://app.undermind.ai/projects/b753659b-2940-45c4-8f04-2975f6b68bba?path=/Megatrends+Atlas/C06+Politica+megatrends+evidence+and+indicators
+framework_indicator_2026_12_18: Cortes de internet por año (por verificar) (Access Now / OWID)
+atlas_data_es:
+- Sin dato conectado todavía. Ver fuentes candidatas en la evidencia.
+not_measured_es: Los cortes de internet son una forma visible pero estrecha de represión digital. Las
+  fuentes coinciden solo en el 64 % de los casos.
+updates:
+- date: '2026-12-18'
+  text_es: 'MT28 Seguridad y vigilancia: capa por país = índice de libertad de expresión de V-Dem vía
+    Our World in Data (aproximación; 174 países, 2025). Los cortes de internet de Access Now siguen sin
+    conectar: Our World in Data no publica esa serie.'
+  url: https://ourworldindata.org/grapher/freedom-of-expression-index
+references:
+- role: debate
+  author: Terry Fletcher
+  year: 2023
+  title: Is remote measurement a better assessment of internet censorship than expert analysis? Analyzing
+    tradeoffs for international donors and advocacy organizations of current data and methodologies
+  venue: Data & Policy
+  doi: 10.1017/dap.2023.5
+  url: https://doi.org/10.1017/dap.2023.5
+  finding_es: Tres fuentes coinciden en el 64 % de los países-año (2016–2020).
+  verified: true
+- role: data
+  author: Z. Bischof
+  year: 2023
+  title: 'Destination Unreachable: Characterizing Internet Outages and Shutdowns'
+  venue: Proceedings of the ACM SIGCOMM 2023 Conference
+  doi: 10.1145/3603269.3604883
+  url: https://doi.org/10.1145/3603269.3604883
+  finding_es: Los cortes son más probables en días de elecciones, protestas o golpes.
+  verified: true
+- role: measurement
+  author: Valeriya Mechkova
+  year: 2024
+  title: 'Measuring online political activity: introducing the digital society project dataset'
+  venue: Journal of Information Technology & Politics
+  doi: 10.1080/19331681.2024.2350495
+  url: https://doi.org/10.1080/19331681.2024.2350495
+  finding_es: 'Digital Society Project: filtrado, vigilancia y arrestos por actividad en línea.'
+  verified: true

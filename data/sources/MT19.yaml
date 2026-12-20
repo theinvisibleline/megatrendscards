@@ -1,0 +1,47 @@
+id: MT19
+cluster: C04
+undermind_search: https://app.undermind.ai/projects/b753659b-2940-45c4-8f04-2975f6b68bba?path=/Megatrends+Atlas/C04+Tecnologia+megatrends+evidence+and+indicators
+framework_indicator_2026_12_18: Costo de secuenciar un genoma (NHGRI)
+atlas_data_es:
+- 'Capa por país (aproximación): Gasto en I+D (% del PIB), 2023 — UNESCO UIS vía Banco Mundial (WDI) ·
+  código WDI GB.XPD.RSDV.GD.ZS · 125 países'
+not_measured_es: El mapa muestra gasto en I+D. Un genoma barato no significa acceso clínico equitativo.
+updates: []
+references:
+- role: data
+  author: K. Christensen
+  year: 2015
+  title: Assessing the Costs and Cost-Effectiveness of Genomic Sequencing
+  venue: Journal of Personalized Medicine
+  doi: 10.3390/jpm5040470
+  url: https://doi.org/10.3390/jpm5040470
+  finding_es: Secuenciar un genoma costaba unos 10 millones de dólares en 2007.
+  verified: true
+- role: measurement
+  author: A. Sboner
+  year: 2011
+  title: 'The real cost of sequencing: higher than you think!'
+  venue: Genome Biology
+  doi: 10.1186/gb-2011-12-8-125
+  url: https://doi.org/10.1186/gb-2011-12-8-125
+  finding_es: El costo real de secuenciar es mayor que el de la máquina.
+  verified: true
+- role: measurement
+  author: K. Schwarze
+  year: 2019
+  title: 'The complete costs of genome sequencing: a microcosting study in cancer and rare diseases from
+    a single center in the United Kingdom'
+  venue: Genetics in Medicine
+  doi: 10.1038/s41436-019-0618-7
+  url: https://doi.org/10.1038/s41436-019-0618-7
+  finding_es: 'Costo clínico completo: 2.350 £ por genoma (Reino Unido, 2016).'
+  verified: true
+- role: data
+  author: Alyssa Shepard
+  year: 2026
+  title: The Diversifying Distribution Trends of Maturing CRISPR Technologies by Addgene
+  venue: The CRISPR Journal
+  doi: 10.1177/25731599261470096
+  url: https://doi.org/10.1177/25731599261470096
+  finding_es: Más de 20.000 plásmidos CRISPR depositados desde 43 países.
+  verified: true

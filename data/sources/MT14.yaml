@@ -1,0 +1,36 @@
+id: MT14
+cluster: C03
+undermind_search: https://app.undermind.ai/projects/b753659b-2940-45c4-8f04-2975f6b68bba?path=/Megatrends+Atlas/C03+Sociedad+megatrends+evidence+and+indicators
+framework_indicator_2026_12_18: Usuarios de internet (%) (UIT / Banco Mundial)
+atlas_data_es:
+- 'Capa por país (directa): Usuarios de internet (%), 2024 — UIT vía Banco Mundial (WDI) · código WDI
+  IT.NET.USER.ZS · 189 países'
+not_measured_es: 'Estar conectado no es inclusión digital: faltan calidad, costo y habilidades.'
+updates: []
+references:
+- role: data
+  author: World Bank
+  year: 2016
+  title: 'World Development Report 2016: Digital Dividends'
+  doi: 10.1596/978-1-4648-0671-1
+  url: https://doi.org/10.1596/978-1-4648-0671-1
+  finding_es: 'Usuarios de internet: de 1.000 millones (2005) a 3.200 millones (2015).'
+  verified: true
+- role: measurement
+  author: Matthew Sharp
+  year: 2023
+  title: Revisiting the Measurement of Digital Inclusion
+  venue: The World Bank Research Observer
+  doi: 10.1093/wbro/lkad007
+  url: https://doi.org/10.1093/wbro/lkad007
+  finding_es: Cómo medir la inclusión digital más allá del acceso.
+  verified: true
+- role: data
+  author: Hao Yang
+  year: 2021
+  title: 'Spatial-temporal variations and trends of Internet users: assessment from global perspective'
+  venue: Information Development
+  doi: 10.1177/02666669211035479
+  url: https://doi.org/10.1177/02666669211035479
+  finding_es: Las diferencias entre países se redujeron de 1996 a 2017.
+  verified: true

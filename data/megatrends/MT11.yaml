@@ -1,0 +1,111 @@
+id: MT11
+cluster: C02
+order_in_cluster: 5
+status: approved
+approved: '2026-12-19'
+name:
+  en: Migration
+  es: Migración
+question:
+  en: Do we choose where we live, or is it chance?
+  es: ¿Elegimos dónde vivir o nos toca?
+image:
+  en: A gleaming white claw machine is full of passports from invented countries, each with the word “passport”
+    in a different language. The screen promises “CHANCE OF A LIFETIME” in six languages and a sticker
+    on the glass recalls the eligibility conditions, but the claw goes down and comes back up empty. Where
+    you are born looks more like luck than a choice.
+  es: Una máquina de garra, blanca y reluciente, está llena de pasaportes de países inventados, cada uno
+    con la palabra «pasaporte» en un idioma distinto. La pantalla promete «CHANCE OF A LIFETIME» en seis
+    idiomas y una pegatina en el cristal recuerda las condiciones de elegibilidad, pero la garra baja
+    y sube vacía. Dónde se nace se parece más a la suerte que a una elección.
+highlight:
+  en: Almost nobody chooses where to be born, and that chance decides much of the opportunity in a life.
+    Migrating is trying to change that luck in a world where borders open for some and close for others.
+  es: Casi nadie elige dónde nacer, y ese azar decide buena parte de las oportunidades de una vida. Migrar
+    es intentar cambiar esa suerte en un mundo donde las fronteras se abren para unos y se cierran para
+    otros.
+definition:
+  en: More people live outside the country where they were born, because of work, conflict or climate.
+  es: Más personas viven fuera del país donde nacieron, por trabajo, conflicto o clima.
+indicator:
+  en:
+    name: International migrants (% of population)
+    source: UN DESA
+  es:
+    name: Migrantes internacionales (% de la población)
+    source: ONU DESA
+context:
+  en: 'In 2024, 304 million people lived outside the country where they were born: 3.7% of humanity. They
+    move for work, for family, because of war or because their land no longer provides.'
+  es: 'En 2024, 304 millones de personas vivían fuera del país donde nacieron: el 3,7 % de la humanidad.
+    Se mueven por trabajo, por familia, por guerra o porque su tierra ya no da.'
+why_it_matters:
+  en: Migration supports ageing economies. In 2023, low- and middle-income countries together received
+    more in remittances than in official development assistance. At the same time, migration has become
+    one of the most divisive issues in politics.
+  es: La migración sostiene economías que envejecen. En 2023, los países de ingreso bajo y medio recibieron
+    en conjunto más remesas que ayuda oficial al desarrollo. A la vez, la migración se ha convertido en
+    uno de los temas que más divide la política.
+what_it_measures:
+  en: 'International migrants as a percentage of the population: how many people live in a country other
+    than the one where they were born.'
+  es: 'Los migrantes internacionales como porcentaje de la población: cuántas personas viven en un país
+    distinto al de su nacimiento.'
+how_to_read:
+  en: It is a snapshot (how many live abroad), not a flow (how many move each year), and it doesn’t say
+    why they left. It doesn’t measure climate migration.
+  es: Es una foto (cuántos viven fuera), no un flujo (cuántos se mueven cada año), y no distingue por
+    qué se fueron. No mide la migración climática.
+limitation:
+  en: It is a stock (who lives abroad), not a flow. It doesn’t measure climate migration.
+  es: Es un stock (quién vive fuera), no un flujo. No mide la migración climática.
+situation:
+  en: 304 million people, 3.7% of humanity, were living outside their country of birth in 2024 (UN DESA).
+    In a count that partly overlaps with the first, UNHCR estimated that about 118 million people were
+    living in forced displacement due to war, violence and persecution, within or outside their country,
+    at mid-2026. Migration has become a central political issue in Europe, the US and Latin America, while
+    ageing countries need workers.
+  es: 304 millones de personas, el 3,7 % de la humanidad, vivían fuera de su país de nacimiento en 2024
+    (ONU DESA). En un recuento que se solapa en parte con el anterior, ACNUR estimó que a mediados de
+    2026 unos 118 millones de personas vivían desplazadas por guerras, violencia y persecución, dentro
+    o fuera de su país. La migración se ha vuelto un tema político central en Europa, EE. UU. y América
+    Latina, mientras los países que envejecen necesitan trabajadores.
+accelerators:
+  en:
+  - Wars and crises (Sudan, Ukraine, Venezuela)
+  - Wage gaps between countries
+  - Droughts and climate disasters
+  es:
+  - Guerras y crisis (Sudán, Ucrania, Venezuela)
+  - Diferencias de salario entre países
+  - Sequías y desastres climáticos
+brakes:
+  en:
+  - More restrictive borders and policies
+  - Higher wages at home that narrow the gap with destination countries
+  - The cost and danger of the routes
+  es:
+  - Fronteras y políticas más restrictivas
+  - Mejores salarios en origen que reducen la brecha con los países de destino
+  - Costo y peligro de las rutas
+open_questions:
+  en:
+  - How many people will the climate displace?
+  - How can migrants be integrated in ageing societies?
+  - Will migration become the great electoral issue?
+  es:
+  - ¿Cuántas personas desplazará el clima?
+  - ¿Cómo integrar migrantes en sociedades que envejecen?
+  - ¿Se convertirá la migración en el gran tema electoral?
+editorial_notes_es:
+- Pregunta nueva aprobada.
+- 'Situación: «Unos 300 millones … viven» pasa a «304 millones … vivían … en 2024» (aprobado: 3,7 % en
+  2024, ONU DESA); el indicador mide quién vive fuera de su país de nacimiento, no cruces ni permisos.'
+- 'Situación: «más de 100 millones desplazadas por la fuerza» se actualiza a 118,2 millones (ACNUR, junio
+  de 2026; incluye desplazados internos). Nota: el desplazamiento forzado bajó en 2025 por primera vez
+  en una década (123,2 millones a fines de 2024).'
+- 'La imagen: la pegatina se describe como «condiciones de elegibilidad», que es lo legible en la imagen
+  final.'
+- 'Revisión cruzada de GPT (aprobada por David, 19-12-2026): MT11-01 (los dos recuentos se solapan; ACNUR
+  cuenta a quienes seguían desplazados), MT11-02 (remesas frente a ayuda oficial, países de ingreso bajo
+  y medio, 2023) y MT11-03.'

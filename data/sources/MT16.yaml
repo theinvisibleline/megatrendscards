@@ -1,0 +1,52 @@
+id: MT16
+cluster: C03
+undermind_search: https://app.undermind.ai/projects/b753659b-2940-45c4-8f04-2975f6b68bba?path=/Megatrends+Atlas/C03+Sociedad+megatrends+evidence+and+indicators
+framework_indicator_2026_12_18: Hogares de una persona (%) (ONU DESA (por verificar))
+atlas_data_es:
+- Sin dato conectado todavía. Ver fuentes candidatas en la evidencia.
+not_measured_es: Vivir solo, sentirse solo y no tener apoyo son cosas distintas. No hay una serie mundial
+  comparable.
+updates:
+- date: '2026-12-18'
+  text_es: 'MT16 Soledad y nuevos hogares: capa por país = hogares de una persona (% de los hogares),
+    ONU, institutos nacionales y OCDE vía Our World in Data; 148 países, censos de años distintos hasta
+    2018. Serie mundial = estimación propia ponderada por población, interpolando entre censos (≈12 %
+    en 2018).'
+  url: https://ourworldindata.org/grapher/one-person-households
+references:
+- role: data
+  author: A. Esteve
+  year: 2024
+  title: A global perspective on household size and composition, 1970–2020
+  venue: Genus
+  doi: 10.1186/s41118-024-00211-6
+  url: https://doi.org/10.1186/s41118-024-00211-6
+  finding_es: El tamaño del hogar bajó en 113 de 128 países.
+  verified: true
+- role: data
+  author: Philip N. Cohen
+  year: 2021
+  title: The Rise of One-Person Households
+  venue: Socius
+  doi: 10.1177/23780231211062315
+  url: https://doi.org/10.1177/23780231211062315
+  finding_es: Los hogares de una persona crecieron en 53 de 75 países; van de 2,6 % a 38 %.
+  verified: true
+- role: data
+  author: Thomas E. Fuller-Rowell
+  year: 2025
+  title: Global Trends and Disparities in Social Isolation
+  venue: JAMA Network Open
+  doi: 10.1001/jamanetworkopen.2025.32008
+  url: https://doi.org/10.1001/jamanetworkopen.2025.32008
+  finding_es: 'Adultos sin nadie con quien contar: de 19,2 % (2009) a 21,8 % (2024).'
+  verified: true
+- role: debate
+  author: D. Surkalim
+  year: 2022
+  title: 'The prevalence of loneliness across 113 countries: systematic review and meta-analysis'
+  venue: The BMJ
+  doi: 10.1136/bmj-2021-067068
+  url: https://doi.org/10.1136/bmj-2021-067068
+  finding_es: No hay evidencia suficiente de una tendencia mundial de la soledad.
+  verified: true

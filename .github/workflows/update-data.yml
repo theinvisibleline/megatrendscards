@@ -1,0 +1,41 @@
+name: Actualizar series de datos
+
+# Cada mes descarga las series (Banco Mundial, Our World in Data, NASA, NOAA),
+# vuelve a comprobar los DOIs y abre una solicitud de cambios para revisar.
+# Nada se publica sin que David lo apruebe.
+
+on:
+  schedule:
+    - cron: "17 11 3 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Descargar series
+        run: python scripts/fetch_series.py
+      - name: Comprobar DOIs
+        run: python scripts/check_dois.py --write
+      - name: Validar
+        run: python scripts/validate.py
+      - name: Abrir solicitud de cambios
+        uses: peter-evans/create-pull-request@v6
+        with:
+          branch: data/update
+          commit-message: "Datos: actualización mensual de series y DOIs"
+          title: "Actualización mensual de datos"
+          body: |
+            Series descargadas y DOIs comprobados de forma automática.
+            Revisa `reports/fetch_report.md` y `reports/doi_check.md` antes de aprobar.
+            Las cifras de los textos de las cartas no cambian solas: si una serie se mueve, hay que actualizar la carta a mano.
+          labels: datos

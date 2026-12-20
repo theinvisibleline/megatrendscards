@@ -1,0 +1,117 @@
+id: MT23
+cluster: C05
+order_in_cluster: 3
+status: approved
+approved: '2026-12-19'
+name:
+  en: Inequality
+  es: Desigualdad
+question:
+  en: How much inequality is compatible with a democracy?
+  es: ¿Cuánta desigualdad es compatible con una democracia?
+image:
+  en: 'A power strip promises “POWER FOR ALL”, but a silver “PRIORITY ACCESS” block takes up seven of
+    its ten sockets. In the three that remain, a tower of cheap adapters piles up with a tangle of cables,
+    and one is already burnt. “Power” means both electricity and influence: the strip promises both to
+    everyone, but most of the sockets are reserved.'
+  es: 'Una regleta eléctrica promete «POWER FOR ALL», pero un bloque plateado de «PRIORITY ACCESS» ocupa
+    siete de sus diez tomas. En las tres que quedan se amontona una torre de ladrones baratos con una
+    maraña de cables, y uno ya está quemado. «Power» es energía y es poder: la regleta promete ambos para
+    todos, pero la mayoría de las tomas están reservadas.'
+highlight:
+  en: A society can grow and, at the same time, concentrate almost all its wealth in very few hands. When
+    that happens, access to energy, education or politics stops being for everyone, and the question is
+    how much a democracy can take before it overheats.
+  es: Una sociedad puede crecer y, al mismo tiempo, concentrar casi toda su riqueza en muy pocas manos.
+    Cuando eso pasa, el acceso a la energía, la educación o la política deja de ser para todos, y la pregunta
+    es cuánto aguanta una democracia antes de recalentarse.
+definition:
+  en: A small group holds a large share of income and wealth.
+  es: Una parte pequeña concentra una parte grande del ingreso y la riqueza.
+indicator:
+  en:
+    name: Top 10% shares in the global distributions of wealth and income
+    source: World Inequality Lab
+  es:
+    name: Participación en la riqueza mundial del 10 % con más patrimonio y en el ingreso mundial del
+      10 % con más ingresos
+    source: World Inequality Lab
+context:
+  en: A small part of the population holds a large share of income and wealth. Across the planet, the
+    top 10% by income receive more than half of all income.
+  es: Una parte pequeña de la población concentra una parte grande del ingreso y la riqueza. En el planeta,
+    el 10 % con mayores ingresos recibe más de la mitad de todo el ingreso.
+why_it_matters:
+  en: Inequality between countries has narrowed with the rise of Asia, but within many countries it has
+    grown. It weighs on social mobility, trust and political stability.
+  es: La desigualdad entre países se redujo con el ascenso de Asia, pero dentro de muchos países creció.
+    Pesa sobre la movilidad social, la confianza y la estabilidad política.
+what_it_measures:
+  en: 'Globally, the indicator measures the wealth share of the wealthiest 10% and the income share of
+    the top 10% by income. The map shows a different measure by country: the top 10%’s share of income
+    or consumption, depending on the survey used by the World Bank.'
+  es: 'A escala mundial, mide la riqueza que posee el 10 % con mayor patrimonio y el ingreso que recibe
+    el 10 % con mayores ingresos. El mapa muestra otra medida por país: la participación del 10 % superior
+    en el ingreso o el consumo, según la encuesta que recoge el Banco Mundial.'
+how_to_read:
+  en: These are estimates that combine national accounts, surveys and tax data. Wealth is harder to measure
+    than income, and global shares mask differences in distribution within each country.
+  es: Son estimaciones que combinan cuentas nacionales, encuestas y datos fiscales. La riqueza es más
+    difícil de medir que el ingreso, y las participaciones mundiales ocultan diferencias en la distribución
+    dentro de cada país.
+limitation:
+  en: These are estimates by an academic centre that combines national accounts, surveys and tax data;
+    wealth is more uncertain than income, and global shares mask differences within each country.
+  es: Son estimaciones de un centro académico que combina cuentas nacionales, encuestas y datos fiscales;
+    la riqueza es más incierta que el ingreso, y las participaciones mundiales ocultan diferencias dentro
+    de cada país.
+situation:
+  en: In 2025, the wealthiest 10% of adults held 75% of global personal wealth and the least wealthy half
+    held 2%; the 10% with the highest incomes received 53% of global income (World Inequality Report 2026).
+    Inequality between countries has narrowed with the rise of Asia, but within many countries it has
+    grown. Inequality weighs on trust, health and politics.
+  es: En 2025, el 10 % de los adultos con mayor patrimonio poseía el 75 % de la riqueza personal mundial
+    y la mitad con menor patrimonio, el 2 %; el 10 % con mayores ingresos recibió el 53 % del ingreso
+    mundial (World Inequality Report 2026). La desigualdad entre países se redujo con el ascenso de Asia,
+    pero dentro de muchos países creció. La desigualdad pesa en la confianza, la salud y la política.
+accelerators:
+  en:
+  - Returns to capital and technology
+  - Informal employment and low wages
+  - Taxes that favour wealth
+  es:
+  - Rentas del capital y la tecnología
+  - Empleo informal y salarios bajos
+  - Impuestos que favorecen a la riqueza
+brakes:
+  en:
+  - Social transfers and minimum wages
+  - Education and formal employment
+  - Progressive taxation
+  es:
+  - Transferencias sociales y salario mínimo
+  - Educación y empleo formal
+  - Impuestos progresivos
+open_questions:
+  en:
+  - Will a global minimum tax on large fortunes arrive?
+  - Will AI concentrate wealth even further?
+  - How much inequality can democracy tolerate?
+  es:
+  - ¿Llegará un impuesto mínimo global a los grandes patrimonios?
+  - ¿Concentrará la IA aún más la riqueza?
+  - ¿Hasta dónde tolera la democracia la desigualdad?
+editorial_notes_es:
+- Pregunta nueva aprobada.
+- 'Indicador, Limitación y Situación: indicador principal nuevo aprobado (World Inequality Lab) con su
+  texto y su limitación. Descartado: «27 % de promedio entre países» (Banco Mundial), porque no es una
+  cifra publicada.'
+- 'Cómo leerlo: se reescribe para el nuevo indicador (antes hablaba de las encuestas del Banco Mundial).'
+- 'La imagen: siete de diez tomas evocan el 75 % de la riqueza.'
+- 'La imagen: cierre aprobado por David (19-12-2026).'
+- 'Decisión aprobada (19-12-2026): el mapa se mantiene como complemento por país (encuestas del Banco
+  Mundial); «Qué mide» lo dice en una frase.'
+- 'Revisión cruzada de GPT (aprobada por David, 19-12-2026): MT23-01 y MT23-02 (el informe ordena por
+  separado a los adultos según patrimonio e ingreso), MT23-03 (mapa: ingreso o consumo según la encuesta),
+  MT23-04 («participaciones», no «promedio») y MT23-05 («la mayoría de las tomas»: siete de diez; ajusta
+  el cierre aprobado).'

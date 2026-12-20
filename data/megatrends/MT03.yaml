@@ -1,0 +1,109 @@
+id: MT03
+cluster: C01
+order_in_cluster: 2
+status: approved
+approved: '2026-12-19'
+name:
+  en: Water
+  es: Agua
+question:
+  en: Will there be enough fresh water for everyone?
+  es: ¿Alcanzará el agua dulce para todos?
+image:
+  en: 'Three bottles in a row: luxury water from the Swiss Alps in glass, ordinary water in plastic with
+    a blank label, and a cut-down bottle with murky water and sediment. In the animation, someone drinks
+    from the dirty bottle and the level drops. It’s the same substance in three different worlds: for
+    some it’s a luxury; for others, it’s all there is.'
+  es: 'Tres botellas en fila: agua de lujo de los Alpes suizos en vidrio, agua común en plástico con la
+    etiqueta en blanco y una botella recortada con agua turbia y sedimento. En la animación, alguien bebe
+    de la botella sucia y el nivel baja. Es la misma sustancia en tres mundos distintos: para unos es
+    un lujo; para otros, lo único que hay.'
+highlight:
+  en: 'Fresh water hasn’t run out: it is shared unequally and ever more erratically. For one part of the
+    world, water is a luxury product; for another, what there is, is what gets drunk.'
+  es: 'El agua dulce no se acabó: se reparte de forma desigual y cada vez más errática. Para una parte
+    del mundo, el agua es un producto de lujo; para otra, lo que hay es lo que se bebe.'
+definition:
+  en: More people and a more erratic climate put pressure on the fresh water available.
+  es: Más gente y un clima más errático presionan el agua dulce disponible.
+indicator:
+  en:
+    name: Population with safely managed drinking water
+    source: UN, SDG 6.1.1
+  es:
+    name: Población con agua potable segura
+    source: ONU, ODS 6.1.1
+context:
+  en: In about a century, the world’s population has quadrupled, and the climate is increasingly altering
+    when and where fresh water is available. Cities, farms and factories compete for it.
+  es: En cerca de un siglo, la población mundial se ha cuadruplicado, y el clima altera cada vez más cuándo
+    y dónde hay agua dulce disponible. Ciudades, campos y fábricas compiten por ella.
+why_it_matters:
+  en: Three in four people now have safely managed drinking water at home. The rest, about 2.1 billion,
+    depend on sources that are distant, intermittent or contaminated, mostly in rural areas and in the
+    poorest countries.
+  es: Tres de cada cuatro personas tienen hoy agua potable gestionada de forma segura en casa. El resto,
+    unos 2.100 millones, depende de fuentes lejanas, intermitentes o contaminadas, sobre todo en zonas
+    rurales y en los países más pobres.
+what_it_measures:
+  en: 'The percentage of the population using safely managed drinking water: an improved source on the
+    premises, available when needed and free from faecal and priority chemical contamination.'
+  es: 'El porcentaje de la población que usa agua potable gestionada de forma segura: una fuente mejorada
+    en la vivienda, el patio o la parcela, disponible cuando se necesita y libre de contaminación fecal
+    y de sustancias químicas prioritarias.'
+how_to_read:
+  en: It measures access at home, not the physical scarcity of a river or aquifer. A country can improve
+    access while its water runs out.
+  es: Mide el acceso en casa, no la escasez física del río o del acuífero. Un país puede mejorar el acceso
+    mientras su agua se agota.
+limitation:
+  en: Access to safe water and physical scarcity are different things and can move in opposite directions.
+  es: Acceso a agua segura y escasez física son cosas distintas y pueden ir en direcciones opuestas.
+situation:
+  en: 'Three in four people have safely managed drinking water: 74% in 2024, six points more than in 2015
+    (WHO and UNICEF). Even so, 2.1 billion people still lack it, mostly in rural areas and in the poorest
+    countries. Droughts, heatwaves and over-exploited aquifers are redrawing the water map faster than
+    infrastructure can keep up.'
+  es: 'Tres de cada cuatro personas tienen agua potable gestionada de forma segura: el 74 % en 2024, seis
+    puntos más que en 2015 (OMS y UNICEF). Aun así, 2.100 millones siguen sin ella, sobre todo en zonas
+    rurales y en los países más pobres. Las sequías, las olas de calor y los acuíferos sobreexplotados
+    están cambiando el mapa del agua más rápido que la infraestructura.'
+accelerators:
+  en:
+  - Longer droughts caused by warming
+  - Aquifers over-exploited by agriculture
+  - Rising urban water demand
+  es:
+  - Sequías más largas por el calentamiento
+  - Acuíferos sobreexplotados por la agricultura
+  - Aumento de la demanda urbana de agua
+brakes:
+  en:
+  - Networks with less leakage
+  - Cheaper desalination and water reuse
+  - Agreements to curb overuse of river basins and aquifers
+  es:
+  - Redes con menos fugas
+  - Desalinización y reutilización más baratas
+  - Acuerdos para limitar la sobreexplotación de cuencas y acuíferos
+open_questions:
+  en:
+  - How many cities will reach a “day zero” without water?
+  - Can agriculture produce more with less water?
+  - Will there be conflicts over shared rivers?
+  es:
+  - ¿Cuántas ciudades llegarán a un ‘día cero’ sin agua?
+  - ¿Puede la agricultura producir más con menos agua?
+  - ¿Habrá conflictos por ríos compartidos?
+editorial_notes_es:
+- 'Acelera y Frena intercambiados: la carta define la megatendencia como la presión sobre el agua dulce;
+  las sequías y los acuíferos sobreexplotados la empujan.'
+- 'Situación: «siete puntos más que hace diez años» corregido a «seis puntos más que en 2015» (68 % →
+  74 %, JMP OMS/UNICEF 2025).'
+- 'Por qué importa y Situación: «unos 2.000 millones» corregido a 2.100 millones (2024).'
+- '«Sobre todo en zonas rurales de África y Asia del Sur» pasa a «zonas rurales y países más pobres»:
+  es lo que el informe del JMP afirma directamente (los países menos adelantados tienen más del doble
+  de probabilidad de carecer de servicios básicos).'
+- 'Revisión cruzada de GPT (aprobada por David, 19-12-2026): MT03-01 (se quita «hay la misma agua dulce
+  que hace un siglo», sin medición que lo confirme), MT03-02 (definición del JMP) y MT03-03 (Acelera y
+  Frena ligados a la presión sobre el agua).'

@@ -1,0 +1,115 @@
+id: MT01
+cluster: C01
+order_in_cluster: 1
+status: approved
+approved: '2026-12-19'
+name:
+  en: Climate change
+  es: Cambio climático
+question:
+  en: How much more will the planet warm, and who will pay the cost?
+  es: ¿Cuánto más se calentará el planeta, y quién pagará el costo?
+image:
+  en: 'A clinical thermometer has a till receipt clipped to it, a “CLIMATE INVOICE” that bills 1.19 °C
+    of warming and more extreme events to the next generation, with payment overdue. In the animation,
+    the mercury rises from 35 to 38.2 degrees (37 plus 1.19) while the invoice prints: the planet has
+    a fever, and someone else will foot the bill.'
+  es: 'Un termómetro clínico lleva prendido un ticket de caja, «CLIMATE INVOICE», que cobra 1,19 °C de
+    calentamiento y más eventos extremos a nombre de la próxima generación, con el pago vencido. En la
+    animación, el mercurio sube de 35 a 38,2 grados (37 más 1,19) mientras la factura se imprime: el planeta
+    tiene fiebre, y la cuenta la pagará otro.'
+highlight:
+  en: 'Warming already has a price, but the bill doesn’t reach those who ran it up: it is charged to the
+    next generation. The question is not only how much higher temperatures will climb, but who will pay
+    the bill, and when.'
+  es: 'El calentamiento ya tiene precio, pero la factura no llega a quien la generó: se carga a la próxima
+    generación. La pregunta no es solo cuánto más subirá la temperatura, sino quién pagará la cuenta y
+    cuándo.'
+definition:
+  en: The planet is warming because of the gases we emit, and the climate is becoming more extreme.
+  es: El planeta se calienta por los gases que emitimos y el clima se vuelve más extremo.
+indicator:
+  en:
+    name: Global temperature anomaly
+    source: NASA GISTEMP / NOAA
+  es:
+    name: Anomalía de temperatura global
+    source: NASA GISTEMP / NOAA
+context:
+  en: Since the Industrial Revolution we have burned coal, oil and gas faster than the planet can absorb
+    them. Carbon dioxide traps heat. In 2016–2025 the global average temperature was 1.26 °C above the
+    1850–1900 average, and human activity caused almost all of that warming.
+  es: Desde la Revolución Industrial quemamos carbón, petróleo y gas a un ritmo que el planeta no puede
+    absorber. El dióxido de carbono atrapa calor. En 2016–2025 la temperatura media mundial superó en
+    1,26 °C la de 1850–1900, y casi todo ese calentamiento se debió a la actividad humana.
+why_it_matters:
+  en: Warming isn’t felt as a higher temperature but as longer heatwaves, more violent rain, deeper droughts
+    and a rising sea. What happens to emissions this decade decides how much more the world warms by 2050.
+  es: El calentamiento no se siente como una temperatura más alta, sino como olas de calor más largas,
+    lluvias más violentas, sequías más secas y un mar que sube. Lo que pase con las emisiones en esta
+    década decide cuánto más se calienta el mundo hacia 2050.
+what_it_measures:
+  en: 'The global temperature anomaly: how much warmer the planet is, on average, than in 1951–1980. NASA
+    calculates it from thousands of land stations and ocean measurements. The map shows a different measure
+    by country: annual CO₂ emissions per person.'
+  es: 'La anomalía de temperatura global: cuánto más cálido está el planeta, en promedio, que en 1951–1980.
+    NASA la calcula con miles de estaciones en tierra y mediciones del océano. El mapa muestra otra medida
+    por país: las emisiones anuales de CO₂ por habitante.'
+how_to_read:
+  en: 'A single year is not the trend: look at the slope of the series. One year above 1.5 °C does not
+    yet mean the Paris limit has been crossed.'
+  es: 'Un año suelto no es la tendencia: mira la pendiente de la serie. Un año por encima de 1,5 °C no
+    significa todavía haber superado el límite de París.'
+limitation:
+  en: A single global figure doesn’t show extremes, the ocean or sea level. One year above 1.5 °C is not
+    yet sustained warming of 1.5 °C.
+  es: Una sola cifra mundial no muestra los extremos, el océano ni el nivel del mar. Un año por encima
+    de 1,5 °C no es aún calentamiento sostenido de 1,5 °C.
+situation:
+  en: 'In 2025 the planet was 1.19 °C warmer than the 1951–1980 average (NASA), and the eleven years from
+    2015 to 2025 were the warmest on record (WMO). 2024 was the first year in which several datasets exceeded
+    1.5 °C above pre-industrial levels. Emissions remain close to their all-time high: halting human-caused
+    warming requires reaching net zero CO₂ emissions and sharply reducing emissions of other greenhouse
+    gases.'
+  es: 'En 2025 el planeta estuvo 1,19 °C más caliente que la media de 1951–1980 (NASA), y los once años
+    de 2015 a 2025 fueron los más cálidos registrados (OMM). 2024 fue el primero en que varias series
+    superaron 1,5 °C sobre la era preindustrial. Las emisiones siguen cerca de su máximo histórico: para
+    detener el calentamiento causado por el ser humano hay que alcanzar el cero neto de CO₂ y reducir
+    con fuerza las emisiones de otros gases de efecto invernadero.'
+accelerators:
+  en:
+  - CO₂ and methane emissions that remain high
+  - Fewer aerosols that used to cool the planet (cleaner air)
+  - A smaller share of CO₂ emissions absorbed by land and ocean
+  es:
+  - Emisiones de CO₂ y metano que siguen altas
+  - Menos aerosoles que antes enfriaban (aire más limpio)
+  - Una menor proporción de las emisiones de CO₂ absorbida por la tierra y el océano
+brakes:
+  en:
+  - Rapid expansion of solar and wind power
+  - Efficiency and electrification of transport
+  - Large volcanic eruptions (temporary effect)
+  es:
+  - Expansión rápida de la energía solar y eólica
+  - Eficiencia y electrificación del transporte
+  - Grandes erupciones volcánicas (efecto temporal)
+open_questions:
+  en:
+  - When will global emissions peak?
+  - Are we close to tipping points, such as the AMOC or permafrost?
+  - How well will cities and agriculture adapt in time?
+  es:
+  - ¿Cuándo tocarán techo las emisiones globales?
+  - ¿Estamos cerca de puntos de no retorno, como la AMOC o el permafrost?
+  - ¿Cuánto se adaptarán a tiempo las ciudades y la agricultura?
+editorial_notes_es:
+- 'Situación: se fecha el 1,19 °C (2025, NASA GISTEMP, base 1951–1980; verificado) y «la última década
+  concentra los años más cálidos» pasa a «los diez años más recientes son los más cálidos registrados»
+  (NASA).'
+- 'Nota: el 1,19 °C de la factura es frente a 1951–1980; el 1,26 °C del contexto es la década 2016–2025
+  frente a 1850–1900. Son bases distintas y las dos están bien citadas.'
+- 'Revisión cruzada de GPT (aprobada por David, 19-12-2026): MT01-01 (los once años de 2015 a 2025, OMM;
+  «los diez años más recientes» no se sostiene en la tabla de NASA), MT01-03 (Contexto fechado: 2016–2025
+  frente a 1850–1900), MT01-02 (mapa: CO₂ por habitante), MT01-04 (Acelera) y MT01-05 (cero neto de CO₂
+  y otros gases, IPCC).'

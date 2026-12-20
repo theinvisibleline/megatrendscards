@@ -1,0 +1,110 @@
+id: MT20
+cluster: C04
+order_in_cluster: 5
+status: approved
+approved: '2026-12-19'
+name:
+  en: Humans and space
+  es: El hombre y el espacio
+question:
+  en: Who owns the sky?
+  es: ¿De quién es el cielo?
+image:
+  en: 'A red ticket dispenser reads “FIRST COME, FIRST SERVED”; above it, the screen shows “NOW SERVING
+    4510” and a strip of “ORBIT SLOT” tickets comes out of the slot. In the animation, one ticket after
+    another is torn off, faster and faster, and the counter climbs. Orbit is handed out like the queue
+    at the supermarket counter: first served is whoever can pay for the rocket.'
+  es: 'Un dispensador de turnos rojo dice «FIRST COME, FIRST SERVED»; arriba, la pantalla marca «NOW SERVING
+    4510» y de la ranura sale una tira de tickets «ORBIT SLOT». En la animación se arranca un ticket tras
+    otro, cada vez más rápido, y el contador sube. La órbita se reparte como la fila del supermercado:
+    llega primero quien puede pagar el cohete.'
+highlight:
+  en: The sky above us is filling up fast. International rules are already in place, but those who can
+    launch thousands of satellites have a head start. What is at stake is not only business, but a space
+    that belongs to everyone and could become unusable.
+  es: El cielo sobre nuestras cabezas se llena deprisa. Ya existen reglas internacionales, pero quienes
+    pueden lanzar miles de satélites llevan ventaja. Lo que está en juego no es solo el negocio, sino
+    un espacio que es de todos y que puede volverse inservible.
+definition:
+  en: 'Space is no longer only for states: satellites, companies and new missions.'
+  es: 'El espacio deja de ser solo de los Estados: satélites, empresas y nuevas misiones.'
+indicator:
+  en:
+    name: Objects launched into space per year
+    source: UNOOSA via OWID
+  es:
+    name: Objetos lanzados al espacio por año
+    source: UNOOSA vía OWID
+context:
+  en: Space is no longer only for states. Private companies launch constellations of thousands of satellites
+    for internet, Earth observation and navigation.
+  es: El espacio dejó de ser solo de los Estados. Empresas privadas lanzan constelaciones de miles de
+    satélites para internet, observación de la Tierra y navegación.
+why_it_matters:
+  en: In 2025 more than 4,500 objects were launched into space, compared with 86 in 2001. Low orbit is
+    filling up, and with it the risk of space debris and collisions.
+  es: En 2025 se lanzaron más de 4.500 objetos al espacio, frente a 86 en 2001. La órbita baja se llena,
+    y con ella el riesgo de basura espacial y colisiones.
+what_it_measures:
+  en: The annual number of objects launched into space according to the UN register. If one country launches
+    an object on behalf of another, the map attributes it to the country that commissioned it.
+  es: El número anual de objetos lanzados al espacio según el registro de la ONU. Si un país lanza un
+    objeto por encargo de otro, el mapa lo atribuye al que lo encargó.
+how_to_read:
+  en: Counting objects doesn’t measure their economic value or the risk of collision. A single rocket
+    can put dozens of satellites in orbit.
+  es: Contar objetos no mide su valor económico ni el riesgo de colisión. Un solo cohete puede poner decenas
+    de satélites en órbita.
+limitation:
+  en: Counting objects launched doesn’t measure economic value or collision risk. Objects launched jointly
+    count towards each participating country’s total but only once in the world total.
+  es: Contar objetos lanzados no mide valor económico ni riesgo de colisión. Los objetos lanzados en colaboración
+    cuentan en cada país participante y solo una vez en el total mundial.
+situation:
+  en: 'In 2025, 4,510 objects were launched into space, a record: the previous high was 2,903, in 2023
+    (UNOOSA via Our World in Data). Most are satellites in private internet constellations, and by late
+    2025 there were around 12,000 active satellites, up from about 1,200 in 2015. Space has become everyday
+    infrastructure (GPS, weather, communications) and also a military arena, with a growing risk of orbital
+    debris.'
+  es: 'En 2025 se lanzaron al espacio 4.510 objetos, un récord: el máximo anterior era de 2.903, en 2023
+    (UNOOSA vía Our World in Data). La mayoría son satélites de constelaciones privadas de internet, y
+    a finales de 2025 había unos 12.000 satélites activos, frente a unos 1.200 en 2015. El espacio se
+    volvió infraestructura cotidiana (GPS, clima, comunicaciones) y también escenario militar, con un
+    riesgo creciente de basura orbital.'
+accelerators:
+  en:
+  - Reusable rockets and cheap launches
+  - Satellite internet constellations
+  - Space programmes in more countries
+  es:
+  - Cohetes reutilizables y lanzamientos baratos
+  - Constelaciones de internet satelital
+  - Programas espaciales de más países
+brakes:
+  en:
+  - Saturated orbits and space debris
+  - Delays in approvals and orbital coordination agreements
+  - Launch costs and incidents
+  es:
+  - Saturación de órbitas y basura espacial
+  - Demoras en las autorizaciones y en los acuerdos de coordinación orbital
+  - Costo e incidentes de lanzamiento
+open_questions:
+  en:
+  - Who sets the rules in low orbit?
+  - Is there a risk of a debris cascade (Kessler syndrome)?
+  - Will we return to the Moon to stay?
+  es:
+  - ¿Quién pone las reglas en la órbita baja?
+  - ¿Hay riesgo de un efecto cascada de basura (síndrome de Kessler)?
+  - ¿Volveremos a la Luna para quedarnos?
+editorial_notes_es:
+- Pregunta aprobada.
+- 'Situación: «En 2024 se lanzaron unos 2.850 objetos, más de diez veces que una década antes» se actualiza
+  con el dato verificado: 4.510 objetos en 2025, récord; máximo anterior 2.903 en 2023 (UNOOSA vía OWID).
+  Se añade el contexto aprobado: unos 12.000 satélites activos frente a 1.200 hace una década (McDowell,
+  vía Yale e360).'
+- El 4.510 de la pantalla coincide con el dato de 2025.
+- 'Revisión cruzada de GPT (aprobada por David, 19-12-2026): MT20-01 (86 objetos en 2001, confirmado en
+  la serie de UNOOSA vía OWID), MT20-02 (fechado), MT20-03 y MT20-04 (atribución por encargo y proyectos
+  conjuntos), MT20-05 (ya existen reglas: llegar primero no da propiedad) y MT20-07.'

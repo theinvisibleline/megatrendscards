@@ -1,0 +1,108 @@
+id: MT14
+cluster: C03
+order_in_cluster: 3
+status: approved
+approved: '2026-12-19'
+name:
+  en: Virtualization and ubiquity
+  es: Virtualización y ubicuidad
+question:
+  en: Can we be connected without always being available?
+  es: ¿Podemos estar conectados sin estar siempre disponibles?
+image:
+  en: A white pillow embroidered with “SLEEP MODE” has a switch in the middle, but both positions read
+    “ONLINE”. In the animation, the pillow breathes and the switch rocks from side to side without the
+    green light ever going off. Even rest comes in connected mode.
+  es: Una almohada blanca con «SLEEP MODE» bordado lleva un interruptor en el centro, pero sus dos posiciones
+    dicen «ONLINE». En la animación, la almohada respira y la tecla bascula de un lado a otro sin que
+    la luz verde se apague nunca. Hasta el descanso viene en modo conectado.
+highlight:
+  en: More than three in four people use the internet and can be reached at any hour. The question is
+    no longer just who gets connected, but whether we can disconnect when we want to.
+  es: Más de tres de cada cuatro personas usan internet y pueden estar localizables a cualquier hora.
+    La pregunta ya no es solo quién se conecta, sino si podemos desconectarnos cuando queramos.
+definition:
+  en: More and more of life happens through screens and networks, anywhere.
+  es: Cada vez más vida pasa por pantallas y redes, en cualquier lugar.
+indicator:
+  en:
+    name: Internet users (%)
+    source: ITU / World Bank
+  es:
+    name: Usuarios de internet (%)
+    source: UIT / Banco Mundial
+context:
+  en: In 2005 there were one billion people online. In 2026 there are about 6.3 billion. Work, study,
+    money, friendship and politics all pass through a screen, anywhere.
+  es: En 2005 había mil millones de personas en internet. En 2026 son unos 6.300 millones. Trabajo, estudio,
+    dinero, amistad y política pasan por una pantalla, en cualquier lugar.
+why_it_matters:
+  en: 'The gap is no longer just about getting connected: it is speed, cost, skills and what each person
+    can do online. Almost one in four people is still offline: in high-income countries 93% of the population
+    uses the internet; in low-income countries, 32%.'
+  es: 'La brecha ya no es solo conectarse: es la velocidad, el costo, las habilidades y lo que cada uno
+    puede hacer en línea. Casi una de cada cuatro personas sigue fuera: en los países de ingreso alto
+    usa internet el 93 % de la población; en los de ingreso bajo, el 32 %.'
+what_it_measures:
+  en: The percentage of the population that used the internet in the last three months, from any device
+    or place.
+  es: El porcentaje de la población que usó internet en los últimos tres meses, desde cualquier dispositivo
+    y lugar.
+how_to_read:
+  en: Being connected is not digital inclusion. A slow, expensive phone connection counts the same as
+    fibre.
+  es: Estar conectado no es inclusión digital. Una conexión lenta y cara por el teléfono cuenta igual
+    que la fibra óptica.
+limitation:
+  en: 'Being connected is not digital inclusion: quality, cost and skills are missing.'
+  es: 'Estar conectado no es inclusión digital: faltan calidad, costo y habilidades.'
+situation:
+  en: More than three in four people use the internet (76% in 2026, ITU), compared with less than half
+    in 2016. In low- and middle-income countries, billions of people access the internet on their phones.
+    Even so, about 2 billion remain unconnected, and life on screens raises questions about attention,
+    teenagers’ mental health and who controls the platforms.
+  es: Más de tres de cada cuatro personas usan internet (76 % en 2026, UIT), frente a menos de la mitad
+    en 2016. En los países de ingreso bajo y medio, miles de millones de personas acceden a internet desde
+    el celular. Aun así, unos 2.000 millones siguen desconectados, y la vida en pantalla abre preguntas
+    sobre atención, salud mental de adolescentes y quién controla las plataformas.
+accelerators:
+  en:
+  - Cheap smartphones
+  - 4G and 5G networks, and satellites
+  - Digital public services and payments
+  es:
+  - Teléfonos inteligentes baratos
+  - Redes 4G y 5G, y satélites
+  - Servicios públicos y pagos digitales
+brakes:
+  en:
+  - The cost of data in poor countries
+  - Lack of electricity and digital literacy
+  - Censorship and internet shutdowns
+  es:
+  - Costo de los datos en países pobres
+  - Falta de electricidad y alfabetización digital
+  - Censura y cortes de internet
+open_questions:
+  en:
+  - When will the last quarter of humanity be connected?
+  - How does life on screens affect children and teenagers?
+  - Who governs the platforms?
+  es:
+  - ¿Cuándo se conectará el último cuarto de la humanidad?
+  - ¿Cómo afecta la vida en pantalla a niñas, niños y adolescentes?
+  - ¿Quién gobierna las plataformas?
+editorial_notes_es:
+- Pregunta nueva aprobada.
+- 'Situación: «El 71 % … el doble que hace diez años» corregido a la cifra aprobada «más de tres de cada
+  cuatro personas (76 % en 2026, UIT)», «frente a menos de la mitad hace diez años» (43,8 % en 2016, UIT
+  vía Banco Mundial; 76/43,8 = 1,7, no el doble).'
+- 'Contexto: «más de cinco mil millones» actualizado a «unos 6.300 millones» (UIT 2026); «mil millones
+  en 2005» se mantiene.'
+- 'Por qué importa: «una tercera parte del mundo sigue fuera» corregido a «casi una de cada cuatro personas»,
+  con el contrapunto aprobado 93 % frente a 32 % (UIT 2026). Pregunta abierta «último tercio» pasa a «último
+  cuarto».'
+- 'Recordatorio aprobado: el dato cuenta quién se conecta, no cuánto tiempo; la almohada cuenta lo de
+  estar siempre disponible.'
+- 'Revisión cruzada de GPT (aprobada por David, 19-12-2026): MT14-01 («casi todos» minimizaba a los 2.000
+  millones desconectados) y MT14-02. Se fecha «menos de la mitad en 2016».'

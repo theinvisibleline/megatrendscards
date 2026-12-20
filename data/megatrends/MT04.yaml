@@ -1,0 +1,116 @@
+id: MT04
+cluster: C01
+order_in_cluster: 3
+status: approved
+approved: '2026-12-19'
+name:
+  en: Food
+  es: Alimento
+question:
+  en: How will we feed 10 billion people without exhausting the land?
+  es: ¿Cómo alimentaremos a 10.000 millones sin agotar la tierra?
+image:
+  en: 'A can promises “FEEDS 10 BILLION” for 1.49 dollars, but it is locked in an anti-theft box with
+    a keypad. In the animation, someone tries three codes: “ACCESS DENIED” twice and, on the third attempt,
+    the box locks for 24 hours. The food exists; what fails is access.'
+  es: 'Una lata promete «FEEDS 10 BILLION», a 1,49 dólares, pero está encerrada en una caja antirrobo
+    con teclado. En la animación, alguien prueba tres códigos: dos veces «ACCESS DENIED» y, al tercero,
+    la caja se bloquea 24 horas. La comida existe; lo que falla es el acceso.'
+highlight:
+  en: 'The world produces enough food, and yet hundreds of millions of people don’t eat enough. Enough
+    food in the world does not guarantee that it reaches every place or that everyone can afford it: prices,
+    wars and droughts decide who can open the box.'
+  es: 'El mundo produce comida suficiente, y aun así cientos de millones de personas no comen lo necesario.
+    Que haya comida en el mundo no garantiza que llegue a cada lugar ni que todos puedan pagarla: los
+    precios, las guerras y las sequías deciden quién puede abrir la caja.'
+definition:
+  en: Feeding more people with less land, less water and fewer emissions.
+  es: Alimentar a más personas con menos suelo, menos agua y menos emisiones.
+indicator:
+  en:
+    name: Prevalence of undernourishment
+    source: FAO, SDG 2.1.1
+  es:
+    name: Prevalencia de subalimentación
+    source: FAO, ODS 2.1.1
+context:
+  en: Between 2010 and 2024 the calories available per person worldwide increased, and yet hunger does
+    not go away. Conflict, drought, high prices and the pandemic pushed it up until 2022; since then it
+    has been falling, but slowly.
+  es: Entre 2010 y 2024 aumentaron las calorías disponibles por persona en el mundo y, aun así, el hambre
+    no desaparece. Conflictos, sequías, precios altos y la pandemia la hicieron subir hasta 2022; desde
+    entonces baja, pero despacio.
+why_it_matters:
+  en: 'The challenge of the coming decades is twofold: to feed a population that will approach 10 billion
+    without clearing more forest, without exhausting water and while emitting less.'
+  es: 'El desafío de las próximas décadas es doble: alimentar a una población que rondará los 10.000 millones
+    sin talar más bosque, sin agotar el agua y emitiendo menos.'
+what_it_measures:
+  en: 'The prevalence of undernourishment: the estimated share of the population whose usual food intake
+    falls short of the minimum energy needed for an active, healthy life. The FAO estimates it from production,
+    trade and consumption data.'
+  es: 'La prevalencia de la subalimentación: el porcentaje estimado de la población cuyo consumo habitual
+    de alimentos no cubre la energía mínima para una vida activa y sana. La FAO lo estima con datos de
+    producción, comercio y consumo.'
+how_to_read:
+  en: It measures calories, not diet quality. A population can eat enough and still be malnourished.
+  es: Mide calorías, no calidad de la dieta. Una población puede comer suficiente y aun así estar mal
+    nutrida.
+limitation:
+  en: Undernourishment measures a lack of calories, not diet quality or food security as a whole.
+  es: La subalimentación mide la falta de calorías, no la calidad de la dieta ni toda la seguridad alimentaria.
+situation:
+  en: 'About 7.8% of humanity, some 645 million people, went hungry in 2025 (FAO, SOFI 2026). It is the
+    third straight year of decline, but progress is slow and uneven: for the first time, Africa has more
+    hungry people than Asia, about 309 million against 292 million. There is food for everyone: the problem
+    is prices, conflict and climate shocks that hit those who have least.'
+  es: 'Alrededor del 7,8 % de la humanidad, unos 645 millones de personas, pasó hambre en 2025 (FAO, SOFI
+    2026). Es el tercer año seguido de baja, pero el avance es lento y desigual: por primera vez, África
+    tiene más personas con hambre que Asia: unos 309 millones frente a 292. Hay comida para todos: el
+    problema son los precios, los conflictos y los choques climáticos que golpean a quienes menos tienen.'
+accelerators:
+  en:
+  - Better seeds and irrigation
+  - Social protection programmes and food kitchens
+  - Rising incomes in Asia
+  es:
+  - Mejores semillas y riego
+  - Programas de protección social y comedores
+  - Crecimiento de ingresos en Asia
+brakes:
+  en:
+  - Wars and blockades (Sudan, Gaza, the Sahel)
+  - Droughts and harvests lost to the climate
+  - High food and fertiliser prices
+  es:
+  - Guerras y bloqueos (Sudán, Gaza, Sahel)
+  - Sequías y cosechas perdidas por el clima
+  - Precios altos de alimentos y fertilizantes
+open_questions:
+  en:
+  - Could the great breadbaskets withstand a simultaneous bad year?
+  - What role will alternative proteins play?
+  - Will hunger fall fast enough to approach the 2030 target?
+  es:
+  - ¿Resistirán los grandes graneros un mal año simultáneo?
+  - ¿Qué papel tendrán las proteínas alternativas?
+  - ¿Bajará el hambre lo bastante rápido para acercarse a la meta de 2030?
+editorial_notes_es:
+- 'Situación actualizada con SOFI 2026: 7,8 % y unos 645 millones en 2025 (antes «8 %, unos 670 millones»).
+  El hambre baja por tercer año: se quita «desde 2017 se estancó y la pandemia la hizo subir» como descripción
+  del presente.'
+- 'Contexto: se quita la cifra de «122 millones más entre 2019 y 2022» (de la edición 2023, revisada después)
+  y se dice que subió hasta 2022 y luego baja.'
+- 'Por qué importa: «9.000 millones» corregido a «rondará los 10.000 millones», coherente con la pregunta
+  (ONU, World Population Prospects 2024: máximo de unos 10.300 millones hacia mediados de la década de
+  2080).'
+- Pregunta abierta «¿Volverá a bajar el hambre antes de 2030?» reformulada, porque ya baja.
+- 'Acelera y Frena intercambiados: la carta define la megatendencia como alimentar a más personas con
+  menos recursos; las guerras, sequías y precios altos la frenan. (Criterio de David: «Acelera» es lo
+  que empuja la megatendencia tal como la define la carta.)'
+- 'Situación: «por primera vez, África tiene más personas con hambre que Asia» lo dice el SOFI 2026; se
+  añaden las cifras (309 y 292 millones).'
+- 'Atención para el audio: el brief original decía que el hambre sube; con SOFI 2026, baja. La imagen
+  sigue funcionando (el problema es el acceso).'
+- 'Revisión cruzada de GPT (aprobada por David, 19-12-2026): MT04-01 (el hambre no es solo acceso: también
+  hay escasez local), MT04-02 (se quita el récord de calorías por persona) y MT04-03 («consumo habitual»).'

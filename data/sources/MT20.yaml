@@ -1,0 +1,42 @@
+id: MT20
+cluster: C04
+undermind_search: https://app.undermind.ai/projects/b753659b-2940-45c4-8f04-2975f6b68bba?path=/Megatrends+Atlas/C04+Tecnologia+megatrends+evidence+and+indicators
+framework_indicator_2026_12_18: Objetos lanzados al espacio por año (UNOOSA vía OWID)
+atlas_data_es:
+- Sin dato conectado todavía. Ver fuentes candidatas en la evidencia.
+not_measured_es: Contar objetos lanzados no mide valor económico ni riesgo de colisión.
+updates:
+- date: '2026-12-18'
+  text_es: 'MT20 El hombre y el espacio: capa por país y serie mundial = objetos lanzados al espacio por
+    año (UNOOSA vía Our World in Data); 2024: 2.849; 2025: 4.510.'
+  url: https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space
+references:
+- role: data
+  author: S. Diserens
+  year: 2020
+  title: NewSpace and its implications for space debris models
+  venue: Journal of Space Safety Engineering
+  doi: 10.1016/j.jsse.2020.07.027
+  url: https://doi.org/10.1016/j.jsse.2020.07.027
+  finding_es: 'Naves comerciales: de 34 de 742 (1980s) a 1.292 de 2.325 (2010s).'
+  verified: true
+- role: data
+  author: Renata Knittel Kommel
+  year: 2026
+  title: 'Smallsats by the Numbers: Growing Smallsat Activity and Expanding Commercial Capabilities'
+  venue: ASCEND 2026
+  doi: 10.2514/6.2026-3051
+  url: https://doi.org/10.2514/6.2026-3051
+  finding_es: 4.466 pequeños satélites lanzados en 2025.
+  verified: true
+- role: scenario
+  author: Jaedong Seong
+  year: 2026
+  title: Trend Analysis of Low Earth Orbit (LEO) Orbital Congestion and Future Directions for Satellite
+    Collision Risk Management
+  venue: Journal of Space Technology and Applications
+  doi: 10.52912/jsta.2026.6.2.177
+  url: https://doi.org/10.52912/jsta.2026.6.2.177
+  finding_es: Las constelaciones anunciadas podrían triplicar o quintuplicar los satélites activos en
+    órbita baja hacia 2035.
+  verified: true

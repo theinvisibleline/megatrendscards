@@ -1,0 +1,121 @@
+id: MT30
+cluster: C06
+order_in_cluster: 5
+status: approved
+approved: '2026-12-19'
+name:
+  en: Trust in institutions
+  es: Confianza en las instituciones
+question:
+  en: To what extent should we trust our institutions?
+  es: ¿Hasta qué punto debemos confiar en nuestras instituciones?
+image:
+  en: 'A transparent acrylic display case promises “FULL TRANSPARENCY” and shows signed and stamped official
+    documents. Black censorship bars appear over them: some lift, others strike out new parts, until a
+    little more than half is hidden. Everything is on display, except what matters.'
+  es: 'Una vitrina de acrílico transparente promete «FULL TRANSPARENCY» y exhibe documentos oficiales
+    firmados y sellados. Sobre ellos aparecen tiras negras de censura: algunas se levantan, otras tachan
+    partes nuevas, hasta dejar algo más de la mitad oculta. Todo está a la vista, menos lo que importa.'
+highlight:
+  en: 'Trust cannot be decreed: it is earned by institutions that work and show how they decide. Trusting
+    blindly is as risky as trusting nothing; the question is how much trust our institutions deserve and
+    what they would have to show to earn it.'
+  es: 'La confianza no se decreta: se gana con instituciones que funcionan y que muestran cómo deciden.
+    Confiar a ciegas es tan riesgoso como no confiar en nada; la pregunta es cuánta confianza merecen
+    nuestras instituciones y qué tendrían que mostrar para ganársela.'
+definition:
+  en: Trust in institutions moves differently by country and institution.
+  es: La confianza en las instituciones se mueve distinto según el país y la institución.
+indicator:
+  en:
+    name: Trust in national government (%)
+    source: OECD, Survey on Drivers of Trust in Public Institutions 2025
+  es:
+    name: Confianza en el gobierno nacional (%)
+    source: OCDE, Encuesta sobre los factores de confianza en las instituciones públicas 2025
+context:
+  en: 'It is often said that trust in governments, media and experts is falling. The evidence is more
+    nuanced: in OECD countries, the police, the courts, local government and the civil service inspire
+    more trust than the national government.'
+  es: 'Se dice que cae la confianza en gobiernos, medios y expertos. La evidencia es más matizada: en
+    los países de la OCDE, la policía, los tribunales, los gobiernos locales y la administración pública
+    inspiran más confianza que el gobierno nacional.'
+why_it_matters:
+  en: Trust allows people to accept rules, pay taxes and follow the authorities in a crisis. But only
+    39% believe that taking part in a public consultation influences what the government does (OECD).
+  es: La confianza permite que la gente acepte reglas, pague impuestos y siga a las autoridades en una
+    crisis. Pero solo el 39 % cree que participar en una consulta pública influye en lo que hace el gobierno
+    (OCDE).
+what_it_measures:
+  en: 'The percentage of people with high or moderately high trust in their national government, in the
+    2025 OECD survey: 33 member countries and 5 accession candidates. The map shows a different measure
+    by country: the share of people who answered “yes” when Gallup asked whether they had confidence in
+    their national government.'
+  es: 'El porcentaje de personas que confía mucho o bastante en su gobierno nacional, en la encuesta de
+    la OCDE de 2025: 33 países miembros y 5 candidatos a la adhesión. El mapa muestra otra medida por
+    país: el porcentaje de personas que respondieron «sí» cuando Gallup les preguntó si confiaban en su
+    gobierno nacional.'
+how_to_read:
+  en: It covers OECD and candidate countries, not the world, and is carried out every two years. Trusting
+    the government is not trusting all institutions.
+  es: Cubre países de la OCDE y candidatos, no el mundo, y se hace cada dos años. Confiar en el gobierno
+    no es confiar en todas las instituciones.
+limitation:
+  en: It covers OECD countries and accession candidates, not the world, and it measures the national government,
+    not all institutions. The map shows a different measure by country (Gallup).
+  es: Son países de la OCDE y candidatos a la adhesión, no el mundo, y mide el gobierno nacional, no todas
+    las instituciones. El mapa muestra otra medida por país (Gallup).
+situation:
+  en: In 2025, on average across participating OECD countries, 40% of people had high or moderately high
+    trust in their national government and 43% had low or no trust; trust has stabilised after falling
+    between 2021 and 2023 (OECD, 2026). It is lower among women, young people and people with less education.
+    It is fragile, but not lost.
+  es: En los países de la OCDE que participaron en la encuesta de 2025, un 40 % de las personas, en promedio,
+    confiaba mucho o bastante en su gobierno nacional y un 43 % confiaba poco o nada; la confianza se
+    estabilizó tras caer entre 2021 y 2023 (OCDE, 2026). Es más baja entre las mujeres, los jóvenes y
+    las personas con menos estudios. Es frágil, pero no está perdida.
+accelerators:
+  en:
+  - Public services that work
+  - Transparency and accountability
+  - Effective crisis response
+  es:
+  - Servicios públicos que funcionan
+  - Transparencia y rendición de cuentas
+  - Respuesta eficaz en crisis
+brakes:
+  en:
+  - Corruption and scandals
+  - Disinformation and polarisation
+  - Inequality and a sense of abandonment
+  es:
+  - Corrupción y escándalos
+  - Desinformación y polarización
+  - Desigualdad y sensación de abandono
+open_questions:
+  en:
+  - What makes a government regain trust?
+  - Does disinformation affect trust or reflect it?
+  - Will we trust decisions made with AI?
+  es:
+  - ¿Qué hace que un gobierno recupere confianza?
+  - ¿Afecta la desinformación a la confianza o la refleja?
+  - ¿Confiaremos en decisiones tomadas con IA?
+editorial_notes_es:
+- Pregunta aprobada.
+- 'Indicador y Situación: indicador nuevo aprobado (Encuesta de Confianza de la OCDE 2025, publicada en
+  junio de 2026) con su texto exacto. Descartado: «cerca del 46 %, cuatro puntos más que hace diez años»
+  (Gallup), con el mismo criterio que el 44,5 %.'
+- 'Contexto: «en las democracias bajó la confianza en gobiernos y parlamentos, pero subió en la policía»
+  no lo pude verificar; se reemplaza por lo que dice la OCDE (2026): policía, tribunales, gobierno local
+  y administración pública inspiran más confianza que el gobierno nacional.'
+- 'Por qué importa: «en los 47 países … la confianza incluso subió» era de la serie de Gallup descartada;
+  se reemplaza por el 39 % de la OCDE sobre consultas públicas.'
+- 'Situación: la brecha por género, edad y estudios sale de la nota de prensa de la OCDE (junio de 2026).'
+- 'Qué mide, Cómo leerlo y Limitación: pasan a la encuesta de la OCDE; el mapa queda como complemento
+  por país (Gallup), con el criterio aprobado en el clúster 5. No usar el rango de Bulgaria a Indonesia.'
+- 'La imagen: es una vitrina de pared, no un archivador.'
+- 'Acelera y Frena: sin cambios; la definición es neutra (la confianza se mueve distinto según el país
+  y la institución).'
+- 'Revisión cruzada de GPT (aprobada por David, 19-12-2026): MT30-01 (qué mide Gallup) y MT30-02 (promedio
+  de los países participantes en 2025).'

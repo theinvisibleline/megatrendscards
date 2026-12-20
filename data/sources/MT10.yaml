@@ -1,0 +1,40 @@
+id: MT10
+cluster: C02
+undermind_search: https://app.undermind.ai/projects/b753659b-2940-45c4-8f04-2975f6b68bba?path=/Megatrends+Atlas/C02+Demografia+megatrends+evidence+and+indicators
+framework_indicator_2026_12_18: Población urbana (%) (Banco Mundial)
+atlas_data_es:
+- 'Capa por país (directa): Población urbana (%), 2025 — ONU WUP vía Banco Mundial (WDI) · código WDI
+  SP.URB.TOTL.IN.ZS · 206 países'
+not_measured_es: 'Qué cuenta como «urbano» cambia el resultado: según la definición, el mundo urbano va
+  del 45 % al 87 %.'
+updates: []
+references:
+- role: measurement
+  author: L. Dijkstra
+  year: 2020
+  title: 'Applying the Degree of Urbanisation to the globe: A new harmonised definition reveals a different
+    picture of global urbanisation'
+  venue: Journal of Urban Economics
+  doi: 10.1016/j.jue.2020.103312
+  url: https://doi.org/10.1016/j.jue.2020.103312
+  finding_es: 'El «grado de urbanización»: una definición común para todo el planeta.'
+  verified: true
+- role: debate
+  author: Wen-Yue Li
+  year: 2024
+  title: Rethinking the country-level percentage of population residing in urban area with a global harmonized
+    urban definition
+  venue: iScience
+  doi: 10.1016/j.isci.2024.110125
+  url: https://doi.org/10.1016/j.isci.2024.110125
+  finding_es: Con distintas definiciones, la población urbana de 2020 va del 45,3 % al 86,8 %.
+  verified: true
+- role: data
+  author: A. Alessandrini
+  year: 2024
+  title: 'Rethinking City Population Growth: How Reclassification Matters'
+  venue: Population and Development Review
+  doi: 10.1111/padr.12661
+  url: https://doi.org/10.1111/padr.12661
+  finding_es: Dos tercios del crecimiento de las ciudades vienen de nacimientos, no de migración.
+  verified: true

@@ -1,0 +1,109 @@
+id: MT09
+cluster: C02
+order_in_cluster: 3
+status: approved
+approved: '2026-12-19'
+name:
+  en: Public health
+  es: Salud pública
+question:
+  en: Will we live more years, or more years sick?
+  es: ¿Viviremos más años, o más años enfermos?
+image:
+  en: 'A zip promises a “PERFECT MATCH”: one side reads “LIFE · 73.3” and the other “HEALTHY LIFE · 62.8”.
+    In the animation, the slider tries to close it three times and jams, because the two sides don’t fit.
+    On average, the gap represents more than ten years of full health lost to illness or disability, adjusted
+    for severity.'
+  es: 'Una cremallera promete «PERFECT MATCH»: en un lado dice «LIFE · 73.3» y en el otro «HEALTHY LIFE
+    · 62.8». En la animación, el cursor intenta cerrarla tres veces y se traba, porque los dos lados no
+    encajan. La brecha equivale a más de diez años de plena salud perdidos en promedio por enfermedades
+    o discapacidades, según su gravedad.'
+highlight:
+  en: We have gained years of life, but not all of them are healthy years. The challenge is no longer
+    just to live longer, but to make sure those extra years aren’t spent ill, with health systems stretched
+    to the limit.
+  es: Ganamos años de vida, pero no todos son años sanos. El reto ya no es solo vivir más, sino que esos
+    años extra no se pasen enfermos y con sistemas de salud al límite.
+definition:
+  en: We live longer, with new diseases and health systems under pressure.
+  es: Vivimos más años, con enfermedades nuevas y sistemas de salud bajo presión.
+indicator:
+  en:
+    name: Life expectancy and healthy life expectancy at birth
+    source: WHO, Global Health Estimates
+  es:
+    name: Esperanza de vida y esperanza de vida saludable al nacer
+    source: OMS, Global Health Estimates
+context:
+  en: In 1950 a person lived, on average, less than 50 years. Today they live more than 73. Vaccines,
+    clean water, antibiotics and better nutrition changed human history.
+  es: En 1950 una persona vivía, en promedio, menos de 50 años. Hoy vive más de 73. Vacunas, agua limpia,
+    antibióticos y mejor alimentación cambiaron la historia humana.
+why_it_matters:
+  en: 'Now the burden is shifting: fewer deaths from infections, more years lived with chronic diseases
+    such as diabetes, cancer or dementia, and health systems under pressure.'
+  es: 'Ahora la carga se desplaza: menos muertes por infecciones, más años vividos con enfermedades crónicas
+    como diabetes, cáncer o demencia, y sistemas de salud bajo presión.'
+what_it_measures:
+  en: Life expectancy at birth estimates how long a newborn would live at current mortality rates. Healthy
+    life expectancy expresses those years in terms of full health.
+  es: La esperanza de vida al nacer estima cuántos años viviría un recién nacido con las tasas de mortalidad
+    actuales. La esperanza de vida saludable expresa esos años en equivalentes de plena salud.
+how_to_read:
+  en: It summarises today’s mortality; it doesn’t predict anyone’s life, and it doesn’t separate healthy
+    years from years with illness.
+  es: Resume la mortalidad de hoy, no predice la vida de nadie, y no distingue años sanos de años con
+    enfermedad.
+limitation:
+  en: Life expectancy summarises current mortality; it is not a newborn’s actual life or the number of
+    healthy years.
+  es: La esperanza de vida resume la mortalidad actual; no es la vida de un recién nacido ni los años
+    sanos.
+situation:
+  en: Global life expectancy reached 73.3 years in 2023, almost the same as before the pandemic (73.4
+    in 2019), but healthy life expectancy is 62.8 years and is recovering more slowly (WHO). Non-communicable
+    diseases now cause 74% of deaths, compared with 58% in 2000. Chronic diseases, mental health, antimicrobial
+    resistance and cuts to health aid now weigh more heavily.
+  es: La esperanza de vida mundial llegó a 73,3 años en 2023, casi lo mismo que antes de la pandemia (73,4
+    en 2019), pero la esperanza de vida saludable es de 62,8 años y se recupera más despacio (OMS). Las
+    enfermedades no transmisibles causan ya el 74 % de las muertes, frente al 58 % en 2000. Ahora pesan
+    más las enfermedades crónicas, la salud mental, la resistencia antimicrobiana y los recortes en ayuda
+    sanitaria.
+accelerators:
+  en:
+  - Fewer child deaths
+  - New vaccines and treatments
+  - Water, sanitation and better nutrition
+  es:
+  - Menos muertes infantiles
+  - Vacunas y tratamientos nuevos
+  - Agua, saneamiento y mejor nutrición
+brakes:
+  en:
+  - Pandemics and outbreaks
+  - Obesity, diabetes and mental health problems
+  - Antibiotic resistance and aid cuts
+  es:
+  - Pandemias y brotes
+  - Obesidad, diabetes y problemas de salud mental
+  - Resistencia a antibióticos y recortes de ayuda
+open_questions:
+  en:
+  - Are we prepared for the next pandemic?
+  - What will happen to global health aid after the cuts?
+  - Will GLP-1 drugs change the obesity epidemic?
+  es:
+  - ¿Estamos preparados para la próxima pandemia?
+  - ¿Qué pasará con la ayuda sanitaria global tras los recortes?
+  - ¿Cambiarán los fármacos GLP-1 la epidemia de obesidad?
+editorial_notes_es:
+- Pregunta nueva aprobada por David (19-12-2026), sin puntos suspensivos (hoy la carta no tiene pregunta).
+- 'Situación: se cambia a la fuente de la imagen, OMS (Global Health Estimates, octubre de 2026): esperanza
+  de vida 73,3 (2023) y saludable 62,8. Se quitan «73,5 años, casi dos más que hace una década» (ONU WPP)
+  y «ya superó lo perdido en la pandemia», porque la OMS dice que casi se recuperó, no que lo superó.'
+- 'Situación: se añade el 74 % de muertes por enfermedades no transmisibles (OMS, 2023).'
+- 'Decisión aprobada para el montaje: el indicador pasa de ONU WPP a la serie de la OMS (esperanza de
+  vida y esperanza de vida saludable), para que mapa, imagen y texto usen la misma fuente.'
+- 'Revisión cruzada de GPT (aprobada por David, 19-12-2026): MT09-01 y MT09-02 (indicador y definición
+  de la OMS, coherentes con la decisión de montaje), MT09-03 (la brecha son años de plena salud perdidos,
+  ponderados por gravedad) y MT09-04.'

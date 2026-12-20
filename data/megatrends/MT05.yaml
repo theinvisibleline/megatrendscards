@@ -1,0 +1,111 @@
+id: MT05
+cluster: C01
+order_in_cluster: 4
+status: approved
+approved: '2026-12-19'
+name:
+  en: Pollution
+  es: Contaminación
+question:
+  en: Where does what we make disappear go?
+  es: ¿Adónde va lo que hacemos desaparecer?
+image:
+  en: 'A white kitchen sponge, made for cleaning, soaks up a dark stain until it is completely black,
+    and stays that way. What we clean up doesn’t disappear: it builds up somewhere else, and the capacity
+    to absorb it has a limit.'
+  es: 'Una esponja de cocina blanca, hecha para limpiar, se empapa de una mancha oscura hasta quedar completamente
+    negra, y así se queda. Lo que limpiamos no desaparece: se acumula en otro lugar, y la capacidad de
+    absorberlo tiene un límite.'
+highlight:
+  en: Cleaning is not the same as eliminating. The CO₂, plastic and particles we stop seeing are still
+    somewhere, and the systems that absorb them have a limit.
+  es: Limpiar no es lo mismo que eliminar. El CO₂, el plástico y las partículas que dejamos de ver siguen
+    en algún lugar, y los sistemas que los absorben tienen un límite.
+definition:
+  en: What we release into the air, water and soil builds up faster than it is cleaned.
+  es: Lo que echamos al aire, al agua y al suelo se acumula más rápido de lo que se limpia.
+indicator:
+  en:
+    name: Atmospheric CO₂
+    source: NOAA GML
+  es:
+    name: CO₂ atmosférico
+    source: NOAA GML
+context:
+  en: Pollutants build up when we release them faster than they can be removed or absorbed. CO₂ in the
+    atmosphere is already 53% above pre-industrial levels, and plastic production rose from 2 million
+    tonnes in 1950 to 460 million in 2019 (OECD).
+  es: Los contaminantes se acumulan cuando los liberamos más rápido de lo que pueden eliminarse o absorberse.
+    El CO₂ de la atmósfera ya está un 53 % por encima del nivel preindustrial, y la producción de plástico
+    pasó de 2 millones de toneladas en 1950 a 460 millones en 2019 (OCDE).
+why_it_matters:
+  en: 'Air pollution is the deadliest: exposure to fine particles in outdoor air causes millions of premature
+    deaths in both urban and rural areas. Some regions are reducing it; others are seeing it grow with
+    their industry.'
+  es: 'La contaminación del aire es la más letal: la exposición a partículas finas en el aire exterior
+    causa millones de muertes prematuras en ciudades y zonas rurales. Algunas regiones la reducen; otras
+    la ven crecer con su industria.'
+what_it_measures:
+  en: 'The concentration of CO₂ in the atmosphere, measured at Mauna Loa (Hawaii) since 1958, in parts
+    per million. The map shows another side: exposure to fine particles (PM2.5) by country.'
+  es: 'La concentración de CO₂ en la atmósfera, medida en Mauna Loa (Hawái) desde 1958, en partes por
+    millón. El mapa muestra otra cara: la exposición a partículas finas (PM2.5) por país.'
+how_to_read:
+  en: 'CO₂ doesn’t represent all pollution: the air you breathe and plastics are measured separately,
+    and they can move in another direction.'
+  es: 'El CO₂ no representa toda la contaminación: el aire que respiras y los plásticos se miden aparte,
+    y pueden ir en otra dirección.'
+limitation:
+  en: 'Atmospheric CO₂ doesn’t represent all pollution: air (PM2.5) and plastics are measured separately.'
+  es: 'El CO₂ atmosférico no representa toda la contaminación: el aire (PM2.5) y los plásticos se miden
+    aparte.'
+situation:
+  en: 'At Mauna Loa, the annual mean CO₂ concentration reached 427 ppm in 2025, about 26 more than in
+    2015 (NOAA). Globally, CO₂ is at its highest level in at least two million years: it is the accumulated
+    footprint of everything we have burned. Meanwhile, the pollution in the air we breathe still causes
+    millions of premature deaths every year, although it improves where there are strict standards.'
+  es: 'En Mauna Loa, la concentración media anual de CO₂ llegó a 427 ppm en 2025, unas 26 más que en 2015
+    (NOAA). A escala mundial, el CO₂ ya supera los niveles de al menos los últimos dos millones de años:
+    es la huella acumulada de todo lo que quemamos. En paralelo, la contaminación del aire que respiramos
+    sigue causando millones de muertes prematuras cada año, aunque mejora donde hay normas estrictas.'
+accelerators:
+  en:
+  - Burning coal, oil and gas
+  - Deforestation and fires
+  - Growing energy demand
+  es:
+  - Quema de carbón, petróleo y gas
+  - Deforestación e incendios
+  - Crecimiento de la demanda de energía
+brakes:
+  en:
+  - Replacement by renewables and nuclear
+  - Carbon capture (still marginal)
+  - Forests and oceans that absorb some of the CO₂
+  - Rules that reduce particulate emissions and plastic waste
+  es:
+  - Sustitución por renovables y nuclear
+  - Captura de carbono (aún marginal)
+  - Bosques y océanos que absorben parte del CO₂
+  - Normas que reducen las emisiones de partículas y los residuos plásticos
+open_questions:
+  en:
+  - When will the build-up of CO₂ stop accelerating?
+  - Will carbon removal work at scale?
+  - How much will the air improve in the cities of the South?
+  es:
+  - ¿Cuándo dejará de acelerarse la concentración?
+  - ¿Funcionará la remoción de carbono a gran escala?
+  - ¿Cuánto mejorará el aire en las ciudades del Sur?
+editorial_notes_es:
+- Pregunta nueva aprobada.
+- 'Contexto: «el plástico pasó de 2 a 380 millones de toneladas al año en apenas 65 años» corregido a
+  «de 2 millones de toneladas en 1950 a 460 millones en 2019» (OCDE, Global Plastics Outlook).'
+- 'Situación: 427 ppm (2025) y +26 frente a 2015 (401,01 ppm) salen de la serie NOAA de Mauna Loa que
+  usa el sitio. «El nivel más alto en millones de años» se precisa como «en al menos dos millones de años»
+  (IPCC AR6).'
+- 'Pendiente menor: confirmar el promedio anual de 2025 en la última versión del archivo de NOAA (la copia
+  que consulté terminaba en 2023).'
+- 'Revisión cruzada de GPT (aprobada por David, 19-12-2026): MT05-01 (media anual de Mauna Loa, 2015 y
+  2025; resuelve el pendiente de NOAA), MT05-02, MT05-03 (partículas: ciudades y zonas rurales) y MT05-04
+  (Frena).'

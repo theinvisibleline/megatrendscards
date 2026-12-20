@@ -1,0 +1,113 @@
+id: MT10
+cluster: C02
+order_in_cluster: 4
+status: approved
+approved: '2026-12-19'
+name:
+  en: Urban development
+  es: Desarrollo urbano
+question:
+  en: How will we live as city populations grow?
+  es: ¿Cómo viviremos en ciudades cada vez más pobladas?
+image:
+  en: An impeccably designed matchbox advertises “LUXURY CITY LIVING”. In the animation, the drawer slides
+    out to reveal dozens of tightly packed matches, without a gap, and one lying crosswise that arrived
+    and didn’t fit. It is the promise of the big city seen from the inside.
+  es: Una caja de fósforos de diseño impecable anuncia «LUXURY CITY LIVING». En la animación, el cajón
+    sale y deja ver decenas de fósforos apretados, sin un hueco, y uno atravesado que llegó y no cupo.
+    Es la promesa de la gran ciudad vista desde dentro.
+highlight:
+  en: The city promises opportunities, and often delivers them. But when it grows faster than housing
+    and services, the luxury on the label turns into overcrowding, and the last to arrive don’t fit.
+  es: La ciudad promete oportunidades, y muchas veces las cumple. Pero cuando crece más rápido que la
+    vivienda y los servicios, el lujo de la etiqueta se vuelve hacinamiento, y los últimos en llegar no
+    caben.
+definition:
+  en: More than half of humanity lives in urban areas, and the share keeps rising.
+  es: Más de la mitad de la humanidad vive en zonas urbanas, y la proporción sigue subiendo.
+indicator:
+  en:
+    name: Urban population (%)
+    source: World Bank
+  es:
+    name: Población urbana (%)
+    source: Banco Mundial
+context:
+  en: More than half of humanity lives in urban areas, and the share keeps rising. Cities concentrate
+    jobs, ideas, emissions and inequality.
+  es: Más de la mitad de la humanidad vive en zonas urbanas, y la proporción sigue subiendo. Las ciudades
+    concentran trabajo, ideas, emisiones y desigualdad.
+why_it_matters:
+  en: This century’s urban growth is happening mainly in Africa and Asia, and many of the fastest-growing
+    cities are small or medium-sized. Much of that growth comes from births in the cities themselves,
+    not only from migration.
+  es: El crecimiento urbano de este siglo ocurre sobre todo en África y Asia, y muchas de las ciudades
+    que crecen más rápido son pequeñas o medianas. En buena parte, ese crecimiento viene de nacimientos
+    en las propias ciudades, no solo de la migración.
+what_it_measures:
+  en: The percentage of the population living in urban areas, according to each country’s definition.
+  es: El porcentaje de la población que vive en zonas urbanas, según la definición de cada país.
+how_to_read:
+  en: How many people live in cities depends on how you count. Using the UN’s harmonised method, 45% of
+    people lived in cities in 2025 and 81% in cities or towns. The map uses national definitions of urban
+    areas.
+  es: Cuánta gente vive en ciudades depende de cómo se cuente. Con el método común de la ONU, en 2025
+    el 45 % de la población vivía en ciudades y el 81 % en ciudades o pueblos. El mapa usa las definiciones
+    nacionales de zona urbana.
+limitation:
+  en: 'What counts as “urban” changes the result: using the UN’s harmonised method, 45% live in cities
+    and 81% in cities or towns; the map uses each country’s definition.'
+  es: 'Qué cuenta como «urbano» cambia el resultado: con el método común de la ONU, el 45 % vive en ciudades
+    y el 81 % en ciudades o pueblos; el mapa usa la definición de cada país.'
+situation:
+  en: In 2025, 58% of the world’s population lived in urban areas, up more than three percentage points
+    from 2015 (World Bank). By 2050, seven countries in Africa and Asia are projected to account for more
+    than half of the global increase in city populations. Cities concentrate opportunities and emissions,
+    and are the first to suffer extreme heat and flooding.
+  es: En 2025 el 58 % de la población mundial vivía en zonas urbanas, más de tres puntos porcentuales
+    por encima de 2015 (Banco Mundial). De aquí a 2050, siete países de África y Asia concentrarán más
+    de la mitad del aumento previsto de la población de las ciudades del mundo. Las ciudades concentran
+    oportunidades y emisiones, y son las primeras en sufrir calor extremo e inundaciones.
+accelerators:
+  en:
+  - Migration from countryside to city
+  - More job opportunities and higher incomes in cities
+  - Faster natural population growth in urban than in rural areas
+  es:
+  - Migración del campo a la ciudad
+  - Más oportunidades de empleo y mayores ingresos en las ciudades
+  - Crecimiento natural más rápido en zonas urbanas que en zonas rurales
+brakes:
+  en:
+  - Expensive cities and unaffordable housing
+  - Remote work that leads people to move from cities to the countryside
+  - Disasters that force people out of urban areas
+  es:
+  - Ciudades caras y vivienda inaccesible
+  - Teletrabajo que lleva a mudarse de la ciudad al campo
+  - Desastres que obligan a dejar zonas urbanas
+open_questions:
+  en:
+  - How will cities adapt to extreme heat?
+  - Will there be decent housing for a billion more people?
+  - Will remote work keep changing geography?
+  es:
+  - ¿Cómo se adaptan las ciudades al calor extremo?
+  - ¿Habrá vivienda digna para mil millones más?
+  - ¿Seguirá el trabajo remoto cambiando la geografía?
+editorial_notes_es:
+- Pregunta nueva aprobada.
+- 'Situación: «casi cuatro puntos» corregido a «más de tres puntos» (54,43 % en 2015 → 57,83 % en 2025,
+  Banco Mundial; aprobado).'
+- 'Cómo leerlo y Limitación: rango 45–87 % corregido a 45–81 % (ONU, World Urbanization Prospects 2025:
+  45 % ciudades, 36 % pueblos, 19 % rural), con la frase aprobada «cuánta gente vive en ciudades depende
+  de cómo se cuente».'
+- 'Definición y Contexto: «vive en ciudades» pasa a «vive en zonas urbanas». Con el método de la ONU solo
+  el 45 % vive en ciudades, así que «más de la mitad en ciudades» contradecía el rango.'
+- 'Por qué importa: «Dos tercios de ese crecimiento vienen de nacimientos» no se pudo verificar (las fuentes
+  dan «alrededor de la mitad» o «la mayor parte», según la época y la región). Se reformula: «en buena
+  parte viene de nacimientos, no solo de la migración».'
+- 'Revisión cruzada de GPT (aprobada por David, 19-12-2026): MT10-01 (fechado 2015–2025), MT10-02 (45
+  % y 81 % son dos agrupaciones del mismo método, no un rango), MT10-03 (se quita «casi todo … en barrios
+  informales»; siete países, ONU WUP 2025), MT10-04 (ciudades pequeñas y medianas), MT10-05, MT10-06 y
+  MT10-08 (Acelera y Frena), MT10-07 (pregunta en inglés).'

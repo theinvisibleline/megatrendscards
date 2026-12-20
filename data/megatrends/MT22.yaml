@@ -1,0 +1,117 @@
+id: MT22
+cluster: C05
+order_in_cluster: 2
+status: approved
+approved: '2026-12-19'
+name:
+  en: Economic fragility
+  es: Fragilidad económica
+question:
+  en: Who ends up paying for a risk they didn’t choose?
+  es: ¿Quién termina pagando un riesgo que no eligió?
+image:
+  en: 'A champagne tower in which the bottom row isn’t glass: it is white plastic cups spelling the word
+    “PUBLIC”. In the animation, the champagne overflows and cascades down; the cups buckle under the weight,
+    the tower sways and then only partly recovers. Up top they toast; down below they bear the weight.'
+  es: 'Una torre de copas de champaña en la que la fila de abajo no es de cristal: son vasos de plástico
+    blanco que forman la palabra «PUBLIC». En la animación, la champaña rebalsa y baja en cascada; los
+    vasos se doblan bajo el peso, la torre se balancea y luego se recupera solo en parte. Arriba se brinda;
+    abajo se sostiene el peso.'
+highlight:
+  en: 'When a crisis breaks out, what overflows at the top ends up falling on the public: bailouts, subsidies
+    and debt that everyone pays. The question is not only how much is owed, but who carries the risk when
+    something breaks.'
+  es: 'Cuando una crisis estalla, lo que rebalsa arriba termina cayendo sobre lo público: rescates, subsidios
+    y deuda que pagan todos. La pregunta no es solo cuánto se debe, sino quién carga con el riesgo cuando
+    algo se rompe.'
+definition:
+  en: More debt and more connection make a crisis spread fast.
+  es: Más deuda y más conexión hacen que una crisis se contagie rápido.
+indicator:
+  en:
+    name: Global public and private non-financial debt (% of GDP)
+    source: IMF, Global Debt Database
+  es:
+    name: Deuda mundial pública y privada no financiera (% del PIB)
+    source: FMI, Global Debt Database
+context:
+  en: 'Governments, companies and households carry enormous debts: in 2024, global debt owed by governments,
+    non-financial companies and households reached 251 trillion US dollars (IMF).'
+  es: 'Gobiernos, empresas y familias acumulan deudas enormes: en 2024, la deuda mundial de gobiernos,
+    empresas no financieras y hogares ascendió a 251 billones de dólares (FMI).'
+why_it_matters:
+  en: 'More debt and more connection make a crisis spread fast: what starts in one bank or one country
+    can travel around the world in weeks. With higher interest rates, paying it off costs more.'
+  es: 'Más deuda y más conexión hacen que una crisis se contagie rápido: lo que empieza en un banco o
+    un país puede recorrer el mundo en semanas. Con tasas de interés más altas, pagarla cuesta más.'
+what_it_measures:
+  en: 'The debt of governments, non-financial companies and households worldwide as a percentage of GDP.
+    The map shows a different measure by country: central government debt.'
+  es: 'La deuda de gobiernos, empresas no financieras y hogares de todo el mundo como porcentaje del PIB.
+    El mapa muestra otra medida por país: la deuda del gobierno central.'
+how_to_read:
+  en: A high ratio doesn’t predict a crisis on a given date. What matters is who owes, in what currency,
+    over what term and to whom.
+  es: Un ratio alto no predice una crisis con fecha. Importa quién debe, en qué moneda, a qué plazo y
+    a quién.
+limitation:
+  en: The map shows a different measure by country (central government debt). The IMF database doesn’t
+    measure interconnection, and a high ratio doesn’t predict a crisis on a given date.
+  es: El mapa muestra otra medida por país (deuda del gobierno central). La base del FMI no mide la interconexión,
+    y un ratio alto no predice una crisis con fecha.
+situation:
+  en: 'Global debt reached 258% of GDP in 2020 and fell to just over 235% in 2024. After falling through
+    2022, global public debt rose again, reaching almost 93% of world GDP in 2024 (IMF). Higher interest
+    rates make debt more expensive to service: in 2023, about 3.7 billion people lived in developing countries
+    whose governments spent more on net debt interest than on health or education (UNCTAD, A World of
+    Debt 2026).'
+  es: 'La deuda mundial llegó al 258 % del PIB en 2020 y bajó a algo más del 235 % en 2024. Tras bajar
+    hasta 2022, la deuda pública mundial volvió a subir y llegó a casi el 93 % del PIB en 2024 (FMI).
+    Las tasas de interés más altas encarecen la deuda: en 2023, unos 3.700 millones de personas vivían
+    en países en desarrollo cuyos gobiernos gastaron más en intereses netos de la deuda que en salud o
+    en educación (UNCTAD, A World of Debt 2026).'
+accelerators:
+  en:
+  - Short-term debt that is hard to refinance
+  - Financial links that spread losses
+  - High interest rates
+  es:
+  - Deuda a corto plazo difícil de refinanciar
+  - Conexiones financieras que propagan pérdidas
+  - Tasas de interés altas
+brakes:
+  en:
+  - Liquidity and capital buffers
+  - Fiscal space to respond to crises
+  - Orderly debt restructurings
+  es:
+  - Reservas de liquidez y capital
+  - Margen fiscal para responder a las crisis
+  - Reestructuraciones ordenadas de deuda
+open_questions:
+  en:
+  - Is a sovereign debt crisis on the way?
+  - How can climate and ageing be financed at the same time?
+  - Will the new framework for restructuring debt work?
+  es:
+  - ¿Hay una crisis de deuda soberana en camino?
+  - ¿Cómo financiar el clima y el envejecimiento a la vez?
+  - ¿Funcionará el nuevo marco para reestructurar deudas?
+editorial_notes_es:
+- Pregunta nueva aprobada.
+- 'Situación: frase aprobada con la base del FMI (Global Debt Database, edición 2025, datos de 2024).
+  Se quita «La deuda de los gobiernos centrales promedia el 83 % del PIB, 17 puntos más que hace diez
+  años» (era el dato del mapa, otra medida).'
+- 'Contexto: «superó el 225 % … antes de la pandemia, que la disparó otra vez» se reemplaza por la serie
+  aprobada (258 % en 2020, algo más del 235 % en 2024).'
+- 'Situación: «Muchos países pobres ya gastan más en intereses que en salud o educación» se reemplaza
+  por la frase aprobada por David (19-12-2026), con año: UNCTAD, A World of Debt 2026. El informe dice
+  literalmente «51 developing countries», pero la frase aprobada no lo usa.'
+- 'Posible actualización antes del montaje (aprobada): si sale la edición 2026 de la GDD, actualizar toda
+  la carta con ella. No mezclar con el IIF.'
+- 'Decisión aprobada (19-12-2026): el indicador sigue la deuda total del FMI y el mapa queda como complemento
+  por país; «Qué mide» y «Limitación» lo dicen.'
+- 'Revisión cruzada de GPT (aprobada por David, 19-12-2026): MT22-01 («más que nunca» no tenía respaldo
+  por sector; 251 billones de dólares en 2024, FMI, Global Debt Monitor 2025), MT22-02 (la deuda pública
+  bajó hasta 2022 y luego repuntó; es % del PIB, no parte de la deuda total), MT22-03 (países en desarrollo,
+  intereses netos) y MT22-04 y MT22-05 (Acelera y Frena ligados al contagio).'

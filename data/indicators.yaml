@@ -1,0 +1,103 @@
+# Catálogo de series de datos por megatendencia.
+#
+# world:   serie mundial del indicador de la carta.
+# country: capa por país que muestra el mapa del sitio.
+# provider:
+#   wdi    → Banco Mundial, World Development Indicators (code = código WDI)
+#   owid   → Our World in Data, grapher (code = slug del gráfico)
+#   url    → CSV publicado por la fuente (code = URL)
+#   manual → cifra de un informe sin API abierta; se actualiza a mano (ver `note`)
+# relation: direct = mide el indicador de la carta; proxy = aproximación por país.
+#
+# scripts/fetch_series.py lee este archivo y escribe data/series/<MT>_<world|country>.csv
+
+MT01:
+  world: {provider: url, code: "https://data.giss.nasa.gov/gistemp/tabledata_v4/GLB.Ts+dSST.csv", unit: "°C vs 1951–1980", source: "NASA GISTEMP v4"}
+  country: {provider: owid, code: co-emissions-per-capita, unit: t CO₂ per person, source: "Global Carbon Project via OWID", relation: proxy}
+MT02:
+  world: {provider: owid, code: share-electricity-renewables, entity: World, unit: "%", source: "Ember / Energy Institute via OWID"}
+  country: {provider: owid, code: share-electricity-renewables, unit: "%", source: "Ember / Energy Institute via OWID", relation: direct}
+MT03:
+  world: {provider: wdi, code: SH.H2O.SMDW.ZS, unit: "%", source: "WHO/UNICEF JMP via World Bank"}
+  country: {provider: wdi, code: SH.H2O.SMDW.ZS, unit: "%", source: "WHO/UNICEF JMP via World Bank", relation: direct}
+MT04:
+  world: {provider: wdi, code: SN.ITK.DEFC.ZS, unit: "%", source: "FAO via World Bank"}
+  country: {provider: wdi, code: SN.ITK.DEFC.ZS, unit: "%", source: "FAO via World Bank", relation: direct}
+MT05:
+  world: {provider: url, code: "https://gml.noaa.gov/webdata/ccgg/trends/co2/co2_annmean_mlo.csv", unit: ppm, source: "NOAA GML, Mauna Loa"}
+  country: {provider: wdi, code: EN.ATM.PM25.MC.M3, unit: "µg/m³", source: "GBD via World Bank", relation: proxy}
+MT06:
+  world: {provider: owid, code: red-list-index, entity: World, unit: "index 0–1", source: "BirdLife & IUCN via OWID (SDG 15.5.1)"}
+  country: {provider: owid, code: red-list-index, unit: "index 0–1", source: "BirdLife & IUCN via OWID (SDG 15.5.1)", relation: direct}
+  secondary: {provider: wdi, code: AG.LND.FRST.ZS, unit: "% of land", source: "FAO via World Bank", relation: proxy}
+MT07:
+  world: {provider: wdi, code: SP.POP.65UP.TO.ZS, unit: "%", source: "UN WPP via World Bank"}
+  country: {provider: wdi, code: SP.POP.65UP.TO.ZS, unit: "%", source: "UN WPP via World Bank", relation: direct}
+MT08:
+  world: {provider: manual, unit: "%", source: "IPU, Women in parliament (all chambers)", note: "27.5% on 1 Jan 2026; the map uses lower or single chamber only"}
+  country: {provider: wdi, code: SG.GEN.PARL.ZS, unit: "%", source: "IPU via World Bank", relation: direct}
+MT09:
+  world: {provider: manual, unit: years, source: "WHO Global Health Estimates", note: "Life expectancy 73.3 and healthy life expectancy 62.8 (2023)"}
+  country: {provider: wdi, code: SP.DYN.LE00.IN, unit: years, source: "UN WPP via World Bank", relation: proxy, note: "Decision 19-12-2026: switch the map to WHO series at build time"}
+MT10:
+  world: {provider: wdi, code: SP.URB.TOTL.IN.ZS, unit: "%", source: "UN WUP via World Bank"}
+  country: {provider: wdi, code: SP.URB.TOTL.IN.ZS, unit: "%", source: "UN WUP via World Bank", relation: direct}
+MT11:
+  world: {provider: wdi, code: SM.POP.TOTL.ZS, unit: "%", source: "UN DESA via World Bank"}
+  country: {provider: wdi, code: SM.POP.TOTL.ZS, unit: "%", source: "UN DESA via World Bank", relation: direct}
+MT12:
+  world: {provider: wdi, code: SE.TER.ENRR, unit: "% gross", source: "UNESCO UIS via World Bank"}
+  country: {provider: wdi, code: SE.TER.ENRR, unit: "% gross", source: "UNESCO UIS via World Bank", relation: direct}
+MT13:
+  world: {provider: wdi, code: SL.EMP.TOTL.SP.ZS, unit: "%", source: "ILO modelled estimate via World Bank"}
+  country: {provider: wdi, code: SL.EMP.TOTL.SP.ZS, unit: "%", source: "ILO modelled estimate via World Bank", relation: direct}
+MT14:
+  world: {provider: wdi, code: IT.NET.USER.ZS, unit: "%", source: "ITU via World Bank"}
+  country: {provider: wdi, code: IT.NET.USER.ZS, unit: "%", source: "ITU via World Bank", relation: direct}
+MT15:
+  world: {provider: owid, code: material-footprint-per-capita, entity: World, unit: t per person, source: "UNEP via OWID (SDG 12.2.1)"}
+  country: {provider: wdi, code: NE.CON.PRVT.PC.KD, unit: "US$ 2015", source: "World Bank", relation: proxy}
+MT16:
+  world: {provider: manual, unit: "%", source: "—", note: "No published world series; the own estimate was removed from the map (decision 19-12-2026)"}
+  country: {provider: owid, code: one-person-households, unit: "% of households", source: "UN, Eurostat, OECD and national statistics via OWID", relation: direct}
+MT17:
+  world: {provider: owid, code: artificial-intelligence-training-computation, unit: "FLOP (log10)", source: "Epoch AI via OWID", note: "Per-model data; the script keeps the yearly maximum"}
+MT18:
+  world: {provider: wdi, code: IT.NET.BBND.P2, unit: per 100 people, source: "ITU via World Bank"}
+  country: {provider: wdi, code: IT.NET.BBND.P2, unit: per 100 people, source: "ITU via World Bank", relation: direct}
+MT19:
+  world: {provider: wdi, code: GB.XPD.RSDV.GD.ZS, unit: "% of GDP", source: "UNESCO UIS via World Bank"}
+  country: {provider: wdi, code: GB.XPD.RSDV.GD.ZS, unit: "% of GDP", source: "UNESCO UIS via World Bank", relation: direct}
+MT20:
+  world: {provider: owid, code: yearly-number-of-objects-launched-into-outer-space, entity: World, unit: objects, source: "UNOOSA via OWID"}
+  country: {provider: owid, code: yearly-number-of-objects-launched-into-outer-space, unit: objects, source: "UNOOSA via OWID", relation: direct}
+MT21:
+  world: {provider: manual, unit: "% of world GDP (PPP)", source: "IMF World Economic Outlook", note: "Asia and Pacific ≈47% (October 2026 estimate)"}
+  country: {provider: wdi, code: NY.GDP.PCAP.PP.KD, unit: "int. US$ 2021", source: "World Bank", relation: proxy}
+MT22:
+  world: {provider: manual, unit: "% of GDP", source: "IMF Global Debt Database", note: "Just over 235% in 2024; update with the 2026 edition if released"}
+  country: {provider: wdi, code: GC.DOD.TOTL.GD.ZS, unit: "% of GDP", source: "IMF via World Bank", relation: proxy}
+MT23:
+  world: {provider: manual, unit: "%", source: "World Inequality Report 2026", note: "Top 10%: 75% of wealth, 53% of income (2025)"}
+  country: {provider: wdi, code: SI.DST.10TH.10, unit: "%", source: "World Bank PIP", relation: proxy}
+MT24:
+  world: {provider: wdi, code: SI.POV.DDAY, unit: "%", source: "World Bank PIP ($3/day, 2021 PPP)"}
+  country: {provider: wdi, code: SI.POV.DDAY, unit: "%", source: "World Bank PIP ($3/day, 2021 PPP)", relation: direct}
+MT25:
+  world: {provider: wdi, code: NE.TRD.GNFS.ZS, unit: "% of GDP", source: "World Bank", note: "Cut at 2024: the 2025 value (69.7%) is atypical and pending"}
+  country: {provider: wdi, code: NE.TRD.GNFS.ZS, unit: "% of GDP", source: "World Bank", relation: direct}
+MT26:
+  world: {provider: manual, unit: "% of population", source: "V-Dem Democracy Report 2026", note: "74% lived in autocracies in 2025"}
+  country: {provider: owid, code: electoral-democracy-index, unit: "index 0–1", source: "V-Dem via OWID", relation: proxy}
+MT27:
+  world: {provider: manual, unit: "US$ bn", source: "OECD final ODA statistics (18-12-2026)", note: "180.1 bn, −20.5% in real terms in 2025"}
+  country: {provider: wdi, code: DT.ODA.ODAT.GN.ZS, unit: "% of GNI", source: "OECD DAC via World Bank", relation: proxy, note: "Aid received; the card text says the map shows aid given — to resolve"}
+MT28:
+  world: {provider: manual, unit: shutdowns, source: "Access Now #KeepItOn", note: "313 shutdowns in 52 countries in 2025"}
+  country: {provider: owid, code: freedom-of-expression-index, unit: "index 0–1", source: "V-Dem via OWID", relation: proxy}
+MT29:
+  world: {provider: manual, unit: deaths, source: "UCDP", note: "≈153,600 battle deaths in 2025"}
+  country: {provider: wdi, code: VC.BTL.DETH, unit: deaths, source: "UCDP via World Bank", relation: direct}
+MT30:
+  world: {provider: manual, unit: "%", source: "OECD Trust Survey 2025", note: "40% high or moderately high trust in national government"}
+  country: {provider: owid, code: oecd-average-trust-in-governments, unit: "%", source: "Gallup via OECD and OWID", relation: proxy}

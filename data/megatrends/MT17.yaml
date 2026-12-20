@@ -1,0 +1,112 @@
+id: MT17
+cluster: C04
+order_in_cluster: 2
+status: approved
+approved: '2026-12-19'
+name:
+  en: Artificial intelligence
+  es: Inteligencia artificial
+question:
+  en: What lies behind each answer?
+  es: ¿Qué hay detrás de cada respuesta?
+image:
+  en: A computer key with the word “ASK” sits on a disproportionate stack of computing boards. When it
+    is pressed, a faint light runs through all the boards from top to bottom and the key returns to its
+    place. Asking is effortless; what it takes underneath to answer is enormous.
+  es: Una tecla de ordenador con la palabra «ASK» descansa sobre una pila desproporcionada de placas de
+    cómputo. Al pulsarla, una luz tenue recorre todas las placas de arriba abajo y la tecla vuelve a su
+    sitio. Preguntar es facilísimo; lo que hace falta debajo para responder es enorme.
+highlight:
+  en: 'Pressing a key is enough for a machine to write, translate or code. Behind it is a gigantic infrastructure
+    of chips, energy, data and money in few hands. And we delegate more and more to it: what to write,
+    what to look for, what to decide, almost always without thinking.'
+  es: 'Basta con pulsar una tecla para que una máquina escriba, traduzca o programe. Detrás hay una infraestructura
+    gigantesca de chips, energía, datos y dinero en pocas manos. Y cada vez le delegamos más: qué escribir,
+    qué buscar, qué decidir, casi siempre sin pensarlo.'
+definition:
+  en: Machines that learn perform tasks that only people used to do.
+  es: Máquinas que aprenden hacen tareas que antes solo hacían personas.
+indicator:
+  en:
+    name: Training compute of notable models
+    source: Epoch AI via OWID
+  es:
+    name: Cómputo de entrenamiento de modelos notables
+    source: Epoch AI vía OWID
+context:
+  en: Machines that learn from data already write, translate, code, diagnose and create images. Today
+    we can do many of these tasks on a phone.
+  es: Máquinas que aprenden de datos ya escriben, traducen, programan, diagnostican y crean imágenes.
+    Hoy podemos hacer muchas de estas tareas desde el teléfono.
+why_it_matters:
+  en: 'Behind it is a race of scale: according to Epoch AI, since 2020 the compute used to train frontier
+    language models has grown roughly fivefold per year on average. Energy, chips and money are now the
+    limits, and the question is what that capacity will do to work, science and power.'
+  es: 'Detrás hay una carrera de escala: según Epoch AI, desde 2020 el cómputo para entrenar los modelos
+    de lenguaje más avanzados se ha multiplicado, en promedio, por cinco cada año. Energía, chips y dinero
+    son ahora los límites, y la pregunta es qué hará esa capacidad con el trabajo, la ciencia y el poder.'
+what_it_measures:
+  en: The training compute of the largest AI model recorded up to each year, in floating-point operations
+    (FLOP), on a logarithmic scale.
+  es: El cómputo de entrenamiento del mayor modelo de IA registrado hasta cada año, en operaciones de
+    coma flotante (FLOP), en escala logarítmica.
+how_to_read:
+  en: Each step up the scale means 10 times more compute. It is an input, not a measure of intelligence
+    or of how many people use AI.
+  es: Cada punto más en la escala significa 10 veces más cómputo. Es un insumo, no una medida de inteligencia
+    ni de cuánta gente usa la IA.
+limitation:
+  en: The series shows the highest known training compute up to each year. Each step represents a tenfold
+    increase. It does not measure the cost of answering a question, nor capability or adoption; there
+    is no country map.
+  es: La serie recoge el mayor cómputo de entrenamiento conocido hasta cada año. Cada punto equivale a
+    multiplicarlo por diez. No mide el coste de responder a una pregunta, ni capacidad ni adopción; no
+    hay mapa por país.
+situation:
+  en: Epoch AI estimates that training one of the most advanced models of 2025 took about 500 septillion
+    floating-point operations. Within a few years, generative AI has come into mass use. What is uncertain
+    is no longer whether it will change work and knowledge, but how fast and for whom.
+  es: Epoch AI estima que entrenar uno de los modelos más avanzados de 2025 requirió unos 500 cuatrillones
+    de operaciones de coma flotante. La IA generativa se volvió en pocos años de uso masivo. Lo incierto
+    ya no es si cambiará el trabajo y el conocimiento, sino a qué velocidad y para quién.
+accelerators:
+  en:
+  - Massive investment in chips and data centres
+  - Better algorithms and more data
+  - Competition between the US and China
+  es:
+  - Inversión masiva en chips y centros de datos
+  - Mejores algoritmos y más datos
+  - Competencia entre EE. UU. y China
+brakes:
+  en:
+  - Limits on energy and chips
+  - Regulation and litigation
+  - Quality data running out
+  es:
+  - Límites de energía y de chips
+  - Regulación y litigios
+  - Datos de calidad que se agotan
+open_questions:
+  en:
+  - How fast will models keep improving?
+  - Who captures the value AI creates?
+  - How do you govern such a powerful technology?
+  es:
+  - ¿Qué tan rápido seguirán mejorando los modelos?
+  - ¿Quién se queda con el valor que crea la IA?
+  - ¿Cómo se gobierna una tecnología tan poderosa?
+editorial_notes_es:
+- 'Pregunta nueva aprobada por David (19-12-2026): sale de la tecla «ASK» y deja abiertas la infraestructura,
+  los datos y quién controla los modelos. El párrafo destacado lleva el tema de qué delegamos.'
+- 'Situación: se quita «un millón de veces más que hace diez años»: depende de qué modelo se tome como
+  referencia en 2015 y no lo pude verificar. Se mantiene el ritmo de cuatro a cinco veces por año, que
+  es la estimación publicada de Epoch AI.'
+- 'Para el audio: «10²⁶·⁷ cálculos» no se puede leer en voz alta; en el guion, decirlo como «unos 500
+  cuatrillones de operaciones» o solo «cientos de cuatrillones». Verificar el valor exacto en la serie
+  de Epoch antes del montaje.'
+- 'Revisión cruzada de GPT (aprobada por David, 19-12-2026): MT17-01 (500 cuatrillones de operaciones,
+  Epoch AI; sin nombrar el modelo y sin afirmar récord, porque no está confirmado; en inglés, «500 septillion»;
+  resuelve el pendiente de Epoch), MT17-02 (por cinco al año desde 2020, en Por qué importa), MT17-04
+  (la serie no mide el coste de responder), MT17-05 y MT17-06 («herramienta diaria» no estaba acreditado;
+  sin marca).'

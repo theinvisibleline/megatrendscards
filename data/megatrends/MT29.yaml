@@ -1,0 +1,113 @@
+id: MT29
+cluster: C06
+order_in_cluster: 4
+status: approved
+approved: '2026-12-19'
+name:
+  en: Next-generation warfare
+  es: Guerra de última generación
+question:
+  en: What happens when waging war keeps getting easier?
+  es: ¿Qué ocurre cuando hacer la guerra es cada vez más fácil?
+image:
+  en: 'A white and black consumer drone carries an orange sale sticker, “WAR — BUDGET EDITION”, and one
+    propeller stained with dried blood. A tag hangs from it: “$499 · CASUALTIES SOLD SEPARATELY”, until
+    the price is crossed out and “NOW $199” appears. War is sold like any other gadget, and ever cheaper.'
+  es: 'Un dron de consumo, blanco y negro, lleva una pegatina naranja de oferta, «WAR — BUDGET EDITION»,
+    y una hélice manchada de sangre seca. De él cuelga una etiqueta: «$499 · CASUALTIES SOLD SEPARATELY»,
+    hasta que tachan el precio y aparece «NOW $199». La guerra se vende como un aparato más, y cada vez
+    más barata.'
+highlight:
+  en: 'When killing becomes cheap and remote, war is easier to start and harder to end. In 2025 organised
+    violence left about 244,600 dead: the second bloodiest year since the Rwandan genocide in 1994 (Uppsala).'
+  es: 'Cuando matar se vuelve barato y a distancia, la guerra es más fácil de empezar y más difícil de
+    terminar. En 2025 la violencia organizada dejó unas 244.600 muertes: el segundo año más sangriento
+    desde el genocidio de Ruanda, en 1994 (Uppsala).'
+definition:
+  en: Drones, cyberattacks and disinformation change how wars are fought.
+  es: Drones, ciberataques y desinformación cambian cómo se pelea.
+indicator:
+  en:
+    name: Battle-related deaths in state-based conflicts
+    source: UCDP
+  es:
+    name: Muertes en combate en conflictos con participación estatal
+    source: UCDP
+context:
+  en: 'War is changing shape: cheap drones, cyberattacks, satellites, disinformation. And it is growing
+    again: in 2025 there were 65 conflicts involving at least one state, the highest number since 1946.'
+  es: 'La guerra cambia de forma: drones baratos, ciberataques, satélites, desinformación. Y vuelve a
+    crecer: en 2025 hubo 65 conflictos con participación de algún Estado, el número más alto desde 1946.'
+why_it_matters:
+  en: Conflicts between states rose from two in 2023 to eight in 2025, the highest number since 1946.
+    In both interstate and civil wars, some of the fighting takes place on networks and screens.
+  es: Los conflictos entre Estados pasaron de dos en 2023 a ocho en 2025, el máximo desde 1946. Tanto
+    en guerras entre Estados como en guerras civiles, parte del conflicto se libra en redes y pantallas.
+what_it_measures:
+  en: Battle deaths in armed conflicts in which at least one state takes part, according to the Uppsala
+    Conflict Data Program (UCDP).
+  es: Las muertes en combate en conflictos armados en los que participa al menos un Estado, según el Programa
+    de Datos de Conflictos de Uppsala (UCDP).
+how_to_read:
+  en: The count may be an underestimate. It excludes indirect deaths and violence against civilians outside
+    combat. It does not measure the use of cyberattacks either.
+  es: El recuento puede quedarse corto. Excluye las muertes indirectas y la violencia contra civiles fuera
+    de combate. Tampoco mide el uso de ciberataques.
+limitation:
+  en: Battle deaths include civilians killed in combat, but not violence against civilians outside it
+    or indirect deaths. They don’t measure drones or cyberattacks, and they are usually underestimated.
+  es: Las muertes en combate incluyen a los civiles muertos en el combate, pero no la violencia contra
+    civiles fuera de él ni las muertes indirectas. No miden drones ni ciberataques, y suelen estar subestimadas.
+situation:
+  en: 'In 2025 there were 65 armed conflicts involving at least one state, the highest figure since 1946,
+    and about 153,600 battle deaths (UCDP). The war between Russia and Ukraine caused about 62% of those
+    deaths. War is changing: cheap drones, cyberattacks, electronic warfare and AI on the battlefield.'
+  es: 'En 2025 hubo 65 conflictos armados con participación de algún Estado, la cifra más alta desde 1946,
+    y unas 153.600 muertes en combate (UCDP). La guerra entre Rusia y Ucrania causó cerca del 62 % de
+    esas muertes. La guerra cambia: drones baratos, ciberataques, guerra electrónica e IA en el campo
+    de batalla.'
+accelerators:
+  en:
+  - Pressure to adopt new technologies in ongoing conflicts
+  - Drones and cheap weapons
+  - Competition between powers
+  es:
+  - Presión por adoptar nuevas tecnologías en conflictos activos
+  - Drones y armas baratas
+  - Competencia entre potencias
+brakes:
+  en:
+  - International limits on the use of new weapons
+  - Legal reviews of new weapons systems
+  - Requirements for human control over the use of force
+  es:
+  - Límites internacionales al uso de nuevas armas
+  - Revisión jurídica de nuevos sistemas de armas
+  - Exigencias de control humano sobre el uso de la fuerza
+open_questions:
+  en:
+  - Who decides when a machine chooses a target?
+  - Can arms control come back?
+  - How can civilians be protected in drone wars?
+  es:
+  - ¿Quién decide cuando una máquina elige un blanco?
+  - ¿Puede volver el control de armas?
+  - ¿Cómo proteger a los civiles en guerras con drones?
+editorial_notes_es:
+- Pregunta aprobada.
+- 'Situación: frase aprobada (UCDP, Journal of Peace Research 63(4), 2026). Reemplaza las 128.000 muertes
+  y los 61 conflictos de la edición anterior. Se quita «más que hace diez años»: la misma edición da las
+  muertes en combate algo por debajo de los años previos.'
+- 'Situación: se añade el 62 % de Rusia y Ucrania (Universidad de Uppsala, nota del 9-6-2026: al menos
+  94.700 muertes).'
+- 'Contexto: «2024 tuvo 61 conflictos» se actualiza a 65 en 2025. Por qué importa: «las muertes en combate
+  están en niveles que no se veían desde hace décadas» se reemplaza por el dato verificado de conflictos
+  entre Estados (de dos a ocho).'
+- 'Párrafo destacado: frase verificada. La nota de prensa de Uppsala dice «the second most bloody year
+  since the genocide in Rwanda in 1994», y se refiere al total de violencia organizada (244.600), no a
+  las muertes en combate; por eso el párrafo nombra la cifra.'
+- 'Limitación: se ajusta con las limitaciones aprobadas (incluye civiles muertos en combate).'
+- 'Revisión cruzada de GPT (aprobada por David, 19-12-2026): MT29-01 (el indicador nombra lo que cuenta:
+  muertes en combate, para no confundir 153.600 con 244.600), MT29-02 (Sudán es guerra civil), MT29-03,
+  MT29-06 y MT29-07 (Acelera y Frena ligados al cambio en las formas de combatir). El párrafo destacado
+  se mantiene como afirmación (decisión de David).'

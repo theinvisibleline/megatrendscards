@@ -1,0 +1,38 @@
+id: MT22
+cluster: C05
+undermind_search: https://app.undermind.ai/projects/b753659b-2940-45c4-8f04-2975f6b68bba?path=/Megatrends+Atlas/C05+Economia+megatrends+evidence+and+indicators
+framework_indicator_2026_12_18: Deuda global (% del PIB) (FMI, Global Debt Database)
+atlas_data_es:
+- 'Capa por país (aproximación): Deuda del gobierno central (% del PIB), 2023 — FMI vía Banco Mundial
+  (WDI) · código WDI GC.DOD.TOTL.GD.ZS · 63 países'
+not_measured_es: El mapa muestra deuda del gobierno central. La deuda total (pública y privada) es el
+  indicador del marco; un ratio alto no predice una crisis con fecha.
+updates: []
+references:
+- role: measurement
+  author: Samba Mbaye
+  year: 2018
+  title: 'Global Debt Database: Methodology and Sources'
+  venue: IMF Working Papers
+  doi: 10.5089/9781484353592.001
+  url: https://doi.org/10.5089/9781484353592.001
+  finding_es: 'Base de deuda global del FMI: 225 % del PIB mundial en 2016.'
+  verified: true
+- role: data
+  author: M. Kose
+  year: 2021
+  title: 'A Mountain of Debt: Navigating the Legacy of the Pandemic'
+  venue: Journal of Globalization and Development
+  doi: 10.2139/ssrn.3943012
+  url: https://doi.org/10.2139/ssrn.3943012
+  finding_es: La pandemia disparó la deuda pública y privada.
+  verified: true
+- role: debate
+  author: C. Reinhart
+  year: 2011
+  title: From Financial Crash to Debt Crisis
+  venue: The American Economic Review
+  doi: 10.1257/aer.101.5.1676
+  url: https://doi.org/10.1257/aer.101.5.1676
+  finding_es: Los booms de crédito suelen preceder crisis bancarias y de deuda.
+  verified: true

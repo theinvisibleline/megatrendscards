@@ -1,0 +1,48 @@
+id: MT05
+cluster: C01
+undermind_search: https://app.undermind.ai/projects/b753659b-2940-45c4-8f04-2975f6b68bba?path=/Megatrends+Atlas/C01+Planeta+Tierra+megatrends+evidence+and+indicators
+framework_indicator_2026_12_18: CO₂ atmosférico (NOAA GML)
+atlas_data_es:
+- 'Serie mundial: NOAA GML, Mauna Loa — CO₂ atmosférico (https://gml.noaa.gov/ccgg/trends/)'
+- 'Capa por país (aproximación): Exposición a PM2.5 (µg/m³), 2023 — Global Burden of Disease vía Banco
+  Mundial (WDI) · código WDI EN.ATM.PM25.MC.M3 · 195 países'
+not_measured_es: 'El CO₂ atmosférico no representa toda la contaminación: el aire (PM2.5) y los plásticos
+  se miden aparte.'
+updates: []
+references:
+- role: data
+  author: P. Friedlingstein
+  year: 2026
+  title: Global Carbon Budget 2025
+  venue: Earth System Science Data
+  doi: 10.5194/essd-18-3211-2026
+  url: https://doi.org/10.5194/essd-18-3211-2026
+  finding_es: 425,6 ppm en 2025, un 53 % por encima del nivel preindustrial.
+  verified: true
+- role: data
+  author: M. Hammer
+  year: 2020
+  title: Global Estimates and Long-Term Trends of Fine Particulate Matter Concentrations (1998-2018)
+  venue: Environmental science & technology
+  doi: 10.1021/acs.est.0c01764
+  url: https://doi.org/10.1021/acs.est.0c01764
+  finding_es: La exposición mundial a PM2.5 subió algo entre 1998 y 2018, con regiones en sentidos opuestos.
+  verified: true
+- role: data
+  author: R. Geyer
+  year: 2017
+  title: Production, use, and fate of all plastics ever made
+  venue: Science Advances
+  doi: 10.1126/sciadv.1700782
+  url: https://doi.org/10.1126/sciadv.1700782
+  finding_es: La producción de plástico pasó de 2 a 380 millones de toneladas entre 1950 y 2015.
+  verified: true
+- role: scenario
+  author: A. Pottinger
+  year: 2024
+  title: Pathways to reduce global plastic waste mismanagement and greenhouse gas emissions by 2050
+  venue: Science
+  doi: 10.1126/science.adr3837
+  url: https://doi.org/10.1126/science.adr3837
+  finding_es: Sin políticas, los residuos plásticos mal gestionados casi se duplican hacia 2050.
+  verified: true

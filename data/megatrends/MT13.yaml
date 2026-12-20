@@ -1,0 +1,116 @@
+id: MT13
+cluster: C03
+order_in_cluster: 2
+status: approved
+approved: '2026-12-19'
+name:
+  en: Work
+  es: Trabajo
+question:
+  en: Will having a job be enough to live on?
+  es: ¿Bastará con tener empleo para vivir?
+image:
+  en: An e-ink work badge reads “EMPLOYED” and “ACTIVE”, with worker number 008421. Below it, a battery
+    marked “WELL-BEING” drains to the last bar, while the badge keeps saying everything is in order. Having
+    a job doesn’t guarantee being well.
+  es: Una credencial laboral de tinta electrónica dice «EMPLOYED» y «ACTIVE», con el número de trabajador
+    008421. Debajo, una batería marcada «WELL-BEING» se vacía hasta la última barra, mientras la credencial
+    sigue diciendo que todo está en orden. Tener empleo no garantiza estar bien.
+highlight:
+  en: 'More than half of working-age people have a job, and that share barely moves. What is changing
+    is what having work means: whether it is enough to live on, whether it gives security and whether
+    it leaves energy for anything else.'
+  es: 'Más de la mitad de las personas en edad de trabajar tiene empleo, y esa proporción casi no se mueve.
+    Lo que cambia es qué significa tener trabajo: si alcanza para vivir, si da seguridad y si deja energía
+    para algo más.'
+definition:
+  en: Technology and demographic change are reshaping which jobs exist, who does them and how the work
+    is done.
+  es: La tecnología y los cambios demográficos transforman los trabajos que existen, quién los hace y
+    cómo se hacen.
+indicator:
+  en:
+    name: Employment-to-population ratio
+    source: ILOSTAT
+  es:
+    name: Relación empleo-población
+    source: ILOSTAT
+context:
+  en: Automation, digital platforms, an ageing workforce and artificial intelligence are changing who
+    works and how.
+  es: La automatización, las plataformas, el envejecimiento de la fuerza laboral y la inteligencia artificial
+    cambian quién trabaja y cómo.
+why_it_matters:
+  en: In many advanced economies, middle-wage jobs have lost ground as a share of employment to high-
+    and low-wage jobs. Even so, the evidence shows that technology transforms work more than it eliminates
+    it.
+  es: En muchas economías avanzadas, los empleos de salario medio han perdido peso frente a los de salario
+    alto y bajo. Aun así, la evidencia muestra que la tecnología transforma el trabajo más de lo que lo
+    elimina.
+what_it_measures:
+  en: 'The employment-to-population ratio: the percentage of working-age people (15 and over) who have
+    a job, including self-employment.'
+  es: 'La relación empleo-población: el porcentaje de personas en edad de trabajar (15 años o más) que
+    tiene empleo, incluido el trabajo por cuenta propia.'
+how_to_read:
+  en: It says nothing about quality, hours or pay. An informal, precarious job counts the same as a stable
+    one.
+  es: No dice nada de la calidad, las horas ni el salario. Un empleo informal y precario cuenta igual
+    que uno estable.
+limitation:
+  en: The employment-to-population ratio doesn’t measure the quality, hours or pay of work.
+  es: La relación empleo-población no mide calidad, horas ni salario del trabajo.
+situation:
+  en: 'In 2025, 58% of people aged 15 and over were employed, almost the same proportion as in 2015, according
+    to the ILO. What is changing is the type of work. Informal employment remains widespread in the Global
+    South, and digital platforms and remote work are changing how people work. Generative AI already affects
+    office tasks: one in four workers worldwide has an occupation with some degree of exposure to it,
+    although most of those jobs will be transformed rather than disappear (ILO, 2025).'
+  es: 'En 2025, el 58 % de las personas de 15 años o más tenía empleo, casi la misma proporción que en
+    2015, según la OIT. Lo que cambia es el tipo de trabajo. La informalidad sigue muy extendida en el
+    Sur global, y las plataformas y el trabajo remoto cambian la forma de trabajar. La IA generativa ya
+    afecta tareas de oficina: uno de cada cuatro trabajadores del mundo tiene una ocupación con algún
+    grado de exposición a ella, aunque la mayoría de esos empleos se transformará más de lo que desaparecerá
+    (OIT, 2025).'
+accelerators:
+  en:
+  - Automation and AI that change tasks
+  - Ageing and retirements
+  - More women in the labour market and more jobs in services and care
+  es:
+  - Automatización e IA que cambian las tareas
+  - Envejecimiento y jubilaciones
+  - Más mujeres en el mercado laboral y más empleo en servicios y cuidados
+brakes:
+  en:
+  - Slow and costly adoption of technology
+  - Labour regulation and collective bargaining that set the pace of change
+  - Skills shortages
+  es:
+  - Adopción lenta y costosa de la tecnología
+  - Regulación laboral y negociación colectiva que ordenan el ritmo del cambio
+  - Escasez de habilidades
+open_questions:
+  en:
+  - Will AI create more jobs than it destroys?
+  - How can platform workers be protected?
+  - Towards a four-day week?
+  es:
+  - ¿Creará la IA más empleos de los que destruye?
+  - ¿Cómo se protege a los trabajadores de plataforma?
+  - ¿Hacia la semana de cuatro días?
+editorial_notes_es:
+- Pregunta nueva aprobada.
+- 'Acelera y Frena rehechos con el criterio de David: la carta define la megatendencia como el cambio
+  en qué trabajos existen, quién los hace y cómo. Antes las listas seguían el indicador (más o menos empleo)
+  y ponían la automatización y el envejecimiento como frenos, cuando son lo que empuja ese cambio. Frenos
+  aprobados por David con redacción neutral (19-12-2026).'
+- 'Situación: 58 % verificado (58,06 % en 2025 frente a 57,94 % en 2015, OIT vía Banco Mundial).'
+- 'Situación: «una de cada cuatro ocupaciones está expuesta» corregido a «uno de cada cuatro trabajadores
+  tiene una ocupación con algún grado de exposición», como dice la OIT (Generative AI and jobs: a 2025
+  update), con su matiz de que la mayoría de los empleos se transformará.'
+- 'Por qué importa: la polarización del empleo se acota a «muchas economías avanzadas», que es donde está
+  documentada; no hay una cifra mundial verificada.'
+- 'Revisión cruzada de GPT (aprobada por David, 19-12-2026): MT13-01 (proporción, fechada 2015–2025),
+  MT13-02 (informalidad: sin afirmar un aumento uniforme), MT13-03 (se quita el récord de velocidad),
+  MT13-04 («pierden peso») y MT13-06 (definición).'

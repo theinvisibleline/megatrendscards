@@ -1,0 +1,112 @@
+id: MT15
+cluster: C03
+order_in_cluster: 4
+status: approved
+approved: '2026-12-19'
+name:
+  en: Consumption
+  es: Consumo
+question:
+  en: Who decides how much is enough?
+  es: ¿Quién decide cuánto es suficiente?
+image:
+  en: 'A supermarket trolley is full, not of products, but of what it takes to make them: iron ore, limestone,
+    sand, wood, cotton and coal. On the handle, a screen tracks the annual material footprint per person,
+    and in the animation it climbs from 9,000 to 13,800 kilos. It doesn’t criticise the wish to live better:
+    it shows the part of the shopping we never see.'
+  es: 'Un carrito de supermercado lleno, pero no de productos, sino de lo que hace falta para fabricarlos:
+    mineral de hierro, caliza, arena, madera, algodón y carbón. En el manillar, una pantalla lleva la
+    cuenta de la huella material anual por persona, y en la animación sube de 9.000 a 13.800 kilos. No
+    critica el deseo de vivir mejor: muestra la parte de la compra que nunca vemos.'
+highlight:
+  en: What we buy weighs far more than what we can see. The question is not whether people have a right
+    to live better, but how much a good life can weigh and who decides where the limit lies.
+  es: Lo que compramos pesa mucho más de lo que se ve. La pregunta no es si la gente tiene derecho a vivir
+    mejor, sino cuánto puede pesar una buena vida y quién decide dónde está el límite.
+definition:
+  en: We use more materials than ever, even as other ways of using and sharing grow.
+  es: Usamos más materiales que nunca, aunque crecen otras formas de usar y compartir.
+indicator:
+  en:
+    name: Material footprint per capita
+    source: UNEP, SDG 12.2.1
+  es:
+    name: Huella material por persona
+    source: PNUMA, ODS 12.2.1
+context:
+  en: 'Humanity has never extracted and used so many materials: minerals, metals, fuels and biomass. Since
+    2000, the material footprint per person has risen from 9 to almost 14 tonnes a year.'
+  es: 'Nunca la humanidad había extraído y usado tantos materiales: minerales, metales, combustibles y
+    biomasa. Desde el año 2000, la huella material por persona pasó de 9 a casi 14 toneladas al año.'
+why_it_matters:
+  en: 'Efficiency is improving, but it isn’t enough: total consumption keeps growing. At the same time,
+    other ways of using, repairing and sharing are emerging, but they don’t yet bend the curve.'
+  es: 'La eficiencia mejora, pero no alcanza: el consumo total sigue creciendo. Al mismo tiempo surgen
+    otras formas de usar, reparar y compartir que todavía no cambian la curva.'
+what_it_measures:
+  en: 'The material footprint per person: all the raw materials extracted worldwide to produce what a
+    country consumes, including those embedded in imported products. The map shows a different measure
+    by country: household consumption expenditure per person in constant 2015 US dollars.'
+  es: 'La huella material por persona: todas las materias primas extraídas en el mundo para producir lo
+    que consume un país, incluidas las que vienen en productos importados. El mapa muestra otra medida
+    por país: el gasto de consumo de los hogares por persona, en dólares constantes de 2015.'
+how_to_read:
+  en: Tonnes are a measure of pressure on the planet, not of damage. If we look only at domestic extraction,
+    imports can hide some of the pressure; the footprint also counts raw materials extracted abroad.
+  es: Las toneladas son una medida de presión sobre el planeta, no del daño. Si solo miramos la extracción
+    nacional, las importaciones pueden ocultar parte de la presión; la huella también cuenta las materias
+    primas extraídas en el extranjero.
+limitation:
+  en: The global series is the material footprint (UNEP). The map still shows household consumption per
+    person, because the footprint by country is not available in the connected source.
+  es: La serie mundial es la huella material (PNUMA). El mapa aún muestra consumo de los hogares por persona,
+    porque la huella por país no está disponible en la fuente conectada.
+situation:
+  en: According to UNEP, the global material footprint rose from 9 tonnes per person in 2000 to almost
+    14 in 2022; it increased by two tonnes per person between 2012 and 2022 alone. Global material extraction
+    has tripled since 1970. In 2022, the footprint per person was 23.3 tonnes in high-income countries,
+    23.8 in upper-middle-income countries and 3.1 in low-income countries, and the growing middle class
+    in Asia and Africa rightly wants a better life.
+  es: Según el PNUMA, la huella material mundial pasó de 9 toneladas por persona en 2000 a casi 14 en
+    2022; solo entre 2012 y 2022 aumentó en dos toneladas por persona. La extracción mundial de materiales
+    se ha triplicado desde 1970. En 2022, la huella por persona fue de 23,3 toneladas en los países de
+    ingreso alto, 23,8 en los de ingreso medio alto y 3,1 en los de ingreso bajo, y la creciente clase
+    media de Asia y África quiere, con razón, vivir mejor.
+accelerators:
+  en:
+  - A bigger middle class and more construction
+  - New cities and infrastructure
+  - Fast fashion and short-lived products
+  es:
+  - Más clase media y más construcción
+  - Ciudades e infraestructura nuevas
+  - Moda rápida y productos de vida corta
+brakes:
+  en:
+  - Recycling and the circular economy
+  - Services instead of things (renting, sharing)
+  - More efficient and durable design
+  es:
+  - Reciclaje y economía circular
+  - Servicios en vez de cosas (alquilar, compartir)
+  - Diseño más eficiente y duradero
+open_questions:
+  en:
+  - Can we grow while using fewer materials?
+  - How much will consumption by the global middle class change?
+  - Will repair and recycling laws work?
+  es:
+  - ¿Se puede crecer usando menos materiales?
+  - ¿Cuánto cambiará el consumo de la clase media global?
+  - ¿Funcionarán las leyes de reparación y reciclaje?
+editorial_notes_es:
+- Pregunta nueva aprobada.
+- 'Situación: «dos más que hace una década» verificado (13,76 t en 2022 frente a 11,72 t en 2012, PNUMA
+  vía OWID); «se ha triplicado desde 1970» verificado (PNUMA, Global Resources Outlook 2024: de 30.000
+  a 106.000 millones de toneladas).'
+- 'Situación: «Los países ricos consumen varias veces más que los pobres» reformulado con el informe ODS
+  2026: 23,3 t (ingreso alto) y 23,8 t (ingreso medio alto) frente a 3,1 t (ingreso bajo).'
+- Contexto («de 9 a casi 14 toneladas») ya era correcto.
+- 'Revisión cruzada de GPT (aprobada por David, 19-12-2026): MT15-01 (fechado 2012–2022), MT15-02 (las
+  tres medias publicadas reemplazan «más de siete veces», que era un cociente nuestro), MT15-03 (la huella
+  corrige el sesgo de mirar solo la extracción nacional) y MT15-04 (mapa en dólares constantes por persona).'

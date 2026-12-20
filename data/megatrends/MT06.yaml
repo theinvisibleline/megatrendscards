@@ -1,0 +1,111 @@
+id: MT06
+cluster: C01
+order_in_cluster: 5
+status: approved
+approved: '2026-12-19'
+name:
+  en: Biodiversity
+  es: Biodiversidad
+question:
+  en: How much life can we lose before the system fails?
+  es: ¿Cuánta vida podemos perder antes de que el sistema falle?
+image:
+  en: 'A reusable mesh bag labelled “LESS IS MORE” holds a single speckled egg. In the animation, three
+    strands snap one after another and the egg is left more and more exposed, though it doesn’t fall.
+    The net is the web of life, and the slogan an irony: in biodiversity, less is less.'
+  es: 'Una bolsa de malla reutilizable con la etiqueta «LESS IS MORE» sostiene un solo huevo moteado.
+    En la animación, tres hilos se rompen uno tras otro y el huevo queda cada vez más expuesto, aunque
+    no cae. La red es la trama de la vida, y el lema, una ironía: en biodiversidad, menos es menos.'
+highlight:
+  en: Ecosystems can withstand losing some pieces, but nobody knows exactly how many. Every species that
+    disappears is one strand fewer in a web that also holds us up.
+  es: Los ecosistemas aguantan la pérdida de algunas piezas, pero nadie sabe exactamente de cuántas. Cada
+    especie que desaparece es un hilo menos en una red que también nos sostiene a nosotros.
+definition:
+  en: Species and ecosystems are disappearing at a rate unprecedented in human history.
+  es: Especies y ecosistemas desaparecen a un ritmo sin precedentes en la historia humana.
+indicator:
+  en:
+    name: Red List Index
+    source: BirdLife and IUCN, SDG 15.5.1
+  es:
+    name: Índice de la Lista Roja
+    source: BirdLife y UICN, ODS 15.5.1
+context:
+  en: Species and ecosystems are disappearing at a rate unprecedented in human history. Agriculture, logging,
+    invasive species and the climate are all pushing at once.
+  es: Especies y ecosistemas desaparecen a un ritmo sin precedentes en la historia humana. Agricultura,
+    tala, especies invasoras y el clima empujan a la vez.
+why_it_matters:
+  en: 'The loss isn’t visible in a day: a forest that fragments, a reef that bleaches, an insect that
+    stops pollinating. By the time it is noticed, it is often too late to reverse.'
+  es: 'La pérdida no se ve en un día: un bosque que se fragmenta, un arrecife que se blanquea, un insecto
+    que deja de polinizar. Cuando se nota, suele ser tarde para revertirla.'
+what_it_measures:
+  en: 'The Red List Index: the average extinction risk of whole groups of assessed species (birds, mammals,
+    amphibians, corals and cycads). A value of 1 means all assessed species are classified as Least Concern;
+    0 means all are extinct.'
+  es: 'El Índice de la Lista Roja: el riesgo de extinción promedio de grupos completos de especies evaluadas
+    (aves, mamíferos, anfibios, corales y cícadas). El 1 indica que todas las especies evaluadas están
+    en la categoría de preocupación menor y el 0, que todas están extintas.'
+how_to_read:
+  en: A falling index means that, overall, species are closer to extinction. It measures the extinction
+    risk of assessed species, not their abundance.
+  es: Que baje significa que, en conjunto, las especies están más cerca de extinguirse. El índice mide
+    el riesgo de extinción de las especies evaluadas, no su abundancia.
+limitation:
+  en: The Red List Index measures the extinction risk of assessed groups (birds, mammals, amphibians,
+    corals, cycads), not abundance. 1 = all Least Concern; 0 = all extinct.
+  es: El Índice de la Lista Roja mide riesgo de extinción de grupos evaluados (aves, mamíferos, anfibios,
+    corales, cícadas), no abundancia. 1 = todas en preocupación menor; 0 = todas extintas.
+situation:
+  en: 'The Red List Index, which measures how close species are to extinction, keeps falling: below 0.75
+    out of 1 in 2025, down from 0.80 in 1993 (UN, SDG Report 2026). Around one million species are threatened
+    with extinction, according to the IPBES global assessment (2019). The Kunming-Montreal agreement (2022)
+    sets a 2030 target of effectively conserving at least 30% of land and inland waters and 30% of marine
+    and coastal areas; both are still short of the target.'
+  es: 'El Índice de la Lista Roja, que mide cuán cerca de la extinción están las especies, sigue bajando:
+    menos de 0,75 sobre 1 en 2025, frente a 0,80 en 1993 (ONU, informe ODS 2026). Cerca de un millón de
+    especies están amenazadas de extinción, según la evaluación mundial del IPBES (2019). El acuerdo de
+    Kunming-Montreal (2022) fija para 2030 la meta de conservar eficazmente al menos el 30 % de las tierras
+    y aguas continentales y el 30 % de las zonas marinas y costeras; en ambos ámbitos falta camino para
+    llegar.'
+accelerators:
+  en:
+  - Land-use change for crops and livestock
+  - Ocean warming and acidification
+  - Overfishing, hunting and pollution
+  es:
+  - Cambio de uso del suelo para cultivos y ganado
+  - Calentamiento y acidificación del océano
+  - Sobrepesca, caza y contaminación
+brakes:
+  en:
+  - Well-managed protected areas
+  - Restoration of forests and wetlands
+  - Control of invasive species
+  es:
+  - Áreas protegidas bien gestionadas
+  - Restauración de bosques y humedales
+  - Control de especies invasoras
+open_questions:
+  en:
+  - Will the 30×30 target be met?
+  - Which ecosystems are close to collapse?
+  - How is conservation paid for in poor countries?
+  es:
+  - ¿Se cumplirá la meta 30×30?
+  - ¿Qué ecosistemas están cerca de colapsar?
+  - ¿Cómo se paga la conservación en países pobres?
+editorial_notes_es:
+- 'Acelera y Frena intercambiados: la carta define la megatendencia como la pérdida de especies y ecosistemas;
+  el cambio de uso del suelo la empuja y las áreas protegidas la frenan.'
+- 'Situación: índice corregido de 0,75 a 0,72 (2024), con la referencia de 1993 (0,82), según la serie
+  ODS 15.5.1 vía OWID.'
+- 'Situación: el «millón de especies amenazadas» se atribuye al IPBES (2019).'
+- 'Sin verificar, se mantiene por ahora: «hoy la pérdida de hábitat avanza más rápido que la protección».
+  Revisar en la verificación cruzada.'
+- 'Revisión cruzada de GPT (aprobada por David, 19-12-2026): MT06-01 (edición 2026 de la ONU: 0,80 en
+  1993, menos de 0,75 en 2025; reemplaza 0,82 y 0,72 de la edición anterior; comprobar que la gráfica
+  use la misma edición), MT06-02 (se quita «la pérdida de hábitat avanza más rápido que la protección»,
+  sin respaldo; resuelve ese pendiente), MT06-03 y MT06-04 (las cícadas son plantas: no hablar de «animales»).'

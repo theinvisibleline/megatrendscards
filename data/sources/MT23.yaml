@@ -1,0 +1,47 @@
+id: MT23
+cluster: C05
+undermind_search: https://app.undermind.ai/projects/b753659b-2940-45c4-8f04-2975f6b68bba?path=/Megatrends+Atlas/C05+Economia+megatrends+evidence+and+indicators
+framework_indicator_2026_12_18: Ingreso del 10 % más rico (Banco Mundial PIP · World Inequality Database)
+atlas_data_es:
+- 'Capa por país (directa): Ingreso del 10 % más rico (%), 2023 — Banco Mundial PIP (WDI) · código WDI
+  SI.DST.10TH.10 · 146 países'
+not_measured_es: El mapa usa encuestas del Banco Mundial por país. La WID mide al 10 % más rico del planeta
+  entero, con otra metodología.
+updates: []
+references:
+- role: data
+  author: Chancel et al.
+  year: 2022
+  title: World Inequality Report 2022
+  doi: 10.2307/j.ctv3006zpt
+  url: https://doi.org/10.2307/j.ctv3006zpt
+  finding_es: El 10 % más rico del mundo recibe el 52 % del ingreso; la mitad más pobre, el 8,5 %.
+  verified: true
+- role: measurement
+  author: Facundo Alvaredo
+  year: 2020
+  title: 'Towards a System of Distributional National Accounts: Methods and Global Inequality Estimates
+    from WID.world'
+  venue: Economie et Statistique / Economics and Statistics
+  doi: 10.24187/ecostat.2020.517t.2018
+  url: https://doi.org/10.24187/ecostat.2020.517t.2018
+  finding_es: 'Cuentas nacionales distributivas: encuestas, impuestos y cuentas nacionales juntas.'
+  verified: true
+- role: debate
+  author: C. Gradín
+  year: 2024
+  title: Revisiting the trends in global inequality
+  venue: World Development
+  doi: 10.1016/j.worlddev.2024.106607
+  url: https://doi.org/10.1016/j.worlddev.2024.106607
+  finding_es: La desigualdad relativa mundial bajó tras 2000; la absoluta subió.
+  verified: true
+- role: debate
+  author: M. Ravallion
+  year: 2021
+  title: Missing Top Income Recipients
+  venue: The Journal of Economic Inequality
+  doi: 10.3386/w28890
+  url: https://doi.org/10.3386/w28890
+  finding_es: Las encuestas pierden a los más ricos; los impuestos, la evasión.
+  verified: true

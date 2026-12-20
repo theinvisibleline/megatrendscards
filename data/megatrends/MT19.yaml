@@ -1,0 +1,111 @@
+id: MT19
+cluster: C04
+order_in_cluster: 4
+status: approved
+approved: '2026-12-19'
+name:
+  en: Biotechnology
+  es: Biotecnología
+question:
+  en: Who decides what gets edited, and who benefits?
+  es: ¿Quién decide qué se edita y quién se beneficia?
+image:
+  en: 'An aubergine has a steel slider built into its skin, “CUSTOM SETTINGS”, and a holographic label:
+    “GENE-EDITED · PATENTED · LOT 019”. In the animation, the slider moves up and the purple becomes deeper
+    and glossier, like an optimised feature. Life can be adjusted, and what is adjusted has an owner.'
+  es: 'Una berenjena tiene integrado en la piel un selector de acero, «CUSTOM SETTINGS», y una etiqueta
+    holográfica: «GENE-EDITED · PATENTED · LOT 019». En la animación, el selector sube y el morado se
+    vuelve más profundo y brillante, como una característica optimizada. La vida se puede ajustar, y lo
+    ajustado tiene dueño.'
+highlight:
+  en: 'Editing life is no longer science fiction: it cures diseases, improves crops and makes materials.
+    But every advance brings the same question: who decides what gets changed, within what limits, and
+    who keeps the benefit.'
+  es: 'Editar la vida ya no es ciencia ficción: cura enfermedades, mejora cultivos y fabrica materiales.
+    Pero cada avance trae la misma pregunta: quién decide qué se cambia, con qué límites y quién se queda
+    con el beneficio.'
+definition:
+  en: Reading DNA has become cheaper, and editing it opens up new possibilities in medicine, food and
+    materials.
+  es: Leer el ADN se ha abaratado, y editarlo abre nuevas posibilidades en medicina, alimentos y materiales.
+indicator:
+  en:
+    name: Research and development expenditure (% of GDP)
+    source: UNESCO via World Bank
+  es:
+    name: Gasto en investigación y desarrollo (% del PIB)
+    source: UNESCO vía Banco Mundial
+context:
+  en: The NHGRI estimates that sequencing a human genome cost about $9.4 million in January 2007 and $525
+    in May 2022. Reading life has become cheap and editing it possible, and that is changing medicine,
+    food and materials.
+  es: El NHGRI estima que secuenciar un genoma humano costaba unos 9,4 millones de dólares en enero de
+    2007 y 525 dólares en mayo de 2022. Leer la vida se volvió barato y editarla, posible, y eso cambia
+    la medicina, los alimentos y los materiales.
+why_it_matters:
+  en: 'Gene therapies, RNA vaccines, hardier crops, microbes that manufacture: biotechnology is advancing,
+    but access to it is unequal and its risks call for new rules.'
+  es: 'Terapias génicas, vacunas de ARN, cultivos más resistentes, microbios que fabrican: la biotecnología
+    avanza, pero su acceso es desigual y sus riesgos exigen reglas nuevas.'
+what_it_measures:
+  en: Research and development expenditure as a percentage of GDP, as an approximation of each country’s
+    capacity to innovate in science.
+  es: El gasto en investigación y desarrollo como porcentaje del PIB, como aproximación a la capacidad
+    de cada país para innovar en ciencia.
+how_to_read:
+  en: It includes all R&D, not just biotechnology. A cheap genome doesn’t mean equitable clinical access.
+  es: Incluye toda la I+D, no solo biotecnología. Un genoma barato no significa acceso clínico equitativo.
+limitation:
+  en: It includes all R&D, not just biotechnology. A cheap genome doesn’t mean equitable clinical access.
+  es: Incluye toda la I+D, no solo biotecnología. Un genoma barato no significa acceso clínico equitativo.
+situation:
+  en: In the World Bank series, global spending on research and development accounted for 2.6% of GDP
+    in 2023. In biotechnology came the first approved CRISPR therapy, messenger RNA vaccines and AI-based
+    prediction of protein structures, recognised with half of the 2024 Nobel Prize in Chemistry. The ability
+    to edit life is advancing faster than the rules for using it.
+  es: Según la serie del Banco Mundial, el gasto mundial en investigación y desarrollo representó el 2,6
+    % del PIB en 2023. En biotecnología llegaron la primera terapia CRISPR aprobada, las vacunas de ARN
+    mensajero y la predicción de la estructura de las proteínas mediante IA, reconocida con la mitad del
+    Nobel de Química de 2024. La capacidad de editar la vida avanza más rápido que las reglas para usarla.
+accelerators:
+  en:
+  - AI applied to biology
+  - Public and private investment in health
+  - Ever-cheaper genetic sequencing
+  es:
+  - IA aplicada a la biología
+  - Inversión pública y privada en salud
+  - Secuenciación genética cada vez más barata
+brakes:
+  en:
+  - Cuts to public science
+  - Approval costs and timelines
+  - Public rejection and biosafety risks
+  es:
+  - Recortes en ciencia pública
+  - Costos y tiempos de aprobación
+  - Rechazo social y riesgos de bioseguridad
+open_questions:
+  en:
+  - Will these therapies reach those who need them?
+  - How should gene editing be regulated?
+  - Can AI speed up drug discovery?
+  es:
+  - ¿Llegarán estas terapias a quien las necesita?
+  - ¿Cómo se regula la edición genética?
+  - ¿Puede la IA acelerar el descubrimiento de fármacos?
+editorial_notes_es:
+- Pregunta aprobada.
+- 'Contexto: se separa leer de editar, como pide el ajuste aprobado («secuenciar es leer, no editar»):
+  «leer la vida se volvió barato y editarla, posible».'
+- 'Situación: 2,6 % verificado y fechado (2,58 % en 2023, Banco Mundial GB.XPD.RSDV.GD.ZS; es el valor
+  más alto de la serie).'
+- 'Ajustes aprobados pendientes para el montaje: fechar el último valor del NHGRI (datos hasta 2022) y
+  usar «una caída que, desde 2008, superó ampliamente el ritmo de la ley de Moore» si se describe la curva.
+  Decisión aprobada (19-12-2026): el indicador se unifica en gasto en I+D, lo que muestra el mapa; el
+  costo de secuenciar (NHGRI) queda como contexto.'
+- La berenjena nunca cambia de tamaño ni de forma (decisión de David, para no reforzar el doble sentido).
+- 'Revisión cruzada de GPT (aprobada por David, 19-12-2026): MT19-01 (se atribuye el 2,6 % al Banco Mundial
+  y se quita el récord: la UNESCO publica otro agregado, 1,92 %), MT19-02 (definición: lo que se abarató
+  es leer, no editar), MT19-03 (NHGRI fechado, 2007–2022) y MT19-04 (estructura de proteínas, mitad del
+  Nobel). En inglés, MT19-05 (el control es un «slider»).'

@@ -1,0 +1,114 @@
+id: MT28
+cluster: C06
+order_in_cluster: 3
+status: approved
+approved: '2026-12-19'
+name:
+  en: Security and surveillance
+  es: Seguridad y vigilancia
+question:
+  en: Can we be safer without being less free?
+  es: ¿Podemos estar más seguros sin ser menos libres?
+image:
+  en: A soft teddy bear, with a “SAFE & SOUND” label on its foot, has one eye that is a camera lens. Every
+    so often the lens focuses and a small red recording dot blinks inside the pupil. What is sold as protection
+    is also watching.
+  es: Un osito de peluche suave, con la etiqueta «SAFE & SOUND» en la pata, tiene un ojo que es un lente
+    de cámara. De vez en cuando el lente enfoca y un puntito rojo de grabación titila dentro de la pupila.
+    Lo que se vende como protección también observa.
+highlight:
+  en: 'The same technology can both protect us and watch us: the camera that guards the house, the phone
+    that locates us, the network a government can switch off. The question is not whether we want security,
+    but who decides how much control it costs and who watches the watchers.'
+  es: 'Una misma tecnología puede protegernos y también vigilarnos: la cámara que cuida la casa, el teléfono
+    que nos ubica, la red que un gobierno puede apagar. La pregunta no es si queremos seguridad, sino
+    quién decide cuánto control cuesta y quién vigila a los que vigilan.'
+definition:
+  en: More technology to protect, and also to control.
+  es: Más tecnología para proteger, y también para controlar.
+indicator:
+  en:
+    name: Internet shutdowns per year
+    source: 'Access Now #KeepItOn'
+  es:
+    name: Cortes de internet por año
+    source: 'Access Now #KeepItOn'
+context:
+  en: 'Cameras, facial recognition, phone data, internet shutdowns: there is more technology than ever
+    to protect, and also to control.'
+  es: 'Cámaras, reconocimiento facial, datos del teléfono, cortes de internet: hay más tecnología que
+    nunca para proteger, y también para controlar.'
+why_it_matters:
+  en: Governments shut down the internet during elections, protests and conflicts, and monitor what is
+    said online. According to V-Dem, freedom of expression is the component of democracy that is declining
+    most worldwide.
+  es: Los gobiernos cortan internet en elecciones, protestas y conflictos, y vigilan lo que se dice en
+    línea. Según V-Dem, la libertad de expresión es el componente de la democracia que más retrocede en
+    el mundo.
+what_it_measures:
+  en: 'The number of internet shutdowns documented each year worldwide, according to Access Now. The map
+    shows a different measure by country: V-Dem’s freedom of expression index (0 to 1).'
+  es: 'El número de cortes de internet documentados cada año en el mundo, según Access Now. El mapa muestra
+    otra medida por país: el índice de libertad de expresión de V-Dem (0 a 1).'
+how_to_read:
+  en: 'It is a minimum count of documented cases, and it is revised over the years. It measures shutdowns,
+    not surveillance: digital surveillance can grow without shutdowns or visible censorship.'
+  es: 'Es un recuento mínimo de casos documentados, y se revisa con los años. Mide cortes, no vigilancia:
+    la vigilancia digital puede crecer sin cortes ni censura visible.'
+limitation:
+  en: 'It is a minimum count of documented cases and is revised: the first report on 2024 recorded 296
+    shutdowns in 54 countries, and the report on 2025 revised that to 304 shutdowns in 55 countries. It
+    measures shutdowns, not surveillance. The map shows a different measure by country (freedom of expression,
+    V-Dem).'
+  es: 'Es un recuento mínimo de casos documentados y se revisa: el primer informe sobre 2024 registró
+    296 cortes en 54 países, y el informe sobre 2025 revisó esa cifra a 304 cortes en 55 países. Mide
+    cortes, no vigilancia. El mapa muestra otra medida por país (libertad de expresión, V-Dem).'
+situation:
+  en: 'In 2025 at least 313 internet shutdowns were documented in 52 countries, the highest figure since
+    records began in 2016 (Access Now / #KeepItOn). For the third year, the leading cause was conflict:
+    125 shutdowns, 40% of the total. Facial recognition and mobile phone surveillance can be used to track
+    people even when the internet stays online.'
+  es: 'En 2025 se documentaron al menos 313 cortes de internet en 52 países, la cifra más alta desde que
+    se lleva registro, en 2016 (Access Now / #KeepItOn). Por tercer año, el primer motivo fue el conflicto:
+    125 cortes, el 40 % del total. El reconocimiento facial y la vigilancia de teléfonos móviles permiten
+    seguir a las personas incluso cuando internet sigue funcionando.'
+accelerators:
+  en:
+  - AI surveillance and facial recognition
+  - “Fake news” laws used to censor
+  - Government powers to order network operators to block access
+  es:
+  - Vigilancia con IA y reconocimiento facial
+  - Leyes contra «noticias falsas» usadas para censurar
+  - Facultad de las autoridades para ordenar bloqueos a los operadores
+brakes:
+  en:
+  - Independent press and encryption
+  - Courts and data protection laws
+  - Civic and international pressure
+  es:
+  - Prensa independiente y cifrado
+  - Tribunales y leyes de protección de datos
+  - Presión ciudadana e internacional
+open_questions:
+  en:
+  - Where is the line between security and freedom?
+  - Who watches the watchers?
+  - Can encryption survive pressure from governments?
+  es:
+  - ¿Dónde está el límite entre seguridad y libertad?
+  - ¿Quién vigila a los que vigilan?
+  - ¿Puede el cifrado sobrevivir a la presión de los gobiernos?
+editorial_notes_es:
+- Pregunta aprobada.
+- 'Acelera y Frena intercambiados con el criterio de David: la carta define la megatendencia como más
+  tecnología para proteger y también para controlar; la vigilancia con IA la empuja y el cifrado la frena.'
+- 'Situación: frase aprobada (313 cortes en 52 países, Access Now). Se quita «El índice de libertad de
+  expresión bajó a 0,61 sobre 1»: era el dato del mapa y no lo verifiqué.'
+- 'Por qué importa: «La libertad de expresión retrocede desde hace más de una década» se reformula con
+  V-Dem (Democracy Report 2026): es el componente que más retrocede.'
+- 'Qué mide, Cómo leerlo y Limitación: pasan al indicador del marco (cortes de internet) con las limitaciones
+  aprobadas; el mapa queda como complemento por país, con el criterio aprobado en el clúster 5.'
+- 'Revisión cruzada de GPT (aprobada por David, 19-12-2026): MT28-01 (revisión de 2024: 304 cortes en
+  55 países), MT28-02 («una misma tecnología», no «casi toda»), MT28-03 (se quita «más baratas y poderosas
+  que nunca», sin serie que lo respalde) y MT28-04.'

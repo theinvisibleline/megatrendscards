@@ -1,0 +1,47 @@
+id: MT26
+cluster: C06
+undermind_search: https://app.undermind.ai/projects/b753659b-2940-45c4-8f04-2975f6b68bba?path=/Megatrends+Atlas/C06+Politica+megatrends+evidence+and+indicators
+framework_indicator_2026_12_18: Población que vive en democracias (V-Dem vía OWID)
+atlas_data_es:
+- 'Capa por país (directa): Democracia electoral (índice 0–1), 2025 — V-Dem, índice de democracia electoral
+  (polyarchy) · 175 países'
+not_measured_es: Contar países y contar personas da cuadros distintos; medir la democracia exige juicio
+  experto.
+updates: []
+references:
+- role: data
+  author: Fabio Angiolillo
+  year: 2024
+  title: 'State of the world 2023: democracy winning and losing at the ballot'
+  venue: Democratization
+  doi: 10.1080/13510347.2024.2341435
+  url: https://doi.org/10.1080/13510347.2024.2341435
+  finding_es: En 2023, el 29 % de la población vivía en democracias, frente a ~52 % una década antes.
+  verified: true
+- role: measurement
+  author: Anna Lührmann
+  year: 2018
+  title: 'Regimes of the World (RoW): Opening New Avenues for the Comparative Study of Political Regimes'
+  venue: Politics and Governance
+  doi: 10.17645/pag.v6i1.1214
+  url: https://doi.org/10.17645/pag.v6i1.1214
+  finding_es: 'Regímenes del Mundo: cómo se clasifica a cada país.'
+  verified: true
+- role: debate
+  author: Andrew T. Little
+  year: 2024
+  title: Measuring Democratic Backsliding
+  venue: 'PS: Political Science & Politics'
+  doi: 10.1017/s104909652300063x
+  url: https://doi.org/10.1017/s104909652300063x
+  finding_es: Los indicadores electorales observables muestran menos retroceso que los expertos.
+  verified: true
+- role: debate
+  author: C. H. Knutsen
+  year: 2024
+  title: Conceptual and Measurement Issues in Assessing Democratic Backsliding
+  venue: 'PS: Political Science & Politics'
+  doi: 10.1017/s104909652300077x
+  url: https://doi.org/10.1017/s104909652300077x
+  finding_es: 'Respuesta: las elecciones no captan la erosión de medios y contrapesos.'
+  verified: true

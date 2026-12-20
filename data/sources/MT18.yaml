@@ -1,0 +1,38 @@
+id: MT18
+cluster: C04
+undermind_search: https://app.undermind.ai/projects/b753659b-2940-45c4-8f04-2975f6b68bba?path=/Megatrends+Atlas/C04+Tecnologia+megatrends+evidence+and+indicators
+framework_indicator_2026_12_18: Tráfico de internet por usuario (por verificar) (UIT)
+atlas_data_es:
+- 'Capa por país (aproximación): Banda ancha fija (por 100 hab.), 2024 — UIT vía Banco Mundial (WDI) ·
+  código WDI IT.NET.BBND.P2 · 203 países'
+not_measured_es: El mapa muestra banda ancha fija. Datos guardados, creados y transmitidos son medidas
+  distintas.
+updates: []
+references:
+- role: data
+  author: M. Hilbert
+  year: 2011
+  title: The World’s Technological Capacity to Store, Communicate, and Compute Information
+  venue: Science
+  doi: 10.1126/science.1200970
+  url: https://doi.org/10.1126/science.1200970
+  finding_es: 'Capacidad mundial de almacenamiento: 290 exabytes en 2007, +23 % al año.'
+  verified: true
+- role: data
+  author: M. Hilbert
+  year: 2015
+  title: Quantifying the Data Deluge and the Data Drought
+  doi: 10.2139/ssrn.2984851
+  url: https://doi.org/10.2139/ssrn.2984851
+  finding_es: De 2,6 exabytes (1986) a 4,6 zettabytes (2014).
+  verified: true
+- role: debate
+  author: S. Korotky
+  year: 2013
+  title: Semi-empirical description and projections of Internet traffic trends using a hyperbolic compound
+    annual growth rate
+  venue: Bell Labs Technical Journal
+  doi: 10.1002/bltj.21625
+  url: https://doi.org/10.1002/bltj.21625
+  finding_es: El crecimiento del tráfico de internet se desacelera con el tiempo.
+  verified: true

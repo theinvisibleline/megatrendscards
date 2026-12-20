@@ -1,0 +1,47 @@
+id: MT12
+cluster: C03
+undermind_search: https://app.undermind.ai/projects/b753659b-2940-45c4-8f04-2975f6b68bba?path=/Megatrends+Atlas/C03+Sociedad+megatrends+evidence+and+indicators
+framework_indicator_2026_12_18: Años promedio de escolaridad (PNUD / Barro-Lee vía OWID)
+atlas_data_es:
+- 'Capa por país (aproximación): Matrícula en educación superior (% bruto), 2024 — UNESCO UIS vía Banco
+  Mundial (WDI) · código WDI SE.TER.ENRR · 156 países'
+not_measured_es: El mapa muestra matrícula superior. Más años de escuela no garantizan más aprendizaje.
+updates: []
+references:
+- role: data
+  author: W. Lutz
+  year: 2021
+  title: Skills-adjusted human capital shows rising global gap
+  venue: Proceedings of the National Academy of Sciences of the United States of America
+  doi: 10.1073/pnas.2015826118
+  url: https://doi.org/10.1073/pnas.2015826118
+  finding_es: 'Años de escolaridad: de 4,81 (1970) a 8,53 (2015); la brecha de habilidades crece.'
+  verified: true
+- role: measurement
+  author: R. Barro
+  year: 2013
+  title: A New Data Set of Educational Attainment in the World, 1950-2010
+  venue: Journal of Development Economics
+  doi: 10.1016/j.jdeveco.2012.10.001
+  url: https://doi.org/10.1016/j.jdeveco.2012.10.001
+  finding_es: La base Barro-Lee de logro educativo, 1950–2010.
+  verified: true
+- role: measurement
+  author: Noam Angrist
+  year: 2021
+  title: Measuring human capital using global learning data
+  venue: Nature
+  doi: 10.1038/s41586-021-03323-7
+  url: https://doi.org/10.1038/s41586-021-03323-7
+  finding_es: Resultados de aprendizaje armonizados para 164 países.
+  verified: true
+- role: data
+  author: João Pedro Azevedo
+  year: 2021
+  title: Will Every Child be Able to Read by 2030? Defining Learning Poverty and Mapping the Dimensions
+    of the Challenge
+  doi: 10.1596/1813-9450-9588
+  url: https://doi.org/10.1596/1813-9450-9588
+  finding_es: Antes del COVID, el 53 % de los niños de países de ingreso bajo y medio no leía bien a los
+    10 años.
+  verified: true

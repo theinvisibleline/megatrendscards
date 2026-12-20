@@ -1,0 +1,56 @@
+id: MT06
+cluster: C01
+undermind_search: https://app.undermind.ai/projects/b753659b-2940-45c4-8f04-2975f6b68bba?path=/Megatrends+Atlas/C01+Planeta+Tierra+megatrends+evidence+and+indicators
+framework_indicator_2026_12_18: Índice de la Lista Roja (UICN, ODS 15.5.1)
+atlas_data_es:
+- 'Capa por país (aproximación): Superficie forestal (% del territorio), 2024 — FAO vía Banco Mundial
+  (WDI) · código WDI AG.LND.FRST.ZS · 204 países'
+not_measured_es: 'El mapa muestra superficie forestal como aproximación. La Lista Roja mide riesgo de
+  extinción; el Índice Planeta Vivo, abundancia: no son lo mismo.'
+updates:
+- date: '2026-12-18'
+  text_es: 'MT06 Biodiversidad: la capa por país pasa a ser el Índice de la Lista Roja (BirdLife International
+    y UICN vía Our World in Data, ODS 15.5.1), directo; 2025, 220 países; serie mundial 0,75. La superficie
+    forestal queda como capa secundaria.'
+  url: https://ourworldindata.org/grapher/red-list-index
+references:
+- role: measurement
+  author: S. Butchart
+  year: 2025
+  title: 'Measuring trends in extinction risk: a review of two decades of development and application
+    of the Red List Index'
+  venue: 'Philosophical Transactions of the Royal Society B: Biological Sciences'
+  doi: 10.1098/rstb.2023.0206
+  url: https://doi.org/10.1098/rstb.2023.0206
+  finding_es: 'Dos décadas del Índice de la Lista Roja: separa cambios reales de cambios de conocimiento.'
+  verified: true
+- role: data
+  author: S. Ledger
+  year: 2022
+  title: Past, present, and future of the Living Planet Index
+  venue: npj Biodiversity
+  doi: 10.1038/s44185-023-00017-3
+  url: https://doi.org/10.1038/s44185-023-00017-3
+  finding_es: El Índice Planeta Vivo cayó 69 % entre 1970 y 2018 (no significa que desapareció el 69 %
+    de los animales).
+  verified: true
+- role: debate
+  author: A. Toszogyova
+  year: 2024
+  title: Mathematical biases in the calculation of the Living Planet Index lead to overestimation of vertebrate
+    population decline
+  venue: Nature Communications
+  doi: 10.1038/s41467-024-49070-x
+  url: https://doi.org/10.1038/s41467-024-49070-x
+  finding_es: Decisiones de cálculo sobrestiman la caída del Índice Planeta Vivo.
+  verified: true
+- role: scenario
+  author: H. Pereira
+  year: 2024
+  title: Global trends and scenarios for terrestrial biodiversity and ecosystem services from 1900 to
+    2050
+  venue: Science
+  doi: 10.1126/science.adn3441
+  url: https://doi.org/10.1126/science.adn3441
+  finding_es: 'Escenarios a 2050: pérdidas mucho menores en una vía sostenible.'
+  verified: true

@@ -1,0 +1,47 @@
+id: MT07
+cluster: C02
+undermind_search: https://app.undermind.ai/projects/b753659b-2940-45c4-8f04-2975f6b68bba?path=/Megatrends+Atlas/C02+Demografia+megatrends+evidence+and+indicators
+framework_indicator_2026_12_18: Población de 65 años o más (%) (ONU WPP / Banco Mundial)
+atlas_data_es:
+- 'Capa por país (directa): Población de 65 años o más (%), 2025 — ONU WPP vía Banco Mundial (WDI) · código
+  WDI SP.POP.65UP.TO.ZS · 206 países'
+not_measured_es: Tener 65 años no dice nada de salud ni de dependencia. Las proyecciones dependen de su
+  edición (vintage).
+updates: []
+references:
+- role: data
+  author: United Nations
+  year: 2024
+  title: World Population Prospects 2024
+  venue: Statistical Papers - United Nations (Ser. A), Population and Vital Statistics Report
+  doi: 10.18356/9789211065138
+  url: https://doi.org/10.18356/9789211065138
+  finding_es: Estimaciones y proyecciones por edad para 237 países y áreas.
+  verified: true
+- role: data
+  author: Xun-Jie Cheng
+  year: 2020
+  title: 'Population ageing and mortality during 1990–2017: A global decomposition analysis'
+  venue: PLoS Medicine
+  doi: 10.1371/journal.pmed.1003138
+  url: https://doi.org/10.1371/journal.pmed.1003138
+  finding_es: La población de 65+ pasó del 6,1 % (1990) al 8,8 % (2017).
+  verified: true
+- role: debate
+  author: W. Sanderson
+  year: 2017
+  title: Probabilistic population aging
+  venue: PLoS ONE
+  doi: 10.1371/journal.pone.0179171
+  url: https://doi.org/10.1371/journal.pone.0179171
+  finding_es: La «edad prospectiva» usa los años de vida restantes y cambia el panorama.
+  verified: true
+- role: scenario
+  author: A. Raftery
+  year: 2012
+  title: 'Inaugural Article: Bayesian probabilistic population projections for all countries'
+  venue: Proceedings of the National Academy of Sciences of the United States of America
+  doi: 10.1073/pnas.1211452109
+  url: https://doi.org/10.1073/pnas.1211452109
+  finding_es: Proyecciones probabilísticas de población de la ONU.
+  verified: true

@@ -1,0 +1,54 @@
+id: MT30
+cluster: C06
+undermind_search: https://app.undermind.ai/projects/b753659b-2940-45c4-8f04-2975f6b68bba?path=/Megatrends+Atlas/C06+Politica+megatrends+evidence+and+indicators
+framework_indicator_2026_12_18: Confianza en el gobierno (por verificar) (World Values Survey / OCDE)
+atlas_data_es:
+- Sin dato conectado todavía. Ver fuentes candidatas en la evidencia.
+not_measured_es: 'Las encuestas usan preguntas distintas: no se pueden empalmar. No hay un colapso uniforme
+  de la confianza.'
+updates:
+- date: '2026-12-18'
+  text_es: 'MT30 Confianza en las instituciones: capa por país = confianza en el gobierno nacional (%
+    que responde sí), Gallup World Poll vía OCDE y Our World in Data; 47 países, cada 3 años (2007–2024).
+    Serie mundial = promedio ponderado por población de esos 47 países (≈46 % en 2024; sube unos 4 puntos
+    en 10 años, en contra de la narrativa de caída).'
+  url: https://ourworldindata.org/grapher/oecd-average-trust-in-governments
+references:
+- role: data
+  author: V. Valgarðsson
+  year: 2025
+  title: A Crisis of Political Trust? Global Trends in Institutional Trust from 1958 to 2019
+  venue: British Journal of Political Science
+  doi: 10.1017/s0007123424000498
+  url: https://doi.org/10.1017/s0007123424000498
+  finding_es: '1958–2019: baja la confianza en gobierno y parlamento, sube en policía.'
+  verified: true
+- role: data
+  author: Y. Tai
+  year: 2026
+  title: 'Introducing the trust in government (TrustGov) dataset: A new resource for cross-national time-series
+    trust research'
+  venue: Research & Politics
+  doi: 10.1177/20531680261432469
+  url: https://doi.org/10.1177/20531680261432469
+  finding_es: 'TrustGov: 115 países, 1973–2020, armonizando 189 encuestas.'
+  verified: true
+- role: measurement
+  author: Santiago González
+  year: 2017
+  title: 'The accuracy of measures of institutional trust in household surveys: Evidence from the oecd
+    trust database'
+  doi: 10.1787/d839bd50-en
+  url: https://doi.org/10.1787/d839bd50-en
+  finding_es: La OCDE evalúa qué tan fiables son las preguntas de confianza.
+  verified: true
+- role: debate
+  author: T. V. D. van der Meer
+  year: 2019
+  title: 'Putting ‘political’ back in political trust: an IRT test of the unidimensionality and cross-national
+    equivalence of political trust measures'
+  venue: Quality & Quantity
+  doi: 10.1007/s11135-019-00913-6
+  url: https://doi.org/10.1007/s11135-019-00913-6
+  finding_es: Confiar en el gobierno y en la policía no es lo mismo.
+  verified: true
