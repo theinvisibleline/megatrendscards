@@ -3185,6 +3185,39 @@ select{border-radius:999px;font-size:14px;min-height:38px}
 @media(min-width:900px){.gmt .tl{grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}.gmt .tl::before{content:"";position:absolute;left:0;right:0;top:6px;height:1px;background:var(--k2A2E35)}}
 </style>
 <style id="acc-css">
+/* Menú principal v2 · opción A «Índice + clústeres en lista» (21-12-2026) */
+#menu .mpanel:not(.xcov):has(#m-c3){background:var(--bg)!important}
+#menu .mpanel:has(#m-c3) .msearch{flex:none}
+#menu .mpanel:has(#m-c3) .msearch .msq:not(.xcov){box-shadow:inset 0 0 0 1px var(--line)}
+#menu #m-c3 .mn-tabs{display:flex;gap:22px}
+#menu #m-c3 .mn-tabs button{flex-direction:row;align-items:center;gap:8px;padding:10px 0;border-radius:0;background:none!important;color:var(--mut);font-family:"MA Pixel Sq",monospace;font-size:12px;font-weight:400;letter-spacing:.16em;text-transform:uppercase}
+#menu #m-c3 .mn-tabs button .n{display:none}
+#menu #m-c3 .mn-tabs button[aria-selected=true]{color:var(--ink)}
+#menu #m-c3 .mn-tabs button[aria-selected=true]::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--ink)}
+#menu #m-c3 .mn-card{background:none;box-shadow:none!important;border-radius:0;padding:0;gap:0}
+#menu #m-c3 .mn-ck{display:none}
+#menu #m-c3 .mn-big{border-top:1.5px solid var(--ink)}
+#menu #m-c3 .mn-b{min-height:0;padding:8px 0;font-size:34px;font-weight:400;letter-spacing:-.02em;line-height:1.12;border-bottom:1px solid var(--line)!important}
+#menu #m-c3 .mn-b .mn-ar{font-size:20px;opacity:1;color:var(--ink)}
+#menu #m-c3 .mn-b .mn-dot{width:9px;height:9px}
+#menu #m-c3 .mn-clh{border-top:0;padding:22px 0 4px}
+#menu #m-c3 .mn-clh span{font-size:11px}
+#menu #m-c3 .mn-clh a{font-family:"MA Pixel Sq",monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink)}
+#menu #m-c3 .mn-cls{display:flex;flex-direction:column}
+#menu #m-c3 .mn-cl{display:flex;align-items:center;gap:12px;min-height:44px;border-bottom:1px solid var(--line);color:var(--ink);font-size:17px;font-weight:400;text-decoration:none!important}
+#menu #m-c3 .mn-cl i{width:12px;height:12px;border-radius:50%;flex:none}
+#menu #m-c3 .mn-cl span{flex:1}
+#menu #m-c3 .mn-cl em{font-style:normal;font-family:"MA Pixel Sq",monospace;font-size:11px;letter-spacing:.08em;color:var(--mut)}
+#menu #m-c3 .mn-cl[aria-current=page] span{text-decoration:underline;text-underline-offset:4px}
+#menu #m-c3 .mn-tl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:18px}
+#menu #m-c3 .mn-tl>:only-child{grid-column:1/-1}
+#menu #m-c3 .mn-ply,#menu #m-c3 .mn-ins{all:unset;box-sizing:border-box;cursor:pointer;display:flex;flex-direction:column;justify-content:space-between;gap:18px;min-height:118px;padding:16px;border-radius:16px;text-decoration:none!important}
+#menu #m-c3 .mn-ply{background:var(--ink);color:var(--bg)}
+#menu #m-c3 .mn-ins{box-shadow:inset 0 0 0 1px var(--line);color:var(--ink)}
+#menu #m-c3 .mn-ply b,#menu #m-c3 .mn-ins b{display:block;font-size:17px;font-weight:400;line-height:1.2}
+#menu #m-c3 .mn-ply span span,#menu #m-c3 .mn-ins span span{display:block;margin-top:4px;font-family:"MA Pixel Sq",monospace;font-size:10px;letter-spacing:.12em;text-transform:uppercase;opacity:.7}
+#menu #m-c3 .mn-ply:focus-visible,#menu #m-c3 .mn-ins:focus-visible,#menu #m-c3 .mn-cl:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+
 /* Próximamente: audio sin voz fuera de Claude (publicación 1, 21-12-2026) */
 #mtc-soon{position:fixed;left:50%;top:calc(env(safe-area-inset-top,0px) + 64px);transform:translate(-50%,-12px);z-index:2147483000;display:flex;flex-direction:column;gap:3px;width:min(340px,calc(100vw - 32px));padding:12px 16px;border-radius:14px;background:rgba(10,10,10,.92);color:white;box-shadow:0 10px 30px rgba(0,0,0,.35);font:500 14px/1.35 "MA Card",system-ui,sans-serif;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s}
 #mtc-soon.on{opacity:1;transform:translate(-50%,0);pointer-events:auto}
@@ -7519,19 +7552,20 @@ function mnC3(cur){const host0=$('m-cols');if(!host0)return;const w0=host0.paren
   const c0=String(cur||'inicio').split('/')[0];if(!MNTAB)MNTAB=mnTabOf(c0);
   const on=h=>h===c0||(h==='inicio'&&!c0)||(h==='metodos'&&['methods','research','investigacion'].includes(c0));
   const B='<span class="beta">beta</span>';
-  const big=(h,n)=>`<a href="#${h}" class="mn-b" aria-current="${on(h)?'page':'false'}"><span>${n}</span>${on(h)?'<i class="mn-dot" aria-hidden="true"></i>':'<i class="mn-ar" aria-hidden="true">→</i>'}</a>`;
+  const big=(h,n)=>`<a href="#${h}" class="mn-b" aria-current="${on(h)?'page':'false'}"><span>${n}</span>${on(h)?'<i class="mn-dot" aria-hidden="true"></i>':'<i class="mn-ar" aria-hidden="true">↗</i>'}</a>`;
   const row=(h,n,d,x='')=>`<a href="#${h}" class="mn-r" aria-current="${on(h)?'page':'false'}"${x}><span class="mn-rt"><b>${n}</b><span>${d}</span></span>${on(h)?'<i class="mn-dot" aria-hidden="true"></i>':'<i class="mn-ar" aria-hidden="true">→</i>'}</a>`;
   const caps=CLS.map(([id,n,c])=>`<a href="#cluster-${id.toLowerCase()}" class="mn-cap" aria-current="${c0==='cluster-'+id.toLowerCase()?'page':'false'}"><i style="background:${c}"></i>${esc(T(n))}</a>`).join('');
   const T3=[['exp',L2('Explorar','Explore'),'01'],['pro',L2('Proyecto','Project'),'02'],['pla',L2('Juega','Play'),'03']];
   const card=(k,n,body)=>`<div class="mn-card" role="tabpanel" id="mn-p-${k}" aria-labelledby="mn-t-${k}"><div class="mn-ck"><span>MTC · ${T3.find(t=>t[0]===k)[1]}</span><span>${n} / 03</span></div>${body}</div>`;
   let body='';
   if(MNTAB==='exp')body=card('exp','01',`<nav class="mn-big">${big('inicio',L2('Inicio','Home'))}${big('megatendencias',L2('Megatendencias','Megatrends'))}${big('capas',L2('Cruces','Crossings'))}${big('pais',L2('Países','Countries'))}</nav>
-    <div class="mn-clh"><span>${L2('Clústeres','Clusters')}</span><a href="#clusters">${L2('Ver los 6','See all 6')} →</a></div><div class="mn-caps">${caps}</div>`);
+    <div class="mn-clh"><span>${L2('Clústeres','Clusters')} · 6</span><a href="#clusters">${L2('Ver todos','See all')} →</a></div><nav class="mn-cls" aria-label="${L2('Clústeres','Clusters')}">${CLS.map(([id,n,c])=>`<a href="#cluster-${id.toLowerCase()}" class="mn-cl" aria-current="${c0==='cluster-'+id.toLowerCase()?'page':'false'}"><i style="background:${c}" aria-hidden="true"></i><span>${esc(T(n))}</span><em>${id} · 5 MT</em></a>`).join('')}</nav>
+    <div class="mn-tl"><a href="#mtc-player" class="mn-ply" data-mtcp><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/></svg><span><b>${L2('Escucha las megatendencias','Listen to the megatrends')}</b><span>30 · ES / EN</span></span></a>${pwaShowMenu()?`<button type="button" class="mn-ins" data-pwaopen><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M12 8v6M9.5 11.5 12 14l2.5-2.5"/></svg><span><b>${L2('Instalar la app','Install the app')}</b><span>${L2('En tu pantalla','On your screen')}</span></span></button>`:''}</div>`);
   else if(MNTAB==='pro')body=card('pro','02',`<nav class="mn-rows">${row('como-funciona',L2('Cómo funciona','How it works'),L2('Las cartas, los datos y las vistas','The cards, the data and the views'))}${row('metodos',L2('Métodos de investigación','Research methods'),L2('De 1.764 artículos a 107 afirmaciones','From 1,764 papers to 107 claims'))}${row('about',L2('Acerca del proyecto','About the project'),L2('Qué es y quién lo hace','What it is and who makes it'))}${row('glosario',L2('Glosario','Glossary'),L2('Las palabras de la prospectiva','The words of foresight'))}${row('mtc-player','MTC Player',L2('Escucha las cartas','Listen to the cards'),' data-mtcp')}</nav>`);
   else body=card('pla','03',`<nav class="mn-rows">${row('play',L2('Todas las actividades','All activities'),L2('Mixer, Quiz y Una vida en 2035','Mixer, Quiz and A life in 2035'))}${row('mezclar','MT Mixer<sup class="tm">™</sup>'+B,L2('Combina megatendencias y mira su impacto','Combine megatrends and see their impact'))}${row('jugar',L2('Una vida en 2035','A life in 2035')+B,L2('Un lugar, un personaje, tres cartas','A place, a character, three cards'))}${row('duelo','MT Quiz'+B,L2('Trivia diaria: ¿cuál es más alto?','Daily trivia: which is higher?'))}</nav>`);
   {const q=$('m-q');if(q)q.placeholder=L2('Buscar por número, tema o país','Search by number, topic or country')}
   const inst=pwaShowMenu()?`<button type="button" class="mn-inst" data-pwaopen><span class="mn-it"><span class="k">${L2('En tu pantalla','On your screen')}</span><b>${L2('Instalar la app','Install the app')}</b></span><span class="n">00</span><i aria-hidden="true">→</i></button>`:'';
-  w.innerHTML=`<div class="mn-tabs" role="tablist" aria-label="${L2('Secciones del menú','Menu sections')}">${T3.map(([k,n,i])=>`<button type="button" role="tab" id="mn-t-${k}" aria-controls="mn-p-${k}" aria-selected="${MNTAB===k}" data-mtab="${k}"><span class="n">${i}</span><span>${n}</span></button>`).join('')}</div>${body}${inst}`}
+  w.innerHTML=`<div class="mn-tabs" role="tablist" aria-label="${L2('Secciones del menú','Menu sections')}">${T3.map(([k,n,i])=>`<button type="button" role="tab" id="mn-t-${k}" aria-controls="mn-p-${k}" aria-selected="${MNTAB===k}" data-mtab="${k}"><span class="n">${i}</span><span>${n}</span></button>`).join('')}</div>${body}${MNTAB==='exp'?'':inst}`}
 {const _rm=renderMenu;renderMenu=function(cur){const r=_rm.apply(this,arguments);try{if(!$('menu').classList.contains('open'))MNTAB=null;mnC3(cur)}catch(e){console.error(e)}return r}}
 document.addEventListener('click',e=>{const t=e.target.closest&&e.target.closest('[data-mtab]');if(!t)return;MNTAB=t.dataset.mtab;mnC3((location.hash.slice(1)||'inicio').toLowerCase());const n=document.querySelector(`#m-c3 [data-mtab="${MNTAB}"]`);if(n)n.focus()});
 try{mnC3((location.hash.slice(1)||'inicio').toLowerCase())}catch(e){}

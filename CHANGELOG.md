@@ -7,6 +7,10 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ---
 
+## 2026-12-21 · design
+
+- Menú principal v2 (opción A «Índice + clústeres en lista»): pestañas como texto, enlaces grandes, vuelve la lista de los 6 clústeres con su color, y dos accesos: «Escucha las megatendencias» (MTC Player, en tinta neutra, sin azul) e «Instalar la app».
+
 ## Atlas 1 · 2026-12-21 · first public release / primera publicación
 
 The site goes public as **Atlas 1**, knowing it still has things to fix. Corrections will arrive in packages, each listed here.
