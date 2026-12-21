@@ -1,0 +1,24 @@
+# Changelog · Registro de cambios
+
+Every delivery to [megatrends.cards](https://megatrends.cards) is listed here, newest first. Each entry says what changed and why.
+*Cada entrega a megatrends.cards queda anotada aquí, la más reciente arriba, con qué cambió y por qué.*
+
+Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
+
+---
+
+## Atlas 1 · 2026-12-21 · first public release / primera publicación
+
+The site goes public as **Atlas 1**, knowing it still has things to fix. Corrections will arrive in packages, each listed here.
+*El sitio se publica como Atlas 1, sabiendo que aún tiene cosas por corregir. Las correcciones llegarán en paquetes y cada una quedará aquí.*
+
+- `code` The site now lives in `site/` and is served at megatrends.cards. The sources page moves to [megatrends.cards/fuentes/](https://megatrends.cards/fuentes/).
+  *El sitio vive en `site/` y se sirve en megatrends.cards. La página de fuentes pasa a /fuentes/.*
+- `audio` The narrated episodes are not ready yet. Pressing play shows an "Audio coming soon" notice and the text moves at reading pace.
+  *Los episodios narrados aún no están listos. Al pulsar play aparece «Audio próximamente» y el texto avanza a ritmo de lectura.*
+- `data` MT16 · Loneliness and new households: Switzerland 37% one-person households in 2023 (Federal Statistical Office); Finland 47.9% single-adult households without children in 2025 (Eurostat `lfst_hhnhtych`, checked 2026-12-21); the map's series (Our World in Data) ends in 2018 and the limitation now says so.
+  *MT16: Suiza 37 % (2023), Finlandia 47,9 % (2025, Eurostat), y la limitación explica que la serie del mapa llega a 2018.*
+
+Known limits of this release / límites conocidos:
+- Audio episodes and the 60 printable PDFs are in production. The one-page text PDF of each card already works.
+- Mobile was reviewed first; the desktop review is pending.

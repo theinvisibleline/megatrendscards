@@ -2,7 +2,7 @@
 
 Open data behind [Megatrends Cards](https://megatrends.cards): 30 megatrends in 6 clusters, with the text of every card, its indicator, the data series and the research that backs each figure. English and Spanish.
 
-**Sources page:** https://theinvisibleline.github.io/megatrendscards/ (sources by cluster and megatrend)
+**Site:** https://megatrends.cards · **Sources page:** https://megatrends.cards/fuentes/ (sources by cluster and megatrend) · **Changes:** [CHANGELOG.md](CHANGELOG.md)
 
 *Datos abiertos de Megatrends Cards: 30 megatendencias en 6 clústeres, con el texto de cada carta, su indicador, las series de datos y la investigación que respalda cada cifra. En español e inglés. La página de fuentes cambia de idioma con el botón EN / ES.*
 
@@ -21,8 +21,20 @@ scripts/
   check_dois.py           checks every DOI against Crossref
   build_site.py           builds the sources page and docs/megatrends.json
 reports/                  results of the last download and DOI check
-docs/                     the published page (GitHub Pages)
+docs/                     the sources page, published at /fuentes/
+site/                     the Megatrends Cards site, published at megatrends.cards
+CHANGELOG.md              every delivery to the public site
 ```
+
+## How changes reach the site · Protocolo de publicación
+
+1. Corrections are grouped in packages (pending list: Google Sheet «MTC Pendientes»).
+2. Each package is made and tested in the draft (a private Claude artifact), on mobile first.
+3. After David's review, the files are copied to `site/` in one commit and the change is written in `CHANGELOG.md`.
+4. Every push to `main` validates the data and publishes `site/` + the sources page with GitHub Pages.
+5. Urgent fixes go out alone, tagged `hotfix`.
+
+*Cada paquete se prueba en el borrador, David lo revisa, se copia a `site/` en un commit y se anota en el CHANGELOG. Cada push a `main` publica el sitio.*
 
 ## The framework
 

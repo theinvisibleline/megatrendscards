@@ -26,12 +26,19 @@ jobs:
       - run: pip install -r requirements.txt
       - name: Validar datos
         run: python scripts/validate.py
-      - name: Generar página
+      - name: Generar página de fuentes
         run: python scripts/build_site.py
+      - name: Armar el sitio (megatrends.cards + /fuentes/)
+        run: |
+          rm -rf _site && mkdir _site
+          cp -r site/. _site/
+          mkdir -p _site/fuentes && cp -r docs/. _site/fuentes/
+          echo "megatrends.cards" > _site/CNAME
+          touch _site/.nojekyll
       - uses: actions/upload-pages-artifact@v3
         if: github.ref == 'refs/heads/main'
         with:
-          path: docs
+          path: _site
 
   deploy:
     if: github.ref == 'refs/heads/main'
