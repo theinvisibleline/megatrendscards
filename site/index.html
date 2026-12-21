@@ -7602,7 +7602,7 @@ document.addEventListener('click',e=>{const t=e.target.closest&&e.target.closest
 try{mnC3((location.hash.slice(1)||'inicio').toLowerCase())}catch(e){}
 
 /* ===== PWA · carta 00 «Lleva la baraja contigo» (20-12-2026). Mismo lenguaje que el aviso de cookies B2.
-   Sale en la segunda visita, nunca en la misma visita que la de cookies, y no sale si ya está instalada,
+   Sale en la tercera visita, nunca en la misma visita que la de cookies, y no sale si ya está instalada,
    si la descartaron (ma-pwa) o si el navegador no permite instalar. Android/Chrome: «Instalar» lanza la instalación.
    iPhone: tres pasos. Dentro de otra app (Instagram, WhatsApp…): pide abrir en Safari. ===== */
 var PWA={ev:null,open:false};
@@ -7638,7 +7638,7 @@ function pwaClose(dir){const el=$('pw00');if(!el||el.hidden)return;PWA.open=fals
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&PWA.ov)pwaClose(-1)});
 function pwaAuto(){if(PWA.open||pwaStandalone()||pwaGet()||!pwaCan())return;if(window.top!==window)return;
   let v=0,s='';try{v=+localStorage.getItem('ma-visitas')||0;s=sessionStorage.getItem('ma-sesion')||''}catch(e){}
-  if(v<2||s==='ck'||(localStorage.getItem('ma-ck')!=='1'))return;const I=$('intro');if(I&&!I.classList.contains('done'))return;pwaMount()}
+  if(v<3||s==='ck'||(localStorage.getItem('ma-ck')!=='1'))return;const I=$('intro');if(I&&!I.classList.contains('done'))return;pwaMount()}
 function pwaOpen(){if(pwaStandalone())return;const el=$('pw00');if(!el||!el.hidden)return;
   if(!PWA.home)PWA.home=el.parentNode;document.body.appendChild(el);el.classList.add('pw-ov');el.style.left=el.style.top=el.style.width=el.style.height='';el.style.visibility='';
   let bg=$('pw00-bg');if(!bg){bg=document.createElement('div');bg.id='pw00-bg';bg.addEventListener('click',()=>pwaClose(-1));document.body.appendChild(bg)}
