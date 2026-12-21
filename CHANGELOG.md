@@ -9,6 +9,7 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ## 2026-12-21 · design
 
+- MT23 (Desigualdad): la imagen del mazo va a sangre de borde a borde; antes quedaba reducida con márgenes blancos.
 - Avisos «Audio en camino» y «PDF en camino» (ES/EN) cada vez que se pulsa play sin narración o el botón de imprimir; el PDF queda en pausa hasta tener las 60 fichas.
 - Flechas ↗ del menú y de los enlaces externos dibujadas como línea (en iPhone salían como emoji).
 - Menú principal v2 (opción A «Índice + clústeres en lista»): pestañas como texto, enlaces grandes, vuelve la lista de los 6 clústeres con su color, y dos accesos: «Escucha las megatendencias» (MTC Player, en tinta neutra, sin azul) e «Instalar la app».
