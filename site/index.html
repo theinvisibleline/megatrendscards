@@ -7010,7 +7010,8 @@ async function lsnTts(){if(LSN.t!==null)return LSN.t;LSN.t=0;let t=null;
     t.onState(({state,reason})=>{if(!LSN.on)return;if(state==='paused')LSN.paused=true;else if(state==='speaking')LSN.paused=false;
       else if(state==='idle'&&Date.now()-LSN.jump>900){LSN.on=false;LSN.paused=false;if(reason==='completed'){LSN.li=LSN.lines.length;LSN.ms=0;lsnEnd()}}lsnUI()})}
   return LSN.t}
-function mtcSoon(){let s=0;try{s=sessionStorage.getItem('ma-soon')}catch{}if(s)return;try{sessionStorage.setItem('ma-soon','1')}catch{}let t=document.getElementById('mtc-soon');if(!t){t=document.createElement('div');t.id='mtc-soon';t.setAttribute('role','status');document.body.appendChild(t)}t.innerHTML='<b>'+L2('Audio próximamente','Audio coming soon')+'</b><span>'+L2('Mientras tanto, el texto avanza a ritmo de lectura.','Meanwhile, the text moves at reading pace.')+'</span>';t.classList.add('on');clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove('on'),5200);t.onclick=()=>t.classList.remove('on')}
+function mtcSoon(k){const P=k==='pdf'?[L2('PDF en camino','PDF on its way'),L2('Estamos terminando las fichas para imprimir. Vuelve pronto.','We are finishing the printable cards. Check back soon.')]:[L2('Audio en camino','Audio on its way'),L2('Estamos grabando las narraciones. Mientras tanto, el texto avanza a ritmo de lectura.','We are recording the narrations. Meanwhile, the text moves along at reading pace.')];let t=document.getElementById('mtc-soon');if(!t){t=document.createElement('div');t.id='mtc-soon';t.setAttribute('role','status');document.body.appendChild(t)}t.innerHTML='<b>'+P[0]+'</b><span>'+P[1]+'</span>';t.classList.add('on');clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove('on'),5200);t.onclick=()=>t.classList.remove('on')}
+const PDF_SOON=true;
 function lsnSimGo(){clearInterval(LSN.sim);LSN.sim=setInterval(()=>{if(!LSN.on||LSN.paused)return;LSN.ms+=100;if(LSN.ms>=LSN.wd[LSN.li]/LSN_WPS*1000){LSN.li++;LSN.ms=0;if(LSN.li>=LSN.lines.length){clearInterval(LSN.sim);LSN.on=false;lsnEnd()}}lsnUI()},100)}
 async function lsnPlay(from){if(!LSN.m)return;
   if(from==null&&LSN.on&&LSN.paused){LSN.paused=false;if(LSN.t)try{LSN.t.resume()}catch{};lsnUI();return}
@@ -7194,7 +7195,7 @@ function prHTML(){const o='A',t=L2('Imprimir esta megatendencia','Print this meg
   else if(o==='C')b=`<button type="button" class="prt prt-C" data-prt><span class="pg">${PR_PAGE}</span><span class="tx"><b class="l">${t}</b><small>${L2('Una página, solo texto: ahorra papel y tinta.','One page, text only: saves paper and ink.')}</small></span><span class="dl">↓</span></button>`;
   else b=prSheet(t);
   return `<div class="prt-w">${b}</div>`}
-async function mtcPrint(btn){const m=typeof fid!=='undefined'&&MT[fid];if(!m||btn.dataset.busy)return;const lab=btn.querySelector('.l'),orig=lab?lab.textContent:'';const say=s=>{if(lab)lab.textContent=s};
+async function mtcPrint(btn){if(PDF_SOON){mtcSoon('pdf');return}const m=typeof fid!=='undefined'&&MT[fid];if(!m||btn.dataset.busy)return;const lab=btn.querySelector('.l'),orig=lab?lab.textContent:'';const say=s=>{if(lab)lab.textContent=s};
   btn.dataset.busy=1;say(L2('Preparando…','Preparing…'));
   try{const [lib,F]=await Promise.all([prLib(),prFonts(),prQR()]);const doc=mtcPdfBuild(lib.jsPDF,F,prData(m));const buf=doc.output('arraybuffer'),name=`${m.id} ${LANG==='en'?T(m.n):m.n}.pdf`;
     let dl=null;try{dl=await window.claude?.use?.('downloads')}catch{}
