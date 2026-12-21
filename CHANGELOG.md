@@ -9,6 +9,7 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ## 2026-12-21 · design
 
+- Acerca: video «Qué es Megatrends Cards» (2:30, con música, sin voz), alojado en el propio sitio, sin rastreo de terceros.
 - MT16: la sombra de la bandeja ya no se corta en el borde derecho; se difumina hasta el blanco.
 - MT23 (Desigualdad): la imagen del mazo va a sangre de borde a borde; antes quedaba reducida con márgenes blancos.
 - Avisos «Audio en camino» y «PDF en camino» (ES/EN) cada vez que se pulsa play sin narración o el botón de imprimir; el PDF queda en pausa hasta tener las 60 fichas.

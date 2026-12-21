@@ -3185,6 +3185,11 @@ select{border-radius:999px;font-size:14px;min-height:38px}
 @media(min-width:900px){.gmt .tl{grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}.gmt .tl::before{content:"";position:absolute;left:0;right:0;top:6px;height:1px;background:var(--k2A2E35)}}
 </style>
 <style id="acc-css">
+/* Video en Acerca (21-12-2026) */
+.ab-vid{margin:8px 0 0;display:grid;gap:10px}
+.ab-vid video{display:block;width:100%;aspect-ratio:16/9;border-radius:14px;background:black;object-fit:cover}
+.ab-vid figcaption{font:400 11px/1.3 "MA Pixel Sq",monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--mut)}
+
 /* Menú principal v2 · opción A «Índice + clústeres en lista» (21-12-2026) */
 #menu .mpanel:not(.xcov):has(#m-c3){background:var(--bg)!important}
 #menu .mpanel:has(#m-c3) .msearch{flex:none}
@@ -8182,7 +8187,8 @@ function renderAbout(){const real=MTS.filter(m=>mom(m).real).length,NR=(typeof R
    ['tutor2u (2014). <i>Superb infographic by London designer Jack Hagley</i>. <a href="https://tutor2u.net/geography/blog/world-infographic" target="_blank" rel="noopener">tutor2u.net</a>','']];
   $('ab-body').innerHTML=`
   <div class="ab-h"><div><a class="back" href="#inicio">← ${X('Inicio','Home')}</a><div class="ey">${X('Acerca del proyecto','About the project')}</div><h1>${X('Cartas para pensar el futuro, <span>con datos.</span>','Cards to think about the future, <span>with data.</span>')}</h1></div>
-   <p class="lead">${X('<b>Megatrends Cards</b> es un juego abierto de 30 cartas, una por megatendencia, con datos desde el año 2000. Sirve para aprender, conversar y decidir sobre los cambios lentos que dan forma al mundo.','<b>Megatrends Cards</b> is an open set of 30 cards, one per megatrend, with data since 2000. It is for learning, talking and deciding about the slow changes that shape the world.')}</p><p class="lead2">${X('Es gratuito, bilingüe y lo desarrolla <b>Albus Studio</b>. Algunas actividades ya funcionan y otras están en desarrollo.','It is free and bilingual, and developed by <b>Albus Studio</b>. Some activities already work and others are in development.')}</p></div>
+   <p class="lead">${X('<b>Megatrends Cards</b> es un juego abierto de 30 cartas, una por megatendencia, con datos desde el año 2000. Sirve para aprender, conversar y decidir sobre los cambios lentos que dan forma al mundo.','<b>Megatrends Cards</b> is an open set of 30 cards, one per megatrend, with data since 2000. It is for learning, talking and deciding about the slow changes that shape the world.')}</p><p class="lead2">${X('Es gratuito, bilingüe y lo desarrolla <b>Albus Studio</b>. Algunas actividades ya funcionan y otras están en desarrollo.','It is free and bilingual, and developed by <b>Albus Studio</b>. Some activities already work and others are in development.')}</p>
+   <figure class="ab-vid"><video controls playsinline preload="none" poster="video/megatrends-cards-poster.jpg" aria-label="${X('Video: qué es Megatrends Cards','Video: what Megatrends Cards is')}"><source src="video/megatrends-cards.mp4" type="video/mp4"></video><figcaption>${X('Qué es Megatrends Cards · 2:30 · con música, sin voz','What Megatrends Cards is · 2:30 · music, no voice-over')}</figcaption></figure></div>
 
   <section class="ab-sec"><h2>${X('Qué es una megatendencia','What a megatrend is')}</h2><div>
    <p>${X('Una megatendencia es una fuerza de cambio de largo plazo, observable ya en el presente, de alcance global y con efectos que se sostienen durante décadas. El término lo popularizó John Naisbitt en 1982 [1] y hoy es una herramienta estándar de la prospectiva pública y privada: la Comisión Europea, por ejemplo, la define como una fuerza impulsora de largo plazo que ya puede observarse y que con alta probabilidad influirá de forma significativa en el futuro [4].','A megatrend is a long-term force of change, already observable in the present, global in reach and with effects that persist for decades. John Naisbitt popularised the term in 1982 [1], and it is now a standard tool of public and private foresight: the European Commission, for instance, defines it as a long-term driving force that can already be observed and will most likely have a significant influence on the future [4].')}</p>
