@@ -7043,7 +7043,7 @@ async function lsnTts(){if(LSN.t!==null)return LSN.t;LSN.t=0;let t=null;
       else if(state==='idle'&&Date.now()-LSN.jump>900){LSN.on=false;LSN.paused=false;if(reason==='completed'){LSN.li=LSN.lines.length;LSN.ms=0;lsnEnd()}}lsnUI()})}
   return LSN.t}
 function mtcSoon(k){const P=k==='pdf'?[L2('PDF en camino','PDF on its way'),L2('Estamos terminando las fichas para imprimir. Vuelve pronto.','We are finishing the printable cards. Check back soon.')]:[L2('Audio en camino','Audio on its way'),L2('Estamos grabando las narraciones. Mientras tanto, el texto avanza a ritmo de lectura.','We are recording the narrations. Meanwhile, the text moves along at reading pace.')];let t=document.getElementById('mtc-soon');if(!t){t=document.createElement('div');t.id='mtc-soon';t.setAttribute('role','status');document.body.appendChild(t)}t.innerHTML='<b>'+P[0]+'</b><span>'+P[1]+'</span>';t.classList.add('on');clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove('on'),5200);t.onclick=()=>t.classList.remove('on')}
-const PDF_SOON=true;
+const PDF_SOON=false;
 function lsnSimGo(){clearInterval(LSN.sim);LSN.sim=setInterval(()=>{if(!LSN.on||LSN.paused)return;LSN.ms+=100;if(LSN.ms>=LSN.wd[LSN.li]/LSN_WPS*1000){LSN.li++;LSN.ms=0;if(LSN.li>=LSN.lines.length){clearInterval(LSN.sim);LSN.on=false;lsnEnd()}}lsnUI()},100)}
 async function lsnPlay(from){if(!LSN.m)return;
   if(from==null&&LSN.on&&LSN.paused){LSN.paused=false;if(LSN.t)try{LSN.t.resume()}catch{}else mtcSoon();lsnUI();return}
@@ -7169,11 +7169,11 @@ function mtcPdfBuild(jsPDF,F,d){
   font('normal',9.8);doc.text('M',M+1.15,M+5.6);doc.text('T',M+5.35,M+5.6);doc.text('C',M+1.25,M+11.1);doc.setFillColor(10,10,10);doc.triangle(M+5.25,M+10.95,M+8.05,M+10.95,M+6.65,M+8.35,'F');
   if(RF){font('normal',12.5,ink,'RF');doc.setCharSpace(1.1);doc.text('MEGATRENDS CARDS',M+13,M+5.6);doc.setCharSpace(0)}else{font('medium',11);doc.setCharSpace(.9);doc.text('MEGATRENDS CARDS',M+13,M+5.6);doc.setCharSpace(0)}
   font('normal',7.2,mut);doc.text(d.ed,M+13,M+10.6);
-  font('medium',7.4);doc.setCharSpace(.35);const kw=doc.getTextWidth(d.kick);doc.text(d.kick,W-M,M+5.6,{align:'right'});doc.setCharSpace(0);
+  font('medium',7.4);const kw=doc.getTextWidth(d.kick)+.35*(d.kick.length-1);doc.setCharSpace(.35);doc.text(d.kick,W-M-kw,M+5.6);doc.setCharSpace(0);
   doc.setFillColor(...cc);doc.circle(W-M-kw-2.6,M+4.6,1.15,'F');
   font('normal',7.2,mut);doc.text(d.date,W-M,M+10.6,{align:'right'});
   doc.setDrawColor(10);doc.setLineWidth(.3);doc.line(M,M+16,W-M,M+16);
-  function layout(s,draw){let y=M+23;
+  let cl=d.left,cr=d.right,flow=false;function layout(s,draw){let y=M+23;
     const f=(st,sz,c)=>font(st,sz*s,c);
     const para=(txt,x,w,yy,st,sz,lh,c)=>{f(st,sz,c);const L=doc.splitTextToSize(String(txt||''),w);const h=pt(sz*s)*lh;if(draw)L.forEach((l,i)=>doc.text(l,x,yy+h*(i+.8)));return yy+h*L.length};
     y=para(d.title,M,CW,y,'medium',30,1.04);y+=4;
@@ -7188,10 +7188,19 @@ function mtcPdfBuild(jsPDF,F,d){
     const sec=(x,yy,lab,body)=>{f('medium',6.8,mut);if(draw){doc.setCharSpace(.3);doc.text(lab.toUpperCase(),x,yy+pt(6.8*s)*.8);doc.setCharSpace(0)}yy+=pt(6.8*s)*1.5+.6;
       if(Array.isArray(body)){body.forEach(b=>{f('normal',9);const L=doc.splitTextToSize(b,COLW-4);const h=pt(9*s)*1.36;if(draw){doc.text('·',x,yy+h*.8);L.forEach((l,i)=>doc.text(l,x+3,yy+h*(i+.8)))}yy+=h*L.length+.8})}
       else yy=para(body,x,COLW,yy,'normal',9,1.38);return yy+4};
-    const top=y;let yl=top,yr=top;d.left.forEach(([a,b])=>{yl=sec(M,yl,a,b)});d.right.forEach(([a,b])=>{yr=sec(M+COLW+G,yr,a,b)});
+    const top=y;
+    if(flow){const BOT=FY-7;let col=0,cy=top,low=top,over=false;const X=()=>M+col*(COLW+G),room=h=>{if(cy+h>BOT){if(col===0){col=1;cy=top}else over=true}};
+      cl.concat(cr).forEach(([lab,body])=>{const hl=pt(6.8*s)*1.5+.6;room(hl+pt(9*s)*1.38*2);f('medium',6.8,mut);if(draw){doc.setCharSpace(.3);doc.text(lab.toUpperCase(),X(),cy+pt(6.8*s)*.8);doc.setCharSpace(0)}cy+=hl;
+        const list=Array.isArray(body);(list?body:[body]).forEach(b=>{f('normal',9);const L=doc.splitTextToSize(String(b||''),list?COLW-4:COLW),h=pt(9*s)*(list?1.36:1.38);if(list)room(h*Math.min(L.length,2));L.forEach((l,i)=>{room(h);if(draw){f('normal',9);if(list&&i===0)doc.text('·',X(),cy+h*.8);doc.text(l,X()+(list?3:0),cy+h*.8)}cy+=h;low=Math.max(low,cy)});if(list)cy+=.8});cy+=4});
+      if(draw){doc.setDrawColor(205);doc.setLineWidth(.2);doc.line(M+COLW+G/2,top,M+COLW+G/2,low)}
+      return over?1e4:low}
+    let yl=top,yr=top;cl.forEach(([a,b])=>{yl=sec(M,yl,a,b)});cr.forEach(([a,b])=>{yr=sec(M+COLW+G,yr,a,b)});
     if(draw){doc.setDrawColor(205);doc.setLineWidth(.2);doc.line(M+COLW+G/2,top,M+COLW+G/2,Math.max(yl,yr)-4)}
     return Math.max(yl,yr)}
-  let s=1.12;while(s>.68&&layout(s,false)>FY-7)s-=.02;layout(s,true);
+  let s=1.12;while(s>.68&&layout(s,false)>FY-7)s-=.02;
+  /* texto muy largo (MT08): las dos columnas corren seguidas, sin cortar nada (21-12-2026) */
+  if(s<.84){flow=true;s=1.12;while(s>.68&&layout(s,false)>FY-7)s-=.02}
+  layout(s,true);
   // pie: QR a las fuentes + créditos
   doc.setDrawColor(10);doc.setLineWidth(.3);doc.line(M,FY-3,W-M,FY-3);
   try{if(window.qrcode&&d.url){const q=window.qrcode(0,'M');q.addData(d.url);q.make();const n=q.getModuleCount(),c=QS/n;doc.setFillColor(10,10,10);
@@ -7229,7 +7238,9 @@ function prHTML(){const o='A',t=L2('Imprimir esta megatendencia','Print this meg
   return `<div class="prt-w">${b}</div>`}
 async function mtcPrint(btn){if(PDF_SOON){mtcSoon('pdf');return}const m=typeof fid!=='undefined'&&MT[fid];if(!m||btn.dataset.busy)return;const lab=btn.querySelector('.l'),orig=lab?lab.textContent:'';const say=s=>{if(lab)lab.textContent=s};
   btn.dataset.busy=1;say(L2('Preparando…','Preparing…'));
-  try{const [lib,F]=await Promise.all([prLib(),prFonts(),prQR()]);const doc=mtcPdfBuild(lib.jsPDF,F,prData(m));const buf=doc.output('arraybuffer'),name=`${m.id} ${LANG==='en'?T(m.n):m.n}.pdf`;
+  try{const name=`${m.id} ${LANG==='en'?T(m.n):m.n}.pdf`;let buf=null;
+    try{const r=await fetch(`pdf/${LANG==='en'?'en':'es'}/${m.id}.pdf`);if(r.ok){const x=await r.arrayBuffer();if(new Uint8Array(x,0,1)[0]===37)buf=x}}catch{}
+    if(!buf){const [lib,F]=await Promise.all([prLib(),prFonts(),prQR()]);buf=mtcPdfBuild(lib.jsPDF,F,prData(m)).output('arraybuffer')}
     let dl=null;try{dl=await window.claude?.use?.('downloads')}catch{}
     if(dl){await dl.save({filename:name,data:buf});say(L2('Listo','Done'))}
     else{const u=URL.createObjectURL(new Blob([buf],{type:'application/pdf'})),a=document.createElement('a');a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),4000);say(L2('Listo','Done'))}}

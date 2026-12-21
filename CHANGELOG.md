@@ -7,6 +7,13 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ---
 
+## 2026-12-21 · PDF
+
+- Las 30 megatendencias ya se pueden imprimir o descargar en PDF de una página, en español y en inglés (60 archivos en `site/pdf/es` y `site/pdf/en`). Se quitó el aviso «PDF en camino».
+- Si cambia el texto de una carta, hay que regenerar sus dos PDF.
+- MT08: el texto es mucho más largo que el resto; las dos columnas corren seguidas para que la letra se lea, sin recortar nada.
+- El rótulo de la carta (arriba a la derecha) ya no se sale del margen.
+
 ## 2026-12-21 · design
 
 - El aviso de cookies «Antes de empezar» es levemente translúcido: deja adivinar la carta de atrás.
