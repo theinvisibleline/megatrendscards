@@ -9,6 +9,7 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ## 2026-12-21 · design
 
+- El aviso de cookies «Antes de empezar» es levemente translúcido: deja adivinar la carta de atrás.
 - La carta «Lleva la baraja contigo» (instalar la app) sale a partir de la tercera visita, no en la segunda, con un texto más amable («Si te resulta útil…»).
 - Buscadores y redes: título y descripción, imagen para compartir (Open Graph y X), dirección canónica, datos estructurados (sitio, Albus Studio, video), robots.txt y sitemap.xml.
 - Favicon para navegadores de escritorio (favicon.ico de 16, 32 y 48 px, y PNG de 32 y 96 px), con el símbolo MTC engrosado para que se lea pequeño.
