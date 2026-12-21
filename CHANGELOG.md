@@ -9,6 +9,7 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ## 2026-12-21 · design
 
+- Flechas ↗ del menú y de los enlaces externos dibujadas como línea (en iPhone salían como emoji).
 - Menú principal v2 (opción A «Índice + clústeres en lista»): pestañas como texto, enlaces grandes, vuelve la lista de los 6 clústeres con su color, y dos accesos: «Escucha las megatendencias» (MTC Player, en tinta neutra, sin azul) e «Instalar la app».
 
 ## Atlas 1 · 2026-12-21 · first public release / primera publicación
