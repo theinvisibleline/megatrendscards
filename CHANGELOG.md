@@ -9,6 +9,7 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ## 2026-12-21 · design
 
+- Favicon para navegadores de escritorio (favicon.ico de 16, 32 y 48 px, y PNG de 32 y 96 px), con el símbolo MTC engrosado para que se lea pequeño.
 - Ficha en escritorio: imagen de portada más grande (llena la columna derecha) e icono de cartas en el borde derecho, centrado en vertical. El celular no cambia.
 - Acerca: video «Qué es Megatrends Cards» (2:30, con música, sin voz), alojado en el propio sitio, sin rastreo de terceros.
 - MT16: la sombra de la bandeja ya no se corta en el borde derecho; se difumina hasta el blanco.
