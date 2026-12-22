@@ -7,6 +7,10 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ---
 
+## 21-12-2026 · diseño · baraja en claro
+
+- Las vistas de la baraja (Pila, Fila, Tablero y la cuadrícula del celular) pasan a fondo claro, con sombra suave en las tarjetas y botones visibles.
+
 ## 2026-12-21 · design
 
 - Por ahora el sitio se ve solo en modo día: ya no cambia a noche por la hora ni por la preferencia guardada, y se quitó del menú el selector de iluminación. El modo noche se revisará más adelante.
