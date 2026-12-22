@@ -7,6 +7,12 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ---
 
+## 22-12-2026 · privacidad
+
+- Desactivada la analítica automática de Cloudflare en megatrends.cards.
+- Página de Privacidad actualizada (ES/EN): alojamiento, Mixer, dictado y conteo local de visitas.
+- El generador de PDF usa la librería del propio sitio; no carga recursos de terceros.
+
 ## 22-12-2026 · diseño · fondo gris en las cartas
 
 - La baraja (Pila, Fila, Tablero y cuadrícula) vuelve a fondo oscuro, ahora con el mismo gris del inicio.
