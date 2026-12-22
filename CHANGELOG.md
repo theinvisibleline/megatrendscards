@@ -7,6 +7,10 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ---
 
+## 22-12-2026 · diseño · fondo gris en las cartas
+
+- La baraja (Pila, Fila, Tablero y cuadrícula) vuelve a fondo oscuro, ahora con el mismo gris del inicio.
+
 ## 21-12-2026 · diseño · baraja en claro
 
 - Las vistas de la baraja (Pila, Fila, Tablero y la cuadrícula del celular) pasan a fondo claro, con sombra suave en las tarjetas y botones visibles.
