@@ -7,6 +7,11 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ---
 
+## 22-12-2026 · contador propio
+
+- El sitio cuenta visitas y usos en conjunto: sumas por día, sin cookies, sin identificadores y sin guardar la IP. El código está en `site/cuenta.js` y `contador/`.
+- Privacidad (ES/EN): sección «Qué contamos» y botón «No contar este dispositivo».
+
 ## 22-12-2026 · privacidad
 
 - Desactivada la analítica automática de Cloudflare en megatrends.cards.
