@@ -7,6 +7,12 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ---
 
+## 22-12-2026 · una página por megatendencia
+
+- 60 páginas fijas (`/es/mt01-cambio-climatico/`, `/en/mt01-climate-change/`…) y dos índices (`/es/`, `/en/`), con los textos de las cartas, sus fuentes y una imagen propia para compartir. Se generan con `paginas/`.
+- «Compartir» una megatendencia lleva ahora a su página. El mapa del sitio pasa de 2 a 64 direcciones.
+- Corregido en inglés: algunas unidades y fuentes salían en español (cartas y PDF). Los 60 PDF se rehicieron.
+
 ## 22-12-2026 · contador propio
 
 - El sitio cuenta visitas y usos en conjunto: sumas por día, sin cookies, sin identificadores y sin guardar la IP. El código está en `site/cuenta.js` y `contador/`.

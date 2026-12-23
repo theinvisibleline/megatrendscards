@@ -23,6 +23,8 @@ scripts/
 reports/                  results of the last download and DOI check
 docs/                     the sources page, published at /fuentes/
 site/                     the Megatrends Cards site, published at megatrends.cards
+paginas/                  builds one static page per megatrend and language (site/es, site/en)
+contador/                 the site's own usage counter (daily totals, no cookies or identifiers)
 CHANGELOG.md              every delivery to the public site
 ```
 

@@ -1,0 +1,122 @@
+{
+"MT01": [
+"/es/mt01-cambio-climatico/",
+"/en/mt01-climate-change/"
+],
+"MT02": [
+"/es/mt02-transicion-energetica/",
+"/en/mt02-energy-transition/"
+],
+"MT03": [
+"/es/mt03-agua/",
+"/en/mt03-water/"
+],
+"MT04": [
+"/es/mt04-alimento/",
+"/en/mt04-food/"
+],
+"MT05": [
+"/es/mt05-contaminacion/",
+"/en/mt05-pollution/"
+],
+"MT06": [
+"/es/mt06-biodiversidad/",
+"/en/mt06-biodiversity/"
+],
+"MT07": [
+"/es/mt07-envejecimiento/",
+"/en/mt07-ageing/"
+],
+"MT08": [
+"/es/mt08-roles-de-genero-y-diversidad/",
+"/en/mt08-gender-roles-and-diversity/"
+],
+"MT09": [
+"/es/mt09-salud-publica/",
+"/en/mt09-public-health/"
+],
+"MT10": [
+"/es/mt10-desarrollo-urbano/",
+"/en/mt10-urban-development/"
+],
+"MT11": [
+"/es/mt11-migracion/",
+"/en/mt11-migration/"
+],
+"MT12": [
+"/es/mt12-educacion-y-conocimiento/",
+"/en/mt12-education-and-knowledge/"
+],
+"MT13": [
+"/es/mt13-trabajo/",
+"/en/mt13-work/"
+],
+"MT14": [
+"/es/mt14-virtualizacion-y-ubicuidad/",
+"/en/mt14-virtualization-and-ubiquity/"
+],
+"MT15": [
+"/es/mt15-consumo/",
+"/en/mt15-consumption/"
+],
+"MT16": [
+"/es/mt16-soledad-y-nuevos-hogares/",
+"/en/mt16-loneliness-and-new-households/"
+],
+"MT17": [
+"/es/mt17-inteligencia-artificial/",
+"/en/mt17-artificial-intelligence/"
+],
+"MT18": [
+"/es/mt18-revolucion-de-los-datos/",
+"/en/mt18-data-revolution/"
+],
+"MT19": [
+"/es/mt19-biotecnologia/",
+"/en/mt19-biotechnology/"
+],
+"MT20": [
+"/es/mt20-el-hombre-y-el-espacio/",
+"/en/mt20-humans-and-space/"
+],
+"MT21": [
+"/es/mt21-desplazamiento-del-poder-economico/",
+"/en/mt21-shift-of-economic-power/"
+],
+"MT22": [
+"/es/mt22-fragilidad-economica/",
+"/en/mt22-economic-fragility/"
+],
+"MT23": [
+"/es/mt23-desigualdad/",
+"/en/mt23-inequality/"
+],
+"MT24": [
+"/es/mt24-pobreza-y-nuevos-horizontes/",
+"/en/mt24-poverty-and-new-horizons/"
+],
+"MT25": [
+"/es/mt25-comercio-y-fragmentacion/",
+"/en/mt25-trade-and-fragmentation/"
+],
+"MT26": [
+"/es/mt26-poder-politico/",
+"/en/mt26-political-power/"
+],
+"MT27": [
+"/es/mt27-cooperacion-internacional/",
+"/en/mt27-international-cooperation/"
+],
+"MT28": [
+"/es/mt28-seguridad-y-vigilancia/",
+"/en/mt28-security-and-surveillance/"
+],
+"MT29": [
+"/es/mt29-guerra-de-ultima-generacion/",
+"/en/mt29-next-generation-warfare/"
+],
+"MT30": [
+"/es/mt30-confianza-en-las-instituciones/",
+"/en/mt30-trust-in-institutions/"
+]
+}

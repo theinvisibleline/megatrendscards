@@ -1,0 +1,4756 @@
+{
+ "es": [
+  {
+   "id": "MT01",
+   "cl": "C01",
+   "cln": "Planeta Tierra",
+   "still": {
+    "f": "img/x01n",
+    "still": 1,
+    "alt": [
+     "Un termómetro clínico lleva prendido un ticket de caja, «CLIMATE INVOICE», que cobra 1,19 °C de calentamiento y más eventos extremos a nombre de la próxima generación, con el pago vencido",
+     "A clinical thermometer has a till receipt clipped to it, a \"CLIMATE INVOICE\" that bills 1.19 °C of warming and more extreme events to the next generation, with payment overdue"
+    ]
+   },
+   "d": {
+    "col": "#00C46A",
+    "url": "https://megatrends.cards/#ficha-mt01/fuentes",
+    "urlS": "megatrends.cards/#ficha-mt01/fuentes",
+    "ed": "Versión Atlas 1 · megatrends.cards",
+    "date": "22-12-2026",
+    "sumL": "En resumen",
+    "scan": "Escanea para ver las fuentes",
+    "scan2": "Referencias, datos y límites de esta megatendencia, en su ficha completa.",
+    "kick": "MT01 · PLANETA TIERRA",
+    "title": "Cambio climático",
+    "def": "El planeta se calienta por los gases que emitimos y el clima se vuelve más extremo.",
+    "val": "1,19 °C",
+    "valSub": "▲ +0,29 °C en 10 años · Mundo 2025 · Anomalía de temperatura global vs 1951–1980",
+    "q": "¿Cuánto más se calentará el planeta, y quién pagará el costo?",
+    "left": [
+     [
+      "Contexto",
+      "Desde la Revolución Industrial quemamos carbón, petróleo y gas a un ritmo que el planeta no puede absorber. El dióxido de carbono atrapa calor. En 2016–2025 la temperatura media mundial superó en 1,26 °C la de 1850–1900, y casi todo ese calentamiento se debió a la actividad humana."
+     ],
+     [
+      "Por qué importa",
+      "El calentamiento no se siente como una temperatura más alta, sino como olas de calor más largas, lluvias más violentas, sequías más secas y un mar que sube. Lo que pase con las emisiones en esta década decide cuánto más se calienta el mundo hacia 2050."
+     ],
+     [
+      "Qué mide",
+      "La anomalía de temperatura global: cuánto más cálido está el planeta, en promedio, que en 1951–1980. NASA la calcula con miles de estaciones en tierra y mediciones del océano. El mapa muestra otra medida por país: las emisiones anuales de CO₂ por habitante."
+     ],
+     [
+      "Cómo leerlo",
+      "Un año suelto no es la tendencia: mira la pendiente de la serie. Un año por encima de 1,5 °C no significa todavía haber superado el límite de París."
+     ]
+    ],
+    "right": [
+     [
+      "Situación",
+      "En 2025 el planeta estuvo 1,19 °C más caliente que la media de 1951–1980 (NASA), y los once años de 2015 a 2025 fueron los más cálidos registrados (OMM). 2024 fue el primero en que varias series superaron 1,5 °C sobre la era preindustrial. Las emisiones siguen cerca de su máximo histórico: para detener el calentamiento causado por el ser humano hay que alcanzar el cero neto de CO₂ y reducir con fuerza las emisiones de otros gases de efecto invernadero."
+     ],
+     [
+      "Lo empuja hacia arriba",
+      [
+       "Emisiones de CO₂ y metano que siguen altas",
+       "Menos aerosoles que antes enfriaban (aire más limpio)",
+       "Una menor proporción de las emisiones de CO₂ absorbida por la tierra y el océano"
+      ]
+     ],
+     [
+      "Lo frena",
+      [
+       "Expansión rápida de la energía solar y eólica",
+       "Eficiencia y electrificación del transporte",
+       "Grandes erupciones volcánicas (efecto temporal)"
+      ]
+     ],
+     [
+      "Preguntas abiertas",
+      [
+       "¿Cuándo tocarán techo las emisiones globales?",
+       "¿Estamos cerca de puntos de no retorno, como la AMOC o el permafrost?",
+       "¿Cuánto se adaptarán a tiempo las ciudades y la agricultura?"
+      ]
+     ]
+    ],
+    "src": "Fuente: NASA GISTEMP v4",
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 22-12-2026"
+   }
+  },
+  {
+   "id": "MT02",
+   "cl": "C04",
+   "cln": "Tecnología",
+   "still": {
+    "f": "img/p02",
+    "still": 1,
+    "alt": [
+     "Bombilla encendida con petróleo negro hasta dos tercios y una etiqueta que dice «↑ NOW 34% GREEN»",
+     "Lit light bulb two-thirds full of black crude oil, with a tag that reads \"↑ NOW 34% GREEN\""
+    ]
+   },
+   "d": {
+    "col": "#1F6BFF",
+    "url": "https://megatrends.cards/#ficha-mt02/fuentes",
+    "urlS": "megatrends.cards/#ficha-mt02/fuentes",
+    "ed": "Versión Atlas 1 · megatrends.cards",
+    "date": "22-12-2026",
+    "sumL": "En resumen",
+    "scan": "Escanea para ver las fuentes",
+    "scan2": "Referencias, datos y límites de esta megatendencia, en su ficha completa.",
+    "kick": "MT02 · TECNOLOGÍA",
+    "title": "Transición energética",
+    "def": "El paso del carbón, el petróleo y el gas a fuentes limpias como el sol y el viento.",
+    "val": "33,8 %",
+    "valSub": "▲ +10,8 pts en 10 años · Mundo 2025 · Renovables en la generación eléctrica",
+    "q": "¿Qué tan rápido podemos dejar atrás el carbón, el petróleo y el gas?",
+    "left": [
+     [
+      "Contexto",
+      "Durante un siglo la electricidad salió sobre todo de quemar carbón y gas. Hoy el sol y el viento son, en muchos lugares, la forma más barata de producirla, y en 2025 se instaló más capacidad renovable que en 2024."
+     ],
+     [
+      "Por qué importa",
+      "La demanda también crece: en 2025 la demanda mundial de electricidad aumentó 849 TWh y la generación solar sumó 636 TWh. Por primera vez desde 2020, las fuentes bajas en carbono cubrieron todo el aumento de la demanda y la generación fósil bajó ligeramente. La transición no es solo sumar renovables, es que desplacen a los fósiles en redes, transporte y calor."
+     ],
+     [
+      "Qué mide",
+      "La participación de las renovables (hidro, solar, eólica, bioenergía y otras) en la electricidad que se genera en el mundo."
+     ],
+     [
+      "Cómo leerlo",
+      "Que suba no prueba que bajen las emisiones: mide la electricidad, no toda la energía, y la demanda puede crecer más rápido que las renovables."
+     ]
+    ],
+    "right": [
+     [
+      "Situación",
+      "Las renovables generaron el 33,8 % de la electricidad del mundo en 2025 y superaron al carbón (33 %) por primera vez en más de cien años (Ember). La solar crece más rápido que cualquier otra fuente, sobre todo en China, India y el Sur global. Pero la demanda de energía también crece, el carbón sigue siendo la mayor fuente individual y los fósiles aún generan el 57 % de la electricidad: la transición avanza, aunque todavía no desplaza lo suficiente."
+     ],
+     [
+      "Lo empuja hacia arriba",
+      [
+       "Paneles y baterías cada vez más baratos",
+       "Políticas industriales en China, la UE y EE. UU.",
+       "Seguridad energética tras la crisis del gas de 2022"
+      ]
+     ],
+     [
+      "Lo frena",
+      [
+       "Redes eléctricas y almacenamiento que no dan abasto",
+       "Demanda de electricidad que crece más rápido que la generación limpia",
+       "Aranceles y disputas sobre minerales críticos"
+      ]
+     ],
+     [
+      "Preguntas abiertas",
+      [
+       "¿Llegarán las redes a tiempo para tanta energía nueva?",
+       "¿Quién controlará los minerales de la transición?",
+       "¿Cómo se electrifica la industria pesada y la aviación?"
+      ]
+     ]
+    ],
+    "src": "Fuente: Ember y Energy Institute vía Our World in Data",
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 22-12-2026"
+   }
+  },
+  {
+   "id": "MT03",
+   "cl": "C01",
+   "cln": "Planeta Tierra",
+   "still": {
+    "f": "img/x03",
+    "still": 1,
+    "alt": [
+     "Tres botellas: agua alpina de lujo en vidrio, agua barata en plástico y media botella cortada con agua sucia",
+     "Three bottles: luxury alpine water in glass, cheap water in plastic, and a cut-off half bottle with dirty water"
+    ]
+   },
+   "d": {
+    "col": "#00C46A",
+    "url": "https://megatrends.cards/#ficha-mt03/fuentes",
+    "urlS": "megatrends.cards/#ficha-mt03/fuentes",
+    "ed": "Versión Atlas 1 · megatrends.cards",
+    "date": "22-12-2026",
+    "sumL": "En resumen",
+    "scan": "Escanea para ver las fuentes",
+    "scan2": "Referencias, datos y límites de esta megatendencia, en su ficha completa.",
+    "kick": "MT03 · PLANETA TIERRA",
+    "title": "Agua",
+    "def": "Más gente y un clima más errático presionan el agua dulce disponible.",
+    "val": "74 %",
+    "valSub": "▲ +6 pts desde 2015 · Mundo 2024 · Agua potable gestionada de forma segura",
+    "q": "¿Alcanzará el agua dulce para todos?",
+    "left": [
+     [
+      "Contexto",
+      "En cerca de un siglo, la población mundial se ha cuadruplicado, y el clima altera cada vez más cuándo y dónde hay agua dulce disponible. Ciudades, campos y fábricas compiten por ella."
+     ],
+     [
+      "Por qué importa",
+      "Tres de cada cuatro personas tienen hoy agua potable gestionada de forma segura en casa. El resto, unos 2.100 millones, depende de fuentes lejanas, intermitentes o contaminadas, sobre todo en zonas rurales y en los países más pobres."
+     ],
+     [
+      "Qué mide",
+      "El porcentaje de la población que usa agua potable gestionada de forma segura: una fuente mejorada en la vivienda, el patio o la parcela, disponible cuando se necesita y libre de contaminación fecal y de sustancias químicas prioritarias."
+     ],
+     [
+      "Cómo leerlo",
+      "Mide el acceso en casa, no la escasez física del río o del acuífero. Un país puede mejorar el acceso mientras su agua se agota."
+     ]
+    ],
+    "right": [
+     [
+      "Situación",
+      "Tres de cada cuatro personas tienen agua potable gestionada de forma segura: el 74 % en 2024, seis puntos más que en 2015 (OMS y UNICEF). Aun así, 2.100 millones siguen sin ella, sobre todo en zonas rurales y en los países más pobres. Las sequías, las olas de calor y los acuíferos sobreexplotados están cambiando el mapa del agua más rápido que la infraestructura."
+     ],
+     [
+      "Lo empuja hacia arriba",
+      [
+       "Sequías más largas por el calentamiento",
+       "Acuíferos sobreexplotados por la agricultura",
+       "Aumento de la demanda urbana de agua"
+      ]
+     ],
+     [
+      "Lo frena",
+      [
+       "Redes con menos fugas",
+       "Desalinización y reutilización más baratas",
+       "Acuerdos para limitar la sobreexplotación de cuencas y acuíferos"
+      ]
+     ],
+     [
+      "Preguntas abiertas",
+      [
+       "¿Cuántas ciudades llegarán a un 'día cero' sin agua?",
+       "¿Puede la agricultura producir más con menos agua?",
+       "¿Habrá conflictos por ríos compartidos?"
+      ]
+     ]
+    ],
+    "src": "Fuente: OMS/UNICEF JMP vía Banco Mundial (WDI)",
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 22-12-2026"
+   }
+  },
+  {
+   "id": "MT04",
+   "cl": "C01",
+   "cln": "Planeta Tierra",
+   "still": {
+    "f": "img/p04",
+    "still": 1,
+    "alt": [
+     "Lata «FEEDS 10 BILLION» encerrada en una caja transparente con cerradura de teclado",
+     "A \"FEEDS 10 BILLION\" can locked inside a clear box with a keypad lock"
+    ]
+   },
+   "d": {
+    "col": "#00C46A",
+    "url": "https://megatrends.cards/#ficha-mt04/fuentes",
+    "urlS": "megatrends.cards/#ficha-mt04/fuentes",
+    "ed": "Versión Atlas 1 · megatrends.cards",
+    "date": "22-12-2026",
+    "sumL": "En resumen",
+    "scan": "Escanea para ver las fuentes",
+    "scan2": "Referencias, datos y límites de esta megatendencia, en su ficha completa.",
+    "kick": "MT04 · PLANETA TIERRA",
+    "title": "Alimento",
+    "def": "Alimentar a más personas con menos suelo, menos agua y menos emisiones.",
+    "val": "7,8 %",
+    "valSub": "▼ −0,2 pts en 10 años · Mundo 2025 · Prevalencia de subalimentación",
+    "q": "¿Cómo alimentaremos a 10.000 millones sin agotar la tierra?",
+    "left": [
+     [
+      "Contexto",
+      "Entre 2010 y 2024 aumentaron las calorías disponibles por persona en el mundo y, aun así, el hambre no desaparece. Conflictos, sequías, precios altos y la pandemia la hicieron subir hasta 2022; desde entonces baja, pero despacio."
+     ],
+     [
+      "Por qué importa",
+      "El desafío de las próximas décadas es doble: alimentar a una población que rondará los 10.000 millones sin talar más bosque, sin agotar el agua y emitiendo menos."
+     ],
+     [
+      "Qué mide",
+      "La prevalencia de la subalimentación: el porcentaje estimado de la población cuyo consumo habitual de alimentos no cubre la energía mínima para una vida activa y sana. La FAO lo estima con datos de producción, comercio y consumo."
+     ],
+     [
+      "Cómo leerlo",
+      "Mide calorías, no calidad de la dieta. Una población puede comer suficiente y aun así estar mal nutrida."
+     ]
+    ],
+    "right": [
+     [
+      "Situación",
+      "Alrededor del 7,8 % de la humanidad, unos 645 millones de personas, pasó hambre en 2025 (FAO, SOFI 2026). Es el tercer año seguido de baja, pero el avance es lento y desigual: por primera vez, África tiene más personas con hambre que Asia: unos 309 millones frente a 292. Hay comida para todos: el problema son los precios, los conflictos y los choques climáticos que golpean a quienes menos tienen."
+     ],
+     [
+      "Lo empuja hacia arriba",
+      [
+       "Mejores semillas y riego",
+       "Programas de protección social y comedores",
+       "Crecimiento de ingresos en Asia"
+      ]
+     ],
+     [
+      "Lo frena",
+      [
+       "Guerras y bloqueos (Sudán, Gaza, Sahel)",
+       "Sequías y cosechas perdidas por el clima",
+       "Precios altos de alimentos y fertilizantes"
+      ]
+     ],
+     [
+      "Preguntas abiertas",
+      [
+       "¿Resistirán los grandes graneros un mal año simultáneo?",
+       "¿Qué papel tendrán las proteínas alternativas?",
+       "¿Bajará el hambre lo bastante rápido para acercarse a la meta de 2030?"
+      ]
+     ]
+    ],
+    "src": "Fuente: FAO, SOFI 2026",
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 22-12-2026"
+   }
+  },
+  {
+   "id": "MT05",
+   "cl": "C01",
+   "cln": "Planeta Tierra",
+   "still": {
+    "f": "img/p05",
+    "still": 1,
+    "alt": [
+     "Esponja de cocina blanca que se va empapando de una mancha negra desde abajo",
+     "White kitchen sponge soaking up a black stain from the bottom"
+    ]
+   },
+   "d": {
+    "col": "#00C46A",
+    "url": "https://megatrends.cards/#ficha-mt05/fuentes",
+    "urlS": "megatrends.cards/#ficha-mt05/fuentes",
+    "ed": "Versión Atlas 1 · megatrends.cards",
+    "date": "22-12-2026",
+    "sumL": "En resumen",
+    "scan": "Escanea para ver las fuentes",
+    "scan2": "Referencias, datos y límites de esta megatendencia, en su ficha completa.",
+    "kick": "MT05 · PLANETA TIERRA",
+    "title": "Contaminación",
+    "def": "Lo que echamos al aire, al agua y al suelo se acumula más rápido de lo que se limpia.",
+    "val": "427,4 ppm",
+    "valSub": "▲ +26,3 ppm en 10 años · Mundo 2025 · CO₂ en la atmósfera (Mauna Loa)",
+    "q": "¿Adónde va lo que hacemos desaparecer?",
+    "left": [
+     [
+      "Contexto",
+      "Los contaminantes se acumulan cuando los liberamos más rápido de lo que pueden eliminarse o absorberse. El CO₂ de la atmósfera ya está un 53 % por encima del nivel preindustrial, y la producción de plástico pasó de 2 millones de toneladas en 1950 a 460 millones en 2019 (OCDE)."
+     ],
+     [
+      "Por qué importa",
+      "La contaminación del aire es la más letal: la exposición a partículas finas en el aire exterior causa millones de muertes prematuras en ciudades y zonas rurales. Algunas regiones la reducen; otras la ven crecer con su industria."
+     ],
+     [
+      "Qué mide",
+      "La concentración de CO₂ en la atmósfera, medida en Mauna Loa (Hawái) desde 1958, en partes por millón. El mapa muestra otra cara: la exposición a partículas finas (PM2.5) por país."
+     ],
+     [
+      "Cómo leerlo",
+      "El CO₂ no representa toda la contaminación: el aire que respiras y los plásticos se miden aparte, y pueden ir en otra dirección."
+     ]
+    ],
+    "right": [
+     [
+      "Situación",
+      "En Mauna Loa, la concentración media anual de CO₂ llegó a 427 ppm en 2025, unas 26 más que en 2015 (NOAA). A escala mundial, el CO₂ ya supera los niveles de al menos los últimos dos millones de años: es la huella acumulada de todo lo que quemamos. En paralelo, la contaminación del aire que respiramos sigue causando millones de muertes prematuras cada año, aunque mejora donde hay normas estrictas."
+     ],
+     [
+      "Lo empuja hacia arriba",
+      [
+       "Quema de carbón, petróleo y gas",
+       "Deforestación e incendios",
+       "Crecimiento de la demanda de energía"
+      ]
+     ],
+     [
+      "Lo frena",
+      [
+       "Sustitución por renovables y nuclear",
+       "Captura de carbono (aún marginal)",
+       "Bosques y océanos que absorben parte del CO₂",
+       "Normas que reducen las emisiones de partículas y los residuos plásticos"
+      ]
+     ],
+     [
+      "Preguntas abiertas",
+      [
+       "¿Cuándo dejará de acelerarse la concentración?",
+       "¿Funcionará la remoción de carbono a gran escala?",
+       "¿Cuánto mejorará el aire en las ciudades del Sur?"
+      ]
+     ]
+    ],
+    "src": "Fuente: NOAA GML",
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 22-12-2026"
+   }
+  },
+  {
+   "id": "MT06",
+   "cl": "C01",
+   "cln": "Planeta Tierra",
+   "still": {
+    "f": "img/p06",
+    "still": 1,
+    "alt": [
+     "Bolsa de red de algodón «LESS IS MORE», llena de agujeros, que sostiene un solo huevo",
+     "Cotton string bag labeled \"LESS IS MORE\", full of holes, holding a single egg"
+    ]
+   },
+   "d": {
+    "col": "#00C46A",
+    "url": "https://megatrends.cards/#ficha-mt06/fuentes",
+    "urlS": "megatrends.cards/#ficha-mt06/fuentes",
+    "ed": "Versión Atlas 1 · megatrends.cards",
+    "date": "22-12-2026",
+    "sumL": "En resumen",
+    "scan": "Escanea para ver las fuentes",
+    "scan2": "Referencias, datos y límites de esta megatendencia, en su ficha completa.",
+    "kick": "MT06 · PLANETA TIERRA",
+    "title": "Biodiversidad",
+    "def": "Especies y ecosistemas desaparecen a un ritmo sin precedentes en la historia humana.",
+    "val": "0,750 índice 0–1",
+    "valSub": "▼ −0,020 en 10 años · Mundo 2024 · Índice de la Lista Roja",
+    "q": "¿Cuánta vida podemos perder antes de que el sistema falle?",
+    "left": [
+     [
+      "Contexto",
+      "Especies y ecosistemas desaparecen a un ritmo sin precedentes en la historia humana. Agricultura, tala, especies invasoras y el clima empujan a la vez."
+     ],
+     [
+      "Por qué importa",
+      "La pérdida no se ve en un día: un bosque que se fragmenta, un arrecife que se blanquea, un insecto que deja de polinizar. Cuando se nota, suele ser tarde para revertirla."
+     ],
+     [
+      "Qué mide",
+      "El Índice de la Lista Roja: el riesgo de extinción promedio de grupos completos de especies evaluadas (aves, mamíferos, anfibios, corales y cícadas). El 1 indica que todas las especies evaluadas están en la categoría de preocupación menor y el 0, que todas están extintas."
+     ],
+     [
+      "Cómo leerlo",
+      "Que baje significa que, en conjunto, las especies están más cerca de extinguirse. El índice mide el riesgo de extinción de las especies evaluadas, no su abundancia."
+     ]
+    ],
+    "right": [
+     [
+      "Situación",
+      "El Índice de la Lista Roja, que mide cuán cerca de la extinción están las especies, sigue bajando: menos de 0,75 sobre 1 en 2025, frente a 0,80 en 1993 (ONU, informe ODS 2026). Cerca de un millón de especies están amenazadas de extinción, según la evaluación mundial del IPBES (2019). El acuerdo de Kunming-Montreal (2022) fija para 2030 la meta de conservar eficazmente al menos el 30 % de las tierras y aguas continentales y el 30 % de las zonas marinas y costeras; en ambos ámbitos falta camino para llegar."
+     ],
+     [
+      "Lo empuja hacia arriba",
+      [
+       "Cambio de uso del suelo para cultivos y ganado",
+       "Calentamiento y acidificación del océano",
+       "Sobrepesca, caza y contaminación"
+      ]
+     ],
+     [
+      "Lo frena",
+      [
+       "Áreas protegidas bien gestionadas",
+       "Restauración de bosques y humedales",
+       "Control de especies invasoras"
+      ]
+     ],
+     [
+      "Preguntas abiertas",
+      [
+       "¿Se cumplirá la meta 30×30?",
+       "¿Qué ecosistemas están cerca de colapsar?",
+       "¿Cómo se paga la conservación en países pobres?"
+      ]
+     ]
+    ],
+    "src": "Fuente: BirdLife International y UICN vía Our World in Data",
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 22-12-2026"
+   }
+  },
+  {
+   "id": "MT07",
+   "cl": "C02",
+   "cln": "Demografía",
+   "still": {
+    "f": "img/x07",
+    "still": 1,
+    "alt": [
+     "Un chupete y una dentadura grandes, apretados dentro de un vaso de agua",
+     "A large pacifier and dentures crammed together in a glass of water"
+    ]
+   },
+   "d": {
+    "col": "#FF1F8E",
+    "url": "https://megatrends.cards/#ficha-mt07/fuentes",
+    "urlS": "megatrends.cards/#ficha-mt07/fuentes",
+    "ed": "Versión Atlas 1 · megatrends.cards",
+    "date": "22-12-2026",
+    "sumL": "En resumen",
+    "scan": "Escanea para ver las fuentes",
+    "scan2": "Referencias, datos y límites de esta megatendencia, en su ficha completa.",
+    "kick": "MT07 · DEMOGRAFÍA",
+    "title": "Envejecimiento",
+    "def": "Nacen menos niños y vivimos más: el mundo tiene cada vez más personas mayores.",
+    "val": "10,4 %",
+    "valSub": "▲ +2,1 pts en 10 años · Mundo 2025 · Población de 65 años o más",
+    "q": "¿Qué haremos con los años que ganamos?",
+    "left": [
+     [
+      "Contexto",
+      "Nacen menos niños y vivimos más años. Desde 2019 hay en el mundo más personas de 65 años o más que niños menores de cinco, algo que nunca había pasado."
+     ],
+     [
+      "Por qué importa",
+      "El cambio redibuja pensiones, salud, vivienda y trabajo. Japón, Europa y buena parte de América Latina y Asia Oriental envejecen rápido; África sigue siendo joven."
+     ],
+     [
+      "Qué mide",
+      "El porcentaje de la población que tiene 65 años o más."
+     ],
+     [
+      "Cómo leerlo",
+      "Una edad fija no dice nada de salud ni de dependencia: vivimos más años, pero los años ganados no siempre se viven con buena salud."
+     ]
+    ],
+    "right": [
+     [
+      "Situación",
+      "Una de cada diez personas en el mundo tiene 65 años o más (10,4 % en 2025), y desde 2019 este grupo supera en número a los menores de cinco años (ONU, World Population Prospects 2024). El envejecimiento ya es extremo en Japón, Europa, Corea y China, y llega rápido a América Latina. Cambia las pensiones, la salud, el trabajo y hasta la forma de las ciudades."
+     ],
+     [
+      "Lo empuja hacia arriba",
+      [
+       "Fecundidad por debajo del nivel de reemplazo",
+       "Vidas más largas",
+       "Emigración de jóvenes en algunos países"
+      ]
+     ],
+     [
+      "Lo frena",
+      [
+       "Natalidad alta en África subsahariana",
+       "Inmigración de personas jóvenes",
+       "Aumentos de mortalidad concentrados en las personas mayores"
+      ]
+     ],
+     [
+      "Preguntas abiertas",
+      [
+       "¿Quién cuidará a tantas personas mayores?",
+       "¿Se pueden sostener las pensiones?",
+       "¿Compensarán la IA y la robótica la falta de trabajadores?"
+      ]
+     ]
+    ],
+    "src": "Fuente: ONU WPP vía Banco Mundial (WDI)",
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 22-12-2026"
+   }
+  },
+  {
+   "id": "MT08",
+   "cl": "C02",
+   "cln": "Demografía",
+   "still": {
+    "f": "img/p08",
+    "still": 1,
+    "alt": [
+     "Banco de cuero verde «EQUAL SHARE» con un separador de latón que deja un asiento estrecho para «WOMEN» y uno ancho para «MEN»",
+     "Green leather bench marked \"EQUAL SHARE\" with a brass divider leaving a narrow seat for \"WOMEN\" and a wide one for \"MEN\""
+    ]
+   },
+   "d": {
+    "col": "#FF1F8E",
+    "url": "https://megatrends.cards/#ficha-mt08/fuentes",
+    "urlS": "megatrends.cards/#ficha-mt08/fuentes",
+    "ed": "Versión Atlas 1 · megatrends.cards",
+    "date": "22-12-2026",
+    "sumL": "En resumen",
+    "scan": "Escanea para ver las fuentes",
+    "scan2": "Referencias, datos y límites de esta megatendencia, en su ficha completa.",
+    "kick": "MT08 · DEMOGRAFÍA",
+    "title": "Roles de género y diversidad",
+    "def": "Cambia lo que se espera de mujeres y hombres en el trabajo, la casa y el poder, y se amplía, de forma desigual, el reconocimiento de la diversidad sexual y de género.",
+    "val": "27,5 %",
+    "valSub": "▲ +4,9 pts en 10 años · Mundo 2026 · Mujeres en parlamentos (todas las cámaras)",
+    "q": "¿Cuánto falta para que el poder se reparta por igual?",
+    "left": [
+     [
+      "Contexto",
+      "Lo que se espera de mujeres y hombres está cambiando en el trabajo, en la casa y en el poder. Más mujeres estudian, trabajan y votan; más hombres cuidan."
+     ],
+     [
+      "Por qué importa",
+      "El avance es real pero desigual: la proporción de mujeres en los parlamentos pasó del 11,3 % en 1995 al 27,5 % en 2026, casi dos veces y media, mientras su participación en el mercado laboral apenas se ha movido en el mundo."
+     ],
+     [
+      "Qué mide",
+      "El porcentaje de escaños parlamentarios ocupados por mujeres. La cifra mundial de la UIP incluye todas las cámaras. El mapa muestra otra medida por país: la del Banco Mundial, que cuenta solo la cámara baja o única."
+     ],
+     [
+      "Cómo leerlo",
+      "Escaños no es poder: no mide ministerios, liderazgo ni resultados de las políticas. Es la cara más visible del cambio."
+     ]
+    ],
+    "right": [
+     [
+      "Situación",
+      "Las mujeres ocupan el 27,5 % de los escaños parlamentarios del mundo (UIP, enero de 2026), cinco puntos más que en 2016, pero en el último año el avance fue de apenas 0,3 puntos. En 2024 había más mujeres que hombres en la educación superior a escala mundial, pero la brecha salarial, el trabajo de cuidados no pagado y la representación en el poder cambian despacio. En 2000 ninguna jurisdicción permitía el matrimonio entre personas del mismo sexo; en junio de 2025 ya lo permitían 39, según Pew. Pero en mayo de 2026, 65 Estados miembros de la ONU penalizaban los actos sexuales consentidos entre personas del mismo sexo, y en muchos países cambiar el género en los documentos todavía exige un diagnóstico médico o una intervención quirúrgica. En 2025, en 120 países, una mediana del 40 % decía que su ciudad o zona era un buen lugar para vivir para gais y lesbianas, y un 44 % decía que no; en 2007 era el 23 % (Gallup). La brecha entre regiones es enorme: 84 % en Norteamérica, 12 % en África subsahariana y 5 % en la antigua Unión Soviética. Sobre las personas trans, en 23 países encuestados por Ipsos en 2025, el 71 % apoyaba protegerlas de la discriminación en el empleo, la vivienda y los comercios, pero solo el 22 % apoyaba que las atletas trans compitieran según su identidad de género, diez puntos menos que en 2021. Y la aceptación no sigue el mismo orden en todas partes: un estudio en 23 países encontró que en la mayoría de los países occidentales se acepta más a gais y lesbianas que a personas trans, y en la mayoría de los no occidentales, al revés (Napier, 2025)."
+     ],
+     [
+      "Lo empuja hacia arriba",
+      [
+       "Cuotas y leyes de paridad",
+       "Más mujeres con estudios superiores",
+       "Movimientos sociales y cambio de valores",
+       "Fallos judiciales y reformas legislativas por la igualdad",
+       "Movimientos LGBT+ y cambio generacional de actitudes"
+      ]
+     ],
+     [
+      "Lo frena",
+      [
+       "Reacciones conservadoras y retrocesos legales",
+       "Carga de cuidados no compartida",
+       "Violencia política contra candidatas",
+       "Leyes regresivas y prohibiciones explícitas",
+       "Uso político de la identidad de género como tema de confrontación"
+      ]
+     ],
+     [
+      "Preguntas abiertas",
+      [
+       "¿Se sostendrán los avances ante la polarización?",
+       "¿Cómo se reparte el trabajo de cuidados?",
+       "¿Afectará la IA más a empleos feminizados?"
+      ]
+     ]
+    ],
+    "src": "Fuente: Unión Interparlamentaria (UIP)",
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 22-12-2026"
+   }
+  },
+  {
+   "id": "MT09",
+   "cl": "C02",
+   "cln": "Demografía",
+   "still": {
+    "f": "img/p09",
+    "still": 1,
+    "alt": [
+     "Cremallera «PERFECT MATCH» que no cierra: un lado dice «LIFE · 73.3» y el otro, más corto, «HEALTHY LIFE · 62.8»",
+     "A \"PERFECT MATCH\" zipper that won't close: one side reads \"LIFE · 73.3\", the shorter one \"HEALTHY LIFE · 62.8\""
+    ]
+   },
+   "d": {
+    "col": "#FF1F8E",
+    "url": "https://megatrends.cards/#ficha-mt09/fuentes",
+    "urlS": "megatrends.cards/#ficha-mt09/fuentes",
+    "ed": "Versión Atlas 1 · megatrends.cards",
+    "date": "22-12-2026",
+    "sumL": "En resumen",
+    "scan": "Escanea para ver las fuentes",
+    "scan2": "Referencias, datos y límites de esta megatendencia, en su ficha completa.",
+    "kick": "MT09 · DEMOGRAFÍA",
+    "title": "Salud pública",
+    "def": "Vivimos más años, con enfermedades nuevas y sistemas de salud bajo presión.",
+    "val": "73,3 años",
+    "valSub": "= −0,1 años desde 2019 · Mundo 2023 · Esperanza de vida al nacer",
+    "q": "¿Viviremos más años, o más años enfermos?",
+    "left": [
+     [
+      "Contexto",
+      "En 1950 una persona vivía, en promedio, menos de 50 años. Hoy vive más de 73. Vacunas, agua limpia, antibióticos y mejor alimentación cambiaron la historia humana."
+     ],
+     [
+      "Por qué importa",
+      "Ahora la carga se desplaza: menos muertes por infecciones, más años vividos con enfermedades crónicas como diabetes, cáncer o demencia, y sistemas de salud bajo presión."
+     ],
+     [
+      "Qué mide",
+      "La esperanza de vida al nacer estima cuántos años viviría un recién nacido con las tasas de mortalidad actuales. La esperanza de vida saludable expresa esos años en equivalentes de plena salud."
+     ],
+     [
+      "Cómo leerlo",
+      "Resume la mortalidad de hoy, no predice la vida de nadie, y no distingue años sanos de años con enfermedad."
+     ]
+    ],
+    "right": [
+     [
+      "Situación",
+      "La esperanza de vida mundial llegó a 73,3 años en 2023, casi lo mismo que antes de la pandemia (73,4 en 2019), pero la esperanza de vida saludable es de 62,8 años y se recupera más despacio (OMS). Las enfermedades no transmisibles causan ya el 74 % de las muertes, frente al 58 % en 2000. Ahora pesan más las enfermedades crónicas, la salud mental, la resistencia antimicrobiana y los recortes en ayuda sanitaria."
+     ],
+     [
+      "Lo empuja hacia arriba",
+      [
+       "Menos muertes infantiles",
+       "Vacunas y tratamientos nuevos",
+       "Agua, saneamiento y mejor nutrición"
+      ]
+     ],
+     [
+      "Lo frena",
+      [
+       "Pandemias y brotes",
+       "Obesidad, diabetes y problemas de salud mental",
+       "Resistencia a antibióticos y recortes de ayuda"
+      ]
+     ],
+     [
+      "Preguntas abiertas",
+      [
+       "¿Estamos preparados para la próxima pandemia?",
+       "¿Qué pasará con la ayuda sanitaria global tras los recortes?",
+       "¿Cambiarán los fármacos GLP-1 la epidemia de obesidad?"
+      ]
+     ]
+    ],
+    "src": "Fuente: OMS, Global Health Estimates",
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 22-12-2026"
+   }
+  },
+  {
+   "id": "MT10",
+   "cl": "C02",
+   "cln": "Demografía",
+   "still": {
+    "f": "img/p10",
+    "still": 1,
+    "alt": [
+     "Caja de fósforos «LUXURY CITY LIVING» con las cabezas apretadas y un fósforo atravesado que no cupo",
+     "A \"LUXURY CITY LIVING\" matchbox packed tight, with one match lying across that did not fit"
+    ]
+   },
+   "d": {
+    "col": "#FF1F8E",
+    "url": "https://megatrends.cards/#ficha-mt10/fuentes",
+    "urlS": "megatrends.cards/#ficha-mt10/fuentes",
+    "ed": "Versión Atlas 1 · megatrends.cards",
+    "date": "22-12-2026",
+    "sumL": "En resumen",
+    "scan": "Escanea para ver las fuentes",
+    "scan2": "Referencias, datos y límites de esta megatendencia, en su ficha completa.",
+    "kick": "MT10 · DEMOGRAFÍA",
+    "title": "Desarrollo urbano",
+    "def": "Más de la mitad de la humanidad vive en zonas urbanas, y la proporción sigue subiendo.",
+    "val": "58 %",
+    "valSub": "▲ +3 pts en 10 años · Mundo 2025 · Población urbana",
+    "q": "¿Cómo viviremos en ciudades cada vez más pobladas?",
+    "left": [
+     [
+      "Contexto",
+      "Más de la mitad de la humanidad vive en zonas urbanas, y la proporción sigue subiendo. Las ciudades concentran trabajo, ideas, emisiones y desigualdad."
+     ],
+     [
+      "Por qué importa",
+      "El crecimiento urbano de este siglo ocurre sobre todo en África y Asia, y muchas de las ciudades que crecen más rápido son pequeñas o medianas. En buena parte, ese crecimiento viene de nacimientos en las propias ciudades, no solo de la migración."
+     ],
+     [
+      "Qué mide",
+      "El porcentaje de la población que vive en zonas urbanas, según la definición de cada país."
+     ],
+     [
+      "Cómo leerlo",
+      "Cuánta gente vive en ciudades depende de cómo se cuente. Con el método común de la ONU, en 2025 el 45 % de la población vivía en ciudades y el 81 % en ciudades o pueblos. El mapa usa las definiciones nacionales de zona urbana."
+     ]
+    ],
+    "right": [
+     [
+      "Situación",
+      "En 2025 el 58 % de la población mundial vivía en zonas urbanas, más de tres puntos porcentuales por encima de 2015 (Banco Mundial). De aquí a 2050, siete países de África y Asia concentrarán más de la mitad del aumento previsto de la población de las ciudades del mundo. Las ciudades concentran oportunidades y emisiones, y son las primeras en sufrir calor extremo e inundaciones."
+     ],
+     [
+      "Lo empuja hacia arriba",
+      [
+       "Migración del campo a la ciudad",
+       "Más oportunidades de empleo y mayores ingresos en las ciudades",
+       "Crecimiento natural más rápido en zonas urbanas que en zonas rurales"
+      ]
+     ],
+     [
+      "Lo frena",
+      [
+       "Ciudades caras y vivienda inaccesible",
+       "Teletrabajo que lleva a mudarse de la ciudad al campo",
+       "Desastres que obligan a dejar zonas urbanas"
+      ]
+     ],
+     [
+      "Preguntas abiertas",
+      [
+       "¿Cómo se adaptan las ciudades al calor extremo?",
+       "¿Habrá vivienda digna para mil millones más?",
+       "¿Seguirá el trabajo remoto cambiando la geografía?"
+      ]
+     ]
+    ],
+    "src": "Fuente: Banco Mundial (WDI)",
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 22-12-2026"
+   }
+  },
+  {
+   "id": "MT11",
+   "cl": "C02",
+   "cln": "Demografía",
+   "still": {
+    "f": "img/p11",
+    "still": 1,
+    "alt": [
+     "Máquina de garra «CHANCE OF A LIFETIME» llena de pasaportes de distintos países",
+     "A \"CHANCE OF A LIFETIME\" claw machine filled with passports from different countries"
+    ]
+   },
+   "d": {
+    "col": "#FF1F8E",
+    "url": "https://megatrends.cards/#ficha-mt11/fuentes",
+    "urlS": "megatrends.cards/#ficha-mt11/fuentes",
+    "ed": "Versión Atlas 1 · megatrends.cards",
+    "date": "22-12-2026",
+    "sumL": "En resumen",
+    "scan": "Escanea para ver las fuentes",
+    "scan2": "Referencias, datos y límites de esta megatendencia, en su ficha completa.",
+    "kick": "MT11 · DEMOGRAFÍA",
+    "title": "Migración",
+    "def": "Más personas viven fuera del país donde nacieron, por trabajo, conflicto o clima.",
+    "val": "3,7 % de la población",
+    "valSub": "▲ +0,4 pts desde 2015 · Mundo 2024 · Migrantes internacionales",
+    "q": "¿Elegimos dónde vivir o nos toca?",
+    "left": [
+     [
+      "Contexto",
+      "En 2024, 304 millones de personas vivían fuera del país donde nacieron: el 3,7 % de la humanidad. Se mueven por trabajo, por familia, por guerra o porque su tierra ya no da."
+     ],
+     [
+      "Por qué importa",
+      "La migración sostiene economías que envejecen. En 2023, los países de ingreso bajo y medio recibieron en conjunto más remesas que ayuda oficial al desarrollo. A la vez, la migración se ha convertido en uno de los temas que más divide la política."
+     ],
+     [
+      "Qué mide",
+      "Los migrantes internacionales como porcentaje de la población: cuántas personas viven en un país distinto al de su nacimiento."
+     ],
+     [
+      "Cómo leerlo",
+      "Es una foto (cuántos viven fuera), no un flujo (cuántos se mueven cada año), y no distingue por qué se fueron. No mide la migración climática."
+     ]
+    ],
+    "right": [
+     [
+      "Situación",
+      "304 millones de personas, el 3,7 % de la humanidad, vivían fuera de su país de nacimiento en 2024 (ONU DESA). En un recuento que se solapa en parte con el anterior, ACNUR estimó que a mediados de 2026 unos 118 millones de personas vivían desplazadas por guerras, violencia y persecución, dentro o fuera de su país. La migración se ha vuelto un tema político central en Europa, EE. UU. y América Latina, mientras los países que envejecen necesitan trabajadores."
+     ],
+     [
+      "Lo empuja hacia arriba",
+      [
+       "Guerras y crisis (Sudán, Ucrania, Venezuela)",
+       "Diferencias de salario entre países",
+       "Sequías y desastres climáticos"
+      ]
+     ],
+     [
+      "Lo frena",
+      [
+       "Fronteras y políticas más restrictivas",
+       "Mejores salarios en origen que reducen la brecha con los países de destino",
+       "Costo y peligro de las rutas"
+      ]
+     ],
+     [
+      "Preguntas abiertas",
+      [
+       "¿Cuántas personas desplazará el clima?",
+       "¿Cómo integrar migrantes en sociedades que envejecen?",
+       "¿Se convertirá la migración en el gran tema electoral?"
+      ]
+     ]
+    ],
+    "src": "Fuente: ONU DESA vía Banco Mundial (WDI)",
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 22-12-2026"
+   }
+  },
+  {
+   "id": "MT12",
+   "cl": "C03",
+   "cln": "Sociedad",
+   "still": {
+    "f": "img/p12",
+    "still": 1,
+    "alt": [
+     "Calculadora blanca en la que todas las teclas son «=»",
+     "White calculator on which every key is \"=\""
+    ]
+   },
+   "d": {
+    "col": "#FFB800",
+    "url": "https://megatrends.cards/#ficha-mt12/fuentes",
+    "urlS": "megatrends.cards/#ficha-mt12/fuentes",
+    "ed": "Versión Atlas 1 · megatrends.cards",
+    "date": "22-12-2026",
+    "sumL": "En resumen",
+    "scan": "Escanea para ver las fuentes",
+    "scan2": "Referencias, datos y límites de esta megatendencia, en su ficha completa.",
+    "kick": "MT12 · SOCIEDAD",
+    "title": "Educación y conocimiento",
+    "def": "Aprender deja de ser una etapa y se vuelve algo de toda la vida.",
+    "val": "44 % bruto",
+    "valSub": "▲ +7 pts en 10 años · Mundo 2025 · Matrícula en educación superior",
+    "q": "¿Qué merece la pena aprender?",
+    "left": [
+     [
+      "Contexto",
+      "En 1970 un adulto promedio había ido a la escuela menos de cinco años; hoy, más de ocho. Nunca tanta gente había estudiado tanto."
+     ],
+     [
+      "Por qué importa",
+      "Pero ir a la escuela no es aprender: antes de la pandemia, más de la mitad de los niños de países de ingreso bajo y medio no leía bien a los 10 años. Y con la tecnología, aprender se vuelve algo de toda la vida."
+     ],
+     [
+      "Qué mide",
+      "La matrícula en educación superior: estudiantes universitarios y técnicos como porcentaje de la población en edad de cursarla."
+     ],
+     [
+      "Cómo leerlo",
+      "Mide acceso, no calidad ni aprendizaje. Puede superar el 100 % cuando estudian personas mayores o menores que la edad típica."
+     ]
+    ],
+    "right": [
+     [
+      "Situación",
+      "La matrícula en educación superior llegó a cerca del 44 % en 2025, siete puntos más que hace una década (UNESCO vía Banco Mundial). Nunca tanta gente había estudiado. Pero los aprendizajes básicos se estancaron, la pandemia dejó pérdidas que no se recuperan del todo y la IA cambia qué vale la pena aprender y cómo se evalúa."
+     ],
+     [
+      "Lo empuja hacia arriba",
+      [
+       "Familias que invierten en estudios",
+       "Universidades y centros técnicos que ofrecen formación flexible para adultos",
+       "Cursos en línea y formación continua"
+      ]
+     ],
+     [
+      "Lo frena",
+      [
+       "Costo de la matrícula y endeudamiento",
+       "Pobreza y conflictos que sacan a jóvenes del sistema",
+       "Falta de tiempo para formarse por el trabajo y los cuidados"
+      ]
+     ],
+     [
+      "Preguntas abiertas",
+      [
+       "¿Qué habilidades seguirán valiendo con la IA?",
+       "¿Puede la educación cerrar la brecha de aprendizajes?",
+       "¿Cómo se acredita lo que se aprende fuera de la universidad?"
+      ]
+     ]
+    ],
+    "src": "Fuente: UNESCO UIS vía Banco Mundial (WDI)",
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 22-12-2026"
+   }
+  },
+  {
+   "id": "MT13",
+   "cl": "C03",
+   "cln": "Sociedad",
+   "still": {
+    "f": "img/p13",
+    "still": 1,
+    "alt": [
+     "Credencial laboral que dice «EMPLOYED» y «ACTIVE», con la batería «WELL-BEING» casi vacía",
+     "Work badge reading \"EMPLOYED\" and \"ACTIVE\", with its \"WELL-BEING\" battery nearly empty"
+    ]
+   },
+   "d": {
+    "col": "#FFB800",
+    "url": "https://megatrends.cards/#ficha-mt13/fuentes",
+    "urlS": "megatrends.cards/#ficha-mt13/fuentes",
+    "ed": "Versión Atlas 1 · megatrends.cards",
+    "date": "22-12-2026",
+    "sumL": "En resumen",
+    "scan": "Escanea para ver las fuentes",
+    "scan2": "Referencias, datos y límites de esta megatendencia, en su ficha completa.",
+    "kick": "MT13 · SOCIEDAD",
+    "title": "Trabajo",
+    "def": "La tecnología y los cambios demográficos transforman los trabajos que existen, quién los hace y cómo se hacen.",
+    "val": "58,1 %",
+    "valSub": "= +0,1 pts en 10 años · Mundo 2025 · Relación empleo-población",
+    "q": "¿Bastará con tener empleo para vivir?",
+    "left": [
+     [
+      "Contexto",
+      "La automatización, las plataformas, el envejecimiento de la fuerza laboral y la inteligencia artificial cambian quién trabaja y cómo."
+     ],
+     [
+      "Por qué importa",
+      "En muchas economías avanzadas, los empleos de salario medio han perdido peso frente a los de salario alto y bajo. Aun así, la evidencia muestra que la tecnología transforma el trabajo más de lo que lo elimina."
+     ],
+     [
+      "Qué mide",
+      "La relación empleo-población: el porcentaje de personas en edad de trabajar (15 años o más) que tiene empleo, incluido el trabajo por cuenta propia."
+     ],
+     [
+      "Cómo leerlo",
+      "No dice nada de la calidad, las horas ni el salario. Un empleo informal y precario cuenta igual que uno estable."
+     ]
+    ],
+    "right": [
+     [
+      "Situación",
+      "En 2025, el 58 % de las personas de 15 años o más tenía empleo, casi la misma proporción que en 2015, según la OIT. Lo que cambia es el tipo de trabajo. La informalidad sigue muy extendida en el Sur global, y las plataformas y el trabajo remoto cambian la forma de trabajar. La IA generativa ya afecta tareas de oficina: uno de cada cuatro trabajadores del mundo tiene una ocupación con algún grado de exposición a ella, aunque la mayoría de esos empleos se transformará más de lo que desaparecerá (OIT, 2025)."
+     ],
+     [
+      "Lo empuja hacia arriba",
+      [
+       "Automatización e IA que cambian las tareas",
+       "Envejecimiento y jubilaciones",
+       "Más mujeres en el mercado laboral y más empleo en servicios y cuidados"
+      ]
+     ],
+     [
+      "Lo frena",
+      [
+       "Adopción lenta y costosa de la tecnología",
+       "Regulación laboral y negociación colectiva que ordenan el ritmo del cambio",
+       "Escasez de habilidades"
+      ]
+     ],
+     [
+      "Preguntas abiertas",
+      [
+       "¿Creará la IA más empleos de los que destruye?",
+       "¿Cómo se protege a los trabajadores de plataforma?",
+       "¿Hacia la semana de cuatro días?"
+      ]
+     ]
+    ],
+    "src": "Fuente: OIT (estimación modelada) vía Banco Mundial (WDI)",
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 22-12-2026"
+   }
+  },
+  {
+   "id": "MT14",
+   "cl": "C03",
+   "cln": "Sociedad",
+   "still": {
+    "f": "img/p14",
+    "still": 1,
+    "alt": [
+     "Almohada «SLEEP MODE» con un interruptor cuyas dos posiciones dicen «ONLINE»",
+     "A \"SLEEP MODE\" pillow with a switch whose two positions both read \"ONLINE\""
+    ]
+   },
+   "d": {
+    "col": "#FFB800",
+    "url": "https://megatrends.cards/#ficha-mt14/fuentes",
+    "urlS": "megatrends.cards/#ficha-mt14/fuentes",
+    "ed": "Versión Atlas 1 · megatrends.cards",
+    "date": "22-12-2026",
+    "sumL": "En resumen",
+    "scan": "Escanea para ver las fuentes",
+    "scan2": "Referencias, datos y límites de esta megatendencia, en su ficha completa.",
+    "kick": "MT14 · SOCIEDAD",
+    "title": "Virtualización y ubicuidad",
+    "def": "Cada vez más vida pasa por pantallas y redes, en cualquier lugar.",
+    "val": "76 %",
+    "valSub": "▲ +32 pts en 10 años · Mundo 2026 · Usuarios de internet",
+    "q": "¿Podemos estar conectados sin estar siempre disponibles?",
+    "left": [
+     [
+      "Contexto",
+      "En 2005 había mil millones de personas en internet. En 2026 son unos 6.300 millones. Trabajo, estudio, dinero, amistad y política pasan por una pantalla, en cualquier lugar."
+     ],
+     [
+      "Por qué importa",
+      "La brecha ya no es solo conectarse: es la velocidad, el costo, las habilidades y lo que cada uno puede hacer en línea. Casi una de cada cuatro personas sigue fuera: en los países de ingreso alto usa internet el 93 % de la población; en los de ingreso bajo, el 32 %."
+     ],
+     [
+      "Qué mide",
+      "El porcentaje de la población que usó internet en los últimos tres meses, desde cualquier dispositivo y lugar."
+     ],
+     [
+      "Cómo leerlo",
+      "Estar conectado no es inclusión digital. Una conexión lenta y cara por el teléfono cuenta igual que la fibra óptica."
+     ]
+    ],
+    "right": [
+     [
+      "Situación",
+      "Más de tres de cada cuatro personas usan internet (76 % en 2026, UIT), frente a menos de la mitad en 2016. En los países de ingreso bajo y medio, miles de millones de personas acceden a internet desde el celular. Aun así, unos 2.000 millones siguen desconectados, y la vida en pantalla abre preguntas sobre atención, salud mental de adolescentes y quién controla las plataformas."
+     ],
+     [
+      "Lo empuja hacia arriba",
+      [
+       "Teléfonos inteligentes baratos",
+       "Redes 4G y 5G, y satélites",
+       "Servicios públicos y pagos digitales"
+      ]
+     ],
+     [
+      "Lo frena",
+      [
+       "Costo de los datos en países pobres",
+       "Falta de electricidad y alfabetización digital",
+       "Censura y cortes de internet"
+      ]
+     ],
+     [
+      "Preguntas abiertas",
+      [
+       "¿Cuándo se conectará el último cuarto de la humanidad?",
+       "¿Cómo afecta la vida en pantalla a niñas, niños y adolescentes?",
+       "¿Quién gobierna las plataformas?"
+      ]
+     ]
+    ],
+    "src": "Fuente: UIT",
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 22-12-2026"
+   }
+  },
+  {
+   "id": "MT15",
+   "cl": "C03",
+   "cln": "Sociedad",
+   "still": {
+    "f": "img/p15",
+    "still": 1,
+    "alt": [
+     "Carrito de supermercado lleno de hierro, caliza, arena, madera, algodón y carbón, con una pantalla de kilos por persona",
+     "Shopping cart full of iron ore, limestone, sand, wood, cotton and coal, with a kilos-per-person display"
+    ]
+   },
+   "d": {
+    "col": "#FFB800",
+    "url": "https://megatrends.cards/#ficha-mt15/fuentes",
+    "urlS": "megatrends.cards/#ficha-mt15/fuentes",
+    "ed": "Versión Atlas 1 · megatrends.cards",
+    "date": "22-12-2026",
+    "sumL": "En resumen",
+    "scan": "Escanea para ver las fuentes",
+    "scan2": "Referencias, datos y límites de esta megatendencia, en su ficha completa.",
+    "kick": "MT15 · SOCIEDAD",
+    "title": "Consumo",
+    "def": "Usamos más materiales que nunca, aunque crecen otras formas de usar y compartir.",
+    "val": "13,8 t",
+    "valSub": "▲ +2,0 t en 10 años · Mundo 2022 · Huella material por persona",
+    "q": "¿Quién decide cuánto es suficiente?",
+    "left": [
+     [
+      "Contexto",
+      "Nunca la humanidad había extraído y usado tantos materiales: minerales, metales, combustibles y biomasa. Desde el año 2000, la huella material por persona pasó de 9 a casi 14 toneladas al año."
+     ],
+     [
+      "Por qué importa",
+      "La eficiencia mejora, pero no alcanza: el consumo total sigue creciendo. Al mismo tiempo surgen otras formas de usar, reparar y compartir que todavía no cambian la curva."
+     ],
+     [
+      "Qué mide",
+      "La huella material por persona: todas las materias primas extraídas en el mundo para producir lo que consume un país, incluidas las que vienen en productos importados. El mapa muestra otra medida por país: el gasto de consumo de los hogares por persona, en dólares constantes de 2015."
+     ],
+     [
+      "Cómo leerlo",
+      "Las toneladas son una medida de presión sobre el planeta, no del daño. Si solo miramos la extracción nacional, las importaciones pueden ocultar parte de la presión; la huella también cuenta las materias primas extraídas en el extranjero."
+     ]
+    ],
+    "right": [
+     [
+      "Situación",
+      "Según el PNUMA, la huella material mundial pasó de 9 toneladas por persona en 2000 a casi 14 en 2022; solo entre 2012 y 2022 aumentó en dos toneladas por persona. La extracción mundial de materiales se ha triplicado desde 1970. En 2022, la huella por persona fue de 23,3 toneladas en los países de ingreso alto, 23,8 en los de ingreso medio alto y 3,1 en los de ingreso bajo, y la creciente clase media de Asia y África quiere, con razón, vivir mejor."
+     ],
+     [
+      "Lo empuja hacia arriba",
+      [
+       "Más clase media y más construcción",
+       "Ciudades e infraestructura nuevas",
+       "Moda rápida y productos de vida corta"
+      ]
+     ],
+     [
+      "Lo frena",
+      [
+       "Reciclaje y economía circular",
+       "Servicios en vez de cosas (alquilar, compartir)",
+       "Diseño más eficiente y duradero"
+      ]
+     ],
+     [
+      "Preguntas abiertas",
+      [
+       "¿Se puede crecer usando menos materiales?",
+       "¿Cuánto cambiará el consumo de la clase media global?",
+       "¿Funcionarán las leyes de reparación y reciclaje?"
+      ]
+     ]
+    ],
+    "src": "Fuente: PNUMA (ODS 12.2.1) vía Our World in Data",
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 22-12-2026"
+   }
+  },
+  {
+   "id": "MT16",
+   "cl": "C03",
+   "cln": "Sociedad",
+   "still": {
+    "f": "img/p16",
+    "still": 1,
+    "alt": [
+     "Lasaña de microondas «SERVES 1» con una vela de cumpleaños encendida",
+     "A \"SERVES 1\" microwave lasagna with a lit birthday candle"
+    ]
+   },
+   "d": {
+    "col": "#FFB800",
+    "url": "https://megatrends.cards/#ficha-mt16/fuentes",
+    "urlS": "megatrends.cards/#ficha-mt16/fuentes",
+    "ed": "Versión Atlas 1 · megatrends.cards",
+    "date": "22-12-2026",
+    "sumL": "En resumen",
+    "scan": "Escanea para ver las fuentes",
+    "scan2": "Referencias, datos y límites de esta megatendencia, en su ficha completa.",
+    "kick": "MT16 · SOCIEDAD",
+    "title": "Soledad y nuevos hogares",
+    "def": "Más gente vive sola y aparecen nuevas formas de familia y convivencia.",
+    "val": "",
+    "valSub": "",
+    "q": "¿Con quién contamos cuando vivimos solos?",
+    "left": [
+     [
+      "Contexto",
+      "Los hogares se achican en casi todo el mundo: menos hijos, parejas más tardías, vidas más largas. Más gente vive sola, y aparecen nuevas formas de familia y convivencia."
+     ],
+     [
+      "Por qué importa",
+      "Vivir solo no es estar solo, pero ambas cosas importan: según la OMS, una de cada seis personas en el mundo se siente sola, y en los países de ingreso bajo la proporción es más del doble que en los de ingreso alto. En Suiza, el 37 % de los hogares eran unipersonales en 2023 (Oficina Federal de Estadística); en Camboya, el último dato de la serie del mapa es del 3,4 % en 2014."
+     ],
+     [
+      "Qué mide",
+      "El porcentaje de hogares formados por una sola persona, a partir de censos y encuestas de cada país."
+     ],
+     [
+      "Cómo leerlo",
+      "Vivir solo, sentirse solo y no tener apoyo son cosas distintas. El año de referencia varía entre países."
+     ]
+    ],
+    "right": [
+     [
+      "Situación",
+      "Los hogares de una sola persona crecen en casi todo el mundo. En 2018, más de cuatro de cada diez hogares eran unipersonales en Noruega, Dinamarca, Finlandia y Suecia; en 2025, casi la mitad de los hogares de Finlandia (47,9 %) eran de un solo adulto sin hijos (Eurostat). Vivir solo no es lo mismo que estar solo, pero la soledad pesa: la OMS estima que una de cada seis personas se siente sola y la vincula con más de 870.000 muertes al año. Se forman hogares nuevos y distintos: familias pequeñas, parejas sin hijos, convivencias elegidas."
+     ],
+     [
+      "Lo empuja hacia arriba",
+      [
+       "Envejecimiento y viudez",
+       "Más ingresos e independencia",
+       "Menos matrimonios y más tarde",
+       "Expansión de la vivienda colaborativa y otras formas de convivencia elegida"
+      ]
+     ],
+     [
+      "Lo frena",
+      [
+       "Vivienda cara que obliga a compartir",
+       "Hogares de varias generaciones"
+      ]
+     ],
+     [
+      "Preguntas abiertas",
+      [
+       "¿Es la soledad una crisis de salud pública?",
+       "¿Cómo diseñar ciudades y viviendas para estar juntos?",
+       "¿Llenarán los acompañantes de IA ese vacío?"
+      ]
+     ]
+    ],
+    "src": "Fuente: OWID a partir de Eurostat, la ONU y otras fuentes",
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 22-12-2026"
+   }
+  },
+  {
+   "id": "MT17",
+   "cl": "C04",
+   "cln": "Tecnología",
+   "still": {
+    "f": "img/p17",
+    "still": 1,
+    "alt": [
+     "Tecla «ASK» sobre una pila de placas de cómputo",
+     "An \"ASK\" key on top of a stack of computer boards"
+    ]
+   },
+   "d": {
+    "col": "#1F6BFF",
+    "url": "https://megatrends.cards/#ficha-mt17/fuentes",
+    "urlS": "megatrends.cards/#ficha-mt17/fuentes",
+    "ed": "Versión Atlas 1 · megatrends.cards",
+    "date": "22-12-2026",
+    "sumL": "En resumen",
+    "scan": "Escanea para ver las fuentes",
+    "scan2": "Referencias, datos y límites de esta megatendencia, en su ficha completa.",
+    "kick": "MT17 · TECNOLOGÍA",
+    "title": "Inteligencia artificial",
+    "def": "Máquinas que aprenden hacen tareas que antes solo hacían personas.",
+    "val": "26,7 log₁₀ FLOP",
+    "valSub": "▲ +6,1 en 10 años · Mundo 2025 · Cómputo de entrenamiento del mayor modelo registrado (log₁₀ FLOP)",
+    "q": "¿Qué hay detrás de cada respuesta?",
+    "left": [
+     [
+      "Contexto",
+      "Máquinas que aprenden de datos ya escriben, traducen, programan, diagnostican y crean imágenes. Hoy podemos hacer muchas de estas tareas desde el teléfono."
+     ],
+     [
+      "Por qué importa",
+      "Detrás hay una carrera de escala: según Epoch AI, desde 2020 el cómputo para entrenar los modelos de lenguaje más avanzados se ha multiplicado, en promedio, por cinco cada año. Energía, chips y dinero son ahora los límites, y la pregunta es qué hará esa capacidad con el trabajo, la ciencia y el poder."
+     ],
+     [
+      "Qué mide",
+      "El cómputo de entrenamiento del mayor modelo de IA registrado hasta cada año, en operaciones de coma flotante (FLOP), en escala logarítmica."
+     ],
+     [
+      "Cómo leerlo",
+      "Cada punto más en la escala significa 10 veces más cómputo. Es un insumo, no una medida de inteligencia ni de cuánta gente usa la IA."
+     ]
+    ],
+    "right": [
+     [
+      "Situación",
+      "Epoch AI estima que entrenar uno de los modelos más avanzados de 2025 requirió unos 500 cuatrillones de operaciones de coma flotante. La IA generativa se volvió en pocos años de uso masivo. Lo incierto ya no es si cambiará el trabajo y el conocimiento, sino a qué velocidad y para quién."
+     ],
+     [
+      "Lo empuja hacia arriba",
+      [
+       "Inversión masiva en chips y centros de datos",
+       "Mejores algoritmos y más datos",
+       "Competencia entre EE. UU. y China"
+      ]
+     ],
+     [
+      "Lo frena",
+      [
+       "Límites de energía y de chips",
+       "Regulación y litigios",
+       "Datos de calidad que se agotan"
+      ]
+     ],
+     [
+      "Preguntas abiertas",
+      [
+       "¿Qué tan rápido seguirán mejorando los modelos?",
+       "¿Quién se queda con el valor que crea la IA?",
+       "¿Cómo se gobierna una tecnología tan poderosa?"
+      ]
+     ]
+    ],
+    "src": "Fuente: Epoch AI vía Our World in Data",
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 22-12-2026"
+   }
+  },
+  {
+   "id": "MT18",
+   "cl": "C04",
+   "cln": "Tecnología",
+   "still": {
+    "f": "img/p18",
+    "still": 1,
+    "alt": [
+     "Dispensador de panal que llena un frasco «PURE INSIGHT · 100% USER GENERATED»",
+     "Honeycomb dispenser filling a \"PURE INSIGHT · 100% USER GENERATED\" jar"
+    ]
+   },
+   "d": {
+    "col": "#1F6BFF",
+    "url": "https://megatrends.cards/#ficha-mt18/fuentes",
+    "urlS": "megatrends.cards/#ficha-mt18/fuentes",
+    "ed": "Versión Atlas 1 · megatrends.cards",
+    "date": "22-12-2026",
+    "sumL": "En resumen",
+    "scan": "Escanea para ver las fuentes",
+    "scan2": "Referencias, datos y límites de esta megatendencia, en su ficha completa.",
+    "kick": "MT18 · TECNOLOGÍA",
+    "title": "Revolución de los datos",
+    "def": "Casi todo lo que hacemos deja datos, y quien los tiene gana poder.",
+    "val": "20,1 por 100 hab.",
+    "valSub": "▲ +8,8 en 10 años · Mundo 2025 · Banda ancha fija",
+    "q": "¿Para quién trabajan tus datos?",
+    "left": [
+     [
+      "Contexto",
+      "Casi todo lo que hacemos deja datos: compras, trayectos, mensajes, búsquedas, latidos. La capacidad mundial de guardar información pasó de 2,6 exabytes en 1986 a 4,6 zettabytes en 2014, y sigue creciendo."
+     ],
+     [
+      "Por qué importa",
+      "Los datos se convirtieron en materia prima de la economía y en fuente de poder: quien los tiene puede predecir, vender, vigilar o mejorar servicios. La conexión de alta velocidad es la tubería por la que fluyen."
+     ],
+     [
+      "Qué mide",
+      "Las suscripciones a banda ancha fija por cada 100 habitantes, como aproximación a la infraestructura de datos de cada país."
+     ],
+     [
+      "Cómo leerlo",
+      "Mide conexiones fijas, no el uso móvil ni la cantidad de datos. Datos guardados, creados y transmitidos son medidas distintas."
+     ]
+    ],
+    "right": [
+     [
+      "Situación",
+      "En 2025 había unas 20 suscripciones de banda ancha fija por cada 100 personas, frente a 11 en 2015 (UIT). Casi todo lo que hacemos deja datos. En 2025, los centros de datos consumieron alrededor del 1,5 % de la electricidad mundial, y la Agencia Internacional de la Energía prevé que su consumo eléctrico casi se duplique para 2030, sobre todo por la IA. Los datos son infraestructura, poder económico y también riesgo."
+     ],
+     [
+      "Lo empuja hacia arriba",
+      [
+       "Fibra óptica y redes móviles más rápidas",
+       "Nube, sensores e internet de las cosas",
+       "Demanda de la IA"
+      ]
+     ],
+     [
+      "Lo frena",
+      [
+       "Costo del despliegue en zonas rurales",
+       "Restricciones a la recogida y transferencia de datos",
+       "Ciberataques que frenan la confianza"
+      ]
+     ],
+     [
+      "Preguntas abiertas",
+      [
+       "¿Quién es dueño de los datos personales?",
+       "¿Puede la red eléctrica sostener tantos centros de datos?",
+       "¿Se fragmentará internet por país?"
+      ]
+     ]
+    ],
+    "src": "Fuente: UIT vía Banco Mundial (WDI)",
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 22-12-2026"
+   }
+  },
+  {
+   "id": "MT19",
+   "cl": "C04",
+   "cln": "Tecnología",
+   "still": {
+    "f": "img/p19",
+    "still": 1,
+    "alt": [
+     "Berenjena con un selector «CUSTOM SETTINGS» y una etiqueta «GENE-EDITED · PATENTED · LOT 019»",
+     "Eggplant with a \"CUSTOM SETTINGS\" slider and a \"GENE-EDITED · PATENTED · LOT 019\" sticker"
+    ]
+   },
+   "d": {
+    "col": "#1F6BFF",
+    "url": "https://megatrends.cards/#ficha-mt19/fuentes",
+    "urlS": "megatrends.cards/#ficha-mt19/fuentes",
+    "ed": "Versión Atlas 1 · megatrends.cards",
+    "date": "22-12-2026",
+    "sumL": "En resumen",
+    "scan": "Escanea para ver las fuentes",
+    "scan2": "Referencias, datos y límites de esta megatendencia, en su ficha completa.",
+    "kick": "MT19 · TECNOLOGÍA",
+    "title": "Biotecnología",
+    "def": "Leer el ADN se ha abaratado, y editarlo abre nuevas posibilidades en medicina, alimentos y materiales.",
+    "val": "2,60 % del PIB",
+    "valSub": "▲ +0,62 pts en 10 años · Mundo 2023 · Gasto en I+D",
+    "q": "¿Quién decide qué se edita y quién se beneficia?",
+    "left": [
+     [
+      "Contexto",
+      "El NHGRI estima que secuenciar un genoma humano costaba unos 9,4 millones de dólares en enero de 2007 y 525 dólares en mayo de 2022. Leer la vida se volvió barato y editarla, posible, y eso cambia la medicina, los alimentos y los materiales."
+     ],
+     [
+      "Por qué importa",
+      "Terapias génicas, vacunas de ARN, cultivos más resistentes, microbios que fabrican: la biotecnología avanza, pero su acceso es desigual y sus riesgos exigen reglas nuevas."
+     ],
+     [
+      "Qué mide",
+      "El gasto en investigación y desarrollo como porcentaje del PIB, como aproximación a la capacidad de cada país para innovar en ciencia."
+     ],
+     [
+      "Cómo leerlo",
+      "Incluye toda la I+D, no solo biotecnología. Un genoma barato no significa acceso clínico equitativo."
+     ]
+    ],
+    "right": [
+     [
+      "Situación",
+      "Según la serie del Banco Mundial, el gasto mundial en investigación y desarrollo representó el 2,6 % del PIB en 2023. En biotecnología llegaron la primera terapia CRISPR aprobada, las vacunas de ARN mensajero y la predicción de la estructura de las proteínas mediante IA, reconocida con la mitad del Nobel de Química de 2024. La capacidad de editar la vida avanza más rápido que las reglas para usarla."
+     ],
+     [
+      "Lo empuja hacia arriba",
+      [
+       "IA aplicada a la biología",
+       "Inversión pública y privada en salud",
+       "Secuenciación genética cada vez más barata"
+      ]
+     ],
+     [
+      "Lo frena",
+      [
+       "Recortes en ciencia pública",
+       "Costos y tiempos de aprobación",
+       "Rechazo social y riesgos de bioseguridad"
+      ]
+     ],
+     [
+      "Preguntas abiertas",
+      [
+       "¿Llegarán estas terapias a quien las necesita?",
+       "¿Cómo se regula la edición genética?",
+       "¿Puede la IA acelerar el descubrimiento de fármacos?"
+      ]
+     ]
+    ],
+    "src": "Fuente: UNESCO UIS vía Banco Mundial (WDI)",
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 22-12-2026"
+   }
+  },
+  {
+   "id": "MT20",
+   "cl": "C04",
+   "cln": "Tecnología",
+   "still": {
+    "f": "img/p20",
+    "still": 1,
+    "alt": [
+     "Dispensador de turnos «FIRST COME, FIRST SERVED» que entrega boletos «ORBIT SLOT No.»",
+     "A \"FIRST COME, FIRST SERVED\" ticket dispenser handing out \"ORBIT SLOT No.\" tickets"
+    ]
+   },
+   "d": {
+    "col": "#1F6BFF",
+    "url": "https://megatrends.cards/#ficha-mt20/fuentes",
+    "urlS": "megatrends.cards/#ficha-mt20/fuentes",
+    "ed": "Versión Atlas 1 · megatrends.cards",
+    "date": "22-12-2026",
+    "sumL": "En resumen",
+    "scan": "Escanea para ver las fuentes",
+    "scan2": "Referencias, datos y límites de esta megatendencia, en su ficha completa.",
+    "kick": "MT20 · TECNOLOGÍA",
+    "title": "El hombre y el espacio",
+    "def": "El espacio deja de ser solo de los Estados: satélites, empresas y nuevas misiones.",
+    "val": "4510 objetos al año",
+    "valSub": "▲ +4288 en 10 años · Mundo 2025 · Objetos lanzados al espacio",
+    "q": "¿De quién es el cielo?",
+    "left": [
+     [
+      "Contexto",
+      "El espacio dejó de ser solo de los Estados. Empresas privadas lanzan constelaciones de miles de satélites para internet, observación de la Tierra y navegación."
+     ],
+     [
+      "Por qué importa",
+      "En 2025 se lanzaron más de 4.500 objetos al espacio, frente a 86 en 2001. La órbita baja se llena, y con ella el riesgo de basura espacial y colisiones."
+     ],
+     [
+      "Qué mide",
+      "El número anual de objetos lanzados al espacio según el registro de la ONU. Si un país lanza un objeto por encargo de otro, el mapa lo atribuye al que lo encargó."
+     ],
+     [
+      "Cómo leerlo",
+      "Contar objetos no mide su valor económico ni el riesgo de colisión. Un solo cohete puede poner decenas de satélites en órbita."
+     ]
+    ],
+    "right": [
+     [
+      "Situación",
+      "En 2025 se lanzaron al espacio 4.510 objetos, un récord: el máximo anterior era de 2.903, en 2023 (UNOOSA vía Our World in Data). La mayoría son satélites de constelaciones privadas de internet, y a finales de 2025 había unos 12.000 satélites activos, frente a unos 1.200 en 2015. El espacio se volvió infraestructura cotidiana (GPS, clima, comunicaciones) y también escenario militar, con un riesgo creciente de basura orbital."
+     ],
+     [
+      "Lo empuja hacia arriba",
+      [
+       "Cohetes reutilizables y lanzamientos baratos",
+       "Constelaciones de internet satelital",
+       "Programas espaciales de más países"
+      ]
+     ],
+     [
+      "Lo frena",
+      [
+       "Saturación de órbitas y basura espacial",
+       "Demoras en las autorizaciones y en los acuerdos de coordinación orbital",
+       "Costo e incidentes de lanzamiento"
+      ]
+     ],
+     [
+      "Preguntas abiertas",
+      [
+       "¿Quién pone las reglas en la órbita baja?",
+       "¿Hay riesgo de un efecto cascada de basura (síndrome de Kessler)?",
+       "¿Volveremos a la Luna para quedarnos?"
+      ]
+     ]
+    ],
+    "src": "Fuente: UNOOSA vía Our World in Data",
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 22-12-2026"
+   }
+  },
+  {
+   "id": "MT21",
+   "cl": "C05",
+   "cln": "Economía",
+   "still": {
+    "f": "img/p21",
+    "still": 1,
+    "alt": [
+     "Sillón de cuero «SEAT OF WORLD POWER», envuelto en plástico, sobre un robot de carga que dice «RELOCATING»",
+     "Plastic-wrapped \"SEAT OF WORLD POWER\" leather armchair on a cargo robot that reads \"RELOCATING\""
+    ]
+   },
+   "d": {
+    "col": "#00B8D4",
+    "url": "https://megatrends.cards/#ficha-mt21/fuentes",
+    "urlS": "megatrends.cards/#ficha-mt21/fuentes",
+    "ed": "Versión Atlas 1 · megatrends.cards",
+    "date": "22-12-2026",
+    "sumL": "En resumen",
+    "scan": "Escanea para ver las fuentes",
+    "scan2": "Referencias, datos y límites de esta megatendencia, en su ficha completa.",
+    "kick": "MT21 · ECONOMÍA",
+    "title": "Desplazamiento del poder económico",
+    "def": "El centro de gravedad de la economía mundial se mueve hacia Asia.",
+    "val": "47,0 %",
+    "valSub": "▲ +5,1 pts en 10 años · Mundo 2026 · Participación de Asia y el Pacífico en el PIB mundial (PPA)",
+    "q": "¿Cómo cambia el orden mundial cuando cambia su centro económico?",
+    "left": [
+     [
+      "Contexto",
+      "La industrialización desplazó el centro de gravedad de la economía mundial hacia Europa y Norteamérica. Hoy se mueve hacia Asia: la región ya representa casi la mitad del PIB mundial a paridad de poder adquisitivo."
+     ],
+     [
+      "Por qué importa",
+      "El cambio reordena el comercio, las inversiones, las cadenas de suministro y el poder político. Ya no hay un solo centro, sino varios que compiten y se necesitan."
+     ],
+     [
+      "Qué mide",
+      "La participación de Asia y el Pacífico en el PIB mundial medido en paridad de poder adquisitivo (PPA), que compara volúmenes de producción a precios equivalentes. El mapa muestra otra medida por país: el PIB por persona."
+     ],
+     [
+      "Cómo leerlo",
+      "La PPA permite comparar precios entre países. La cuota del PIB refleja el peso de la producción, sin medir la influencia política ni el bienestar por persona. Cambia con cada revisión de precios internacionales."
+     ]
+    ],
+    "right": [
+     [
+      "Situación",
+      "Asia y el Pacífico representan ya cerca del 47 % del PIB mundial a paridad de poder adquisitivo, cinco puntos más que hace una década (FMI, estimación de octubre de 2026). China e India explican la mayor parte. El centro de gravedad económico del mundo se mueve hacia el este y el sur, y con él la influencia en comercio, tecnología y diplomacia."
+     ],
+     [
+      "Lo empuja hacia arriba",
+      [
+       "Crecimiento de India y el Sudeste Asiático",
+       "Industria y tecnología chinas",
+       "Poblaciones jóvenes y urbanización en Asia"
+      ]
+     ],
+     [
+      "Lo frena",
+      [
+       "Envejecimiento y deuda en China",
+       "Aranceles a la producción asiática y traslado de fábricas fuera de la región",
+       "Crecimiento más rápido en otras regiones"
+      ]
+     ],
+     [
+      "Preguntas abiertas",
+      [
+       "¿Será India el próximo gran motor?",
+       "¿Cómo cambia el orden internacional con este giro?",
+       "¿Qué lugar tendrán América Latina y África?"
+      ]
+     ]
+    ],
+    "src": "Fuente: FMI, World Economic Outlook (octubre de 2026)",
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 22-12-2026"
+   }
+  },
+  {
+   "id": "MT22",
+   "cl": "C05",
+   "cln": "Economía",
+   "still": {
+    "f": "img/p22",
+    "still": 1,
+    "alt": [
+     "Torre de copas de champaña cuya fila de abajo son vasos de plástico «PUBLIC»",
+     "Champagne tower whose bottom row is plastic cups spelling \"PUBLIC\""
+    ]
+   },
+   "d": {
+    "col": "#00B8D4",
+    "url": "https://megatrends.cards/#ficha-mt22/fuentes",
+    "urlS": "megatrends.cards/#ficha-mt22/fuentes",
+    "ed": "Versión Atlas 1 · megatrends.cards",
+    "date": "22-12-2026",
+    "sumL": "En resumen",
+    "scan": "Escanea para ver las fuentes",
+    "scan2": "Referencias, datos y límites de esta megatendencia, en su ficha completa.",
+    "kick": "MT22 · ECONOMÍA",
+    "title": "Fragilidad económica",
+    "def": "Más deuda y más conexión hacen que una crisis se contagie rápido.",
+    "val": "235 % del PIB",
+    "valSub": "▲ +5 pts desde 2019 · Mundo 2024 · Deuda mundial pública y privada no financiera",
+    "q": "¿Quién termina pagando un riesgo que no eligió?",
+    "left": [
+     [
+      "Contexto",
+      "Gobiernos, empresas y familias acumulan deudas enormes: en 2024, la deuda mundial de gobiernos, empresas no financieras y hogares ascendió a 251 billones de dólares (FMI)."
+     ],
+     [
+      "Por qué importa",
+      "Más deuda y más conexión hacen que una crisis se contagie rápido: lo que empieza en un banco o un país puede recorrer el mundo en semanas. Con tasas de interés más altas, pagarla cuesta más."
+     ],
+     [
+      "Qué mide",
+      "La deuda de gobiernos, empresas no financieras y hogares de todo el mundo como porcentaje del PIB. El mapa muestra otra medida por país: la deuda del gobierno central."
+     ],
+     [
+      "Cómo leerlo",
+      "Un ratio alto no predice una crisis con fecha. Importa quién debe, en qué moneda, a qué plazo y a quién."
+     ]
+    ],
+    "right": [
+     [
+      "Situación",
+      "La deuda mundial llegó al 258 % del PIB en 2020 y bajó a algo más del 235 % en 2024. Tras bajar hasta 2022, la deuda pública mundial volvió a subir y llegó a casi el 93 % del PIB en 2024 (FMI). Las tasas de interés más altas encarecen la deuda: en 2023, unos 3.700 millones de personas vivían en países en desarrollo cuyos gobiernos gastaron más en intereses netos de la deuda que en salud o en educación (UNCTAD, A World of Debt 2026)."
+     ],
+     [
+      "Lo empuja hacia arriba",
+      [
+       "Deuda a corto plazo difícil de refinanciar",
+       "Conexiones financieras que propagan pérdidas",
+       "Tasas de interés altas"
+      ]
+     ],
+     [
+      "Lo frena",
+      [
+       "Reservas de liquidez y capital",
+       "Margen fiscal para responder a las crisis",
+       "Reestructuraciones ordenadas de deuda"
+      ]
+     ],
+     [
+      "Preguntas abiertas",
+      [
+       "¿Hay una crisis de deuda soberana en camino?",
+       "¿Cómo financiar el clima y el envejecimiento a la vez?",
+       "¿Funcionará el nuevo marco para reestructurar deudas?"
+      ]
+     ]
+    ],
+    "src": "Fuente: FMI, Global Debt Database (2025)",
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 22-12-2026"
+   }
+  },
+  {
+   "id": "MT23",
+   "cl": "C05",
+   "cln": "Economía",
+   "still": {
+    "f": "img/p23",
+    "still": 1,
+    "alt": [
+     "Regleta «POWER FOR ALL» con un bloque plateado «PRIORITY ACCESS» junto a una maraña de ladrones con una quemadura",
+     "A \"POWER FOR ALL\" power strip with a silver \"PRIORITY ACCESS\" block next to a scorched tangle of adapters"
+    ]
+   },
+   "d": {
+    "col": "#00B8D4",
+    "url": "https://megatrends.cards/#ficha-mt23/fuentes",
+    "urlS": "megatrends.cards/#ficha-mt23/fuentes",
+    "ed": "Versión Atlas 1 · megatrends.cards",
+    "date": "22-12-2026",
+    "sumL": "En resumen",
+    "scan": "Escanea para ver las fuentes",
+    "scan2": "Referencias, datos y límites de esta megatendencia, en su ficha completa.",
+    "kick": "MT23 · ECONOMÍA",
+    "title": "Desigualdad",
+    "def": "Una parte pequeña concentra una parte grande del ingreso y la riqueza.",
+    "val": "75 %",
+    "valSub": "Mundo 2025 · Riqueza del 10 % con más patrimonio",
+    "q": "¿Cuánta desigualdad es compatible con una democracia?",
+    "left": [
+     [
+      "Contexto",
+      "Una parte pequeña de la población concentra una parte grande del ingreso y la riqueza. En el planeta, el 10 % con mayores ingresos recibe más de la mitad de todo el ingreso."
+     ],
+     [
+      "Por qué importa",
+      "La desigualdad entre países se redujo con el ascenso de Asia, pero dentro de muchos países creció. Pesa sobre la movilidad social, la confianza y la estabilidad política."
+     ],
+     [
+      "Qué mide",
+      "A escala mundial, mide la riqueza que posee el 10 % con mayor patrimonio y el ingreso que recibe el 10 % con mayores ingresos. El mapa muestra otra medida por país: la participación del 10 % superior en el ingreso o el consumo, según la encuesta que recoge el Banco Mundial."
+     ],
+     [
+      "Cómo leerlo",
+      "Son estimaciones que combinan cuentas nacionales, encuestas y datos fiscales. La riqueza es más difícil de medir que el ingreso, y las participaciones mundiales ocultan diferencias en la distribución dentro de cada país."
+     ]
+    ],
+    "right": [
+     [
+      "Situación",
+      "En 2025, el 10 % de los adultos con mayor patrimonio poseía el 75 % de la riqueza personal mundial y la mitad con menor patrimonio, el 2 %; el 10 % con mayores ingresos recibió el 53 % del ingreso mundial (World Inequality Report 2026). La desigualdad entre países se redujo con el ascenso de Asia, pero dentro de muchos países creció. La desigualdad pesa en la confianza, la salud y la política."
+     ],
+     [
+      "Lo empuja hacia arriba",
+      [
+       "Rentas del capital y la tecnología",
+       "Empleo informal y salarios bajos",
+       "Impuestos que favorecen a la riqueza"
+      ]
+     ],
+     [
+      "Lo frena",
+      [
+       "Transferencias sociales y salario mínimo",
+       "Educación y empleo formal",
+       "Impuestos progresivos"
+      ]
+     ],
+     [
+      "Preguntas abiertas",
+      [
+       "¿Llegará un impuesto mínimo global a los grandes patrimonios?",
+       "¿Concentrará la IA aún más la riqueza?",
+       "¿Hasta dónde tolera la democracia la desigualdad?"
+      ]
+     ]
+    ],
+    "src": "Fuente: World Inequality Lab, World Inequality Report 2026",
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 22-12-2026"
+   }
+  },
+  {
+   "id": "MT24",
+   "cl": "C05",
+   "cln": "Economía",
+   "still": {
+    "f": "img/p24",
+    "still": 1,
+    "alt": [
+     "Servicio a la habitación «ALL DAY MENU»: bajo la campana, tres monedas de un dólar en el plato",
+     "\"ALL DAY MENU\" room service: under the cloche, three one-dollar coins on the plate"
+    ]
+   },
+   "d": {
+    "col": "#00B8D4",
+    "url": "https://megatrends.cards/#ficha-mt24/fuentes",
+    "urlS": "megatrends.cards/#ficha-mt24/fuentes",
+    "ed": "Versión Atlas 1 · megatrends.cards",
+    "date": "22-12-2026",
+    "sumL": "En resumen",
+    "scan": "Escanea para ver las fuentes",
+    "scan2": "Referencias, datos y límites de esta megatendencia, en su ficha completa.",
+    "kick": "MT24 · ECONOMÍA",
+    "title": "Pobreza y nuevos horizontes",
+    "def": "Cada vez menos personas viven en pobreza extrema, pero el avance se ha frenado.",
+    "val": "10,1 %",
+    "valSub": "▼ −4,4 pts en 10 años · Mundo 2024 · Pobreza extrema",
+    "q": "¿Bastará lo que nos trajo hasta aquí?",
+    "left": [
+     [
+      "Contexto",
+      "En 1990, algo más de cuatro de cada diez personas vivían en pobreza extrema. Hoy es alrededor de una de cada diez: uno de los mayores logros de la historia humana."
+     ],
+     [
+      "Por qué importa",
+      "Pero el avance se frenó con la pandemia, la inflación y los conflictos, y la pobreza se concentra cada vez más en África subsahariana y en países frágiles."
+     ],
+     [
+      "Qué mide",
+      "El porcentaje de la población que vive con menos de 3 dólares al día, a precios de 2021 ajustados por poder adquisitivo: la línea de pobreza extrema del Banco Mundial."
+     ],
+     [
+      "Cómo leerlo",
+      "La línea cambió en 2025; no se deben unir series con líneas distintas. Tampoco dice cuán por debajo de la línea está la gente."
+     ]
+    ],
+    "right": [
+     [
+      "Situación",
+      "Más de 824 millones de personas, una de cada diez, vivían con menos de 3 dólares al día en 2024 (Banco Mundial). La cifra apenas se ha movido desde la pandemia. En 1990 eran algo más de cuatro de cada diez; aun así, la pobreza se concentra cada vez más en África subsahariana y en países en conflicto."
+     ],
+     [
+      "Lo empuja hacia arriba",
+      [
+       "Crecimiento económico con empleo",
+       "Transferencias de dinero y protección social",
+       "Educación y salud básica"
+      ]
+     ],
+     [
+      "Lo frena",
+      [
+       "Guerras y Estados frágiles",
+       "Choques climáticos y de precios",
+       "Recortes de la ayuda internacional"
+      ]
+     ],
+     [
+      "Preguntas abiertas",
+      [
+       "¿Puede África repetir lo que logró Asia?",
+       "¿Cómo afectará el clima a los más pobres?",
+       "¿Qué pasará con la ayuda tras los recortes de 2025?"
+      ]
+     ]
+    ],
+    "src": "Fuente: Banco Mundial PIP (WDI)",
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 22-12-2026"
+   }
+  },
+  {
+   "id": "MT25",
+   "cl": "C05",
+   "cln": "Economía",
+   "still": {
+    "f": "img/p25",
+    "still": 1,
+    "alt": [
+     "Zapatilla blanca cortada en dos: «MADE IN» en una mitad y «THE WORLD» en la otra",
+     "White sneaker cut in two: \"MADE IN\" on one half and \"THE WORLD\" on the other"
+    ]
+   },
+   "d": {
+    "col": "#00B8D4",
+    "url": "https://megatrends.cards/#ficha-mt25/fuentes",
+    "urlS": "megatrends.cards/#ficha-mt25/fuentes",
+    "ed": "Versión Atlas 1 · megatrends.cards",
+    "date": "22-12-2026",
+    "sumL": "En resumen",
+    "scan": "Escanea para ver las fuentes",
+    "scan2": "Referencias, datos y límites de esta megatendencia, en su ficha completa.",
+    "kick": "MT25 · ECONOMÍA",
+    "title": "Comercio y fragmentación",
+    "def": "El comercio mundial se reorganiza cada vez más en torno a alianzas geopolíticas.",
+    "val": "57 % del PIB",
+    "valSub": "▼ −1 pts en 10 años · Mundo 2024 · Comercio",
+    "q": "¿Qué precio tiene comerciar entre amigos?",
+    "left": [
+     [
+      "Contexto",
+      "Entre 1960 y 2007, el comercio mundial creció, en promedio, más rápido que la economía mundial: fábricas repartidas por el mundo, barcos llenos de contenedores, cadenas de suministro globales."
+     ],
+     [
+      "Por qué importa",
+      "Desde la crisis de 2008 ese impulso se frenó, y guerras, sanciones y rivalidad entre Estados Unidos y China empujan a reorganizar el comercio en torno a alianzas geopolíticas."
+     ],
+     [
+      "Qué mide",
+      "El comercio (exportaciones más importaciones de bienes y servicios) como porcentaje del PIB."
+     ],
+     [
+      "Cómo leerlo",
+      "Lo afectan los precios de las materias primas y cuenta varias veces los insumos que cruzan fronteras. No mide por sí solo la formación de bloques."
+     ]
+    ],
+    "right": [
+     [
+      "Situación",
+      "El comercio equivalió al 57 % del PIB mundial en 2024, frente al 58 % en 2014 (Banco Mundial). Suben los aranceles, los controles a la tecnología y la búsqueda de proveedores «amigos»: las alianzas políticas pesan cada vez más a la hora de elegir socios comerciales."
+     ],
+     [
+      "Lo empuja hacia arriba",
+      [
+       "Aranceles y guerras comerciales",
+       "Controles a chips y minerales críticos",
+       "Relocalización cerca de casa o entre países aliados"
+      ]
+     ],
+     [
+      "Lo frena",
+      [
+       "Costo de duplicar las cadenas de suministro",
+       "Comercio de servicios digitales que cruza bloques",
+       "Acuerdos comerciales amplios y reglas de la OMC"
+      ]
+     ],
+     [
+      "Preguntas abiertas",
+      [
+       "¿Hacia dos bloques económicos?",
+       "¿Quién gana con la relocalización?",
+       "¿Sobrevivirá la OMC como árbitro?"
+      ]
+     ]
+    ],
+    "src": "Fuente: Banco Mundial y OCDE (WDI)",
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 22-12-2026"
+   }
+  },
+  {
+   "id": "MT26",
+   "cl": "C06",
+   "cln": "Política",
+   "still": {
+    "f": "img/p26",
+    "still": 1,
+    "alt": [
+     "Micrófono «PUBLIC VOICE» con una tapa metálica que cubre la rejilla",
+     "A \"PUBLIC VOICE\" microphone with a metal cover closing over its grille"
+    ]
+   },
+   "d": {
+    "col": "#FF5A00",
+    "url": "https://megatrends.cards/#ficha-mt26/fuentes",
+    "urlS": "megatrends.cards/#ficha-mt26/fuentes",
+    "ed": "Versión Atlas 1 · megatrends.cards",
+    "date": "22-12-2026",
+    "sumL": "En resumen",
+    "scan": "Escanea para ver las fuentes",
+    "scan2": "Referencias, datos y límites de esta megatendencia, en su ficha completa.",
+    "kick": "MT26 · POLÍTICA",
+    "title": "Poder político",
+    "def": "La democracia avanzó durante décadas y ahora retrocede en muchos países.",
+    "val": "26,5 %",
+    "valSub": "▼ −25,4 pts en 10 años · Mundo 2025 · Población que vive en democracias",
+    "q": "¿Cuánta democracia puede perderse sin dejar de celebrar elecciones?",
+    "left": [
+     [
+      "Contexto",
+      "La democracia avanzó durante décadas: tras la Guerra Fría, más países que nunca celebraban elecciones libres. Hoy retrocede en muchos lugares, a menudo sin golpes, desde dentro."
+     ],
+     [
+      "Por qué importa",
+      "El retroceso es gradual: medios presionados, jueces sin independencia, oposición acosada. Medido por personas, el 74 % de la población mundial vivía en autocracias en 2025 (V-Dem)."
+     ],
+     [
+      "Qué mide",
+      "El porcentaje de la población mundial que vive en democracias, según la clasificación de regímenes de V-Dem (democracias liberales y electorales frente a autocracias electorales y cerradas). El mapa muestra otra medida por país: el índice de democracia electoral de V-Dem (0 a 1)."
+     ],
+     [
+      "Cómo leerlo",
+      "Medir la democracia exige juicio experto. Contar países o contar personas da cuadros distintos."
+     ]
+    ],
+    "right": [
+     [
+      "Situación",
+      "En 2025, el índice de democracia liberal de V-Dem, ponderado por población, volvió al nivel de 1978, y hay más autocracias que democracias: 92 frente a 87 a fines de 2025 (V-Dem, Democracy Report 2026). La libertad de expresión es lo que más retrocede. Aun así, en 2025 había 18 países en proceso de democratización."
+     ],
+     [
+      "Lo empuja hacia arriba",
+      [
+       "Líderes que concentran poder desde dentro",
+       "Polarización y desinformación",
+       "Golpes de Estado y represión"
+      ]
+     ],
+     [
+      "Lo frena",
+      [
+       "Movilización ciudadana y prensa libre",
+       "Tribunales y elecciones independientes",
+       "Transiciones democráticas tras la caída de regímenes autoritarios"
+      ]
+     ],
+     [
+      "Preguntas abiertas",
+      [
+       "¿Es reversible esta ola autoritaria?",
+       "¿Cómo afecta la IA a las elecciones?",
+       "¿Qué democracias resisten mejor y por qué?"
+      ]
+     ]
+    ],
+    "src": "Fuente: V-Dem (Regímenes del mundo) vía Our World in Data",
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 22-12-2026"
+   }
+  },
+  {
+   "id": "MT27",
+   "cl": "C06",
+   "cln": "Política",
+   "still": {
+    "f": "img/p27",
+    "still": 1,
+    "alt": [
+     "Bolsa de transfusión «AID» casi vacía, lejos de la línea «PROMISED»",
+     "Nearly empty \"AID\" transfusion bag, far below the \"PROMISED\" line"
+    ]
+   },
+   "d": {
+    "col": "#FF5A00",
+    "url": "https://megatrends.cards/#ficha-mt27/fuentes",
+    "urlS": "megatrends.cards/#ficha-mt27/fuentes",
+    "ed": "Versión Atlas 1 · megatrends.cards",
+    "date": "22-12-2026",
+    "sumL": "En resumen",
+    "scan": "Escanea para ver las fuentes",
+    "scan2": "Referencias, datos y límites de esta megatendencia, en su ficha completa.",
+    "kick": "MT27 · POLÍTICA",
+    "title": "Cooperación internacional",
+    "def": "Los problemas son globales, pero ponerse de acuerdo es cada vez más difícil.",
+    "val": "0,34 % del INB",
+    "valSub": "▲ +0,05 pts en 10 años · Mundo 2024 · Ayuda oficial dada por los donantes del CAD",
+    "q": "¿Cómo resolvemos problemas sin fronteras con acuerdos que sí las tienen?",
+    "left": [
+     [
+      "Contexto",
+      "Los grandes problemas son globales —clima, pandemias, migración, finanzas—, pero ponerse de acuerdo es cada vez más difícil. Las instituciones creadas en 1945 cargan con un mundo muy distinto."
+     ],
+     [
+      "Por qué importa",
+      "La ayuda al desarrollo es uno de los pilares de la cooperación, y para 2026 la OCDE prevé que también disminuya la ayuda oficial neta. Crecen, en cambio, alianzas informales y acuerdos entre pocos."
+     ],
+     [
+      "Qué mide",
+      "La ayuda oficial al desarrollo que da cada país donante como porcentaje de su ingreso nacional bruto. La meta de la ONU es 0,7 %."
+     ],
+     [
+      "Cómo leerlo",
+      "La ayuda es una definición estadística negociada, no una medida de beneficio. Cooperación no es solo ayuda."
+     ]
+    ],
+    "right": [
+     [
+      "Situación",
+      "En 2025 la ayuda de los donantes del CAD cayó un 20,5 %, hasta 180.100 millones de dólares, según los datos finales de la OCDE, muy por debajo del 0,7 % del ingreso nacional pactado en la ONU."
+     ],
+     [
+      "Lo empuja hacia arriba",
+      [
+       "Recortes de presupuestos de ayuda",
+       "Prioridad al gasto en defensa",
+       "Desconfianza hacia el multilateralismo"
+      ]
+     ],
+     [
+      "Lo frena",
+      [
+       "Crisis humanitarias y pandemias que obligan a coordinarse",
+       "Coordinación entre donantes del CAD y otros proveedores, como China y los países del Golfo",
+       "Fondos climáticos y bancos de desarrollo"
+      ]
+     ],
+     [
+      "Preguntas abiertas",
+      [
+       "¿Quién llenará el vacío que dejan los recortes?",
+       "¿Sobrevivirán las agencias de la ONU sin fondos?",
+       "¿Puede la cooperación climática avanzar en un mundo dividido?"
+      ]
+     ]
+    ],
+    "src": "Fuente: OCDE CAD vía Our World in Data",
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 22-12-2026"
+   }
+  },
+  {
+   "id": "MT28",
+   "cl": "C06",
+   "cln": "Política",
+   "still": {
+    "f": "img/p28",
+    "still": 1,
+    "alt": [
+     "Osito de peluche «SAFE & SOUND» con un ojo que es un lente de cámara",
+     "A \"SAFE & SOUND\" teddy bear with one eye that is a camera lens"
+    ]
+   },
+   "d": {
+    "col": "#FF5A00",
+    "url": "https://megatrends.cards/#ficha-mt28/fuentes",
+    "urlS": "megatrends.cards/#ficha-mt28/fuentes",
+    "ed": "Versión Atlas 1 · megatrends.cards",
+    "date": "22-12-2026",
+    "sumL": "En resumen",
+    "scan": "Escanea para ver las fuentes",
+    "scan2": "Referencias, datos y límites de esta megatendencia, en su ficha completa.",
+    "kick": "MT28 · POLÍTICA",
+    "title": "Seguridad y vigilancia",
+    "def": "Más tecnología para proteger, y también para controlar.",
+    "val": "313 cortes al año",
+    "valSub": "▲ +235 desde 2016 · Mundo 2025 · Cortes de internet documentados",
+    "q": "¿Podemos estar más seguros sin ser menos libres?",
+    "left": [
+     [
+      "Contexto",
+      "Cámaras, reconocimiento facial, datos del teléfono, cortes de internet: hay más tecnología que nunca para proteger, y también para controlar."
+     ],
+     [
+      "Por qué importa",
+      "Los gobiernos cortan internet en elecciones, protestas y conflictos, y vigilan lo que se dice en línea. Según V-Dem, la libertad de expresión es el componente de la democracia que más retrocede en el mundo."
+     ],
+     [
+      "Qué mide",
+      "El número de cortes de internet documentados cada año en el mundo, según Access Now. El mapa muestra otra medida por país: el índice de libertad de expresión de V-Dem (0 a 1)."
+     ],
+     [
+      "Cómo leerlo",
+      "Es un recuento mínimo de casos documentados, y se revisa con los años. Mide cortes, no vigilancia: la vigilancia digital puede crecer sin cortes ni censura visible."
+     ]
+    ],
+    "right": [
+     [
+      "Situación",
+      "En 2025 se documentaron al menos 313 cortes de internet en 52 países, la cifra más alta desde que se lleva registro, en 2016 (Access Now / #KeepItOn). Por tercer año, el primer motivo fue el conflicto: 125 cortes, el 40 % del total. El reconocimiento facial y la vigilancia de teléfonos móviles permiten seguir a las personas incluso cuando internet sigue funcionando."
+     ],
+     [
+      "Lo empuja hacia arriba",
+      [
+       "Vigilancia con IA y reconocimiento facial",
+       "Leyes contra «noticias falsas» usadas para censurar",
+       "Facultad de las autoridades para ordenar bloqueos a los operadores"
+      ]
+     ],
+     [
+      "Lo frena",
+      [
+       "Prensa independiente y cifrado",
+       "Tribunales y leyes de protección de datos",
+       "Presión ciudadana e internacional"
+      ]
+     ],
+     [
+      "Preguntas abiertas",
+      [
+       "¿Dónde está el límite entre seguridad y libertad?",
+       "¿Quién vigila a los que vigilan?",
+       "¿Puede el cifrado sobrevivir a la presión de los gobiernos?"
+      ]
+     ]
+    ],
+    "src": "Fuente: Access Now / #KeepItOn (informe 2025)",
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 22-12-2026"
+   }
+  },
+  {
+   "id": "MT29",
+   "cl": "C06",
+   "cln": "Política",
+   "still": {
+    "f": "img/p29",
+    "still": 1,
+    "alt": [
+     "Dron «WAR — BUDGET EDITION» con una hélice ensangrentada y una etiqueta «$499 · CASUALTIES SOLD SEPARATELY»",
+     "A \"WAR — BUDGET EDITION\" drone with a bloodied propeller and a \"$499 · CASUALTIES SOLD SEPARATELY\" tag"
+    ]
+   },
+   "d": {
+    "col": "#FF5A00",
+    "url": "https://megatrends.cards/#ficha-mt29/fuentes",
+    "urlS": "megatrends.cards/#ficha-mt29/fuentes",
+    "ed": "Versión Atlas 1 · megatrends.cards",
+    "date": "22-12-2026",
+    "sumL": "En resumen",
+    "scan": "Escanea para ver las fuentes",
+    "scan2": "Referencias, datos y límites de esta megatendencia, en su ficha completa.",
+    "kick": "MT29 · POLÍTICA",
+    "title": "Guerra de última generación",
+    "def": "Drones, ciberataques y desinformación cambian cómo se pelea.",
+    "val": "153.643 personas",
+    "valSub": "▲ +49.164 en 10 años · Mundo 2025 · Muertes en combate en conflictos con participación estatal",
+    "q": "¿Qué ocurre cuando hacer la guerra es cada vez más fácil?",
+    "left": [
+     [
+      "Contexto",
+      "La guerra cambia de forma: drones baratos, ciberataques, satélites, desinformación. Y vuelve a crecer: en 2025 hubo 65 conflictos con participación de algún Estado, el número más alto desde 1946."
+     ],
+     [
+      "Por qué importa",
+      "Los conflictos entre Estados pasaron de dos en 2023 a ocho en 2025, el máximo desde 1946. Tanto en guerras entre Estados como en guerras civiles, parte del conflicto se libra en redes y pantallas."
+     ],
+     [
+      "Qué mide",
+      "Las muertes en combate en conflictos armados en los que participa al menos un Estado, según el Programa de Datos de Conflictos de Uppsala (UCDP)."
+     ],
+     [
+      "Cómo leerlo",
+      "El recuento puede quedarse corto. Excluye las muertes indirectas y la violencia contra civiles fuera de combate. Tampoco mide el uso de ciberataques."
+     ]
+    ],
+    "right": [
+     [
+      "Situación",
+      "En 2025 hubo 65 conflictos armados con participación de algún Estado, la cifra más alta desde 1946, y unas 153.600 muertes en combate (UCDP). La guerra entre Rusia y Ucrania causó cerca del 62 % de esas muertes. La guerra cambia: drones baratos, ciberataques, guerra electrónica e IA en el campo de batalla."
+     ],
+     [
+      "Lo empuja hacia arriba",
+      [
+       "Presión por adoptar nuevas tecnologías en conflictos activos",
+       "Drones y armas baratas",
+       "Competencia entre potencias"
+      ]
+     ],
+     [
+      "Lo frena",
+      [
+       "Límites internacionales al uso de nuevas armas",
+       "Revisión jurídica de nuevos sistemas de armas",
+       "Exigencias de control humano sobre el uso de la fuerza"
+      ]
+     ],
+     [
+      "Preguntas abiertas",
+      [
+       "¿Quién decide cuando una máquina elige un blanco?",
+       "¿Puede volver el control de armas?",
+       "¿Cómo proteger a los civiles en guerras con drones?"
+      ]
+     ]
+    ],
+    "src": "Fuente: UCDP vía Our World in Data",
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 22-12-2026"
+   }
+  },
+  {
+   "id": "MT30",
+   "cl": "C06",
+   "cln": "Política",
+   "still": {
+    "f": "img/p30",
+    "still": 1,
+    "alt": [
+     "Archivador transparente «FULL TRANSPARENCY» con documentos tachados con franjas negras",
+     "A clear \"FULL TRANSPARENCY\" display case with documents blacked out by redaction bars"
+    ]
+   },
+   "d": {
+    "col": "#FF5A00",
+    "url": "https://megatrends.cards/#ficha-mt30/fuentes",
+    "urlS": "megatrends.cards/#ficha-mt30/fuentes",
+    "ed": "Versión Atlas 1 · megatrends.cards",
+    "date": "22-12-2026",
+    "sumL": "En resumen",
+    "scan": "Escanea para ver las fuentes",
+    "scan2": "Referencias, datos y límites de esta megatendencia, en su ficha completa.",
+    "kick": "MT30 · POLÍTICA",
+    "title": "Confianza en las instituciones",
+    "def": "La confianza en las instituciones se mueve distinto según el país y la institución.",
+    "val": "40 %",
+    "valSub": "Mundo 2025 · Confianza en el gobierno nacional",
+    "q": "¿Hasta qué punto debemos confiar en nuestras instituciones?",
+    "left": [
+     [
+      "Contexto",
+      "Se dice que cae la confianza en gobiernos, medios y expertos. La evidencia es más matizada: en los países de la OCDE, la policía, los tribunales, los gobiernos locales y la administración pública inspiran más confianza que el gobierno nacional."
+     ],
+     [
+      "Por qué importa",
+      "La confianza permite que la gente acepte reglas, pague impuestos y siga a las autoridades en una crisis. Pero solo el 39 % cree que participar en una consulta pública influye en lo que hace el gobierno (OCDE)."
+     ],
+     [
+      "Qué mide",
+      "El porcentaje de personas que confía mucho o bastante en su gobierno nacional, en la encuesta de la OCDE de 2025: 33 países miembros y 5 candidatos a la adhesión. El mapa muestra otra medida por país: el porcentaje de personas que respondieron «sí» cuando Gallup les preguntó si confiaban en su gobierno nacional."
+     ],
+     [
+      "Cómo leerlo",
+      "Cubre países de la OCDE y candidatos, no el mundo, y se hace cada dos años. Confiar en el gobierno no es confiar en todas las instituciones."
+     ]
+    ],
+    "right": [
+     [
+      "Situación",
+      "En los países de la OCDE que participaron en la encuesta de 2025, un 40 % de las personas, en promedio, confiaba mucho o bastante en su gobierno nacional y un 43 % confiaba poco o nada; la confianza se estabilizó tras caer entre 2021 y 2023 (OCDE, 2026). Es más baja entre las mujeres, los jóvenes y las personas con menos estudios. Es frágil, pero no está perdida."
+     ],
+     [
+      "Lo empuja hacia arriba",
+      [
+       "Servicios públicos que funcionan",
+       "Transparencia y rendición de cuentas",
+       "Respuesta eficaz en crisis"
+      ]
+     ],
+     [
+      "Lo frena",
+      [
+       "Corrupción y escándalos",
+       "Desinformación y polarización",
+       "Desigualdad y sensación de abandono"
+      ]
+     ],
+     [
+      "Preguntas abiertas",
+      [
+       "¿Qué hace que un gobierno recupere confianza?",
+       "¿Afecta la desinformación a la confianza o la refleja?",
+       "¿Confiaremos en decisiones tomadas con IA?"
+      ]
+     ]
+    ],
+    "src": "Fuente: OCDE, Encuesta de confianza 2025",
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 22-12-2026"
+   }
+  }
+ ],
+ "en": [
+  {
+   "id": "MT01",
+   "cl": "C01",
+   "cln": "Planet Earth",
+   "still": {
+    "f": "img/x01n",
+    "still": 1,
+    "alt": [
+     "Un termómetro clínico lleva prendido un ticket de caja, «CLIMATE INVOICE», que cobra 1,19 °C de calentamiento y más eventos extremos a nombre de la próxima generación, con el pago vencido",
+     "A clinical thermometer has a till receipt clipped to it, a \"CLIMATE INVOICE\" that bills 1.19 °C of warming and more extreme events to the next generation, with payment overdue"
+    ]
+   },
+   "d": {
+    "col": "#00C46A",
+    "url": "https://megatrends.cards/#ficha-mt01/sources",
+    "urlS": "megatrends.cards/#ficha-mt01/sources",
+    "ed": "Atlas 1 edition · megatrends.cards",
+    "date": "22-12-2026",
+    "sumL": "In short",
+    "scan": "Scan to see the sources",
+    "scan2": "References, data and limits for this megatrend, in its full card.",
+    "kick": "MT01 · PLANET EARTH",
+    "title": "Climate change",
+    "def": "The planet is warming because of the gases we emit, and the climate is becoming more extreme.",
+    "val": "1.19 °C",
+    "valSub": "▲ +0.29 °C in 10 years · World 2025 · Global temperature anomaly vs 1951–1980",
+    "q": "How much more will the planet warm, and who will pay the cost?",
+    "left": [
+     [
+      "Context",
+      "Since the Industrial Revolution we have burned coal, oil and gas faster than the planet can absorb them. Carbon dioxide traps heat. In 2016–2025 the global average temperature was 1.26 °C above the 1850–1900 average, and human activity caused almost all of that warming."
+     ],
+     [
+      "Why it matters",
+      "Warming isn't felt as a higher temperature but as longer heatwaves, more violent rain, deeper droughts and a rising sea. What happens to emissions this decade decides how much more the world warms by 2050."
+     ],
+     [
+      "What it measures",
+      "The global temperature anomaly: how much warmer the planet is, on average, than in 1951–1980. NASA calculates it from thousands of land stations and ocean measurements. The map shows a different measure by country: annual CO₂ emissions per person."
+     ],
+     [
+      "How to read it",
+      "A single year is not the trend: look at the slope of the series. One year above 1.5 °C does not yet mean the Paris limit has been crossed."
+     ]
+    ],
+    "right": [
+     [
+      "Situation",
+      "In 2025 the planet was 1.19 °C warmer than the 1951–1980 average (NASA), and the eleven years from 2015 to 2025 were the warmest on record (WMO). 2024 was the first year in which several datasets exceeded 1.5 °C above pre-industrial levels. Emissions remain close to their all-time high: halting human-caused warming requires reaching net zero CO₂ emissions and sharply reducing emissions of other greenhouse gases."
+     ],
+     [
+      "Pushing it up",
+      [
+       "CO₂ and methane emissions that remain high",
+       "Fewer aerosols that used to cool the planet (cleaner air)",
+       "A smaller share of CO₂ emissions absorbed by land and ocean"
+      ]
+     ],
+     [
+      "Holding it back",
+      [
+       "Rapid expansion of solar and wind power",
+       "Efficiency and electrification of transport",
+       "Large volcanic eruptions (temporary effect)"
+      ]
+     ],
+     [
+      "Open questions",
+      [
+       "When will global emissions peak?",
+       "Are we close to tipping points, such as the AMOC or permafrost?",
+       "How well will cities and agriculture adapt in time?"
+      ]
+     ]
+    ],
+    "src": "Source: NASA GISTEMP v4",
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 22-12-2026"
+   }
+  },
+  {
+   "id": "MT02",
+   "cl": "C04",
+   "cln": "Technology",
+   "still": {
+    "f": "img/p02",
+    "still": 1,
+    "alt": [
+     "Bombilla encendida con petróleo negro hasta dos tercios y una etiqueta que dice «↑ NOW 34% GREEN»",
+     "Lit light bulb two-thirds full of black crude oil, with a tag that reads \"↑ NOW 34% GREEN\""
+    ]
+   },
+   "d": {
+    "col": "#1F6BFF",
+    "url": "https://megatrends.cards/#ficha-mt02/sources",
+    "urlS": "megatrends.cards/#ficha-mt02/sources",
+    "ed": "Atlas 1 edition · megatrends.cards",
+    "date": "22-12-2026",
+    "sumL": "In short",
+    "scan": "Scan to see the sources",
+    "scan2": "References, data and limits for this megatrend, in its full card.",
+    "kick": "MT02 · TECHNOLOGY",
+    "title": "Energy transition",
+    "def": "The shift from coal, oil and gas to clean sources such as the sun and wind.",
+    "val": "33.8 %",
+    "valSub": "▲ +10.8 pts in 10 years · World 2025 · Renewables in electricity generation",
+    "q": "How fast can we leave coal, oil and gas behind?",
+    "left": [
+     [
+      "Context",
+      "For a century, electricity came mainly from burning coal and gas. Today sun and wind are, in many places, the cheapest way to produce it, and more renewable capacity was installed in 2025 than in 2024."
+     ],
+     [
+      "Why it matters",
+      "Demand is growing too: in 2025 global electricity demand rose by 849 TWh and solar generation increased by 636 TWh. For the first time since 2020, low-carbon sources met all demand growth and fossil generation fell slightly. The transition is not just about adding renewables; it's about displacing fossil fuels in grids, transport and heating."
+     ],
+     [
+      "What it measures",
+      "The share of renewables (hydro, solar, wind, bioenergy and others) in the electricity generated worldwide."
+     ],
+     [
+      "How to read it",
+      "A rising share doesn't prove emissions are falling: it measures electricity, not all energy, and demand can grow faster than renewables."
+     ]
+    ],
+    "right": [
+     [
+      "Situation",
+      "Renewables generated 33.8% of the world's electricity in 2025 and overtook coal (33%) for the first time in more than a hundred years (Ember). Solar is growing faster than any other source, especially in China, India and the Global South. But energy demand is growing too, coal is still the largest single source and fossil fuels still generate 57% of electricity: the transition is advancing, but it is not yet displacing enough."
+     ],
+     [
+      "Pushing it up",
+      [
+       "Ever-cheaper solar panels and batteries",
+       "Industrial policies in China, the EU and the US",
+       "Energy security after the 2022 gas crisis"
+      ]
+     ],
+     [
+      "Holding it back",
+      [
+       "Power grids and storage that can't keep up",
+       "Electricity demand growing faster than clean generation",
+       "Tariffs and disputes over critical minerals"
+      ]
+     ],
+     [
+      "Open questions",
+      [
+       "Will grids be ready in time for so much new energy?",
+       "Who will control the minerals of the transition?",
+       "How do we electrify heavy industry and aviation?"
+      ]
+     ]
+    ],
+    "src": "Source: Ember and Energy Institute via Our World in Data",
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 22-12-2026"
+   }
+  },
+  {
+   "id": "MT03",
+   "cl": "C01",
+   "cln": "Planet Earth",
+   "still": {
+    "f": "img/x03",
+    "still": 1,
+    "alt": [
+     "Tres botellas: agua alpina de lujo en vidrio, agua barata en plástico y media botella cortada con agua sucia",
+     "Three bottles: luxury alpine water in glass, cheap water in plastic, and a cut-off half bottle with dirty water"
+    ]
+   },
+   "d": {
+    "col": "#00C46A",
+    "url": "https://megatrends.cards/#ficha-mt03/sources",
+    "urlS": "megatrends.cards/#ficha-mt03/sources",
+    "ed": "Atlas 1 edition · megatrends.cards",
+    "date": "22-12-2026",
+    "sumL": "In short",
+    "scan": "Scan to see the sources",
+    "scan2": "References, data and limits for this megatrend, in its full card.",
+    "kick": "MT03 · PLANET EARTH",
+    "title": "Water",
+    "def": "More people and a more erratic climate put pressure on the fresh water available.",
+    "val": "74 %",
+    "valSub": "▲ +6 pts since 2015 · World 2024 · Safely managed drinking water",
+    "q": "Will there be enough fresh water for everyone?",
+    "left": [
+     [
+      "Context",
+      "In about a century, the world's population has quadrupled, and the climate is increasingly altering when and where fresh water is available. Cities, farms and factories compete for it."
+     ],
+     [
+      "Why it matters",
+      "Three in four people now have safely managed drinking water at home. The rest, about 2.1 billion, depend on sources that are distant, intermittent or contaminated, mostly in rural areas and in the poorest countries."
+     ],
+     [
+      "What it measures",
+      "The percentage of the population using safely managed drinking water: an improved source on the premises, available when needed and free from faecal and priority chemical contamination."
+     ],
+     [
+      "How to read it",
+      "It measures access at home, not the physical scarcity of a river or aquifer. A country can improve access while its water runs out."
+     ]
+    ],
+    "right": [
+     [
+      "Situation",
+      "Three in four people have safely managed drinking water: 74% in 2024, six points more than in 2015 (WHO and UNICEF). Even so, 2.1 billion people still lack it, mostly in rural areas and in the poorest countries. Droughts, heatwaves and over-exploited aquifers are redrawing the water map faster than infrastructure can keep up."
+     ],
+     [
+      "Pushing it up",
+      [
+       "Longer droughts caused by warming",
+       "Aquifers over-exploited by agriculture",
+       "Rising urban water demand"
+      ]
+     ],
+     [
+      "Holding it back",
+      [
+       "Networks with less leakage",
+       "Cheaper desalination and water reuse",
+       "Agreements to curb overuse of river basins and aquifers"
+      ]
+     ],
+     [
+      "Open questions",
+      [
+       "How many cities will reach a \"day zero\" without water?",
+       "Can agriculture produce more with less water?",
+       "Will there be conflicts over shared rivers?"
+      ]
+     ]
+    ],
+    "src": "Source: WHO/UNICEF JMP via World Bank (WDI)",
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 22-12-2026"
+   }
+  },
+  {
+   "id": "MT04",
+   "cl": "C01",
+   "cln": "Planet Earth",
+   "still": {
+    "f": "img/p04",
+    "still": 1,
+    "alt": [
+     "Lata «FEEDS 10 BILLION» encerrada en una caja transparente con cerradura de teclado",
+     "A \"FEEDS 10 BILLION\" can locked inside a clear box with a keypad lock"
+    ]
+   },
+   "d": {
+    "col": "#00C46A",
+    "url": "https://megatrends.cards/#ficha-mt04/sources",
+    "urlS": "megatrends.cards/#ficha-mt04/sources",
+    "ed": "Atlas 1 edition · megatrends.cards",
+    "date": "22-12-2026",
+    "sumL": "In short",
+    "scan": "Scan to see the sources",
+    "scan2": "References, data and limits for this megatrend, in its full card.",
+    "kick": "MT04 · PLANET EARTH",
+    "title": "Food",
+    "def": "Feeding more people with less land, less water and fewer emissions.",
+    "val": "7.8 %",
+    "valSub": "▼ −0.2 pts in 10 years · World 2025 · Prevalence of undernourishment",
+    "q": "How will we feed 10 billion people without exhausting the land?",
+    "left": [
+     [
+      "Context",
+      "Between 2010 and 2024 the calories available per person worldwide increased, and yet hunger does not go away. Conflict, drought, high prices and the pandemic pushed it up until 2022; since then it has been falling, but slowly."
+     ],
+     [
+      "Why it matters",
+      "The challenge of the coming decades is twofold: to feed a population that will approach 10 billion without clearing more forest, without exhausting water and while emitting less."
+     ],
+     [
+      "What it measures",
+      "The prevalence of undernourishment: the estimated share of the population whose usual food intake falls short of the minimum energy needed for an active, healthy life. The FAO estimates it from production, trade and consumption data."
+     ],
+     [
+      "How to read it",
+      "It measures calories, not diet quality. A population can eat enough and still be malnourished."
+     ]
+    ],
+    "right": [
+     [
+      "Situation",
+      "About 7.8% of humanity, some 645 million people, went hungry in 2025 (FAO, SOFI 2026). It is the third straight year of decline, but progress is slow and uneven: for the first time, Africa has more hungry people than Asia, about 309 million against 292 million. There is food for everyone: the problem is prices, conflict and climate shocks that hit those who have least."
+     ],
+     [
+      "Pushing it up",
+      [
+       "Better seeds and irrigation",
+       "Social protection programmes and food kitchens",
+       "Rising incomes in Asia"
+      ]
+     ],
+     [
+      "Holding it back",
+      [
+       "Wars and blockades (Sudan, Gaza, the Sahel)",
+       "Droughts and harvests lost to the climate",
+       "High food and fertiliser prices"
+      ]
+     ],
+     [
+      "Open questions",
+      [
+       "Could the great breadbaskets withstand a simultaneous bad year?",
+       "What role will alternative proteins play?",
+       "Will hunger fall fast enough to approach the 2030 target?"
+      ]
+     ]
+    ],
+    "src": "Source: FAO, SOFI 2026",
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 22-12-2026"
+   }
+  },
+  {
+   "id": "MT05",
+   "cl": "C01",
+   "cln": "Planet Earth",
+   "still": {
+    "f": "img/p05",
+    "still": 1,
+    "alt": [
+     "Esponja de cocina blanca que se va empapando de una mancha negra desde abajo",
+     "White kitchen sponge soaking up a black stain from the bottom"
+    ]
+   },
+   "d": {
+    "col": "#00C46A",
+    "url": "https://megatrends.cards/#ficha-mt05/sources",
+    "urlS": "megatrends.cards/#ficha-mt05/sources",
+    "ed": "Atlas 1 edition · megatrends.cards",
+    "date": "22-12-2026",
+    "sumL": "In short",
+    "scan": "Scan to see the sources",
+    "scan2": "References, data and limits for this megatrend, in its full card.",
+    "kick": "MT05 · PLANET EARTH",
+    "title": "Pollution",
+    "def": "What we release into the air, water and soil builds up faster than it is cleaned.",
+    "val": "427.4 ppm",
+    "valSub": "▲ +26.3 ppm in 10 years · World 2025 · CO₂ in the atmosphere (Mauna Loa)",
+    "q": "Where does what we make disappear go?",
+    "left": [
+     [
+      "Context",
+      "Pollutants build up when we release them faster than they can be removed or absorbed. CO₂ in the atmosphere is already 53% above pre-industrial levels, and plastic production rose from 2 million tonnes in 1950 to 460 million in 2019 (OECD)."
+     ],
+     [
+      "Why it matters",
+      "Air pollution is the deadliest: exposure to fine particles in outdoor air causes millions of premature deaths in both urban and rural areas. Some regions are reducing it; others are seeing it grow with their industry."
+     ],
+     [
+      "What it measures",
+      "The concentration of CO₂ in the atmosphere, measured at Mauna Loa (Hawaii) since 1958, in parts per million. The map shows another side: exposure to fine particles (PM2.5) by country."
+     ],
+     [
+      "How to read it",
+      "CO₂ doesn't represent all pollution: the air you breathe and plastics are measured separately, and they can move in another direction."
+     ]
+    ],
+    "right": [
+     [
+      "Situation",
+      "At Mauna Loa, the annual mean CO₂ concentration reached 427 ppm in 2025, about 26 more than in 2015 (NOAA). Globally, CO₂ is at its highest level in at least two million years: it is the accumulated footprint of everything we have burned. Meanwhile, the pollution in the air we breathe still causes millions of premature deaths every year, although it improves where there are strict standards."
+     ],
+     [
+      "Pushing it up",
+      [
+       "Burning coal, oil and gas",
+       "Deforestation and fires",
+       "Growing energy demand"
+      ]
+     ],
+     [
+      "Holding it back",
+      [
+       "Replacement by renewables and nuclear",
+       "Carbon capture (still marginal)",
+       "Forests and oceans that absorb some of the CO₂",
+       "Rules that reduce particulate emissions and plastic waste"
+      ]
+     ],
+     [
+      "Open questions",
+      [
+       "When will the build-up of CO₂ stop accelerating?",
+       "Will carbon removal work at scale?",
+       "How much will the air improve in the cities of the South?"
+      ]
+     ]
+    ],
+    "src": "Source: NOAA GML",
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 22-12-2026"
+   }
+  },
+  {
+   "id": "MT06",
+   "cl": "C01",
+   "cln": "Planet Earth",
+   "still": {
+    "f": "img/p06",
+    "still": 1,
+    "alt": [
+     "Bolsa de red de algodón «LESS IS MORE», llena de agujeros, que sostiene un solo huevo",
+     "Cotton string bag labeled \"LESS IS MORE\", full of holes, holding a single egg"
+    ]
+   },
+   "d": {
+    "col": "#00C46A",
+    "url": "https://megatrends.cards/#ficha-mt06/sources",
+    "urlS": "megatrends.cards/#ficha-mt06/sources",
+    "ed": "Atlas 1 edition · megatrends.cards",
+    "date": "22-12-2026",
+    "sumL": "In short",
+    "scan": "Scan to see the sources",
+    "scan2": "References, data and limits for this megatrend, in its full card.",
+    "kick": "MT06 · PLANET EARTH",
+    "title": "Biodiversity",
+    "def": "Species and ecosystems are disappearing at a rate unprecedented in human history.",
+    "val": "0.750 index 0–1",
+    "valSub": "▼ −0.020 in 10 years · World 2024 · Red List Index",
+    "q": "How much life can we lose before the system fails?",
+    "left": [
+     [
+      "Context",
+      "Species and ecosystems are disappearing at a rate unprecedented in human history. Agriculture, logging, invasive species and the climate are all pushing at once."
+     ],
+     [
+      "Why it matters",
+      "The loss isn't visible in a day: a forest that fragments, a reef that bleaches, an insect that stops pollinating. By the time it is noticed, it is often too late to reverse."
+     ],
+     [
+      "What it measures",
+      "The Red List Index: the average extinction risk of whole groups of assessed species (birds, mammals, amphibians, corals and cycads). A value of 1 means all assessed species are classified as Least Concern; 0 means all are extinct."
+     ],
+     [
+      "How to read it",
+      "A falling index means that, overall, species are closer to extinction. It measures the extinction risk of assessed species, not their abundance."
+     ]
+    ],
+    "right": [
+     [
+      "Situation",
+      "The Red List Index, which measures how close species are to extinction, keeps falling: below 0.75 out of 1 in 2025, down from 0.80 in 1993 (UN, SDG Report 2026). Around one million species are threatened with extinction, according to the IPBES global assessment (2019). The Kunming-Montreal agreement (2022) sets a 2030 target of effectively conserving at least 30% of land and inland waters and 30% of marine and coastal areas; both are still short of the target."
+     ],
+     [
+      "Pushing it up",
+      [
+       "Land-use change for crops and livestock",
+       "Ocean warming and acidification",
+       "Overfishing, hunting and pollution"
+      ]
+     ],
+     [
+      "Holding it back",
+      [
+       "Well-managed protected areas",
+       "Restoration of forests and wetlands",
+       "Control of invasive species"
+      ]
+     ],
+     [
+      "Open questions",
+      [
+       "Will the 30×30 target be met?",
+       "Which ecosystems are close to collapse?",
+       "How is conservation paid for in poor countries?"
+      ]
+     ]
+    ],
+    "src": "Source: BirdLife International and IUCN via Our World in Data",
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 22-12-2026"
+   }
+  },
+  {
+   "id": "MT07",
+   "cl": "C02",
+   "cln": "Demography",
+   "still": {
+    "f": "img/x07",
+    "still": 1,
+    "alt": [
+     "Un chupete y una dentadura grandes, apretados dentro de un vaso de agua",
+     "A large pacifier and dentures crammed together in a glass of water"
+    ]
+   },
+   "d": {
+    "col": "#FF1F8E",
+    "url": "https://megatrends.cards/#ficha-mt07/sources",
+    "urlS": "megatrends.cards/#ficha-mt07/sources",
+    "ed": "Atlas 1 edition · megatrends.cards",
+    "date": "22-12-2026",
+    "sumL": "In short",
+    "scan": "Scan to see the sources",
+    "scan2": "References, data and limits for this megatrend, in its full card.",
+    "kick": "MT07 · DEMOGRAPHY",
+    "title": "Ageing",
+    "def": "Fewer children are born and we live longer: the world has more and more older people.",
+    "val": "10.4 %",
+    "valSub": "▲ +2.1 pts in 10 years · World 2025 · Population aged 65 and over",
+    "q": "What will we do with the years we've gained?",
+    "left": [
+     [
+      "Context",
+      "Fewer children are born and we live longer. Since 2019 there have been more people aged 65 and over in the world than children under five, something that had never happened before."
+     ],
+     [
+      "Why it matters",
+      "The change redraws pensions, health, housing and work. Japan, Europe and much of Latin America and East Asia are ageing fast; Africa remains young."
+     ],
+     [
+      "What it measures",
+      "The percentage of the population aged 65 and over."
+     ],
+     [
+      "How to read it",
+      "A fixed age says nothing about health or dependency: we live longer, but the extra years are not always spent in good health."
+     ]
+    ],
+    "right": [
+     [
+      "Situation",
+      "One in ten people in the world is aged 65 or over (10.4% in 2025), and since 2019 this group has outnumbered children under five (UN, World Population Prospects 2024). Ageing is already extreme in Japan, Europe, Korea and China, and is reaching Latin America fast. It changes pensions, health, work and even the shape of cities."
+     ],
+     [
+      "Pushing it up",
+      [
+       "Fertility below replacement level",
+       "Longer lives",
+       "Emigration of young people in some countries"
+      ]
+     ],
+     [
+      "Holding it back",
+      [
+       "High fertility in sub-Saharan Africa",
+       "Immigration of young people",
+       "Surges in mortality concentrated among older people"
+      ]
+     ],
+     [
+      "Open questions",
+      [
+       "Who will care for so many older people?",
+       "Can pensions be sustained?",
+       "Will AI and robotics make up for the shortage of workers?"
+      ]
+     ]
+    ],
+    "src": "Source: UN WPP via World Bank (WDI)",
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 22-12-2026"
+   }
+  },
+  {
+   "id": "MT08",
+   "cl": "C02",
+   "cln": "Demography",
+   "still": {
+    "f": "img/p08",
+    "still": 1,
+    "alt": [
+     "Banco de cuero verde «EQUAL SHARE» con un separador de latón que deja un asiento estrecho para «WOMEN» y uno ancho para «MEN»",
+     "Green leather bench marked \"EQUAL SHARE\" with a brass divider leaving a narrow seat for \"WOMEN\" and a wide one for \"MEN\""
+    ]
+   },
+   "d": {
+    "col": "#FF1F8E",
+    "url": "https://megatrends.cards/#ficha-mt08/sources",
+    "urlS": "megatrends.cards/#ficha-mt08/sources",
+    "ed": "Atlas 1 edition · megatrends.cards",
+    "date": "22-12-2026",
+    "sumL": "In short",
+    "scan": "Scan to see the sources",
+    "scan2": "References, data and limits for this megatrend, in its full card.",
+    "kick": "MT08 · DEMOGRAPHY",
+    "title": "Gender roles and diversity",
+    "def": "What is expected of women and men at work, at home and in power is changing, and recognition of sexual and gender diversity is expanding, unevenly.",
+    "val": "27.5 %",
+    "valSub": "▲ +4.9 pts in 10 years · World 2026 · Women in parliaments (all chambers)",
+    "q": "How far are we from power being shared equally?",
+    "left": [
+     [
+      "Context",
+      "What is expected of women and men is changing at work, at home and in power. More women study, work and vote; more men provide care."
+     ],
+     [
+      "Why it matters",
+      "Progress is real but uneven: the share of women in parliaments rose from 11.3% in 1995 to 27.5% in 2026, almost two and a half times, while their participation in the labour market has barely moved worldwide."
+     ],
+     [
+      "What it measures",
+      "The share of parliamentary seats held by women. The IPU global figure covers all chambers. The map shows a different measure by country: the World Bank's, which covers only the lower or single chamber."
+     ],
+     [
+      "How to read it",
+      "Seats are not power: the figure doesn't measure ministries, leadership or policy outcomes. It is the most visible face of change."
+     ]
+    ],
+    "right": [
+     [
+      "Situation",
+      "Women hold 27.5% of parliamentary seats worldwide (IPU, January 2026), five points more than in 2016, but in the past year the gain was just 0.3 points. In 2024, women outnumbered men in higher education worldwide, but the pay gap, unpaid care work and representation in power change slowly. In 2000, no jurisdiction allowed same-sex marriage; by June 2025, 39 did, according to Pew. Yet in May 2026, 65 UN member states criminalised consensual same-sex sexual acts, and in many countries changing the gender marker on official documents still requires a medical diagnosis or surgery. In 2025, across 120 countries, a median of 40% said their city or area was a good place for gay and lesbian people to live, and 44% said it was not; in 2007 the figure was 23% (Gallup). The gap between regions is huge: 84% in North America, 12% in sub-Saharan Africa and 5% in the former Soviet Union. On transgender people, across 23 countries surveyed by Ipsos in 2025, 71% supported protecting them from discrimination in employment, housing and access to businesses, but only 22% supported trans athletes competing based on their gender identity, ten points fewer than in 2021. And acceptance doesn't follow the same order everywhere: a 23-country study found that most Western countries accept gay and lesbian people more than transgender people, while in most non-Western countries the reverse is true (Napier, 2025)."
+     ],
+     [
+      "Pushing it up",
+      [
+       "Quotas and parity laws",
+       "More women with higher education",
+       "Social movements and changing values",
+       "Court rulings and legislative reforms for equality",
+       "LGBT+ movements and generational change in attitudes"
+      ]
+     ],
+     [
+      "Holding it back",
+      [
+       "Conservative backlash and legal rollbacks",
+       "Unshared care burden",
+       "Political violence against women candidates",
+       "Regressive laws and explicit bans",
+       "Political use of gender identity as a wedge issue"
+      ]
+     ],
+     [
+      "Open questions",
+      [
+       "Will gains hold up against polarisation?",
+       "How is care work shared?",
+       "Will AI have a greater impact on jobs held mostly by women?"
+      ]
+     ]
+    ],
+    "src": "Source: Inter-Parliamentary Union (IPU)",
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 22-12-2026"
+   }
+  },
+  {
+   "id": "MT09",
+   "cl": "C02",
+   "cln": "Demography",
+   "still": {
+    "f": "img/p09",
+    "still": 1,
+    "alt": [
+     "Cremallera «PERFECT MATCH» que no cierra: un lado dice «LIFE · 73.3» y el otro, más corto, «HEALTHY LIFE · 62.8»",
+     "A \"PERFECT MATCH\" zipper that won't close: one side reads \"LIFE · 73.3\", the shorter one \"HEALTHY LIFE · 62.8\""
+    ]
+   },
+   "d": {
+    "col": "#FF1F8E",
+    "url": "https://megatrends.cards/#ficha-mt09/sources",
+    "urlS": "megatrends.cards/#ficha-mt09/sources",
+    "ed": "Atlas 1 edition · megatrends.cards",
+    "date": "22-12-2026",
+    "sumL": "In short",
+    "scan": "Scan to see the sources",
+    "scan2": "References, data and limits for this megatrend, in its full card.",
+    "kick": "MT09 · DEMOGRAPHY",
+    "title": "Public health",
+    "def": "We live longer, with new diseases and health systems under pressure.",
+    "val": "73.3 years",
+    "valSub": "= −0.1 years since 2019 · World 2023 · Life expectancy at birth",
+    "q": "Will we live more years, or more years sick?",
+    "left": [
+     [
+      "Context",
+      "In 1950 a person lived, on average, less than 50 years. Today they live more than 73. Vaccines, clean water, antibiotics and better nutrition changed human history."
+     ],
+     [
+      "Why it matters",
+      "Now the burden is shifting: fewer deaths from infections, more years lived with chronic diseases such as diabetes, cancer or dementia, and health systems under pressure."
+     ],
+     [
+      "What it measures",
+      "Life expectancy at birth estimates how long a newborn would live at current mortality rates. Healthy life expectancy expresses those years in terms of full health."
+     ],
+     [
+      "How to read it",
+      "It summarises today's mortality; it doesn't predict anyone's life, and it doesn't separate healthy years from years with illness."
+     ]
+    ],
+    "right": [
+     [
+      "Situation",
+      "Global life expectancy reached 73.3 years in 2023, almost the same as before the pandemic (73.4 in 2019), but healthy life expectancy is 62.8 years and is recovering more slowly (WHO). Non-communicable diseases now cause 74% of deaths, compared with 58% in 2000. Chronic diseases, mental health, antimicrobial resistance and cuts to health aid now weigh more heavily."
+     ],
+     [
+      "Pushing it up",
+      [
+       "Fewer child deaths",
+       "New vaccines and treatments",
+       "Water, sanitation and better nutrition"
+      ]
+     ],
+     [
+      "Holding it back",
+      [
+       "Pandemics and outbreaks",
+       "Obesity, diabetes and mental health problems",
+       "Antibiotic resistance and aid cuts"
+      ]
+     ],
+     [
+      "Open questions",
+      [
+       "Are we prepared for the next pandemic?",
+       "What will happen to global health aid after the cuts?",
+       "Will GLP-1 drugs change the obesity epidemic?"
+      ]
+     ]
+    ],
+    "src": "Source: WHO, Global Health Estimates",
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 22-12-2026"
+   }
+  },
+  {
+   "id": "MT10",
+   "cl": "C02",
+   "cln": "Demography",
+   "still": {
+    "f": "img/p10",
+    "still": 1,
+    "alt": [
+     "Caja de fósforos «LUXURY CITY LIVING» con las cabezas apretadas y un fósforo atravesado que no cupo",
+     "A \"LUXURY CITY LIVING\" matchbox packed tight, with one match lying across that did not fit"
+    ]
+   },
+   "d": {
+    "col": "#FF1F8E",
+    "url": "https://megatrends.cards/#ficha-mt10/sources",
+    "urlS": "megatrends.cards/#ficha-mt10/sources",
+    "ed": "Atlas 1 edition · megatrends.cards",
+    "date": "22-12-2026",
+    "sumL": "In short",
+    "scan": "Scan to see the sources",
+    "scan2": "References, data and limits for this megatrend, in its full card.",
+    "kick": "MT10 · DEMOGRAPHY",
+    "title": "Urban development",
+    "def": "More than half of humanity lives in urban areas, and the share keeps rising.",
+    "val": "58 %",
+    "valSub": "▲ +3 pts in 10 years · World 2025 · Urban population",
+    "q": "How will we live as city populations grow?",
+    "left": [
+     [
+      "Context",
+      "More than half of humanity lives in urban areas, and the share keeps rising. Cities concentrate jobs, ideas, emissions and inequality."
+     ],
+     [
+      "Why it matters",
+      "This century's urban growth is happening mainly in Africa and Asia, and many of the fastest-growing cities are small or medium-sized. Much of that growth comes from births in the cities themselves, not only from migration."
+     ],
+     [
+      "What it measures",
+      "The percentage of the population living in urban areas, according to each country's definition."
+     ],
+     [
+      "How to read it",
+      "How many people live in cities depends on how you count. Using the UN's harmonised method, 45% of people lived in cities in 2025 and 81% in cities or towns. The map uses national definitions of urban areas."
+     ]
+    ],
+    "right": [
+     [
+      "Situation",
+      "In 2025, 58% of the world's population lived in urban areas, up more than three percentage points from 2015 (World Bank). By 2050, seven countries in Africa and Asia are projected to account for more than half of the global increase in city populations. Cities concentrate opportunities and emissions, and are the first to suffer extreme heat and flooding."
+     ],
+     [
+      "Pushing it up",
+      [
+       "Migration from countryside to city",
+       "More job opportunities and higher incomes in cities",
+       "Faster natural population growth in urban than in rural areas"
+      ]
+     ],
+     [
+      "Holding it back",
+      [
+       "Expensive cities and unaffordable housing",
+       "Remote work that leads people to move from cities to the countryside",
+       "Disasters that force people out of urban areas"
+      ]
+     ],
+     [
+      "Open questions",
+      [
+       "How will cities adapt to extreme heat?",
+       "Will there be decent housing for a billion more people?",
+       "Will remote work keep changing geography?"
+      ]
+     ]
+    ],
+    "src": "Source: World Bank (WDI)",
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 22-12-2026"
+   }
+  },
+  {
+   "id": "MT11",
+   "cl": "C02",
+   "cln": "Demography",
+   "still": {
+    "f": "img/p11",
+    "still": 1,
+    "alt": [
+     "Máquina de garra «CHANCE OF A LIFETIME» llena de pasaportes de distintos países",
+     "A \"CHANCE OF A LIFETIME\" claw machine filled with passports from different countries"
+    ]
+   },
+   "d": {
+    "col": "#FF1F8E",
+    "url": "https://megatrends.cards/#ficha-mt11/sources",
+    "urlS": "megatrends.cards/#ficha-mt11/sources",
+    "ed": "Atlas 1 edition · megatrends.cards",
+    "date": "22-12-2026",
+    "sumL": "In short",
+    "scan": "Scan to see the sources",
+    "scan2": "References, data and limits for this megatrend, in its full card.",
+    "kick": "MT11 · DEMOGRAPHY",
+    "title": "Migration",
+    "def": "More people live outside the country where they were born, because of work, conflict or climate.",
+    "val": "3.7 % of population",
+    "valSub": "▲ +0.4 pts since 2015 · World 2024 · International migrants",
+    "q": "Do we choose where we live, or is it chance?",
+    "left": [
+     [
+      "Context",
+      "In 2024, 304 million people lived outside the country where they were born: 3.7% of humanity. They move for work, for family, because of war or because their land no longer provides."
+     ],
+     [
+      "Why it matters",
+      "Migration supports ageing economies. In 2023, low- and middle-income countries together received more in remittances than in official development assistance. At the same time, migration has become one of the most divisive issues in politics."
+     ],
+     [
+      "What it measures",
+      "International migrants as a percentage of the population: how many people live in a country other than the one where they were born."
+     ],
+     [
+      "How to read it",
+      "It is a snapshot (how many live abroad), not a flow (how many move each year), and it doesn't say why they left. It doesn't measure climate migration."
+     ]
+    ],
+    "right": [
+     [
+      "Situation",
+      "304 million people, 3.7% of humanity, were living outside their country of birth in 2024 (UN DESA). In a count that partly overlaps with the first, UNHCR estimated that about 118 million people were living in forced displacement due to war, violence and persecution, within or outside their country, at mid-2026. Migration has become a central political issue in Europe, the US and Latin America, while ageing countries need workers."
+     ],
+     [
+      "Pushing it up",
+      [
+       "Wars and crises (Sudan, Ukraine, Venezuela)",
+       "Wage gaps between countries",
+       "Droughts and climate disasters"
+      ]
+     ],
+     [
+      "Holding it back",
+      [
+       "More restrictive borders and policies",
+       "Higher wages at home that narrow the gap with destination countries",
+       "The cost and danger of the routes"
+      ]
+     ],
+     [
+      "Open questions",
+      [
+       "How many people will the climate displace?",
+       "How can migrants be integrated in ageing societies?",
+       "Will migration become the great electoral issue?"
+      ]
+     ]
+    ],
+    "src": "Source: UN DESA via World Bank (WDI)",
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 22-12-2026"
+   }
+  },
+  {
+   "id": "MT12",
+   "cl": "C03",
+   "cln": "Society",
+   "still": {
+    "f": "img/p12",
+    "still": 1,
+    "alt": [
+     "Calculadora blanca en la que todas las teclas son «=»",
+     "White calculator on which every key is \"=\""
+    ]
+   },
+   "d": {
+    "col": "#FFB800",
+    "url": "https://megatrends.cards/#ficha-mt12/sources",
+    "urlS": "megatrends.cards/#ficha-mt12/sources",
+    "ed": "Atlas 1 edition · megatrends.cards",
+    "date": "22-12-2026",
+    "sumL": "In short",
+    "scan": "Scan to see the sources",
+    "scan2": "References, data and limits for this megatrend, in its full card.",
+    "kick": "MT12 · SOCIETY",
+    "title": "Education and knowledge",
+    "def": "Learning stops being a stage of life and becomes lifelong.",
+    "val": "44 % gross",
+    "valSub": "▲ +7 pts in 10 years · World 2025 · Enrolment in higher education",
+    "q": "What is worth learning?",
+    "left": [
+     [
+      "Context",
+      "In 1970 the average adult had been to school for less than five years; today, more than eight. Never have so many people studied so much."
+     ],
+     [
+      "Why it matters",
+      "But going to school is not learning: before the pandemic, more than half of children in low- and middle-income countries could not read properly at age 10. And with technology, learning becomes lifelong."
+     ],
+     [
+      "What it measures",
+      "Enrolment in higher education: university and technical students as a percentage of the population of the corresponding age."
+     ],
+     [
+      "How to read it",
+      "It measures access, not quality or learning. It can exceed 100% when people older or younger than the typical age are studying."
+     ]
+    ],
+    "right": [
+     [
+      "Situation",
+      "Enrolment in higher education reached about 44% in 2025, seven points more than a decade earlier (UNESCO via World Bank). Never have so many people studied. But basic learning has stalled, the pandemic left losses that have not been fully recovered and AI is changing what is worth learning and how it is assessed."
+     ],
+     [
+      "Pushing it up",
+      [
+       "Families investing in education",
+       "Universities and technical colleges offering flexible courses for adults",
+       "Online courses and continuing education"
+      ]
+     ],
+     [
+      "Holding it back",
+      [
+       "Tuition costs and debt",
+       "Poverty and conflict that push young people out of the system",
+       "Work and care responsibilities that leave little time for learning"
+      ]
+     ],
+     [
+      "Open questions",
+      [
+       "Which skills will still be valuable with AI?",
+       "Can education close the learning gap?",
+       "How is learning outside university to be accredited?"
+      ]
+     ]
+    ],
+    "src": "Source: UNESCO UIS via World Bank (WDI)",
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 22-12-2026"
+   }
+  },
+  {
+   "id": "MT13",
+   "cl": "C03",
+   "cln": "Society",
+   "still": {
+    "f": "img/p13",
+    "still": 1,
+    "alt": [
+     "Credencial laboral que dice «EMPLOYED» y «ACTIVE», con la batería «WELL-BEING» casi vacía",
+     "Work badge reading \"EMPLOYED\" and \"ACTIVE\", with its \"WELL-BEING\" battery nearly empty"
+    ]
+   },
+   "d": {
+    "col": "#FFB800",
+    "url": "https://megatrends.cards/#ficha-mt13/sources",
+    "urlS": "megatrends.cards/#ficha-mt13/sources",
+    "ed": "Atlas 1 edition · megatrends.cards",
+    "date": "22-12-2026",
+    "sumL": "In short",
+    "scan": "Scan to see the sources",
+    "scan2": "References, data and limits for this megatrend, in its full card.",
+    "kick": "MT13 · SOCIETY",
+    "title": "Work",
+    "def": "Technology and demographic change are reshaping which jobs exist, who does them and how the work is done.",
+    "val": "58.1 %",
+    "valSub": "= +0.1 pts in 10 years · World 2025 · Employment-to-population ratio",
+    "q": "Will having a job be enough to live on?",
+    "left": [
+     [
+      "Context",
+      "Automation, digital platforms, an ageing workforce and artificial intelligence are changing who works and how."
+     ],
+     [
+      "Why it matters",
+      "In many advanced economies, middle-wage jobs have lost ground as a share of employment to high- and low-wage jobs. Even so, the evidence shows that technology transforms work more than it eliminates it."
+     ],
+     [
+      "What it measures",
+      "The employment-to-population ratio: the percentage of working-age people (15 and over) who have a job, including self-employment."
+     ],
+     [
+      "How to read it",
+      "It says nothing about quality, hours or pay. An informal, precarious job counts the same as a stable one."
+     ]
+    ],
+    "right": [
+     [
+      "Situation",
+      "In 2025, 58% of people aged 15 and over were employed, almost the same proportion as in 2015, according to the ILO. What is changing is the type of work. Informal employment remains widespread in the Global South, and digital platforms and remote work are changing how people work. Generative AI already affects office tasks: one in four workers worldwide has an occupation with some degree of exposure to it, although most of those jobs will be transformed rather than disappear (ILO, 2025)."
+     ],
+     [
+      "Pushing it up",
+      [
+       "Automation and AI that change tasks",
+       "Ageing and retirements",
+       "More women in the labour market and more jobs in services and care"
+      ]
+     ],
+     [
+      "Holding it back",
+      [
+       "Slow and costly adoption of technology",
+       "Labour regulation and collective bargaining that set the pace of change",
+       "Skills shortages"
+      ]
+     ],
+     [
+      "Open questions",
+      [
+       "Will AI create more jobs than it destroys?",
+       "How can platform workers be protected?",
+       "Towards a four-day week?"
+      ]
+     ]
+    ],
+    "src": "Source: ILO (modelled estimate) via World Bank (WDI)",
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 22-12-2026"
+   }
+  },
+  {
+   "id": "MT14",
+   "cl": "C03",
+   "cln": "Society",
+   "still": {
+    "f": "img/p14",
+    "still": 1,
+    "alt": [
+     "Almohada «SLEEP MODE» con un interruptor cuyas dos posiciones dicen «ONLINE»",
+     "A \"SLEEP MODE\" pillow with a switch whose two positions both read \"ONLINE\""
+    ]
+   },
+   "d": {
+    "col": "#FFB800",
+    "url": "https://megatrends.cards/#ficha-mt14/sources",
+    "urlS": "megatrends.cards/#ficha-mt14/sources",
+    "ed": "Atlas 1 edition · megatrends.cards",
+    "date": "22-12-2026",
+    "sumL": "In short",
+    "scan": "Scan to see the sources",
+    "scan2": "References, data and limits for this megatrend, in its full card.",
+    "kick": "MT14 · SOCIETY",
+    "title": "Virtualization and ubiquity",
+    "def": "More and more of life happens through screens and networks, anywhere.",
+    "val": "76 %",
+    "valSub": "▲ +32 pts in 10 years · World 2026 · Internet users",
+    "q": "Can we be connected without always being available?",
+    "left": [
+     [
+      "Context",
+      "In 2005 there were one billion people online. In 2026 there are about 6.3 billion. Work, study, money, friendship and politics all pass through a screen, anywhere."
+     ],
+     [
+      "Why it matters",
+      "The gap is no longer just about getting connected: it is speed, cost, skills and what each person can do online. Almost one in four people is still offline: in high-income countries 93% of the population uses the internet; in low-income countries, 32%."
+     ],
+     [
+      "What it measures",
+      "The percentage of the population that used the internet in the last three months, from any device or place."
+     ],
+     [
+      "How to read it",
+      "Being connected is not digital inclusion. A slow, expensive phone connection counts the same as fibre."
+     ]
+    ],
+    "right": [
+     [
+      "Situation",
+      "More than three in four people use the internet (76% in 2026, ITU), compared with less than half in 2016. In low- and middle-income countries, billions of people access the internet on their phones. Even so, about 2 billion remain unconnected, and life on screens raises questions about attention, teenagers' mental health and who controls the platforms."
+     ],
+     [
+      "Pushing it up",
+      [
+       "Cheap smartphones",
+       "4G and 5G networks, and satellites",
+       "Digital public services and payments"
+      ]
+     ],
+     [
+      "Holding it back",
+      [
+       "The cost of data in poor countries",
+       "Lack of electricity and digital literacy",
+       "Censorship and internet shutdowns"
+      ]
+     ],
+     [
+      "Open questions",
+      [
+       "When will the last quarter of humanity be connected?",
+       "How does life on screens affect children and teenagers?",
+       "Who governs the platforms?"
+      ]
+     ]
+    ],
+    "src": "Source: ITU",
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 22-12-2026"
+   }
+  },
+  {
+   "id": "MT15",
+   "cl": "C03",
+   "cln": "Society",
+   "still": {
+    "f": "img/p15",
+    "still": 1,
+    "alt": [
+     "Carrito de supermercado lleno de hierro, caliza, arena, madera, algodón y carbón, con una pantalla de kilos por persona",
+     "Shopping cart full of iron ore, limestone, sand, wood, cotton and coal, with a kilos-per-person display"
+    ]
+   },
+   "d": {
+    "col": "#FFB800",
+    "url": "https://megatrends.cards/#ficha-mt15/sources",
+    "urlS": "megatrends.cards/#ficha-mt15/sources",
+    "ed": "Atlas 1 edition · megatrends.cards",
+    "date": "22-12-2026",
+    "sumL": "In short",
+    "scan": "Scan to see the sources",
+    "scan2": "References, data and limits for this megatrend, in its full card.",
+    "kick": "MT15 · SOCIETY",
+    "title": "Consumption",
+    "def": "We use more materials than ever, even as other ways of using and sharing grow.",
+    "val": "13.8 t",
+    "valSub": "▲ +2.0 t in 10 years · World 2022 · Material footprint per capita",
+    "q": "Who decides how much is enough?",
+    "left": [
+     [
+      "Context",
+      "Humanity has never extracted and used so many materials: minerals, metals, fuels and biomass. Since 2000, the material footprint per person has risen from 9 to almost 14 tonnes a year."
+     ],
+     [
+      "Why it matters",
+      "Efficiency is improving, but it isn't enough: total consumption keeps growing. At the same time, other ways of using, repairing and sharing are emerging, but they don't yet bend the curve."
+     ],
+     [
+      "What it measures",
+      "The material footprint per person: all the raw materials extracted worldwide to produce what a country consumes, including those embedded in imported products. The map shows a different measure by country: household consumption expenditure per person in constant 2015 US dollars."
+     ],
+     [
+      "How to read it",
+      "Tonnes are a measure of pressure on the planet, not of damage. If we look only at domestic extraction, imports can hide some of the pressure; the footprint also counts raw materials extracted abroad."
+     ]
+    ],
+    "right": [
+     [
+      "Situation",
+      "According to UNEP, the global material footprint rose from 9 tonnes per person in 2000 to almost 14 in 2022; it increased by two tonnes per person between 2012 and 2022 alone. Global material extraction has tripled since 1970. In 2022, the footprint per person was 23.3 tonnes in high-income countries, 23.8 in upper-middle-income countries and 3.1 in low-income countries, and the growing middle class in Asia and Africa rightly wants a better life."
+     ],
+     [
+      "Pushing it up",
+      [
+       "A bigger middle class and more construction",
+       "New cities and infrastructure",
+       "Fast fashion and short-lived products"
+      ]
+     ],
+     [
+      "Holding it back",
+      [
+       "Recycling and the circular economy",
+       "Services instead of things (renting, sharing)",
+       "More efficient and durable design"
+      ]
+     ],
+     [
+      "Open questions",
+      [
+       "Can we grow while using fewer materials?",
+       "How much will consumption by the global middle class change?",
+       "Will repair and recycling laws work?"
+      ]
+     ]
+    ],
+    "src": "Source: UNEP (SDG 12.2.1) via Our World in Data",
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 22-12-2026"
+   }
+  },
+  {
+   "id": "MT16",
+   "cl": "C03",
+   "cln": "Society",
+   "still": {
+    "f": "img/p16",
+    "still": 1,
+    "alt": [
+     "Lasaña de microondas «SERVES 1» con una vela de cumpleaños encendida",
+     "A \"SERVES 1\" microwave lasagna with a lit birthday candle"
+    ]
+   },
+   "d": {
+    "col": "#FFB800",
+    "url": "https://megatrends.cards/#ficha-mt16/sources",
+    "urlS": "megatrends.cards/#ficha-mt16/sources",
+    "ed": "Atlas 1 edition · megatrends.cards",
+    "date": "22-12-2026",
+    "sumL": "In short",
+    "scan": "Scan to see the sources",
+    "scan2": "References, data and limits for this megatrend, in its full card.",
+    "kick": "MT16 · SOCIETY",
+    "title": "Loneliness and new households",
+    "def": "More people live alone, and new forms of family and living together are emerging.",
+    "val": "",
+    "valSub": "",
+    "q": "Who can we count on when we live alone?",
+    "left": [
+     [
+      "Context",
+      "Households are shrinking almost everywhere: fewer children, later partnerships, longer lives. More people live alone, and new forms of family and living together are emerging."
+     ],
+     [
+      "Why it matters",
+      "Living alone is not being lonely, but both matter: according to the WHO, one in six people in the world feels lonely, and in low-income countries the share is more than twice that in high-income countries. In Switzerland, 37% of households were one-person households in 2023 (Federal Statistical Office); in Cambodia, the latest figure in the map's series is 3.4%, from 2014."
+     ],
+     [
+      "What it measures",
+      "The percentage of households made up of a single person, based on each country's censuses and surveys."
+     ],
+     [
+      "How to read it",
+      "Living alone, feeling lonely and lacking support are different things. The reference year varies by country."
+     ]
+    ],
+    "right": [
+     [
+      "Situation",
+      "One-person households are growing almost everywhere. In 2018, more than four in ten households in Norway, Denmark, Finland and Sweden were one-person households; in 2025, nearly half of Finland's households (47.9%) were a single adult without children (Eurostat). Living alone is not the same as being lonely, but loneliness takes its toll: the WHO estimates that one in six people feels lonely and links it to more than 870,000 deaths a year. New and different households are forming: small families, couples without children, chosen living arrangements."
+     ],
+     [
+      "Pushing it up",
+      [
+       "Ageing and widowhood",
+       "Higher incomes and independence",
+       "Fewer and later marriages",
+       "Growth of cohousing and other chosen living arrangements"
+      ]
+     ],
+     [
+      "Holding it back",
+      [
+       "Expensive housing that forces sharing",
+       "Multigenerational households"
+      ]
+     ],
+     [
+      "Open questions",
+      [
+       "Is loneliness a public health crisis?",
+       "How can cities and homes be designed for being together?",
+       "Will AI companions fill that gap?"
+      ]
+     ]
+    ],
+    "src": "Source: OWID, based on Eurostat, the UN and other sources",
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 22-12-2026"
+   }
+  },
+  {
+   "id": "MT17",
+   "cl": "C04",
+   "cln": "Technology",
+   "still": {
+    "f": "img/p17",
+    "still": 1,
+    "alt": [
+     "Tecla «ASK» sobre una pila de placas de cómputo",
+     "An \"ASK\" key on top of a stack of computer boards"
+    ]
+   },
+   "d": {
+    "col": "#1F6BFF",
+    "url": "https://megatrends.cards/#ficha-mt17/sources",
+    "urlS": "megatrends.cards/#ficha-mt17/sources",
+    "ed": "Atlas 1 edition · megatrends.cards",
+    "date": "22-12-2026",
+    "sumL": "In short",
+    "scan": "Scan to see the sources",
+    "scan2": "References, data and limits for this megatrend, in its full card.",
+    "kick": "MT17 · TECHNOLOGY",
+    "title": "Artificial intelligence",
+    "def": "Machines that learn perform tasks that only people used to do.",
+    "val": "26.7 log₁₀ FLOP",
+    "valSub": "▲ +6.1 in 10 years · World 2025 · Training compute of the largest recorded model (log₁₀ FLOP)",
+    "q": "What lies behind each answer?",
+    "left": [
+     [
+      "Context",
+      "Machines that learn from data already write, translate, code, diagnose and create images. Today we can do many of these tasks on a phone."
+     ],
+     [
+      "Why it matters",
+      "Behind it is a race of scale: according to Epoch AI, since 2020 the compute used to train frontier language models has grown roughly fivefold per year on average. Energy, chips and money are now the limits, and the question is what that capacity will do to work, science and power."
+     ],
+     [
+      "What it measures",
+      "The training compute of the largest AI model recorded up to each year, in floating-point operations (FLOP), on a logarithmic scale."
+     ],
+     [
+      "How to read it",
+      "Each step up the scale means 10 times more compute. It is an input, not a measure of intelligence or of how many people use AI."
+     ]
+    ],
+    "right": [
+     [
+      "Situation",
+      "Epoch AI estimates that training one of the most advanced models of 2025 took about 500 septillion floating-point operations. Within a few years, generative AI has come into mass use. What is uncertain is no longer whether it will change work and knowledge, but how fast and for whom."
+     ],
+     [
+      "Pushing it up",
+      [
+       "Massive investment in chips and data centres",
+       "Better algorithms and more data",
+       "Competition between the US and China"
+      ]
+     ],
+     [
+      "Holding it back",
+      [
+       "Limits on energy and chips",
+       "Regulation and litigation",
+       "Quality data running out"
+      ]
+     ],
+     [
+      "Open questions",
+      [
+       "How fast will models keep improving?",
+       "Who captures the value AI creates?",
+       "How do you govern such a powerful technology?"
+      ]
+     ]
+    ],
+    "src": "Source: Epoch AI via Our World in Data",
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 22-12-2026"
+   }
+  },
+  {
+   "id": "MT18",
+   "cl": "C04",
+   "cln": "Technology",
+   "still": {
+    "f": "img/p18",
+    "still": 1,
+    "alt": [
+     "Dispensador de panal que llena un frasco «PURE INSIGHT · 100% USER GENERATED»",
+     "Honeycomb dispenser filling a \"PURE INSIGHT · 100% USER GENERATED\" jar"
+    ]
+   },
+   "d": {
+    "col": "#1F6BFF",
+    "url": "https://megatrends.cards/#ficha-mt18/sources",
+    "urlS": "megatrends.cards/#ficha-mt18/sources",
+    "ed": "Atlas 1 edition · megatrends.cards",
+    "date": "22-12-2026",
+    "sumL": "In short",
+    "scan": "Scan to see the sources",
+    "scan2": "References, data and limits for this megatrend, in its full card.",
+    "kick": "MT18 · TECHNOLOGY",
+    "title": "Data revolution",
+    "def": "Almost everything we do leaves data, and whoever holds them gains power.",
+    "val": "20.1 per 100 people",
+    "valSub": "▲ +8.8 in 10 years · World 2025 · Fixed broadband",
+    "q": "Who are your data working for?",
+    "left": [
+     [
+      "Context",
+      "Almost everything we do leaves data: purchases, journeys, messages, searches, heartbeats. The world's capacity to store information grew from 2.6 exabytes in 1986 to 4.6 zettabytes in 2014, and it keeps growing."
+     ],
+     [
+      "Why it matters",
+      "Data have become a raw material of the economy and a source of power: whoever holds them can predict, sell, monitor or improve services. High-speed connections are the pipes they flow through."
+     ],
+     [
+      "What it measures",
+      "Fixed broadband subscriptions per 100 inhabitants, as an approximation of each country's data infrastructure."
+     ],
+     [
+      "How to read it",
+      "It measures fixed connections, not mobile use or the amount of data. Data stored, created and transmitted are different measures."
+     ]
+    ],
+    "right": [
+     [
+      "Situation",
+      "In 2025 there were about 20 fixed broadband subscriptions per 100 people, up from 11 in 2015 (ITU). Almost everything we do leaves a data trail. In 2025, data centres used about 1.5% of the world's electricity, and the International Energy Agency expects their electricity use to nearly double by 2030, driven mainly by AI. Data are infrastructure, economic power and also risk."
+     ],
+     [
+      "Pushing it up",
+      [
+       "Fibre and faster mobile networks",
+       "The cloud, sensors and the internet of things",
+       "Demand from AI"
+      ]
+     ],
+     [
+      "Holding it back",
+      [
+       "The cost of deployment in rural areas",
+       "Restrictions on data collection and transfers",
+       "Cyberattacks that erode trust"
+      ]
+     ],
+     [
+      "Open questions",
+      [
+       "Who owns personal data?",
+       "Can the power grid sustain so many data centres?",
+       "Will the internet fragment by country?"
+      ]
+     ]
+    ],
+    "src": "Source: ITU via World Bank (WDI)",
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 22-12-2026"
+   }
+  },
+  {
+   "id": "MT19",
+   "cl": "C04",
+   "cln": "Technology",
+   "still": {
+    "f": "img/p19",
+    "still": 1,
+    "alt": [
+     "Berenjena con un selector «CUSTOM SETTINGS» y una etiqueta «GENE-EDITED · PATENTED · LOT 019»",
+     "Eggplant with a \"CUSTOM SETTINGS\" slider and a \"GENE-EDITED · PATENTED · LOT 019\" sticker"
+    ]
+   },
+   "d": {
+    "col": "#1F6BFF",
+    "url": "https://megatrends.cards/#ficha-mt19/sources",
+    "urlS": "megatrends.cards/#ficha-mt19/sources",
+    "ed": "Atlas 1 edition · megatrends.cards",
+    "date": "22-12-2026",
+    "sumL": "In short",
+    "scan": "Scan to see the sources",
+    "scan2": "References, data and limits for this megatrend, in its full card.",
+    "kick": "MT19 · TECHNOLOGY",
+    "title": "Biotechnology",
+    "def": "Reading DNA has become cheaper, and editing it opens up new possibilities in medicine, food and materials.",
+    "val": "2.60 % of GDP",
+    "valSub": "▲ +0.62 pts in 10 years · World 2023 · R&D spending",
+    "q": "Who decides what gets edited, and who benefits?",
+    "left": [
+     [
+      "Context",
+      "The NHGRI estimates that sequencing a human genome cost about $9.4 million in January 2007 and $525 in May 2022. Reading life has become cheap and editing it possible, and that is changing medicine, food and materials."
+     ],
+     [
+      "Why it matters",
+      "Gene therapies, RNA vaccines, hardier crops, microbes that manufacture: biotechnology is advancing, but access to it is unequal and its risks call for new rules."
+     ],
+     [
+      "What it measures",
+      "Research and development expenditure as a percentage of GDP, as an approximation of each country's capacity to innovate in science."
+     ],
+     [
+      "How to read it",
+      "It includes all R&D, not just biotechnology. A cheap genome doesn't mean equitable clinical access."
+     ]
+    ],
+    "right": [
+     [
+      "Situation",
+      "In the World Bank series, global spending on research and development accounted for 2.6% of GDP in 2023. In biotechnology came the first approved CRISPR therapy, messenger RNA vaccines and AI-based prediction of protein structures, recognised with half of the 2024 Nobel Prize in Chemistry. The ability to edit life is advancing faster than the rules for using it."
+     ],
+     [
+      "Pushing it up",
+      [
+       "AI applied to biology",
+       "Public and private investment in health",
+       "Ever-cheaper genetic sequencing"
+      ]
+     ],
+     [
+      "Holding it back",
+      [
+       "Cuts to public science",
+       "Approval costs and timelines",
+       "Public rejection and biosafety risks"
+      ]
+     ],
+     [
+      "Open questions",
+      [
+       "Will these therapies reach those who need them?",
+       "How should gene editing be regulated?",
+       "Can AI speed up drug discovery?"
+      ]
+     ]
+    ],
+    "src": "Source: UNESCO UIS via World Bank (WDI)",
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 22-12-2026"
+   }
+  },
+  {
+   "id": "MT20",
+   "cl": "C04",
+   "cln": "Technology",
+   "still": {
+    "f": "img/p20",
+    "still": 1,
+    "alt": [
+     "Dispensador de turnos «FIRST COME, FIRST SERVED» que entrega boletos «ORBIT SLOT No.»",
+     "A \"FIRST COME, FIRST SERVED\" ticket dispenser handing out \"ORBIT SLOT No.\" tickets"
+    ]
+   },
+   "d": {
+    "col": "#1F6BFF",
+    "url": "https://megatrends.cards/#ficha-mt20/sources",
+    "urlS": "megatrends.cards/#ficha-mt20/sources",
+    "ed": "Atlas 1 edition · megatrends.cards",
+    "date": "22-12-2026",
+    "sumL": "In short",
+    "scan": "Scan to see the sources",
+    "scan2": "References, data and limits for this megatrend, in its full card.",
+    "kick": "MT20 · TECHNOLOGY",
+    "title": "Humans and space",
+    "def": "Space is no longer only for states: satellites, companies and new missions.",
+    "val": "4,510 objects a year",
+    "valSub": "▲ +4,288 in 10 years · World 2025 · Objects launched into space",
+    "q": "Who owns the sky?",
+    "left": [
+     [
+      "Context",
+      "Space is no longer only for states. Private companies launch constellations of thousands of satellites for internet, Earth observation and navigation."
+     ],
+     [
+      "Why it matters",
+      "In 2025 more than 4,500 objects were launched into space, compared with 86 in 2001. Low orbit is filling up, and with it the risk of space debris and collisions."
+     ],
+     [
+      "What it measures",
+      "The annual number of objects launched into space according to the UN register. If one country launches an object on behalf of another, the map attributes it to the country that commissioned it."
+     ],
+     [
+      "How to read it",
+      "Counting objects doesn't measure their economic value or the risk of collision. A single rocket can put dozens of satellites in orbit."
+     ]
+    ],
+    "right": [
+     [
+      "Situation",
+      "In 2025, 4,510 objects were launched into space, a record: the previous high was 2,903, in 2023 (UNOOSA via Our World in Data). Most are satellites in private internet constellations, and by late 2025 there were around 12,000 active satellites, up from about 1,200 in 2015. Space has become everyday infrastructure (GPS, weather, communications) and also a military arena, with a growing risk of orbital debris."
+     ],
+     [
+      "Pushing it up",
+      [
+       "Reusable rockets and cheap launches",
+       "Satellite internet constellations",
+       "Space programmes in more countries"
+      ]
+     ],
+     [
+      "Holding it back",
+      [
+       "Saturated orbits and space debris",
+       "Delays in approvals and orbital coordination agreements",
+       "Launch costs and incidents"
+      ]
+     ],
+     [
+      "Open questions",
+      [
+       "Who sets the rules in low orbit?",
+       "Is there a risk of a debris cascade (Kessler syndrome)?",
+       "Will we return to the Moon to stay?"
+      ]
+     ]
+    ],
+    "src": "Source: UNOOSA via Our World in Data",
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 22-12-2026"
+   }
+  },
+  {
+   "id": "MT21",
+   "cl": "C05",
+   "cln": "Economy",
+   "still": {
+    "f": "img/p21",
+    "still": 1,
+    "alt": [
+     "Sillón de cuero «SEAT OF WORLD POWER», envuelto en plástico, sobre un robot de carga que dice «RELOCATING»",
+     "Plastic-wrapped \"SEAT OF WORLD POWER\" leather armchair on a cargo robot that reads \"RELOCATING\""
+    ]
+   },
+   "d": {
+    "col": "#00B8D4",
+    "url": "https://megatrends.cards/#ficha-mt21/sources",
+    "urlS": "megatrends.cards/#ficha-mt21/sources",
+    "ed": "Atlas 1 edition · megatrends.cards",
+    "date": "22-12-2026",
+    "sumL": "In short",
+    "scan": "Scan to see the sources",
+    "scan2": "References, data and limits for this megatrend, in its full card.",
+    "kick": "MT21 · ECONOMY",
+    "title": "Shift of economic power",
+    "def": "The world economy's centre of gravity is moving toward Asia.",
+    "val": "47.0 %",
+    "valSub": "▲ +5.1 pts in 10 years · World 2026 · Asia and Pacific share of world GDP (PPP)",
+    "q": "How does the world order change when its economic centre shifts?",
+    "left": [
+     [
+      "Context",
+      "Industrialisation shifted the world economy's centre of gravity towards Europe and North America. Today it is moving towards Asia: the region already accounts for almost half of world GDP at purchasing power parity."
+     ],
+     [
+      "Why it matters",
+      "The shift reorders trade, investment, supply chains and political power. There is no longer a single centre, but several that compete with and need each other."
+     ],
+     [
+      "What it measures",
+      "The Asia and Pacific share of world GDP measured at purchasing power parity (PPP), which compares production volumes at equivalent prices. The map shows a different measure by country: GDP per person."
+     ],
+     [
+      "How to read it",
+      "PPP allows prices to be compared across countries. The GDP share reflects the weight of the region's output without measuring political influence or individual well-being. It changes with each revision of international prices."
+     ]
+    ],
+    "right": [
+     [
+      "Situation",
+      "Asia and the Pacific already account for about 47% of world GDP at purchasing power parity, five points more than a decade ago (IMF, October 2026 estimate). China and India explain most of it. The world's economic centre of gravity is moving east and south, and with it influence over trade, technology and diplomacy."
+     ],
+     [
+      "Pushing it up",
+      [
+       "Growth in India and Southeast Asia",
+       "Chinese industry and technology",
+       "Young populations and urbanisation in Asia"
+      ]
+     ],
+     [
+      "Holding it back",
+      [
+       "Ageing and debt in China",
+       "Tariffs on Asian goods and factories moving out of the region",
+       "Faster growth in other regions"
+      ]
+     ],
+     [
+      "Open questions",
+      [
+       "Will India be the next great engine?",
+       "How does the international order change with this shift?",
+       "What place will Latin America and Africa have?"
+      ]
+     ]
+    ],
+    "src": "Source: IMF, World Economic Outlook (October 2026)",
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 22-12-2026"
+   }
+  },
+  {
+   "id": "MT22",
+   "cl": "C05",
+   "cln": "Economy",
+   "still": {
+    "f": "img/p22",
+    "still": 1,
+    "alt": [
+     "Torre de copas de champaña cuya fila de abajo son vasos de plástico «PUBLIC»",
+     "Champagne tower whose bottom row is plastic cups spelling \"PUBLIC\""
+    ]
+   },
+   "d": {
+    "col": "#00B8D4",
+    "url": "https://megatrends.cards/#ficha-mt22/sources",
+    "urlS": "megatrends.cards/#ficha-mt22/sources",
+    "ed": "Atlas 1 edition · megatrends.cards",
+    "date": "22-12-2026",
+    "sumL": "In short",
+    "scan": "Scan to see the sources",
+    "scan2": "References, data and limits for this megatrend, in its full card.",
+    "kick": "MT22 · ECONOMY",
+    "title": "Economic fragility",
+    "def": "More debt and more connection make a crisis spread fast.",
+    "val": "235 % of GDP",
+    "valSub": "▲ +5 pts since 2019 · World 2024 · Global public and private non-financial debt",
+    "q": "Who ends up paying for a risk they didn't choose?",
+    "left": [
+     [
+      "Context",
+      "Governments, companies and households carry enormous debts: in 2024, global debt owed by governments, non-financial companies and households reached 251 trillion US dollars (IMF)."
+     ],
+     [
+      "Why it matters",
+      "More debt and more connection make a crisis spread fast: what starts in one bank or one country can travel around the world in weeks. With higher interest rates, paying it off costs more."
+     ],
+     [
+      "What it measures",
+      "The debt of governments, non-financial companies and households worldwide as a percentage of GDP. The map shows a different measure by country: central government debt."
+     ],
+     [
+      "How to read it",
+      "A high ratio doesn't predict a crisis on a given date. What matters is who owes, in what currency, over what term and to whom."
+     ]
+    ],
+    "right": [
+     [
+      "Situation",
+      "Global debt reached 258% of GDP in 2020 and fell to just over 235% in 2024. After falling through 2022, global public debt rose again, reaching almost 93% of world GDP in 2024 (IMF). Higher interest rates make debt more expensive to service: in 2023, about 3.7 billion people lived in developing countries whose governments spent more on net debt interest than on health or education (UNCTAD, A World of Debt 2026)."
+     ],
+     [
+      "Pushing it up",
+      [
+       "Short-term debt that is hard to refinance",
+       "Financial links that spread losses",
+       "High interest rates"
+      ]
+     ],
+     [
+      "Holding it back",
+      [
+       "Liquidity and capital buffers",
+       "Fiscal space to respond to crises",
+       "Orderly debt restructurings"
+      ]
+     ],
+     [
+      "Open questions",
+      [
+       "Is a sovereign debt crisis on the way?",
+       "How can climate and ageing be financed at the same time?",
+       "Will the new framework for restructuring debt work?"
+      ]
+     ]
+    ],
+    "src": "Source: IMF, Global Debt Database (2025)",
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 22-12-2026"
+   }
+  },
+  {
+   "id": "MT23",
+   "cl": "C05",
+   "cln": "Economy",
+   "still": {
+    "f": "img/p23",
+    "still": 1,
+    "alt": [
+     "Regleta «POWER FOR ALL» con un bloque plateado «PRIORITY ACCESS» junto a una maraña de ladrones con una quemadura",
+     "A \"POWER FOR ALL\" power strip with a silver \"PRIORITY ACCESS\" block next to a scorched tangle of adapters"
+    ]
+   },
+   "d": {
+    "col": "#00B8D4",
+    "url": "https://megatrends.cards/#ficha-mt23/sources",
+    "urlS": "megatrends.cards/#ficha-mt23/sources",
+    "ed": "Atlas 1 edition · megatrends.cards",
+    "date": "22-12-2026",
+    "sumL": "In short",
+    "scan": "Scan to see the sources",
+    "scan2": "References, data and limits for this megatrend, in its full card.",
+    "kick": "MT23 · ECONOMY",
+    "title": "Inequality",
+    "def": "A small group holds a large share of income and wealth.",
+    "val": "75 %",
+    "valSub": "World 2025 · Wealth held by the richest 10%",
+    "q": "How much inequality is compatible with a democracy?",
+    "left": [
+     [
+      "Context",
+      "A small part of the population holds a large share of income and wealth. Across the planet, the top 10% by income receive more than half of all income."
+     ],
+     [
+      "Why it matters",
+      "Inequality between countries has narrowed with the rise of Asia, but within many countries it has grown. It weighs on social mobility, trust and political stability."
+     ],
+     [
+      "What it measures",
+      "Globally, the indicator measures the wealth share of the wealthiest 10% and the income share of the top 10% by income. The map shows a different measure by country: the top 10%'s share of income or consumption, depending on the survey used by the World Bank."
+     ],
+     [
+      "How to read it",
+      "These are estimates that combine national accounts, surveys and tax data. Wealth is harder to measure than income, and global shares mask differences in distribution within each country."
+     ]
+    ],
+    "right": [
+     [
+      "Situation",
+      "In 2025, the wealthiest 10% of adults held 75% of global personal wealth and the least wealthy half held 2%; the 10% with the highest incomes received 53% of global income (World Inequality Report 2026). Inequality between countries has narrowed with the rise of Asia, but within many countries it has grown. Inequality weighs on trust, health and politics."
+     ],
+     [
+      "Pushing it up",
+      [
+       "Returns to capital and technology",
+       "Informal employment and low wages",
+       "Taxes that favour wealth"
+      ]
+     ],
+     [
+      "Holding it back",
+      [
+       "Social transfers and minimum wages",
+       "Education and formal employment",
+       "Progressive taxation"
+      ]
+     ],
+     [
+      "Open questions",
+      [
+       "Will a global minimum tax on large fortunes arrive?",
+       "Will AI concentrate wealth even further?",
+       "How much inequality can democracy tolerate?"
+      ]
+     ]
+    ],
+    "src": "Source: World Inequality Lab, World Inequality Report 2026",
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 22-12-2026"
+   }
+  },
+  {
+   "id": "MT24",
+   "cl": "C05",
+   "cln": "Economy",
+   "still": {
+    "f": "img/p24",
+    "still": 1,
+    "alt": [
+     "Servicio a la habitación «ALL DAY MENU»: bajo la campana, tres monedas de un dólar en el plato",
+     "\"ALL DAY MENU\" room service: under the cloche, three one-dollar coins on the plate"
+    ]
+   },
+   "d": {
+    "col": "#00B8D4",
+    "url": "https://megatrends.cards/#ficha-mt24/sources",
+    "urlS": "megatrends.cards/#ficha-mt24/sources",
+    "ed": "Atlas 1 edition · megatrends.cards",
+    "date": "22-12-2026",
+    "sumL": "In short",
+    "scan": "Scan to see the sources",
+    "scan2": "References, data and limits for this megatrend, in its full card.",
+    "kick": "MT24 · ECONOMY",
+    "title": "Poverty and new horizons",
+    "def": "Fewer and fewer people live in extreme poverty, but progress has slowed.",
+    "val": "10.1 %",
+    "valSub": "▼ −4.4 pts in 10 years · World 2024 · Extreme poverty",
+    "q": "Will what brought us this far be enough?",
+    "left": [
+     [
+      "Context",
+      "In 1990, just over four in ten people lived in extreme poverty. Today it is around one in ten: one of the greatest achievements in human history."
+     ],
+     [
+      "Why it matters",
+      "But progress slowed with the pandemic, inflation and conflict, and poverty is increasingly concentrated in sub-Saharan Africa and fragile countries."
+     ],
+     [
+      "What it measures",
+      "The percentage of the population living on less than 3 dollars a day, at 2021 prices adjusted for purchasing power: the World Bank's extreme poverty line."
+     ],
+     [
+      "How to read it",
+      "The line changed in 2025; series using different lines should not be joined. Nor does it say how far below the line people are."
+     ]
+    ],
+    "right": [
+     [
+      "Situation",
+      "More than 824 million people, one in ten, lived on less than 3 dollars a day in 2024 (World Bank). The figure has barely moved since the pandemic. In 1990 it was just over four in ten; even so, poverty is increasingly concentrated in sub-Saharan Africa and in countries in conflict."
+     ],
+     [
+      "Pushing it up",
+      [
+       "Economic growth with jobs",
+       "Cash transfers and social protection",
+       "Basic education and health"
+      ]
+     ],
+     [
+      "Holding it back",
+      [
+       "Wars and fragile states",
+       "Climate and price shocks",
+       "Cuts to international aid"
+      ]
+     ],
+     [
+      "Open questions",
+      [
+       "Can Africa repeat what Asia achieved?",
+       "How will climate change affect the poorest?",
+       "What will happen to aid after the 2025 cuts?"
+      ]
+     ]
+    ],
+    "src": "Source: World Bank PIP (WDI)",
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 22-12-2026"
+   }
+  },
+  {
+   "id": "MT25",
+   "cl": "C05",
+   "cln": "Economy",
+   "still": {
+    "f": "img/p25",
+    "still": 1,
+    "alt": [
+     "Zapatilla blanca cortada en dos: «MADE IN» en una mitad y «THE WORLD» en la otra",
+     "White sneaker cut in two: \"MADE IN\" on one half and \"THE WORLD\" on the other"
+    ]
+   },
+   "d": {
+    "col": "#00B8D4",
+    "url": "https://megatrends.cards/#ficha-mt25/sources",
+    "urlS": "megatrends.cards/#ficha-mt25/sources",
+    "ed": "Atlas 1 edition · megatrends.cards",
+    "date": "22-12-2026",
+    "sumL": "In short",
+    "scan": "Scan to see the sources",
+    "scan2": "References, data and limits for this megatrend, in its full card.",
+    "kick": "MT25 · ECONOMY",
+    "title": "Trade and fragmentation",
+    "def": "Global trade is increasingly reorganising around geopolitical alliances.",
+    "val": "57 % of GDP",
+    "valSub": "▼ −1 pts in 10 years · World 2024 · Trade",
+    "q": "What is the price of trading among friends?",
+    "left": [
+     [
+      "Context",
+      "Between 1960 and 2007, world trade grew faster on average than the world economy: factories spread around the world, ships full of containers, global supply chains."
+     ],
+     [
+      "Why it matters",
+      "Since the 2008 crisis that momentum has slowed, and wars, sanctions and rivalry between the United States and China are pushing trade to reorganise around geopolitical alliances."
+     ],
+     [
+      "What it measures",
+      "Trade (exports plus imports of goods and services) as a percentage of GDP."
+     ],
+     [
+      "How to read it",
+      "It is affected by commodity prices and counts inputs that cross borders several times. On its own, it doesn't measure the formation of blocs."
+     ]
+    ],
+    "right": [
+     [
+      "Situation",
+      "Trade was equivalent to 57% of world GDP in 2024, compared with 58% in 2014 (World Bank). Tariffs, technology controls and the search for \"friendly\" suppliers are rising: political alliances are playing a growing role in the choice of trading partners."
+     ],
+     [
+      "Pushing it up",
+      [
+       "Tariffs and trade wars",
+       "Controls on chips and critical minerals",
+       "Relocation closer to home or among allied countries"
+      ]
+     ],
+     [
+      "Holding it back",
+      [
+       "The cost of duplicating supply chains",
+       "Digital services trade that crosses blocs",
+       "Broad trade agreements and WTO rules"
+      ]
+     ],
+     [
+      "Open questions",
+      [
+       "Towards two economic blocs?",
+       "Who gains from relocation?",
+       "Will the WTO survive as referee?"
+      ]
+     ]
+    ],
+    "src": "Source: World Bank and OECD (WDI)",
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 22-12-2026"
+   }
+  },
+  {
+   "id": "MT26",
+   "cl": "C06",
+   "cln": "Politics",
+   "still": {
+    "f": "img/p26",
+    "still": 1,
+    "alt": [
+     "Micrófono «PUBLIC VOICE» con una tapa metálica que cubre la rejilla",
+     "A \"PUBLIC VOICE\" microphone with a metal cover closing over its grille"
+    ]
+   },
+   "d": {
+    "col": "#FF5A00",
+    "url": "https://megatrends.cards/#ficha-mt26/sources",
+    "urlS": "megatrends.cards/#ficha-mt26/sources",
+    "ed": "Atlas 1 edition · megatrends.cards",
+    "date": "22-12-2026",
+    "sumL": "In short",
+    "scan": "Scan to see the sources",
+    "scan2": "References, data and limits for this megatrend, in its full card.",
+    "kick": "MT26 · POLITICS",
+    "title": "Political power",
+    "def": "Democracy advanced for decades and is now retreating in many countries.",
+    "val": "26.5 %",
+    "valSub": "▼ −25.4 pts in 10 years · World 2025 · Population living in democracies",
+    "q": "How much democracy can be lost without elections stopping?",
+    "left": [
+     [
+      "Context",
+      "Democracy advanced for decades: after the Cold War, more countries than ever held free elections. Today it is retreating in many places, often without coups, from within."
+     ],
+     [
+      "Why it matters",
+      "The decline is gradual: pressured media, judges without independence, a harassed opposition. Measured by people, 74% of the world's population lived in autocracies in 2025 (V-Dem)."
+     ],
+     [
+      "What it measures",
+      "The percentage of the world's population living in democracies, according to V-Dem's regime classification (liberal and electoral democracies versus electoral and closed autocracies). The map shows a different measure by country: V-Dem's electoral democracy index (0 to 1)."
+     ],
+     [
+      "How to read it",
+      "Measuring democracy requires expert judgement. Counting countries or counting people gives different pictures."
+     ]
+    ],
+    "right": [
+     [
+      "Situation",
+      "In 2025, V-Dem's population-weighted Liberal Democracy Index returned to its 1978 level, and there are more autocracies than democracies: 92 against 87 at the end of 2025 (V-Dem, Democracy Report 2026). Freedom of expression is what is declining most. Even so, 18 countries were undergoing democratisation in 2025."
+     ],
+     [
+      "Pushing it up",
+      [
+       "Leaders who concentrate power from within",
+       "Polarisation and disinformation",
+       "Coups and repression"
+      ]
+     ],
+     [
+      "Holding it back",
+      [
+       "Citizen mobilisation and a free press",
+       "Independent courts and elections",
+       "Democratic transitions after the fall of authoritarian regimes"
+      ]
+     ],
+     [
+      "Open questions",
+      [
+       "Can this authoritarian wave be reversed?",
+       "How does AI affect elections?",
+       "Which democracies hold up best, and why?"
+      ]
+     ]
+    ],
+    "src": "Source: V-Dem (Regimes of the World) via Our World in Data",
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 22-12-2026"
+   }
+  },
+  {
+   "id": "MT27",
+   "cl": "C06",
+   "cln": "Politics",
+   "still": {
+    "f": "img/p27",
+    "still": 1,
+    "alt": [
+     "Bolsa de transfusión «AID» casi vacía, lejos de la línea «PROMISED»",
+     "Nearly empty \"AID\" transfusion bag, far below the \"PROMISED\" line"
+    ]
+   },
+   "d": {
+    "col": "#FF5A00",
+    "url": "https://megatrends.cards/#ficha-mt27/sources",
+    "urlS": "megatrends.cards/#ficha-mt27/sources",
+    "ed": "Atlas 1 edition · megatrends.cards",
+    "date": "22-12-2026",
+    "sumL": "In short",
+    "scan": "Scan to see the sources",
+    "scan2": "References, data and limits for this megatrend, in its full card.",
+    "kick": "MT27 · POLITICS",
+    "title": "International cooperation",
+    "def": "Problems are global, but agreeing is getting harder.",
+    "val": "0.34 % of GNI",
+    "valSub": "▲ +0.05 pts in 10 years · World 2024 · Official aid given by DAC donors",
+    "q": "How do we solve problems without borders with agreements that have them?",
+    "left": [
+     [
+      "Context",
+      "The big problems are global (climate, pandemics, migration, finance), but reaching agreement is getting harder. Institutions created in 1945 are carrying a very different world."
+     ],
+     [
+      "Why it matters",
+      "Development aid is one of the pillars of cooperation, and for 2026 the OECD also expects net official development assistance to fall. Informal alliances and agreements among a few, by contrast, are growing."
+     ],
+     [
+      "What it measures",
+      "The official development assistance each donor country gives as a percentage of its gross national income. The UN target is 0.7%."
+     ],
+     [
+      "How to read it",
+      "Aid is a negotiated statistical definition, not a measure of benefit. Cooperation is not only aid."
+     ]
+    ],
+    "right": [
+     [
+      "Situation",
+      "In 2025, aid from DAC donors fell by 20.5%, to 180.1 billion dollars, according to final OECD data, far below the 0.7% of national income agreed at the UN."
+     ],
+     [
+      "Pushing it up",
+      [
+       "Cuts to aid budgets",
+       "Priority on defence spending",
+       "Distrust of multilateralism"
+      ]
+     ],
+     [
+      "Holding it back",
+      [
+       "Humanitarian crises and pandemics that force coordination",
+       "Coordination between DAC donors and other providers, such as China and the Gulf countries",
+       "Climate funds and development banks"
+      ]
+     ],
+     [
+      "Open questions",
+      [
+       "Who will fill the gap left by the cuts?",
+       "Will UN agencies survive without funding?",
+       "Can climate cooperation advance in a divided world?"
+      ]
+     ]
+    ],
+    "src": "Source: OECD DAC via Our World in Data",
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 22-12-2026"
+   }
+  },
+  {
+   "id": "MT28",
+   "cl": "C06",
+   "cln": "Politics",
+   "still": {
+    "f": "img/p28",
+    "still": 1,
+    "alt": [
+     "Osito de peluche «SAFE & SOUND» con un ojo que es un lente de cámara",
+     "A \"SAFE & SOUND\" teddy bear with one eye that is a camera lens"
+    ]
+   },
+   "d": {
+    "col": "#FF5A00",
+    "url": "https://megatrends.cards/#ficha-mt28/sources",
+    "urlS": "megatrends.cards/#ficha-mt28/sources",
+    "ed": "Atlas 1 edition · megatrends.cards",
+    "date": "22-12-2026",
+    "sumL": "In short",
+    "scan": "Scan to see the sources",
+    "scan2": "References, data and limits for this megatrend, in its full card.",
+    "kick": "MT28 · POLITICS",
+    "title": "Security and surveillance",
+    "def": "More technology to protect, and also to control.",
+    "val": "313 shutdowns a year",
+    "valSub": "▲ +235 since 2016 · World 2025 · Documented internet shutdowns",
+    "q": "Can we be safer without being less free?",
+    "left": [
+     [
+      "Context",
+      "Cameras, facial recognition, phone data, internet shutdowns: there is more technology than ever to protect, and also to control."
+     ],
+     [
+      "Why it matters",
+      "Governments shut down the internet during elections, protests and conflicts, and monitor what is said online. According to V-Dem, freedom of expression is the component of democracy that is declining most worldwide."
+     ],
+     [
+      "What it measures",
+      "The number of internet shutdowns documented each year worldwide, according to Access Now. The map shows a different measure by country: V-Dem's freedom of expression index (0 to 1)."
+     ],
+     [
+      "How to read it",
+      "It is a minimum count of documented cases, and it is revised over the years. It measures shutdowns, not surveillance: digital surveillance can grow without shutdowns or visible censorship."
+     ]
+    ],
+    "right": [
+     [
+      "Situation",
+      "In 2025 at least 313 internet shutdowns were documented in 52 countries, the highest figure since records began in 2016 (Access Now / #KeepItOn). For the third year, the leading cause was conflict: 125 shutdowns, 40% of the total. Facial recognition and mobile phone surveillance can be used to track people even when the internet stays online."
+     ],
+     [
+      "Pushing it up",
+      [
+       "AI surveillance and facial recognition",
+       "\"Fake news\" laws used to censor",
+       "Government powers to order network operators to block access"
+      ]
+     ],
+     [
+      "Holding it back",
+      [
+       "Independent press and encryption",
+       "Courts and data protection laws",
+       "Civic and international pressure"
+      ]
+     ],
+     [
+      "Open questions",
+      [
+       "Where is the line between security and freedom?",
+       "Who watches the watchers?",
+       "Can encryption survive pressure from governments?"
+      ]
+     ]
+    ],
+    "src": "Source: Access Now / #KeepItOn (2025 report)",
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 22-12-2026"
+   }
+  },
+  {
+   "id": "MT29",
+   "cl": "C06",
+   "cln": "Politics",
+   "still": {
+    "f": "img/p29",
+    "still": 1,
+    "alt": [
+     "Dron «WAR — BUDGET EDITION» con una hélice ensangrentada y una etiqueta «$499 · CASUALTIES SOLD SEPARATELY»",
+     "A \"WAR — BUDGET EDITION\" drone with a bloodied propeller and a \"$499 · CASUALTIES SOLD SEPARATELY\" tag"
+    ]
+   },
+   "d": {
+    "col": "#FF5A00",
+    "url": "https://megatrends.cards/#ficha-mt29/sources",
+    "urlS": "megatrends.cards/#ficha-mt29/sources",
+    "ed": "Atlas 1 edition · megatrends.cards",
+    "date": "22-12-2026",
+    "sumL": "In short",
+    "scan": "Scan to see the sources",
+    "scan2": "References, data and limits for this megatrend, in its full card.",
+    "kick": "MT29 · POLITICS",
+    "title": "Next-generation warfare",
+    "def": "Drones, cyberattacks and disinformation change how wars are fought.",
+    "val": "153,643 people",
+    "valSub": "▲ +49,164 in 10 years · World 2025 · Battle-related deaths in state-based conflicts",
+    "q": "What happens when waging war keeps getting easier?",
+    "left": [
+     [
+      "Context",
+      "War is changing shape: cheap drones, cyberattacks, satellites, disinformation. And it is growing again: in 2025 there were 65 conflicts involving at least one state, the highest number since 1946."
+     ],
+     [
+      "Why it matters",
+      "Conflicts between states rose from two in 2023 to eight in 2025, the highest number since 1946. In both interstate and civil wars, some of the fighting takes place on networks and screens."
+     ],
+     [
+      "What it measures",
+      "Battle deaths in armed conflicts in which at least one state takes part, according to the Uppsala Conflict Data Program (UCDP)."
+     ],
+     [
+      "How to read it",
+      "The count may be an underestimate. It excludes indirect deaths and violence against civilians outside combat. It does not measure the use of cyberattacks either."
+     ]
+    ],
+    "right": [
+     [
+      "Situation",
+      "In 2025 there were 65 armed conflicts involving at least one state, the highest figure since 1946, and about 153,600 battle deaths (UCDP). The war between Russia and Ukraine caused about 62% of those deaths. War is changing: cheap drones, cyberattacks, electronic warfare and AI on the battlefield."
+     ],
+     [
+      "Pushing it up",
+      [
+       "Pressure to adopt new technologies in ongoing conflicts",
+       "Drones and cheap weapons",
+       "Competition between powers"
+      ]
+     ],
+     [
+      "Holding it back",
+      [
+       "International limits on the use of new weapons",
+       "Legal reviews of new weapons systems",
+       "Requirements for human control over the use of force"
+      ]
+     ],
+     [
+      "Open questions",
+      [
+       "Who decides when a machine chooses a target?",
+       "Can arms control come back?",
+       "How can civilians be protected in drone wars?"
+      ]
+     ]
+    ],
+    "src": "Source: UCDP via Our World in Data",
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 22-12-2026"
+   }
+  },
+  {
+   "id": "MT30",
+   "cl": "C06",
+   "cln": "Politics",
+   "still": {
+    "f": "img/p30",
+    "still": 1,
+    "alt": [
+     "Archivador transparente «FULL TRANSPARENCY» con documentos tachados con franjas negras",
+     "A clear \"FULL TRANSPARENCY\" display case with documents blacked out by redaction bars"
+    ]
+   },
+   "d": {
+    "col": "#FF5A00",
+    "url": "https://megatrends.cards/#ficha-mt30/sources",
+    "urlS": "megatrends.cards/#ficha-mt30/sources",
+    "ed": "Atlas 1 edition · megatrends.cards",
+    "date": "22-12-2026",
+    "sumL": "In short",
+    "scan": "Scan to see the sources",
+    "scan2": "References, data and limits for this megatrend, in its full card.",
+    "kick": "MT30 · POLITICS",
+    "title": "Trust in institutions",
+    "def": "Trust in institutions moves differently by country and institution.",
+    "val": "40 %",
+    "valSub": "World 2025 · Trust in the national government",
+    "q": "To what extent should we trust our institutions?",
+    "left": [
+     [
+      "Context",
+      "It is often said that trust in governments, media and experts is falling. The evidence is more nuanced: in OECD countries, the police, the courts, local government and the civil service inspire more trust than the national government."
+     ],
+     [
+      "Why it matters",
+      "Trust allows people to accept rules, pay taxes and follow the authorities in a crisis. But only 39% believe that taking part in a public consultation influences what the government does (OECD)."
+     ],
+     [
+      "What it measures",
+      "The percentage of people with high or moderately high trust in their national government, in the 2025 OECD survey: 33 member countries and 5 accession candidates. The map shows a different measure by country: the share of people who answered \"yes\" when Gallup asked whether they had confidence in their national government."
+     ],
+     [
+      "How to read it",
+      "It covers OECD and candidate countries, not the world, and is carried out every two years. Trusting the government is not trusting all institutions."
+     ]
+    ],
+    "right": [
+     [
+      "Situation",
+      "In 2025, on average across participating OECD countries, 40% of people had high or moderately high trust in their national government and 43% had low or no trust; trust has stabilised after falling between 2021 and 2023 (OECD, 2026). It is lower among women, young people and people with less education. It is fragile, but not lost."
+     ],
+     [
+      "Pushing it up",
+      [
+       "Public services that work",
+       "Transparency and accountability",
+       "Effective crisis response"
+      ]
+     ],
+     [
+      "Holding it back",
+      [
+       "Corruption and scandals",
+       "Disinformation and polarisation",
+       "Inequality and a sense of abandonment"
+      ]
+     ],
+     [
+      "Open questions",
+      [
+       "What makes a government regain trust?",
+       "Does disinformation affect trust or reflect it?",
+       "Will we trust decisions made with AI?"
+      ]
+     ]
+    ],
+    "src": "Source: OECD, Trust Survey 2025",
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 22-12-2026"
+   }
+  }
+ ]
+}
