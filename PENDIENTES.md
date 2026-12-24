@@ -1,4 +1,4 @@
-# Pendientes del repositorio · 20-12-2026
+# Pendientes del repositorio · al 24-12-2026
 
 Lo que el repositorio dejó a la vista al ordenar los datos. Ninguno de estos puntos cambia el texto aprobado de las cartas: son decisiones o comprobaciones para David.
 
@@ -6,13 +6,14 @@ Lo que el repositorio dejó a la vista al ordenar los datos. Ninguno de estos pu
 
 1. ~~**MT27 · mapa.**~~ Resuelto el 24-12-2026: el sitio ya usaba la ayuda *dada* por cada donante (OCDE vía Our World in Data); se corrigió la ficha de datos.
 2. **MT09 · mapa.** Decisión del 19-12-2026: pasar el mapa a la serie de la OMS (esperanza de vida y esperanza de vida saludable). Mientras tanto, `indicators.yaml` sigue con la serie de la ONU vía Banco Mundial.
-3. **MT25 · valor de 2025.** El Banco Mundial da 69,7 % para 2025, un salto atípico. La serie y el mapa cortan en 2024 hasta aclararlo.
+3. ~~**MT25 · valor de 2025.**~~ Resuelto el 24-12-2026: se mantiene 2024. A la cifra mundial de 2025 (69,7 %) le faltan Estados Unidos y Japón, y no cuadra con exportaciones más importaciones (58,2 %). La carta lo explica. Revisar cuando el Banco Mundial complete 2025.
 
 ## Comprobar
 
 4. **Cuatro referencias sin ✓.** Dos DOIs de arXiv (MT17) están en DataCite, no en Crossref: se comprueban solos en la primera ejecución de GitHub Actions. Las otras dos no tienen DOI: el informe SOFI 2023 de la FAO (MT04, enlace de Semantic Scholar) y Vesco et al. 2024 (MT29, arXiv).
 5. ~~**Hallazgos de las referencias.**~~ Desde el 24-12-2026 son las mismas notas de las fichas, en ES y EN: `scripts/sync_notes.py` las copia y la publicación falla si alguna difiere.
 6. **Cambios posteriores al 19-12-2026.** Las cartas del repositorio son los textos v2 aprobados el 19-12-2026. Si en el documento de cambios hay decisiones posteriores sobre los textos, hay que llevarlas a `data/megatrends/`.
+7. **MT19 · serie del Banco Mundial.** El 24-12-2026 la base mostraba valores imposibles en el total mundial de I+D de 2013 a 2016. No aceptar esa serie en la actualización mensual sin revisarla.
 
 ## Series que no tienen API abierta
 

@@ -7,6 +7,14 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ---
 
+## 24-12-2026 · Auditoría externa, bloque 4: peso, 404 y textos menores
+
+- Primera carga: de 11,5 MB a 2,8 MB. La portada pedía las imágenes de las 30 cartas de golpe; ahora pide las cercanas y el resto al deslizar.
+- Doce imágenes pasan a WebP (los PNG de MT16, MT17, MT19, MT24 y MT25 bajan de 2,1 MB a 0,2 MB). Los originales y 18 tipografías sin uso quedan en `archivo/`, que no se publica.
+- Página propia para direcciones que no existen (`404.html`), en español o inglés.
+- Singulares («1 impulsor», «1 ruptura posible»), «Clústeres» en español, Níger, Túnez y Surinam, y fuera el «00» de Instalar la app.
+- MT21: la cifra ya no pisa el título en pantallas bajas.
+
 ## 24-12-2026 · Auditoría externa, bloque 3: precisión de textos
 
 - MT20: 14.266 satélites activos a fines de 2025 y 1.381 a fines de 2015 (SIA); antes, unos 12.000 y unos 1.200 sin fuente. También en la tira «Hoy».
