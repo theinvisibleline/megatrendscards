@@ -39,10 +39,14 @@ context:
   es: 'La democracia avanzó durante décadas: tras la Guerra Fría, más países que nunca celebraban elecciones
     libres. Hoy retrocede en muchos lugares, a menudo sin golpes, desde dentro.'
 why_it_matters:
-  en: 'The decline is gradual: pressured media, judges without independence, a harassed opposition. Measured
-    by people, 74% of the world’s population lived in autocracies in 2025 (V-Dem).'
-  es: 'El retroceso es gradual: medios presionados, jueces sin independencia, oposición acosada. Medido
-    por personas, el 74 % de la población mundial vivía en autocracias en 2025 (V-Dem).'
+  en: 'Within each country, the decline is gradual: pressured media, judges without independence, a harassed
+    opposition. The world figure shows a jump: between 2016 and 2017, the share of people living in democracies
+    went from 51% to 33%, mainly because V-Dem stopped classifying India as a democracy. In 2025, 74%
+    lived in autocracies, slightly fewer than the 76% of 2024 (V-Dem).'
+  es: 'Dentro de cada país, el retroceso es gradual: medios presionados, jueces sin independencia, oposición
+    acosada. En la cifra mundial hubo un salto: entre 2016 y 2017, la población que vivía en democracias
+    pasó del 51 % al 33 %, sobre todo porque V-Dem dejó de clasificar a India como democracia. En 2025,
+    el 74 % vivía en autocracias, algo menos que el 76 % de 2024 (V-Dem).'
 what_it_measures:
   en: 'The percentage of the world’s population living in democracies, according to V-Dem’s regime classification
     (liberal and electoral democracies versus electoral and closed autocracies). The map shows a different

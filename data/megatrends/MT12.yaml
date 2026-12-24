@@ -34,10 +34,10 @@ indicator:
     name: Matrícula en educación superior (% bruto)
     source: UNESCO vía Banco Mundial
 context:
-  en: In 1970 the average adult had been to school for less than five years; today, more than eight. Never
-    have so many people studied so much.
-  es: En 1970 un adulto promedio había ido a la escuela menos de cinco años; hoy, más de ocho. Nunca tanta
-    gente había estudiado tanto.
+  en: In 1970 the average adult had been to school for less than five years; in 2015, more than eight.
+    Never have so many people studied so much.
+  es: En 1970 un adulto promedio había ido a la escuela menos de cinco años; en 2015, más de ocho. Nunca
+    tanta gente había estudiado tanto.
 why_it_matters:
   en: 'But going to school is not learning: before the pandemic, more than half of children in low- and
     middle-income countries could not read properly at age 10. And with technology, learning becomes lifelong.'

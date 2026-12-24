@@ -61,12 +61,13 @@ limitation:
     civiles fuera de él ni las muertes indirectas. No miden drones ni ciberataques, y suelen estar subestimadas.
 situation:
   en: 'In 2025 there were 65 armed conflicts involving at least one state, the highest figure since 1946,
-    and about 153,600 battle deaths (UCDP). The war between Russia and Ukraine caused about 62% of those
-    deaths. War is changing: cheap drones, cyberattacks, electronic warfare and AI on the battlefield.'
+    and about 153,600 battle deaths, within a range of 141,388 to 237,196 (UCDP). The war between Russia
+    and Ukraine caused about 62% of those deaths. War is changing: cheap drones, cyberattacks, electronic
+    warfare and AI on the battlefield.'
   es: 'En 2025 hubo 65 conflictos armados con participación de algún Estado, la cifra más alta desde 1946,
-    y unas 153.600 muertes en combate (UCDP). La guerra entre Rusia y Ucrania causó cerca del 62 % de
-    esas muertes. La guerra cambia: drones baratos, ciberataques, guerra electrónica e IA en el campo
-    de batalla.'
+    y unas 153.600 muertes en combate, dentro de un rango de 141.388 a 237.196 (UCDP). La guerra entre
+    Rusia y Ucrania causó cerca del 62 % de esas muertes. La guerra cambia: drones baratos, ciberataques,
+    guerra electrónica e IA en el campo de batalla.'
 accelerators:
   en:
   - Pressure to adopt new technologies in ongoing conflicts

@@ -3,12 +3,13 @@ cluster: C05
 undermind_search: https://app.undermind.ai/projects/b753659b-2940-45c4-8f04-2975f6b68bba?path=/Megatrends+Atlas/C05+Economia+megatrends+evidence+and+indicators
 framework_indicator_2026_12_18: Participación de Asia en el PIB mundial (PPA) (Banco Mundial (WDI))
 atlas_data_es:
-- 'Serie mundial: Banco Mundial WDI NY.GDP.MKTP.PP.KD — participación de Asia (ONU) en el PIB mundial
-  PPA, cálculo propio'
+- 'Serie mundial: FMI, World Economic Outlook (octubre de 2026), PPPSH — participación de la región «Asia
+  and Pacific» (APQ) en el PIB mundial a PPA'
 - 'Capa por país (aproximación): PIB por persona (PPA) (US$ int. 2021), 2025 — Banco Mundial (WDI), PPA
   a precios constantes de 2021 · código WDI NY.GDP.PCAP.PP.KD · 195 países'
-not_measured_es: La serie mundial es la participación de Asia (ONU) en el PIB mundial a PPA; el mapa,
-  PIB por persona. PPA no es influencia política.
+not_measured_es: 'La serie mundial es la participación de Asia y el Pacífico en el PIB mundial a PPA (FMI);
+  el mapa, PIB por persona. La cuota del PIB no mide influencia política. La región es la que define el
+  FMI: incluye también Asia Central, el Cáucaso, Turquía, Australia y Nueva Zelanda, pero no Oriente Medio.'
 updates: []
 references:
 - role: data

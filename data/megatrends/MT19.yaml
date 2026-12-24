@@ -31,10 +31,10 @@ definition:
 indicator:
   en:
     name: Research and development expenditure (% of GDP)
-    source: UNESCO via World Bank
+    source: World Bank, with UNESCO data
   es:
     name: Gasto en investigación y desarrollo (% del PIB)
-    source: UNESCO vía Banco Mundial
+    source: Banco Mundial, con datos de la UNESCO
 context:
   en: The NHGRI estimates that sequencing a human genome cost about $9.4 million in January 2007 and $525
     in May 2022. Reading life has become cheap and editing it possible, and that is changing medicine,
@@ -59,14 +59,16 @@ limitation:
   en: It includes all R&D, not just biotechnology. A cheap genome doesn’t mean equitable clinical access.
   es: Incluye toda la I+D, no solo biotecnología. Un genoma barato no significa acceso clínico equitativo.
 situation:
-  en: In the World Bank series, global spending on research and development accounted for 2.6% of GDP
-    in 2023. In biotechnology came the first approved CRISPR therapy, messenger RNA vaccines and AI-based
-    prediction of protein structures, recognised with half of the 2024 Nobel Prize in Chemistry. The ability
-    to edit life is advancing faster than the rules for using it.
-  es: Según la serie del Banco Mundial, el gasto mundial en investigación y desarrollo representó el 2,6
-    % del PIB en 2023. En biotecnología llegaron la primera terapia CRISPR aprobada, las vacunas de ARN
-    mensajero y la predicción de la estructura de las proteínas mediante IA, reconocida con la mitad del
-    Nobel de Química de 2024. La capacidad de editar la vida avanza más rápido que las reglas para usarla.
+  en: Global spending on research and development accounted for 2.6% of GDP in 2023, according to the
+    World Bank; UNESCO, which calculates the world total differently, puts it at 1.92%. In biotechnology
+    came the first approved CRISPR therapy, messenger RNA vaccines and AI-based prediction of protein
+    structures, recognised with half of the 2024 Nobel Prize in Chemistry. The ability to edit life is
+    advancing faster than the rules for using it.
+  es: El gasto mundial en investigación y desarrollo representó el 2,6 % del PIB en 2023, según el Banco
+    Mundial; la UNESCO, con otro cálculo del total mundial, da el 1,92 %. En biotecnología llegaron la
+    primera terapia CRISPR aprobada, las vacunas de ARN mensajero y la predicción de la estructura de
+    las proteínas mediante IA, reconocida con la mitad del Nobel de Química de 2024. La capacidad de editar
+    la vida avanza más rápido que las reglas para usarla.
 accelerators:
   en:
   - AI applied to biology

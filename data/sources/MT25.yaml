@@ -5,7 +5,9 @@ framework_indicator_2026_12_18: Comercio como % del PIB mundial (Banco Mundial /
 atlas_data_es:
 - 'Capa por país (directa): Comercio (% del PIB), 2025 — Banco Mundial y OCDE (WDI) · código WDI NE.TRD.GNFS.ZS
   · 177 países'
-not_measured_es: 'El comercio sobre PIB no mide bloques: le afectan los precios y la cuenta doble de insumos.'
+not_measured_es: 'El comercio sobre PIB no mide bloques: le afectan los precios y la cuenta doble de insumos.
+  Usamos 2024 porque la cifra mundial de 2025 (69,7 %) aún no es fiable: faltan los datos de Estados Unidos
+  y Japón, y no cuadra con la suma de exportaciones e importaciones (58,2 %).'
 updates: []
 references:
 - role: data

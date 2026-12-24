@@ -1117,8 +1117,8 @@
       "es": "Lo que se espera de mujeres y hombres está cambiando en el trabajo, en la casa y en el poder. Más mujeres estudian, trabajan y votan; más hombres cuidan."
      },
      "why_it_matters": {
-      "en": "Progress is real but uneven: the share of women in parliaments rose from 11.3% in 1995 to 27.5% in 2026, almost two and a half times, while their participation in the labour market has barely moved worldwide.",
-      "es": "El avance es real pero desigual: la proporción de mujeres en los parlamentos pasó del 11,3 % en 1995 al 27,5 % en 2026, casi dos veces y media, mientras su participación en el mercado laboral apenas se ha movido en el mundo."
+      "en": "Progress is real but uneven: the share of women in parliaments rose from 11.3% in 1995 to 27.5% in 2026, almost two and a half times, while their participation in the labour market fell from 50.9% to 48.9% between 1995 and 2025 (ILO via World Bank).",
+      "es": "El avance es real pero desigual: la proporción de mujeres en los parlamentos pasó del 11,3 % en 1995 al 27,5 % en 2026, casi dos veces y media, mientras su participación en el mercado laboral bajó del 50,9 % al 48,9 % entre 1995 y 2025 (OIT vía Banco Mundial)."
      },
      "what_it_measures": {
       "en": "The share of parliamentary seats held by women. The IPU global figure covers all chambers. The map shows a different measure by country: the World Bank’s, which covers only the lower or single chamber.",
@@ -1798,8 +1798,8 @@
       }
      },
      "context": {
-      "en": "In 1970 the average adult had been to school for less than five years; today, more than eight. Never have so many people studied so much.",
-      "es": "En 1970 un adulto promedio había ido a la escuela menos de cinco años; hoy, más de ocho. Nunca tanta gente había estudiado tanto."
+      "en": "In 1970 the average adult had been to school for less than five years; in 2015, more than eight. Never have so many people studied so much.",
+      "es": "En 1970 un adulto promedio había ido a la escuela menos de cinco años; en 2015, más de ocho. Nunca tanta gente había estudiado tanto."
      },
      "why_it_matters": {
       "en": "But going to school is not learning: before the pandemic, more than half of children in low- and middle-income countries could not read properly at age 10. And with technology, learning becomes lifelong.",
@@ -2487,8 +2487,8 @@
       "es": "Vivir solo, sentirse solo y no tener apoyo son cosas distintas. Los datos provienen de censos y encuestas de distintos años, hasta 2018."
      },
      "situation": {
-      "en": "One-person households are growing almost everywhere; in 2018, more than four in ten households in Norway, Denmark, Finland and Sweden were one-person households. Living alone is not the same as being lonely, but loneliness takes its toll: the WHO estimates that one in six people feels lonely and links it to more than 870,000 deaths a year. New and different households are forming: small families, couples without children, chosen living arrangements.",
-      "es": "Los hogares de una sola persona crecen en casi todo el mundo; en 2018, más de cuatro de cada diez hogares eran unipersonales en Noruega, Dinamarca, Finlandia y Suecia. Vivir solo no es lo mismo que estar solo, pero la soledad pesa: la OMS estima que una de cada seis personas se siente sola y la vincula con más de 870.000 muertes al año. Se forman hogares nuevos y distintos: familias pequeñas, parejas sin hijos, convivencias elegidas."
+      "en": "One-person households grew in 53 of the 75 countries studied, including every European one; in others, such as China and India, they declined (data from 1960 to 2019); in 2018, more than four in ten households in Norway, Denmark, Finland and Sweden were one-person households. Living alone is not the same as being lonely, but loneliness takes its toll: the WHO estimates that one in six people feels lonely and links it to more than 870,000 deaths a year. New and different households are forming: small families, couples without children, chosen living arrangements.",
+      "es": "Los hogares de una sola persona crecieron en 53 de los 75 países estudiados, incluidos todos los europeos; en otros, como China e India, bajaron (datos de 1960 a 2019); en 2018, más de cuatro de cada diez hogares eran unipersonales en Noruega, Dinamarca, Finlandia y Suecia. Vivir solo no es lo mismo que estar solo, pero la soledad pesa: la OMS estima que una de cada seis personas se siente sola y la vincula con más de 870.000 muertes al año. Se forman hogares nuevos y distintos: familias pequeñas, parejas sin hijos, convivencias elegidas."
      },
      "accelerators": {
       "en": [
@@ -2852,8 +2852,8 @@
       "es": "La serie recoge el mayor cómputo de entrenamiento conocido hasta cada año. Cada punto equivale a multiplicarlo por diez. No mide el coste de responder a una pregunta, ni capacidad ni adopción; no hay mapa por país."
      },
      "situation": {
-      "en": "Epoch AI estimates that training one of the most advanced models of 2025 took about 500 septillion floating-point operations. Within a few years, generative AI has come into mass use. What is uncertain is no longer whether it will change work and knowledge, but how fast and for whom.",
-      "es": "Epoch AI estima que entrenar uno de los modelos más avanzados de 2025 requirió unos 500 cuatrillones de operaciones de coma flotante. La IA generativa se volvió en pocos años de uso masivo. Lo incierto ya no es si cambiará el trabajo y el conocimiento, sino a qué velocidad y para quién."
+      "en": "Epoch AI estimates that training one of the most advanced models of 2025 took about 500 septillion floating-point operations. It is a very uncertain estimate: Epoch labels it speculative, meaning it could be off by a factor of up to 30 in either direction. Within a few years, generative AI has come into mass use. What is uncertain is no longer whether it will change work and knowledge, but how fast and for whom.",
+      "es": "Epoch AI estima que entrenar uno de los modelos más avanzados de 2025 requirió unos 500 cuatrillones de operaciones de coma flotante. Es una estimación muy incierta: Epoch la clasifica como especulativa, con un margen de hasta 30 veces, por encima o por debajo. La IA generativa se volvió en pocos años de uso masivo. Lo incierto ya no es si cambiará el trabajo y el conocimiento, sino a qué velocidad y para quién."
      },
      "accelerators": {
       "en": [
@@ -3163,11 +3163,11 @@
      "indicator": {
       "en": {
        "name": "Research and development expenditure (% of GDP)",
-       "source": "UNESCO via World Bank"
+       "source": "World Bank, with UNESCO data"
       },
       "es": {
        "name": "Gasto en investigación y desarrollo (% del PIB)",
-       "source": "UNESCO vía Banco Mundial"
+       "source": "Banco Mundial, con datos de la UNESCO"
       }
      },
      "context": {
@@ -3191,8 +3191,8 @@
       "es": "Incluye toda la I+D, no solo biotecnología. Un genoma barato no significa acceso clínico equitativo."
      },
      "situation": {
-      "en": "In the World Bank series, global spending on research and development accounted for 2.6% of GDP in 2023. In biotechnology came the first approved CRISPR therapy, messenger RNA vaccines and AI-based prediction of protein structures, recognised with half of the 2024 Nobel Prize in Chemistry. The ability to edit life is advancing faster than the rules for using it.",
-      "es": "Según la serie del Banco Mundial, el gasto mundial en investigación y desarrollo representó el 2,6 % del PIB en 2023. En biotecnología llegaron la primera terapia CRISPR aprobada, las vacunas de ARN mensajero y la predicción de la estructura de las proteínas mediante IA, reconocida con la mitad del Nobel de Química de 2024. La capacidad de editar la vida avanza más rápido que las reglas para usarla."
+      "en": "Global spending on research and development accounted for 2.6% of GDP in 2023, according to the World Bank; UNESCO, which calculates the world total differently, puts it at 1.92%. In biotechnology came the first approved CRISPR therapy, messenger RNA vaccines and AI-based prediction of protein structures, recognised with half of the 2024 Nobel Prize in Chemistry. The ability to edit life is advancing faster than the rules for using it.",
+      "es": "El gasto mundial en investigación y desarrollo representó el 2,6 % del PIB en 2023, según el Banco Mundial; la UNESCO, con otro cálculo del total mundial, da el 1,92 %. En biotecnología llegaron la primera terapia CRISPR aprobada, las vacunas de ARN mensajero y la predicción de la estructura de las proteínas mediante IA, reconocida con la mitad del Nobel de Química de 2024. La capacidad de editar la vida avanza más rápido que las reglas para usarla."
      },
      "accelerators": {
       "en": [
@@ -3365,8 +3365,8 @@
       "es": "Contar objetos lanzados no mide valor económico ni riesgo de colisión. Los objetos lanzados en colaboración cuentan en cada país participante y solo una vez en el total mundial."
      },
      "situation": {
-      "en": "In 2025, 4,510 objects were launched into space, a record: the previous high was 2,903, in 2023 (UNOOSA via Our World in Data). Most are satellites in private internet constellations, and by late 2025 there were around 12,000 active satellites, up from about 1,200 in 2015. Space has become everyday infrastructure (GPS, weather, communications) and also a military arena, with a growing risk of orbital debris.",
-      "es": "En 2025 se lanzaron al espacio 4.510 objetos, un récord: el máximo anterior era de 2.903, en 2023 (UNOOSA vía Our World in Data). La mayoría son satélites de constelaciones privadas de internet, y a finales de 2025 había unos 12.000 satélites activos, frente a unos 1.200 en 2015. El espacio se volvió infraestructura cotidiana (GPS, clima, comunicaciones) y también escenario militar, con un riesgo creciente de basura orbital."
+      "en": "In 2025, 4,510 objects were launched into space, a record: the previous high was 2,903, in 2023 (UNOOSA via Our World in Data). Most are satellites in private internet constellations, and at the end of 2025 there were 14,266 active satellites, up from 1,381 at the end of 2015 (SIA). Space has become everyday infrastructure (GPS, weather, communications) and also a military arena, with a growing risk of orbital debris.",
+      "es": "En 2025 se lanzaron al espacio 4.510 objetos, un récord: el máximo anterior era de 2.903, en 2023 (UNOOSA vía Our World in Data). La mayoría son satélites de constelaciones privadas de internet, y a finales de 2025 había 14.266 satélites activos, frente a 1.381 a finales de 2015 (SIA). El espacio se volvió infraestructura cotidiana (GPS, clima, comunicaciones) y también escenario militar, con un riesgo creciente de basura orbital."
      },
      "accelerators": {
       "en": [
@@ -3548,12 +3548,12 @@
       "es": "La participación de Asia y el Pacífico en el PIB mundial medido en paridad de poder adquisitivo (PPA), que compara volúmenes de producción a precios equivalentes. El mapa muestra otra medida por país: el PIB por persona."
      },
      "how_to_read": {
-      "en": "PPP allows prices to be compared across countries. The GDP share reflects the weight of the region’s output without measuring political influence or individual well-being. It changes with each revision of international prices.",
-      "es": "La PPA permite comparar precios entre países. La cuota del PIB refleja el peso de la producción, sin medir la influencia política ni el bienestar por persona. Cambia con cada revisión de precios internacionales."
+      "en": "PPP removes price differences between countries, so that output can be compared. The GDP share reflects the weight of the region’s output without measuring political influence or individual well-being. It changes with each revision of international prices.",
+      "es": "La PPA descuenta las diferencias de precios entre países, para comparar cuánto se produce. La cuota del PIB refleja el peso de la producción, sin medir la influencia política ni el bienestar por persona. Cambia con cada revisión de precios internacionales."
      },
      "limitation": {
-      "en": "The global series is the Asia and Pacific share of world GDP at PPP (IMF); the map shows GDP per person. The GDP share does not measure political influence.",
-      "es": "La serie mundial es la participación de Asia y el Pacífico en el PIB mundial a PPA (FMI); el mapa, PIB por persona. La cuota del PIB no mide influencia política."
+      "en": "The global series is the Asia and Pacific share of world GDP at PPP (IMF); the map shows GDP per person. The GDP share does not measure political influence. The region is the one defined by the IMF: it also includes Central Asia, the Caucasus, Turkey, Australia and New Zealand, but not the Middle East.",
+      "es": "La serie mundial es la participación de Asia y el Pacífico en el PIB mundial a PPA (FMI); el mapa, PIB por persona. La cuota del PIB no mide influencia política. La región es la que define el FMI: incluye también Asia Central, el Cáucaso, Turquía, Australia y Nueva Zelanda, pero no Oriente Medio."
      },
      "situation": {
       "en": "Asia and the Pacific already account for about 47% of world GDP at purchasing power parity, five points more than a decade ago (IMF, October 2026 estimate). China and India explain most of it. The world’s economic centre of gravity is moving east and south, and with it influence over trade, technology and diplomacy.",
@@ -3601,10 +3601,10 @@
       "undermind_search": "https://app.undermind.ai/projects/b753659b-2940-45c4-8f04-2975f6b68bba?path=/Megatrends+Atlas/C05+Economia+megatrends+evidence+and+indicators",
       "framework_indicator_2026_12_18": "Participación de Asia en el PIB mundial (PPA) (Banco Mundial (WDI))",
       "atlas_data_es": [
-       "Serie mundial: Banco Mundial WDI NY.GDP.MKTP.PP.KD — participación de Asia (ONU) en el PIB mundial PPA, cálculo propio",
+       "Serie mundial: FMI, World Economic Outlook (octubre de 2026), PPPSH — participación de la región «Asia and Pacific» (APQ) en el PIB mundial a PPA",
        "Capa por país (aproximación): PIB por persona (PPA) (US$ int. 2021), 2025 — Banco Mundial (WDI), PPA a precios constantes de 2021 · código WDI NY.GDP.PCAP.PP.KD · 195 países"
       ],
-      "not_measured_es": "La serie mundial es la participación de Asia (ONU) en el PIB mundial a PPA; el mapa, PIB por persona. PPA no es influencia política.",
+      "not_measured_es": "La serie mundial es la participación de Asia y el Pacífico en el PIB mundial a PPA (FMI); el mapa, PIB por persona. La cuota del PIB no mide influencia política. La región es la que define el FMI: incluye también Asia Central, el Cáucaso, Turquía, Australia y Nueva Zelanda, pero no Oriente Medio.",
       "updates": [],
       "references": [
        {
@@ -4220,8 +4220,8 @@
       "es": "Lo afectan los precios de las materias primas y cuenta varias veces los insumos que cruzan fronteras. No mide por sí solo la formación de bloques."
      },
      "limitation": {
-      "en": "Trade as a share of GDP doesn’t measure blocs: it is affected by prices and the double counting of inputs.",
-      "es": "El comercio sobre PIB no mide bloques: le afectan los precios y la cuenta doble de insumos."
+      "en": "Trade as a share of GDP doesn’t measure blocs: it is affected by prices and the double counting of inputs. We use 2024 because the 2025 world figure (69.7%) is not yet reliable: data for the United States and Japan are missing, and it does not match the sum of exports and imports (58.2%).",
+      "es": "El comercio sobre PIB no mide bloques: le afectan los precios y la cuenta doble de insumos. Usamos 2024 porque la cifra mundial de 2025 (69,7 %) aún no es fiable: faltan los datos de Estados Unidos y Japón, y no cuadra con la suma de exportaciones e importaciones (58,2 %)."
      },
      "situation": {
       "en": "Trade was equivalent to 57% of world GDP in 2024, compared with 58% in 2014 (World Bank). Tariffs, technology controls and the search for “friendly” suppliers are rising: political alliances are playing a growing role in the choice of trading partners.",
@@ -4271,7 +4271,7 @@
       "atlas_data_es": [
        "Capa por país (directa): Comercio (% del PIB), 2025 — Banco Mundial y OCDE (WDI) · código WDI NE.TRD.GNFS.ZS · 177 países"
       ],
-      "not_measured_es": "El comercio sobre PIB no mide bloques: le afectan los precios y la cuenta doble de insumos.",
+      "not_measured_es": "El comercio sobre PIB no mide bloques: le afectan los precios y la cuenta doble de insumos. Usamos 2024 porque la cifra mundial de 2025 (69,7 %) aún no es fiable: faltan los datos de Estados Unidos y Japón, y no cuadra con la suma de exportaciones e importaciones (58,2 %).",
       "updates": [],
       "references": [
        {
@@ -4401,8 +4401,8 @@
       "es": "La democracia avanzó durante décadas: tras la Guerra Fría, más países que nunca celebraban elecciones libres. Hoy retrocede en muchos lugares, a menudo sin golpes, desde dentro."
      },
      "why_it_matters": {
-      "en": "The decline is gradual: pressured media, judges without independence, a harassed opposition. Measured by people, 74% of the world’s population lived in autocracies in 2025 (V-Dem).",
-      "es": "El retroceso es gradual: medios presionados, jueces sin independencia, oposición acosada. Medido por personas, el 74 % de la población mundial vivía en autocracias en 2025 (V-Dem)."
+      "en": "Within each country, the decline is gradual: pressured media, judges without independence, a harassed opposition. The world figure shows a jump: between 2016 and 2017, the share of people living in democracies went from 51% to 33%, mainly because V-Dem stopped classifying India as a democracy. In 2025, 74% lived in autocracies, slightly fewer than the 76% of 2024 (V-Dem).",
+      "es": "Dentro de cada país, el retroceso es gradual: medios presionados, jueces sin independencia, oposición acosada. En la cifra mundial hubo un salto: entre 2016 y 2017, la población que vivía en democracias pasó del 51 % al 33 %, sobre todo porque V-Dem dejó de clasificar a India como democracia. En 2025, el 74 % vivía en autocracias, algo menos que el 76 % de 2024 (V-Dem)."
      },
      "what_it_measures": {
       "en": "The percentage of the world’s population living in democracies, according to V-Dem’s regime classification (liberal and electoral democracies versus electoral and closed autocracies). The map shows a different measure by country: V-Dem’s electoral democracy index (0 to 1).",
@@ -4940,8 +4940,8 @@
       "es": "Las muertes en combate incluyen a los civiles muertos en el combate, pero no la violencia contra civiles fuera de él ni las muertes indirectas. No miden drones ni ciberataques, y suelen estar subestimadas."
      },
      "situation": {
-      "en": "In 2025 there were 65 armed conflicts involving at least one state, the highest figure since 1946, and about 153,600 battle deaths (UCDP). The war between Russia and Ukraine caused about 62% of those deaths. War is changing: cheap drones, cyberattacks, electronic warfare and AI on the battlefield.",
-      "es": "En 2025 hubo 65 conflictos armados con participación de algún Estado, la cifra más alta desde 1946, y unas 153.600 muertes en combate (UCDP). La guerra entre Rusia y Ucrania causó cerca del 62 % de esas muertes. La guerra cambia: drones baratos, ciberataques, guerra electrónica e IA en el campo de batalla."
+      "en": "In 2025 there were 65 armed conflicts involving at least one state, the highest figure since 1946, and about 153,600 battle deaths, within a range of 141,388 to 237,196 (UCDP). The war between Russia and Ukraine caused about 62% of those deaths. War is changing: cheap drones, cyberattacks, electronic warfare and AI on the battlefield.",
+      "es": "En 2025 hubo 65 conflictos armados con participación de algún Estado, la cifra más alta desde 1946, y unas 153.600 muertes en combate, dentro de un rango de 141.388 a 237.196 (UCDP). La guerra entre Rusia y Ucrania causó cerca del 62 % de esas muertes. La guerra cambia: drones baratos, ciberataques, guerra electrónica e IA en el campo de batalla."
      },
      "accelerators": {
       "en": [

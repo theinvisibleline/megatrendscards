@@ -63,12 +63,16 @@ limitation:
     multiplicarlo por diez. No mide el coste de responder a una pregunta, ni capacidad ni adopción; no
     hay mapa por país.
 situation:
-  en: Epoch AI estimates that training one of the most advanced models of 2025 took about 500 septillion
-    floating-point operations. Within a few years, generative AI has come into mass use. What is uncertain
-    is no longer whether it will change work and knowledge, but how fast and for whom.
-  es: Epoch AI estima que entrenar uno de los modelos más avanzados de 2025 requirió unos 500 cuatrillones
-    de operaciones de coma flotante. La IA generativa se volvió en pocos años de uso masivo. Lo incierto
-    ya no es si cambiará el trabajo y el conocimiento, sino a qué velocidad y para quién.
+  en: 'Epoch AI estimates that training one of the most advanced models of 2025 took about 500 septillion
+    floating-point operations. It is a very uncertain estimate: Epoch labels it speculative, meaning it
+    could be off by a factor of up to 30 in either direction. Within a few years, generative AI has come
+    into mass use. What is uncertain is no longer whether it will change work and knowledge, but how fast
+    and for whom.'
+  es: 'Epoch AI estima que entrenar uno de los modelos más avanzados de 2025 requirió unos 500 cuatrillones
+    de operaciones de coma flotante. Es una estimación muy incierta: Epoch la clasifica como especulativa,
+    con un margen de hasta 30 veces, por encima o por debajo. La IA generativa se volvió en pocos años
+    de uso masivo. Lo incierto ya no es si cambiará el trabajo y el conocimiento, sino a qué velocidad
+    y para quién.'
 accelerators:
   en:
   - Massive investment in chips and data centres

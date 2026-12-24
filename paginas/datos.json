@@ -588,7 +588,7 @@
      ],
      [
       "Por qué importa",
-      "El avance es real pero desigual: la proporción de mujeres en los parlamentos pasó del 11,3 % en 1995 al 27,5 % en 2026, casi dos veces y media, mientras su participación en el mercado laboral apenas se ha movido en el mundo."
+      "El avance es real pero desigual: la proporción de mujeres en los parlamentos pasó del 11,3 % en 1995 al 27,5 % en 2026, casi dos veces y media, mientras su participación en el mercado laboral bajó del 50,9 % al 48,9 % entre 1995 y 2025 (OIT vía Banco Mundial)."
      ],
      [
       "Qué mide",
@@ -904,7 +904,7 @@
     "left": [
      [
       "Contexto",
-      "En 1970 un adulto promedio había ido a la escuela menos de cinco años; hoy, más de ocho. Nunca tanta gente había estudiado tanto."
+      "En 1970 un adulto promedio había ido a la escuela menos de cinco años; en 2015, más de ocho. Nunca tanta gente había estudiado tanto."
      ],
      [
       "Por qué importa",
@@ -1238,7 +1238,7 @@
     "right": [
      [
       "Situación",
-      "Los hogares de una sola persona crecen en casi todo el mundo. En 2018, más de cuatro de cada diez hogares eran unipersonales en Noruega, Dinamarca, Finlandia y Suecia; en 2025, casi la mitad de los hogares de Finlandia (47,9 %) eran de un solo adulto sin hijos (Eurostat). Vivir solo no es lo mismo que estar solo, pero la soledad pesa: la OMS estima que una de cada seis personas se siente sola y la vincula con más de 870.000 muertes al año. Se forman hogares nuevos y distintos: familias pequeñas, parejas sin hijos, convivencias elegidas."
+      "Los hogares de una sola persona crecieron en 53 de los 75 países estudiados, incluidos todos los europeos; en otros, como China e India, bajaron (datos de 1960 a 2019). En 2018, más de cuatro de cada diez hogares eran unipersonales en Noruega, Dinamarca, Finlandia y Suecia; en 2025, casi la mitad de los hogares de Finlandia (47,9 %) eran de un solo adulto sin hijos (Eurostat). Vivir solo no es lo mismo que estar solo, pero la soledad pesa: la OMS estima que una de cada seis personas se siente sola y la vincula con más de 870.000 muertes al año. Se forman hogares nuevos y distintos: familias pequeñas, parejas sin hijos, convivencias elegidas."
      ],
      [
       "Lo empuja hacia arriba",
@@ -1317,7 +1317,7 @@
     "right": [
      [
       "Situación",
-      "Epoch AI estima que entrenar uno de los modelos más avanzados de 2025 requirió unos 500 cuatrillones de operaciones de coma flotante. La IA generativa se volvió en pocos años de uso masivo. Lo incierto ya no es si cambiará el trabajo y el conocimiento, sino a qué velocidad y para quién."
+      "Epoch AI estima que entrenar uno de los modelos más avanzados de 2025 requirió unos 500 cuatrillones de operaciones de coma flotante. Es una estimación muy incierta: Epoch la clasifica como especulativa, con un margen de hasta 30 veces, por encima o por debajo. La IA generativa se volvió en pocos años de uso masivo. Lo incierto ya no es si cambiará el trabajo y el conocimiento, sino a qué velocidad y para quién."
      ],
      [
       "Lo empuja hacia arriba",
@@ -1475,7 +1475,7 @@
     "right": [
      [
       "Situación",
-      "Según la serie del Banco Mundial, el gasto mundial en investigación y desarrollo representó el 2,6 % del PIB en 2023. En biotecnología llegaron la primera terapia CRISPR aprobada, las vacunas de ARN mensajero y la predicción de la estructura de las proteínas mediante IA, reconocida con la mitad del Nobel de Química de 2024. La capacidad de editar la vida avanza más rápido que las reglas para usarla."
+      "El gasto mundial en investigación y desarrollo representó el 2,6 % del PIB en 2023, según el Banco Mundial; la UNESCO, con otro cálculo del total mundial, da el 1,92 %. En biotecnología llegaron la primera terapia CRISPR aprobada, las vacunas de ARN mensajero y la predicción de la estructura de las proteínas mediante IA, reconocida con la mitad del Nobel de Química de 2024. La capacidad de editar la vida avanza más rápido que las reglas para usarla."
      ],
      [
       "Lo empuja hacia arriba",
@@ -1554,7 +1554,7 @@
     "right": [
      [
       "Situación",
-      "En 2025 se lanzaron al espacio 4.510 objetos, un récord: el máximo anterior era de 2.903, en 2023 (UNOOSA vía Our World in Data). La mayoría son satélites de constelaciones privadas de internet, y a finales de 2025 había unos 12.000 satélites activos, frente a unos 1.200 en 2015. El espacio se volvió infraestructura cotidiana (GPS, clima, comunicaciones) y también escenario militar, con un riesgo creciente de basura orbital."
+      "En 2025 se lanzaron al espacio 4.510 objetos, un récord: el máximo anterior era de 2.903, en 2023 (UNOOSA vía Our World in Data). La mayoría son satélites de constelaciones privadas de internet, y a finales de 2025 había 14.266 satélites activos, frente a 1.381 a finales de 2015 (SIA). El espacio se volvió infraestructura cotidiana (GPS, clima, comunicaciones) y también escenario militar, con un riesgo creciente de basura orbital."
      ],
      [
       "Lo empuja hacia arriba",
@@ -1627,7 +1627,7 @@
      ],
      [
       "Cómo leerlo",
-      "La PPA permite comparar precios entre países. La cuota del PIB refleja el peso de la producción, sin medir la influencia política ni el bienestar por persona. Cambia con cada revisión de precios internacionales."
+      "La PPA descuenta las diferencias de precios entre países, para comparar cuánto se produce. La cuota del PIB refleja el peso de la producción, sin medir la influencia política ni el bienestar por persona. Cambia con cada revisión de precios internacionales."
      ]
     ],
     "right": [
@@ -2014,7 +2014,7 @@
      ],
      [
       "Por qué importa",
-      "El retroceso es gradual: medios presionados, jueces sin independencia, oposición acosada. Medido por personas, el 74 % de la población mundial vivía en autocracias en 2025 (V-Dem)."
+      "Dentro de cada país, el retroceso es gradual: medios presionados, jueces sin independencia, oposición acosada. En la cifra mundial hubo un salto: entre 2016 y 2017, la población que vivía en democracias pasó del 51 % al 33 %, sobre todo porque V-Dem dejó de clasificar a India como democracia. En 2025, el 74 % vivía en autocracias, algo menos que el 76 % de 2024 (V-Dem)."
      ],
      [
       "Qué mide",
@@ -2265,7 +2265,7 @@
     "right": [
      [
       "Situación",
-      "En 2025 hubo 65 conflictos armados con participación de algún Estado, la cifra más alta desde 1946, y unas 153.600 muertes en combate (UCDP). La guerra entre Rusia y Ucrania causó cerca del 62 % de esas muertes. La guerra cambia: drones baratos, ciberataques, guerra electrónica e IA en el campo de batalla."
+      "En 2025 hubo 65 conflictos armados con participación de algún Estado, la cifra más alta desde 1946, y unas 153.600 muertes en combate, dentro de un rango de 141.388 a 237.196 (UCDP). La guerra entre Rusia y Ucrania causó cerca del 62 % de esas muertes. La guerra cambia: drones baratos, ciberataques, guerra electrónica e IA en el campo de batalla."
      ],
      [
       "Lo empuja hacia arriba",
@@ -2965,7 +2965,7 @@
      ],
      [
       "Why it matters",
-      "Progress is real but uneven: the share of women in parliaments rose from 11.3% in 1995 to 27.5% in 2026, almost two and a half times, while their participation in the labour market has barely moved worldwide."
+      "Progress is real but uneven: the share of women in parliaments rose from 11.3% in 1995 to 27.5% in 2026, almost two and a half times, while their participation in the labour market fell from 50.9% to 48.9% between 1995 and 2025 (ILO via World Bank)."
      ],
      [
       "What it measures",
@@ -3281,7 +3281,7 @@
     "left": [
      [
       "Context",
-      "In 1970 the average adult had been to school for less than five years; today, more than eight. Never have so many people studied so much."
+      "In 1970 the average adult had been to school for less than five years; in 2015, more than eight. Never have so many people studied so much."
      ],
      [
       "Why it matters",
@@ -3615,7 +3615,7 @@
     "right": [
      [
       "Situation",
-      "One-person households are growing almost everywhere. In 2018, more than four in ten households in Norway, Denmark, Finland and Sweden were one-person households; in 2025, nearly half of Finland's households (47.9%) were a single adult without children (Eurostat). Living alone is not the same as being lonely, but loneliness takes its toll: the WHO estimates that one in six people feels lonely and links it to more than 870,000 deaths a year. New and different households are forming: small families, couples without children, chosen living arrangements."
+      "One-person households grew in 53 of the 75 countries studied, including every European one; in others, such as China and India, they declined (data from 1960 to 2019). In 2018, more than four in ten households in Norway, Denmark, Finland and Sweden were one-person households; in 2025, nearly half of Finland's households (47.9%) were a single adult without children (Eurostat). Living alone is not the same as being lonely, but loneliness takes its toll: the WHO estimates that one in six people feels lonely and links it to more than 870,000 deaths a year. New and different households are forming: small families, couples without children, chosen living arrangements."
      ],
      [
       "Pushing it up",
@@ -3694,7 +3694,7 @@
     "right": [
      [
       "Situation",
-      "Epoch AI estimates that training one of the most advanced models of 2025 took about 500 septillion floating-point operations. Within a few years, generative AI has come into mass use. What is uncertain is no longer whether it will change work and knowledge, but how fast and for whom."
+      "Epoch AI estimates that training one of the most advanced models of 2025 took about 500 septillion floating-point operations. It is a very uncertain estimate: Epoch labels it speculative, meaning it could be off by a factor of up to 30 in either direction. Within a few years, generative AI has come into mass use. What is uncertain is no longer whether it will change work and knowledge, but how fast and for whom."
      ],
      [
       "Pushing it up",
@@ -3852,7 +3852,7 @@
     "right": [
      [
       "Situation",
-      "In the World Bank series, global spending on research and development accounted for 2.6% of GDP in 2023. In biotechnology came the first approved CRISPR therapy, messenger RNA vaccines and AI-based prediction of protein structures, recognised with half of the 2024 Nobel Prize in Chemistry. The ability to edit life is advancing faster than the rules for using it."
+      "Global spending on research and development accounted for 2.6% of GDP in 2023, according to the World Bank; UNESCO, which calculates the world total differently, puts it at 1.92%. In biotechnology came the first approved CRISPR therapy, messenger RNA vaccines and AI-based prediction of protein structures, recognised with half of the 2024 Nobel Prize in Chemistry. The ability to edit life is advancing faster than the rules for using it."
      ],
      [
       "Pushing it up",
@@ -3931,7 +3931,7 @@
     "right": [
      [
       "Situation",
-      "In 2025, 4,510 objects were launched into space, a record: the previous high was 2,903, in 2023 (UNOOSA via Our World in Data). Most are satellites in private internet constellations, and by late 2025 there were around 12,000 active satellites, up from about 1,200 in 2015. Space has become everyday infrastructure (GPS, weather, communications) and also a military arena, with a growing risk of orbital debris."
+      "In 2025, 4,510 objects were launched into space, a record: the previous high was 2,903, in 2023 (UNOOSA via Our World in Data). Most are satellites in private internet constellations, and at the end of 2025 there were 14,266 active satellites, up from 1,381 at the end of 2015 (SIA). Space has become everyday infrastructure (GPS, weather, communications) and also a military arena, with a growing risk of orbital debris."
      ],
      [
       "Pushing it up",
@@ -4004,7 +4004,7 @@
      ],
      [
       "How to read it",
-      "PPP allows prices to be compared across countries. The GDP share reflects the weight of the region's output without measuring political influence or individual well-being. It changes with each revision of international prices."
+      "PPP removes price differences between countries, so that output can be compared. The GDP share reflects the weight of the region's output without measuring political influence or individual well-being. It changes with each revision of international prices."
      ]
     ],
     "right": [
@@ -4391,7 +4391,7 @@
      ],
      [
       "Why it matters",
-      "The decline is gradual: pressured media, judges without independence, a harassed opposition. Measured by people, 74% of the world's population lived in autocracies in 2025 (V-Dem)."
+      "Within each country, the decline is gradual: pressured media, judges without independence, a harassed opposition. The world figure shows a jump: between 2016 and 2017, the share of people living in democracies went from 51% to 33%, mainly because V-Dem stopped classifying India as a democracy. In 2025, 74% lived in autocracies, slightly fewer than the 76% of 2024 (V-Dem)."
      ],
      [
       "What it measures",
@@ -4642,7 +4642,7 @@
     "right": [
      [
       "Situation",
-      "In 2025 there were 65 armed conflicts involving at least one state, the highest figure since 1946, and about 153,600 battle deaths (UCDP). The war between Russia and Ukraine caused about 62% of those deaths. War is changing: cheap drones, cyberattacks, electronic warfare and AI on the battlefield."
+      "In 2025 there were 65 armed conflicts involving at least one state, the highest figure since 1946, and about 153,600 battle deaths, within a range of 141,388 to 237,196 (UCDP). The war between Russia and Ukraine caused about 62% of those deaths. War is changing: cheap drones, cyberattacks, electronic warfare and AI on the battlefield."
      ],
      [
       "Pushing it up",

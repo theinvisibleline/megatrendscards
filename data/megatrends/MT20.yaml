@@ -62,15 +62,15 @@ limitation:
     cuentan en cada país participante y solo una vez en el total mundial.
 situation:
   en: 'In 2025, 4,510 objects were launched into space, a record: the previous high was 2,903, in 2023
-    (UNOOSA via Our World in Data). Most are satellites in private internet constellations, and by late
-    2025 there were around 12,000 active satellites, up from about 1,200 in 2015. Space has become everyday
-    infrastructure (GPS, weather, communications) and also a military arena, with a growing risk of orbital
-    debris.'
+    (UNOOSA via Our World in Data). Most are satellites in private internet constellations, and at the
+    end of 2025 there were 14,266 active satellites, up from 1,381 at the end of 2015 (SIA). Space has
+    become everyday infrastructure (GPS, weather, communications) and also a military arena, with a growing
+    risk of orbital debris.'
   es: 'En 2025 se lanzaron al espacio 4.510 objetos, un récord: el máximo anterior era de 2.903, en 2023
     (UNOOSA vía Our World in Data). La mayoría son satélites de constelaciones privadas de internet, y
-    a finales de 2025 había unos 12.000 satélites activos, frente a unos 1.200 en 2015. El espacio se
-    volvió infraestructura cotidiana (GPS, clima, comunicaciones) y también escenario militar, con un
-    riesgo creciente de basura orbital.'
+    a finales de 2025 había 14.266 satélites activos, frente a 1.381 a finales de 2015 (SIA). El espacio
+    se volvió infraestructura cotidiana (GPS, clima, comunicaciones) y también escenario militar, con
+    un riesgo creciente de basura orbital.'
 accelerators:
   en:
   - Reusable rockets and cheap launches

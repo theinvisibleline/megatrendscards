@@ -53,8 +53,11 @@ how_to_read:
     No mide por sí solo la formación de bloques.
 limitation:
   en: 'Trade as a share of GDP doesn’t measure blocs: it is affected by prices and the double counting
-    of inputs.'
-  es: 'El comercio sobre PIB no mide bloques: le afectan los precios y la cuenta doble de insumos.'
+    of inputs. We use 2024 because the 2025 world figure (69.7%) is not yet reliable: data for the United
+    States and Japan are missing, and it does not match the sum of exports and imports (58.2%).'
+  es: 'El comercio sobre PIB no mide bloques: le afectan los precios y la cuenta doble de insumos. Usamos
+    2024 porque la cifra mundial de 2025 (69,7 %) aún no es fiable: faltan los datos de Estados Unidos
+    y Japón, y no cuadra con la suma de exportaciones e importaciones (58,2 %).'
 situation:
   en: 'Trade was equivalent to 57% of world GDP in 2024, compared with 58% in 2014 (World Bank). Tariffs,
     technology controls and the search for “friendly” suppliers are rising: political alliances are playing

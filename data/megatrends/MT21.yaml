@@ -56,17 +56,20 @@ what_it_measures:
     (PPA), que compara volúmenes de producción a precios equivalentes. El mapa muestra otra medida por
     país: el PIB por persona.'
 how_to_read:
-  en: PPP allows prices to be compared across countries. The GDP share reflects the weight of the region’s
-    output without measuring political influence or individual well-being. It changes with each revision
-    of international prices.
-  es: La PPA permite comparar precios entre países. La cuota del PIB refleja el peso de la producción,
-    sin medir la influencia política ni el bienestar por persona. Cambia con cada revisión de precios
-    internacionales.
+  en: PPP removes price differences between countries, so that output can be compared. The GDP share reflects
+    the weight of the region’s output without measuring political influence or individual well-being.
+    It changes with each revision of international prices.
+  es: La PPA descuenta las diferencias de precios entre países, para comparar cuánto se produce. La cuota
+    del PIB refleja el peso de la producción, sin medir la influencia política ni el bienestar por persona.
+    Cambia con cada revisión de precios internacionales.
 limitation:
-  en: The global series is the Asia and Pacific share of world GDP at PPP (IMF); the map shows GDP per
-    person. The GDP share does not measure political influence.
-  es: La serie mundial es la participación de Asia y el Pacífico en el PIB mundial a PPA (FMI); el mapa,
-    PIB por persona. La cuota del PIB no mide influencia política.
+  en: 'The global series is the Asia and Pacific share of world GDP at PPP (IMF); the map shows GDP per
+    person. The GDP share does not measure political influence. The region is the one defined by the IMF:
+    it also includes Central Asia, the Caucasus, Turkey, Australia and New Zealand, but not the Middle
+    East.'
+  es: 'La serie mundial es la participación de Asia y el Pacífico en el PIB mundial a PPA (FMI); el mapa,
+    PIB por persona. La cuota del PIB no mide influencia política. La región es la que define el FMI:
+    incluye también Asia Central, el Cáucaso, Turquía, Australia y Nueva Zelanda, pero no Oriente Medio.'
 situation:
   en: Asia and the Pacific already account for about 47% of world GDP at purchasing power parity, five
     points more than a decade ago (IMF, October 2026 estimate). China and India explain most of it. The

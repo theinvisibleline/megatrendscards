@@ -59,16 +59,18 @@ limitation:
   es: Vivir solo, sentirse solo y no tener apoyo son cosas distintas. Los datos provienen de censos y
     encuestas de distintos años, hasta 2018.
 situation:
-  en: 'One-person households are growing almost everywhere; in 2018, more than four in ten households
-    in Norway, Denmark, Finland and Sweden were one-person households. Living alone is not the same as
-    being lonely, but loneliness takes its toll: the WHO estimates that one in six people feels lonely
-    and links it to more than 870,000 deaths a year. New and different households are forming: small families,
-    couples without children, chosen living arrangements.'
-  es: 'Los hogares de una sola persona crecen en casi todo el mundo; en 2018, más de cuatro de cada diez
-    hogares eran unipersonales en Noruega, Dinamarca, Finlandia y Suecia. Vivir solo no es lo mismo que
-    estar solo, pero la soledad pesa: la OMS estima que una de cada seis personas se siente sola y la
-    vincula con más de 870.000 muertes al año. Se forman hogares nuevos y distintos: familias pequeñas,
-    parejas sin hijos, convivencias elegidas.'
+  en: 'One-person households grew in 53 of the 75 countries studied, including every European one; in
+    others, such as China and India, they declined (data from 1960 to 2019); in 2018, more than four in
+    ten households in Norway, Denmark, Finland and Sweden were one-person households. Living alone is
+    not the same as being lonely, but loneliness takes its toll: the WHO estimates that one in six people
+    feels lonely and links it to more than 870,000 deaths a year. New and different households are forming:
+    small families, couples without children, chosen living arrangements.'
+  es: 'Los hogares de una sola persona crecieron en 53 de los 75 países estudiados, incluidos todos los
+    europeos; en otros, como China e India, bajaron (datos de 1960 a 2019); en 2018, más de cuatro de
+    cada diez hogares eran unipersonales en Noruega, Dinamarca, Finlandia y Suecia. Vivir solo no es lo
+    mismo que estar solo, pero la soledad pesa: la OMS estima que una de cada seis personas se siente
+    sola y la vincula con más de 870.000 muertes al año. Se forman hogares nuevos y distintos: familias
+    pequeñas, parejas sin hijos, convivencias elegidas.'
 accelerators:
   en:
   - Ageing and widowhood

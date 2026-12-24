@@ -7,6 +7,20 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ---
 
+## 24-12-2026 · Auditoría externa, bloque 3: precisión de textos
+
+- MT20: 14.266 satélites activos a fines de 2025 y 1.381 a fines de 2015 (SIA); antes, unos 12.000 y unos 1.200 sin fuente. También en la tira «Hoy».
+- MT19: 2,6 % del PIB (Banco Mundial) y 1,92 % (UNESCO), con las dos fuentes. El indicador se firma «Banco Mundial, con datos de la UNESCO».
+- MT16: los hogares de una persona crecieron en 53 de 75 países, no «en casi todo el mundo».
+- MT26: el retroceso es gradual dentro de cada país; el salto mundial de 2016 a 2017 se debe sobre todo a India.
+- MT08: participación laboral de las mujeres, del 50,9 % al 48,9 % entre 1995 y 2025 (OIT vía Banco Mundial).
+- MT12: los ocho años de escuela son de 2015.
+- MT17: la estimación de Epoch AI es «especulativa», con un margen de hasta 30 veces.
+- MT21: la PPA descuenta diferencias de precios; en «Fuentes y evidencia», qué países incluye la región del FMI. Corregida la nota interna de la serie.
+- MT25: en «Fuentes y evidencia», por qué se usa 2024 y no 2025.
+- MT29: rango de UCDP, de 141.388 a 237.196 muertes.
+- Regeneradas 18 páginas fijas y 18 PDF. MT25 no cambia en página ni PDF: ahí no va la limitación.
+
 ## 24-12-2026 · auditoría externa, bloque 2
 
 - `data` Cada «Mundo» de las páginas de país y del MT Quiz lleva su año. Se quitan del código las frases de carga con cifras viejas (no llegaban a verse).
