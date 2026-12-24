@@ -10,6 +10,7 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 ## 24-12-2026 · texto
 
 - MT09: nueva descripción de la imagen en español.
+- MT09: «Qué mide» en español explica mejor la esperanza de vida saludable (carta, página y PDF).
 
 ## 23-12-2026 · texto
 

@@ -1265,7 +1265,7 @@
      },
      "what_it_measures": {
       "en": "Life expectancy at birth estimates how long a newborn would live at current mortality rates. Healthy life expectancy expresses those years in terms of full health.",
-      "es": "La esperanza de vida al nacer estima cuántos años viviría un recién nacido con las tasas de mortalidad actuales. La esperanza de vida saludable expresa esos años en equivalentes de plena salud."
+      "es": "La esperanza de vida al nacer estima cuántos años viviría un recién nacido con las tasas de mortalidad actuales. La esperanza de vida saludable parte de ese promedio y descuenta el peso de las enfermedades y discapacidades."
      },
      "how_to_read": {
       "en": "It summarises today’s mortality; it doesn’t predict anyone’s life, and it doesn’t separate healthy years from years with illness.",
