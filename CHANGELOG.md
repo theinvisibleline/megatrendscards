@@ -7,6 +7,10 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ---
 
+## 24-12-2026 · corrección urgente
+
+- `hotfix` La página de cada país no se dibujaba desde la entrega anterior (una función nueva tapaba la librería del globo). Corregido.
+
 ## 24-12-2026 · auditoría externa, bloque 1
 
 - `hotfix` Si `content.js` o `data.json` no cargan, el sitio reintenta una vez y muestra un aviso con «Volver a intentar». Antes se quedaba cargando sin fin.

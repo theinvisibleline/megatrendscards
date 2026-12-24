@@ -5575,7 +5575,7 @@ const ARW=d=>d==null?'':d>0?'▲':d<0?'▼':'■';
 const DCL=d=>d>0?'up':d<0?'dn':'fl';
 const HCOL=(d,str)=>d>0?`color-mix(in srgb,${__TC("#C8D46A")} ${Math.round(45+55*str)}%,${__TC("#20242A")})`:d<0?`color-mix(in srgb,${__TC("#8FA7C9")} ${Math.round(45+55*str)}%,${__TC("#20242A")})`:(__TC("#3A3F47"));
 const D10=(o,sh)=>o&&o.nd?'':o&&o.y0&&o.y-o.y0!==10?L2('desde ','since ')+o.y0:L2('en 10 años',sh?'in 10 yrs':'in 10 years');
-const NOSER=()=>L2('Sin serie comparable','No comparable series'),GEO=o=>o&&o.geo?L2(o.geo[0],o.geo[1]):L2('Mundo','World');
+const NOSER=()=>L2('Sin serie comparable','No comparable series'),GEOL=o=>o&&o.geo?L2(o.geo[0],o.geo[1]):L2('Mundo','World');
 /* recuento a 10 años: una cifra sin serie no sube ni baja */
 const cnt=l=>{const c={u:0,d:0,f:0,n:0};l.forEach(m=>{const o=mom(m);c[!o.real||o.nd?'n':o.dir>0?'u':o.dir<0?'d':'f']++});return c};
 const fmtD=(o)=>o&&o.nd?NOSER():(`${o.d>=0?'+':'−'}${fmt(Math.abs(o.d),o.dec)}${String(o.u).startsWith('%')?' pts':String(o.u).length>6?'':' '+T(o.u)}`);
@@ -6374,7 +6374,7 @@ function djDeck(k){const id=mix[k],m=id&&MT[id];const el=document.querySelector(
       :`<span class="ch2"><span class="hd"><span><b>${L}</b> · ${L2('canal vacío','empty channel')}</span><span>—</span></span><span class="nm3">${L2('Elige una megatendencia','Pick a megatrend')}</span><span class="vl"></span><span class="q">${L2('Toca para elegir','Tap to pick')}</span></span>`;return}
   const o=mom(m),w=k?djW:100-djW;el.classList.remove('empty');el.style.setProperty('--c',COL[m.cl]);
   if(MXV==='a'){el.innerHTML=`<span class="vy"><span class="gr"></span><span class="lb"><b>${m.id}</b></span></span><span class="nm2">${esc(m.n)}</span><span class="dr2">${ARW(o.dir)} ${mxDir(o)}${o.real&&!o.nd?L2(' · 10 años',' · 10 yrs'):''}</span>`;return}
-  if(MXV==='b'){el.innerHTML=`<span class="cd"><span class="cd-top"><span>${L} · ${m.id}</span><i></i></span><span class="cd-cl">${esc(CLN[m.cl])}</span><span class="cd-nm">${esc(m.n)}</span><span class="cd-v"><b>${ARW(o.dir)} ${mxDir(o)}</b><small>${o.nd?`${GEO(o)} ${o.y}`:o.real?L2(`en 10 años · ${o.y0}–${o.y}`,`over 10 years · ${o.y0}–${o.y}`):L2('tendencia cualitativa','qualitative trend')}</small></span></span>`;return}
+  if(MXV==='b'){el.innerHTML=`<span class="cd"><span class="cd-top"><span>${L} · ${m.id}</span><i></i></span><span class="cd-cl">${esc(CLN[m.cl])}</span><span class="cd-nm">${esc(m.n)}</span><span class="cd-v"><b>${ARW(o.dir)} ${mxDir(o)}</b><small>${o.nd?`${GEOL(o)} ${o.y}`:o.real?L2(`en 10 años · ${o.y0}–${o.y}`,`over 10 years · ${o.y0}–${o.y}`):L2('tendencia cualitativa','qualitative trend')}</small></span></span>`;return}
   const S=mxSer(m),sp=S?`<svg viewBox="0 0 300 46" preserveAspectRatio="none"><path d="${mxPath(S.n,300,46)}" fill="none" stroke="${COL[m.cl]}" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>`:`<svg viewBox="0 0 300 46" preserveAspectRatio="none"><line x1="3" y1="23" x2="297" y2="23" stroke="currentColor" stroke-opacity=".25" stroke-dasharray="3 4" vector-effect="non-scaling-stroke"/></svg>`;
   el.innerHTML=`<span class="ch2"><span class="hd"><span><b>${L}</b> · ${m.id} · ${esc(CLN[m.cl])}</span><span>${w}%</span></span><span class="nm3">${esc(m.n)}</span><span class="vl">${o.real?`<b>${fmt(o.v,o.dec)}</b>${esc(o.u||'')} · ${o.y}`:`<b>${ARW(o.dir)}</b>${mxDir(o)}`}</span>${sp}<span class="lv"><i style="width:${w}%"></i></span></span>`}
 function mxBlend(){const st=$('dj-stage');let el=$('mxbl');if(MXV!=='c'){if(el)el.remove();return}
@@ -6721,7 +6721,7 @@ function renderDeck(m,st){const el=$('f-cover'),c=COL[m.cl],o=mom(m),l=m.layer&&
   $('v-ficha').classList.add('v-hascov','v-deck');el.hidden=false;el.className='xcov fkdeck';el.style.setProperty('--c',c);el.style.setProperty('--fx',fx);el.style.setProperty('--img','none');
   const S=[];
   S.push(`<div class="fk-s"><div class="fk-cm"><i></i>${m.id} · ${esc(CLN[m.cl])}</div><p class="fk-ct">${esc(m.n)}</p><p class="fk-d">${esc(m.def)}</p></div>`);
-  S.push(`<div class="fk-s mid fk-ind">${val?`<p class="fk-n">${val}<small>${esc(unit||'')}</small></p><div class="fk-dl"><b>${dl.trim()}</b><span>· ${GEO(o)} ${yr}</span></div>`:`<p class="fk-lead">${esc(lab||m.ind)}</p>`}
+  S.push(`<div class="fk-s mid fk-ind">${val?`<p class="fk-n">${val}<small>${esc(unit||'')}</small></p><div class="fk-dl"><b>${dl.trim()}</b><span>· ${GEOL(o)} ${yr}</span></div>`:`<p class="fk-lead">${esc(lab||m.ind)}</p>`}
    ${T4?`<div class="fk-k">${L2('Qué mide','What it measures')}</div><p class="fk-p">${esc(T4[2])}</p><div class="fk-k">${L2('Cómo leerlo','How to read it')}</div><p class="fk-p">${esc(T4[3])}</p>`:''}
    <p class="fk-sr">${esc(T(src||m.src))} · <a href="#f-sources" data-jump="f-sources">${L2('Fuentes y límites','Sources and limits')} ↓</a></p></div>`);
   S.push(`<div class="fk-s fk-ctx">${T4?`<p class="fk-lead">${esc(T4[0])}</p><p class="fk-p">${esc(T4[1])}</p>`:`<p class="fk-lead">${esc(m.def)}</p>`}</div>`);
@@ -6822,7 +6822,7 @@ function renderCover(m){if(STILL[m.id])return renderDeck(m,STILL[m.id]);$('v-fic
   g.innerHTML=`<div class="xtx">${T4?`<p class="lead">${esc(T4[0])}</p><p>${esc(T4[1])}</p>`:''}${l&&!WSX[m.id]?'':''}</div>
   <aside class="xind"><div class="k">${L2('El indicador','The indicator')}${direct?'':` <span class="px">${L2('aproximación','approximation')}</span>`}</div>
    <h2>${esc(lab||m.ind)}</h2>
-   ${val?`<div class="fig"><b>${val}</b><span>${esc(unit||'')}</span></div><div class="meta"><span class="${DCL(o.dir)}">${dl}</span> · ${GEO(o)} ${yr}</div>`:''}
+   ${val?`<div class="fig"><b>${val}</b><span>${esc(unit||'')}</span></div><div class="meta"><span class="${DCL(o.dir)}">${dl}</span> · ${GEOL(o)} ${yr}</div>`:''}
    ${T4?`<h3>${L2('Qué mide','What it measures')}</h3><p>${esc(T4[2])}</p><h3>${L2('Cómo leerlo','How to read it')}</h3><p>${esc(T4[3])}</p>`:''}
    <p class="src">${esc(T(src||m.src))} · <a href="#f-sources" data-jump="f-sources">${L2('Fuentes y límites','Sources and limits')} ↓</a></p></aside>`;}
 
@@ -6934,7 +6934,7 @@ function pace(o){if(!o.real)return null;const v=o.s;let j=v.length-1;while(v[j]=
 /* gráfica grande con selector de periodo */
 const DEEPC={r:'all'};
 function bigChart(m){const o=mom(m);if(!o.real)return '';const c=COL[m.cl];const v=o.s;let j=v.length-1;while(v[j]==null)j--;
-  const fi=v.findIndex(x=>x!=null),nn=v.filter(x=>x!=null).length,spr=nn<(j-fi+1);if(o.nd||nn<2)return `<div class="bc-top"><div><div class="bc-v">${vU(o)}</div><div class="bc-ch fl">${NOSER()} · ${GEO(o)} ${2000+j}</div></div></div><p class="bc-src">${esc(o.lab)} · ${esc(o.src||'')}</p>`;
+  const fi=v.findIndex(x=>x!=null),nn=v.filter(x=>x!=null).length,spr=nn<(j-fi+1);if(o.nd||nn<2)return `<div class="bc-top"><div><div class="bc-v">${vU(o)}</div><div class="bc-ch fl">${NOSER()} · ${GEOL(o)} ${2000+j}</div></div></div><p class="bc-src">${esc(o.lab)} · ${esc(o.src||'')}</p>`;
   const span=spr?j-fi:DEEPC.r==='5'?5:DEEPC.r==='10'?10:j;const i0=Math.max(0,j-span);const seg=v.slice(i0,j+1);
   const mob=innerWidth<760,W=mob?400:760,H=mob?230:260,pl=8,pr=mob?54:64,pt=14,pb=26;const pts=seg.map((x,k)=>[k,x]).filter(p=>p[1]!=null);const mn=Math.min(...pts.map(p=>p[1])),mx=Math.max(...pts.map(p=>p[1]));const ms=Math.max(mx-mn,Math.abs(mx)*.04)||1,pad=ms*.12,lo=(mn+mx)/2-ms/2-pad,hi=(mn+mx)/2+ms/2+pad;
   const X=k=>pl+k/(seg.length-1||1)*(W-pl-pr),Y=x=>pt+(1-(x-lo)/(hi-lo||1))*(H-pt-pb);
@@ -6953,7 +6953,7 @@ function bindChart(m){const box=$('dp-chart');if(!box)return;const o=mom(m);cons
 function renderDeep(m){const el=$('f-deep');if(!el)return;const o=mom(m),d=DP(m.id),rel=(DEEP[m.id]&&DEEP[m.id].rel)||[];const pc=pace(o);
   const tabs=[['f-deep',L2('Resumen','Overview')],['dp-now',L2('Hoy','Today')],['f-datawrap',L2('Por país','By country')],['f-forces',L2('Fuerzas','Forces')],['f-sources',L2('Evidencia','Evidence')]];
   el.innerHTML=`<nav class="dp-tabs" aria-label="${L2('Secciones de la ficha','Profile sections')}">${tabs.map(([id,t],i)=>`<button type="button" data-jump="${id}"${i===0?' class="on"':''}>${t}</button>`).join('')}</nav>
-  ${o.real?`<div class="dp-kpi">${o.nd?'':`<div><small>${L2('Dirección','Direction')}</small><b class="${DCL(o.dir)}">${ARW(o.dir)} ${dirW(o.dir)}</b></div>`}<div><small>${L2('Cambio en 10 años','10-year change')}</small><b>${fmtD(o)}</b>${o.nd?'':`<span>${o.y0}–${o.y}</span>`}</div><div><small>${L2('Último dato','Latest value')}</small><b>${fmt(o.v,o.dec)} <span>${esc(String(o.u).length>12?'':o.u)}</span></b><span>${o.geo?GEO(o)+' ':''}${o.y}</span></div>${o.nd?'':`<div><small>${L2('Ritmo','Pace')}</small><b>${pc?pc[0]:'—'}</b><span>${pc?pc[1]:''}</span></div>`}</div>
+  ${o.real?`<div class="dp-kpi">${o.nd?'':`<div><small>${L2('Dirección','Direction')}</small><b class="${DCL(o.dir)}">${ARW(o.dir)} ${dirW(o.dir)}</b></div>`}<div><small>${L2('Cambio en 10 años','10-year change')}</small><b>${fmtD(o)}</b>${o.nd?'':`<span>${o.y0}–${o.y}</span>`}</div><div><small>${L2('Último dato','Latest value')}</small><b>${fmt(o.v,o.dec)} <span>${esc(String(o.u).length>12?'':o.u)}</span></b><span>${o.geo?GEOL(o)+' ':''}${o.y}</span></div>${o.nd?'':`<div><small>${L2('Ritmo','Pace')}</small><b>${pc?pc[0]:'—'}</b><span>${pc?pc[1]:''}</span></div>`}</div>
   <div class="card dp-chart" id="dp-chart">${bigChart(m)}</div>`:''}
   ${d?`<div class="dp-mv"><div class="card"><h3 class="up">▲ ${L2('Lo empuja hacia arriba','Pushing it up')}</h3><ul>${d.up.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div><div class="card"><h3 class="dn">▼ ${L2('Lo empuja hacia abajo','Pushing it down')}</h3><ul>${d.dn.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div></div>
   <p class="dp-mvn">${L2('Se refiere al indicador:','Refers to the indicator:')} <span>${esc(o.real?o.lab:m.ind)}</span></p>
@@ -7244,7 +7244,7 @@ function prData(m){const en=LANG==='en',tr=s=>en?T(s):s,cv=COVER[m.id],c=cv&&cv[
   const dt=new Date(),ds=`${String(dt.getDate()).padStart(2,'0')}-${String(dt.getMonth()+1).padStart(2,'0')}-${dt.getFullYear()}`;
   const url=`https://megatrends.cards/#ficha-${m.id.toLowerCase()}/${en?'sources':'fuentes'}`;
   return{col:COL[m.cl],url,urlS:url.replace('https://',''),ed:L2('Versión Atlas 1 · megatrends.cards','Atlas 1 edition · megatrends.cards'),date:ds,sumL:L2('En resumen','In short'),scan:L2('Escanea para ver las fuentes','Scan to see the sources'),scan2:L2('Referencias, datos y límites de esta megatendencia, en su ficha completa.','References, data and limits for this megatrend, in its full card.'),kick:`${m.id} · ${tr(CLN[m.cl])}`.toUpperCase(),title:tr(m.n),def:tr(m.def),val:o.real?`${fmt(o.v,o.dec)} ${T(o.u||'')}`.trim():'',
-    valSub:o.real?`${o.nd?NOSER():`${ARW(o.dir).replace('■','=')} ${fmtD(o)} ${D10(o)}`} · ${GEO(o)} ${o.y} · ${tr(o.lab||m.ind)}`:'',
+    valSub:o.real?`${o.nd?NOSER():`${ARW(o.dir).replace('■','=')} ${fmtD(o)} ${D10(o)}`} · ${GEOL(o)} ${o.y} · ${tr(o.lab||m.ind)}`:'',
     q:q?q[en?1:0]:'',left:L,right:R,src:`${L2('Fuente','Source')}: ${T(o.src||m.src)}`,foot:`Megatrends Cards · Albus Studio · CC BY 4.0 · ${ds}`}}
 const PR_ICO='<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M7 8V3.5h10V8"/><rect x="3.5" y="8" width="17" height="8.5" rx="2"/><path d="M7 13.5h10v7H7z" fill="var(--bg)"/><path d="M9.5 16.5h5M9.5 18.5h3.5" stroke-linecap="round"/></svg>';
 const PR_PAGE='<svg viewBox="0 0 28 36" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M3 2h15l7 7v25H3z" stroke-linejoin="round"/><path d="M18 2v7h7"/><path d="M7 13h11M7 17h14M7 21h14M7 25h9" stroke-linecap="round"/></svg>';
@@ -8129,7 +8129,7 @@ async function shDraw(m,f){if(m.ctry)return shDrawC(m,f);const[,W,H]=f,cv=docume
   rr(x,tx,ty-phgt+Math.round(14*s1),pwid,phgt,phgt/2);x.lineWidth=2;x.strokeStyle='black';x.stroke();x.fillStyle=cc;x.beginPath();x.arc(tx+Math.round(24*s1),ty-phgt/2+Math.round(14*s1),Math.round(8*s1),0,7);x.fill();x.fillStyle='black';x.fillText(pill,tx+Math.round(42*s1),ty);
   ty+=Math.round(100*s1);let fz=Math.round(92*s1);const lw=String(m.n).split(' ').sort((p,q)=>q.length-p.length)[0];for(;;){x.font=`500 ${fz}px "MA Card","MA Geist",sans-serif`;if(x.measureText(lw).width<=tw||fz<24)break;fz-=2}const lh=Math.round(fz*1.05),nl=wrapT(x,m.n,tw);nl.slice(0,3).forEach((l,i)=>x.fillText(l,tx,ty+i*lh));ty+=(Math.min(nl.length,3)-1)*lh;
   if(o.real){ty+=Math.round(130*s1);const vs=fmt(o.v,o.dec);let vz=Math.round(120*s1);x.font=`400 ${Math.round(34*s1)}px "MA Geist",sans-serif`;const uw=x.measureText(o.u||'').width+10;for(;;){x.font=`500 ${vz}px "MA Card","MA Geist",sans-serif`;if(x.measureText(vs).width+uw<=tw||vz<40)break;vz-=2}x.fillText(vs,tx,ty);const vw=x.measureText(vs).width;x.font=`400 ${Math.round(34*s1)}px "MA Geist",sans-serif`;x.fillStyle='dimgray';x.fillText(o.u||'',tx+vw+10,ty-Math.round(70*s1));
-    x.fillStyle='black';x.font=`500 ${Math.round(34*s1)}px "MA Geist",sans-serif`;ty+=Math.round(56*s1);if(o.nd&&!tall){x.fillText(`${GEO(o)} ${o.y}`,tx,ty);ty+=Math.round(48*s1);x.fillText(fmtD(o),tx,ty)}else x.fillText((o.nd?`${fmtD(o)} · ${GEO(o)} ${o.y}`:`${ARW(o.dir)} ${fmtD(o).replace(/<[^>]+>/g,'')} ${D10(o)}`),tx,ty);
+    x.fillStyle='black';x.font=`500 ${Math.round(34*s1)}px "MA Geist",sans-serif`;ty+=Math.round(56*s1);if(o.nd&&!tall){x.fillText(`${GEOL(o)} ${o.y}`,tx,ty);ty+=Math.round(48*s1);x.fillText(fmtD(o),tx,ty)}else x.fillText((o.nd?`${fmtD(o)} · ${GEOL(o)} ${o.y}`:`${ARW(o.dir)} ${fmtD(o).replace(/<[^>]+>/g,'')} ${D10(o)}`),tx,ty);
     const P=sparkPath(o.s,tw,Math.round(110*s1),4);if(P.length>1){const by=tall?cy+chh-60-Math.round(110*s1):cy+chh-(sq?60:44)-Math.round(110*s1);x.beginPath();P.forEach((p,i)=>i?x.lineTo(tx+p[0],by+p[1]):x.moveTo(tx+p[0],by+p[1]));x.lineWidth=tall?4:3;x.strokeStyle='black';x.lineJoin='round';x.stroke();const e=P[P.length-1];x.fillStyle=cc;x.beginPath();x.arc(tx+e[0],by+e[1],tall?10:7,0,7);x.fill();
       x.fillStyle='dimgray';x.font=`400 ${Math.round(22*s1)}px "MA Geist Pixel","MA Geist Mono",monospace`;x.fillText(String(o.y0<2000?2000:2000),tx,by+Math.round(110*s1)+Math.round(30*s1));x.textAlign='right';x.fillText(String(o.y),tx+tw,by+Math.round(110*s1)+Math.round(30*s1));x.textAlign='left'}}
   else{ty+=Math.round(90*s1);x.font=`500 ${Math.round(40*s1)}px "MA Geist",sans-serif`;x.fillText(`${ARW(o.dir)} ${o.dir>0?L2('Sube','Rising'):o.dir<0?L2('Baja','Falling'):L2('Estable','Stable')}`,tx,ty)}
@@ -8150,7 +8150,7 @@ async function shOpen(id){const m=typeof id==='object'?id:MT[id];if(!m)return;SH
 window.shOpen=shOpen;
 function shClose(){const el=$('shs');el.hidden=true;el.innerHTML='';SH.m=null;document.documentElement.style.overflow=''}
 function shBlob(){const cv=SH.cv[SH.k];return new Promise(r=>cv?cv.toBlob(r,'image/png'):r(null))}
-async function shAct(a){const m=SH.m,el=$('shs'),url=el.dataset.url,ok=$('shs-ok'),o=m.ctry?{real:false}:mom(m),txt=m.ctry?`${m.n} — ${L2('ficha de país','country card')}. Megatrends Cards`:`${m.n} — ${o.real?fmt(o.v,o.dec)+' '+T(o.u||'')+' ('+(o.nd?GEO(o)+' '+o.y:fmtD(o).replace(/<[^>]+>/g,'')+' '+D10(o))+')':''}. Megatrends Cards`,fn=`${m.ctry?m.ctry+'-':''}${m.id}-${SHF[SH.k][0]}.png`;
+async function shAct(a){const m=SH.m,el=$('shs'),url=el.dataset.url,ok=$('shs-ok'),o=m.ctry?{real:false}:mom(m),txt=m.ctry?`${m.n} — ${L2('ficha de país','country card')}. Megatrends Cards`:`${m.n} — ${o.real?fmt(o.v,o.dec)+' '+T(o.u||'')+' ('+(o.nd?GEOL(o)+' '+o.y:fmtD(o).replace(/<[^>]+>/g,'')+' '+D10(o))+')':''}. Megatrends Cards`,fn=`${m.ctry?m.ctry+'-':''}${m.id}-${SHF[SH.k][0]}.png`;
   if(a==='wa'){const w=window.open('https://wa.me/?text='+encodeURIComponent(txt+' '+url),'_blank','noopener');if(!w)location.href='https://wa.me/?text='+encodeURIComponent(txt+' '+url);ok.textContent=L2('Abriendo WhatsApp…','Opening WhatsApp…');return}
   if(a==='link'){try{await navigator.clipboard.writeText(url);ok.textContent=L2('Enlace copiado','Link copied')}catch{ok.textContent=url}return}
   const b=await shBlob();
@@ -8593,7 +8593,7 @@ document.addEventListener('click',e=>{const t=e.target;const ed=t.closest('[data
 if(location.hostname==='127.0.0.1')window.__vd={get game(){return game},deal,vdAge,renderJugar,MT,vdPdf,save:()=>save()};
 /* ficha PDF */
 function vdCtx(){const Q=vdQ(),strip=s=>s.replace(/<[^>]+>/g,'').replace(/&amp;/g,'&').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&quot;/g,'"').replace(/&#39;/g,"'");
-  const card=id=>{const m=MT[id],o=mom(m);return{id,n:m.n,cl:CLN[m.cl],color:COL[m.cl],def:m.def,ev:o.real?{v:fmt(o.v,o.dec),u:T(o.u||''),lab:T(o.lab),y:o.y,geo:GEO(o),src:T(o.src||'')}:null,dir:o.dir}};
+  const card=id=>{const m=MT[id],o=mom(m);return{id,n:m.n,cl:CLN[m.cl],color:COL[m.cl],def:m.def,ev:o.real?{v:fmt(o.v,o.dec),u:T(o.u||''),lab:T(o.lab),y:o.y,geo:GEOL(o),src:T(o.src||'')}:null,dir:o.dir}};
   const w=WC[game.w];
   return{lang:LANG,date:new Intl.DateTimeFormat(LANG,{day:'numeric',month:'long',year:'numeric'}).format(new Date()),hz:game.hz,horizon:game.hz===2035?L2('Futuro cercano','Near future'):L2('Futuro lejano','Far future'),
     p:Object.assign(vdClone(game.p),{age:vdAge(),actL:vdActL(game.p.act)}),longev:vdLong()&&game.longev?1:0,place:game.place,sum:vdSum(),cards:game.cards.map(card),w:{id:w.id,n:w.n,hit:(RW[w.id]||[]).map(r=>MT[r.mt].n).slice(0,3).join(', ')},
