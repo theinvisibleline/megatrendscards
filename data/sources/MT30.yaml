@@ -17,6 +17,11 @@ updates:
     series = population-weighted average of those 47 countries (≈46% in 2024; up about 4 points in 10
     years, against the narrative of decline).'
   url: https://ourworldindata.org/grapher/oecd-average-trust-in-governments
+- date: '2026-12-24'
+  text_es: 'MT30: capa por país (confianza en el gobierno nacional): se retira la serie mundial, que era
+    un promedio calculado por el estudio.'
+  text_en: 'MT30: country layer (trust in national government): the world series is withdrawn; it was
+    an average computed by the studio.'
 references:
 - role: data
   author: V. Valgarðsson

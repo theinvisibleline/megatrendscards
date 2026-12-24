@@ -7,7 +7,12 @@ atlas_data_es:
   (WDI) · código WDI GC.DOD.TOTL.GD.ZS · 63 países'
 not_measured_es: El mapa muestra deuda del gobierno central. La deuda total (pública y privada) es el
   indicador del marco; un ratio alto no predice una crisis con fecha.
-updates: []
+updates:
+- date: '2026-12-24'
+  text_es: 'MT22: capa por país (deuda del gobierno central): se retira la serie mundial, que era un promedio
+    calculado por el estudio.'
+  text_en: 'MT22: country layer (central government debt): the world series is withdrawn; it was an average
+    computed by the studio.'
 references:
 - role: measurement
   author: Samba Mbaye

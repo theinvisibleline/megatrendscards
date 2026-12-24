@@ -17,6 +17,11 @@ updates:
     years up to 2018. World series = own population-weighted estimate, interpolating between censuses
     (≈12% in 2018).'
   url: https://ourworldindata.org/grapher/one-person-households
+- date: '2026-12-24'
+  text_es: 'MT16: capa por país (hogares de una persona): se retira la serie mundial, que era un promedio
+    calculado por el estudio.'
+  text_en: 'MT16: country layer (one-person households): the world series is withdrawn; it was an average
+    computed by the studio.'
 references:
 - role: data
   author: A. Esteve

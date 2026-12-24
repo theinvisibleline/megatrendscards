@@ -2541,6 +2541,11 @@
         "text_es": "MT16 Soledad y nuevos hogares: capa por país = hogares de una persona (% de los hogares), ONU, institutos nacionales y OCDE vía Our World in Data; 148 países, censos de años distintos hasta 2018. Serie mundial = estimación propia ponderada por población, interpolando entre censos (≈12 % en 2018).",
         "text_en": "MT16 Loneliness and new households: country layer = one-person households (% of households), UN, national statistics offices and OECD via Our World in Data; 148 countries, censuses from different years up to 2018. World series = own population-weighted estimate, interpolating between censuses (≈12% in 2018).",
         "url": "https://ourworldindata.org/grapher/one-person-households"
+       },
+       {
+        "date": "2026-12-24",
+        "text_es": "MT16: capa por país (hogares de una persona): se retira la serie mundial, que era un promedio calculado por el estudio.",
+        "text_en": "MT16: country layer (one-person households): the world series is withdrawn; it was an average computed by the studio."
        }
       ],
       "references": [
@@ -3766,7 +3771,13 @@
        "Capa por país (aproximación): Deuda del gobierno central (% del PIB), 2023 — FMI vía Banco Mundial (WDI) · código WDI GC.DOD.TOTL.GD.ZS · 63 países"
       ],
       "not_measured_es": "El mapa muestra deuda del gobierno central. La deuda total (pública y privada) es el indicador del marco; un ratio alto no predice una crisis con fecha.",
-      "updates": [],
+      "updates": [
+       {
+        "date": "2026-12-24",
+        "text_es": "MT22: capa por país (deuda del gobierno central): se retira la serie mundial, que era un promedio calculado por el estudio.",
+        "text_en": "MT22: country layer (central government debt): the world series is withdrawn; it was an average computed by the studio."
+       }
+      ],
       "references": [
        {
         "role": "measurement",
@@ -3928,7 +3939,13 @@
        "Capa por país (directa): Ingreso del 10 % más rico (%), 2023 — Banco Mundial PIP (WDI) · código WDI SI.DST.10TH.10 · 146 países"
       ],
       "not_measured_es": "El mapa usa encuestas del Banco Mundial por país. La WID mide al 10 % más rico del planeta entero, con otra metodología.",
-      "updates": [],
+      "updates": [
+       {
+        "date": "2026-12-24",
+        "text_es": "MT23: capa por país (ingreso del 10 % más rico): se retira la serie mundial, que era un promedio calculado por el estudio.",
+        "text_en": "MT23: country layer (income share of the richest 10%): the world series is withdrawn; it was an average computed by the studio."
+       }
+      ],
       "references": [
        {
         "role": "data",
@@ -5166,6 +5183,11 @@
         "text_es": "MT30 Confianza en las instituciones: capa por país = confianza en el gobierno nacional (% que responde sí), Gallup World Poll vía OCDE y Our World in Data; 47 países, cada 3 años (2007–2024). Serie mundial = promedio ponderado por población de esos 47 países (≈46 % en 2024; sube unos 4 puntos en 10 años, en contra de la narrativa de caída).",
         "text_en": "MT30 Trust in institutions: country layer = trust in the national government (% answering yes), Gallup World Poll via OECD and Our World in Data; 47 countries, every 3 years (2007–2024). World series = population-weighted average of those 47 countries (≈46% in 2024; up about 4 points in 10 years, against the narrative of decline).",
         "url": "https://ourworldindata.org/grapher/oecd-average-trust-in-governments"
+       },
+       {
+        "date": "2026-12-24",
+        "text_es": "MT30: capa por país (confianza en el gobierno nacional): se retira la serie mundial, que era un promedio calculado por el estudio.",
+        "text_en": "MT30: country layer (trust in national government): the world series is withdrawn; it was an average computed by the studio."
        }
       ],
       "references": [

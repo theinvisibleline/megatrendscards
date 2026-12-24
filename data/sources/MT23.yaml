@@ -7,7 +7,12 @@ atlas_data_es:
   SI.DST.10TH.10 · 146 países'
 not_measured_es: El mapa usa encuestas del Banco Mundial por país. La WID mide al 10 % más rico del planeta
   entero, con otra metodología.
-updates: []
+updates:
+- date: '2026-12-24'
+  text_es: 'MT23: capa por país (ingreso del 10 % más rico): se retira la serie mundial, que era un promedio
+    calculado por el estudio.'
+  text_en: 'MT23: country layer (income share of the richest 10%): the world series is withdrawn; it was
+    an average computed by the studio.'
 references:
 - role: data
   author: Chancel et al.

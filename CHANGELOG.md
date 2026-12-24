@@ -7,6 +7,12 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ---
 
+## 24-12-2026 · Auditoría externa, decisiones D y F
+
+- Se retiran cuatro «promedios mundiales» que calculaba el estudio: hogares de una persona (MT16), deuda del gobierno central (MT22), ingreso del 10 % más rico (MT23) y confianza en el gobierno (MT30). En «Por país» se lee un país, con los años en que hay dato; en Países, esas filas no se comparan con el mundo ni entran en el recuento.
+- Cómo funciona ya no promete proyecciones a 2035 ni escenarios a 2100.
+- Tablero: los títulos de las cartas medianas ya no se cortan.
+
 ## 24-12-2026 · Auditoría externa, bloque 4: peso, 404 y textos menores
 
 - Primera carga: de 11,5 MB a 2,8 MB. La portada pedía las imágenes de las 30 cartas de golpe; ahora pide las cercanas y el resto al deslizar.
