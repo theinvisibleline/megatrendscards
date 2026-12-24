@@ -7,6 +7,10 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ---
 
+## 23-12-2026 · texto
+
+- MT29: cambia la frase del precio en la descripción de la imagen (ES/EN).
+
 ## 22-12-2026 · una página por megatendencia
 
 - 60 páginas fijas (`/es/mt01-cambio-climatico/`, `/en/mt01-climate-change/`…) y dos índices (`/es/`, `/en/`), con los textos de las cartas, sus fuentes y una imagen propia para compartir. Se generan con `paginas/`.
