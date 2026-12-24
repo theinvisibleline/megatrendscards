@@ -4,21 +4,21 @@ const SITIO = 'https://megatrends.cards';
 const MT = 'MT(0[1-9]|[12][0-9]|30)';
 const EV = {
   visita: /^$|^app$/,
-  ficha: new RegExp("^" + MT + "$"),
-  lamina: new RegExp("^" + MT + "/([1-9]|datos)$"),
+  ficha: new RegExp('^' + MT + '$'),
+  lamina: new RegExp('^' + MT + '/([1-9]|datos)$'),
   lectura: /^$/,
-  fuentes: new RegExp("^" + MT + "$"),
-  audio: new RegExp("^" + MT + "/(inicio|sin-audio|mitad|final)$"),
+  fuentes: new RegExp('^' + MT + '$'),
+  audio: new RegExp('^' + MT + '/(inicio|sin-audio|mitad|final)$'),
   pagina: /^[a-z0-9-]{1,24}$/,
   vista: /^(pila|fila|tablero|cuadricula|abrir)$/,
   herramienta: /^(player|mixer)$/,
   buscar: /^(con|sin)$/,
-  pdf: new RegExp("^" + MT + "$"),
+  pdf: new RegExp('^' + MT + '$'),
   compartir: /^(wa|link|share|img|save|dl|otro)$/,
   instalar: /^$/, suscribir: /^$/,
   error: /^[a-z0-9_.-]{1,24}:\d{1,6}$/,
 };
-const BOT = /bot|crawl|spider|headless|lighthouse|preview|facebookexternalhit|curl|python|wget/i;
+const BOT = /bot|crawl|googleother|claude-|spider|headless|lighthouse|preview|facebookexternalhit|curl|python|wget/i;
 const no = (s = 204) => new Response(null, { status: s, headers: { 'cache-control': 'no-store' } });
 export default {
   async fetch(req, env, ctx) {
