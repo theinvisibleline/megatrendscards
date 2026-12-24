@@ -20,6 +20,7 @@ references:
   url: https://doi.org/10.5194/essd-18-3889-2026
   finding_es: Calentamiento observado de 1,26 °C en 2016–2025 frente a 1850–1900; casi todo es de origen
     humano.
+  finding_en: Observed warming of 1.26 °C in 2016–2025 vs 1850–1900; almost all of it human-caused.
   verified: true
 - role: measurement
   author: N. Lenssen
@@ -29,6 +30,7 @@ references:
   doi: 10.1029/2018jd029522
   url: https://doi.org/10.1029/2018jd029522
   finding_es: 'Incertidumbre de GISTEMP: unos ±0,05 °C en años recientes.'
+  finding_en: 'GISTEMP uncertainty: about ±0.05 °C in recent years.'
   verified: true
 - role: scenario
   author: J. Kikstra
@@ -39,4 +41,5 @@ references:
   doi: 10.5194/gmd-15-9075-2022
   url: https://doi.org/10.5194/gmd-15-9075-2022
   finding_es: Trayectorias compatibles con París que tocan 1,5–1,6 °C entre 2035 y 2055.
+  finding_en: Paris-compatible pathways peaking at 1.5–1.6 °C between 2035 and 2055.
   verified: true

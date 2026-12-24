@@ -12,6 +12,9 @@ updates:
   text_es: 'MT06 Biodiversidad: la capa por país pasa a ser el Índice de la Lista Roja (BirdLife International
     y UICN vía Our World in Data, ODS 15.5.1), directo; 2025, 220 países; serie mundial 0,75. La superficie
     forestal queda como capa secundaria.'
+  text_en: 'MT06 Biodiversity: the country layer becomes the Red List Index (BirdLife International and
+    IUCN via Our World in Data, SDG 15.5.1), direct; 2025, 220 countries; world series 0.75. Forest area
+    stays as a secondary layer.'
   url: https://ourworldindata.org/grapher/red-list-index
 references:
 - role: measurement
@@ -23,6 +26,7 @@ references:
   doi: 10.1098/rstb.2023.0206
   url: https://doi.org/10.1098/rstb.2023.0206
   finding_es: 'Dos décadas del Índice de la Lista Roja: separa cambios reales de cambios de conocimiento.'
+  finding_en: 'Two decades of the Red List Index: it separates real changes from changes in knowledge.'
   verified: true
 - role: data
   author: S. Ledger
@@ -33,6 +37,8 @@ references:
   url: https://doi.org/10.1038/s44185-023-00017-3
   finding_es: El Índice Planeta Vivo cayó 69 % entre 1970 y 2018 (no significa que desapareció el 69 %
     de los animales).
+  finding_en: The Living Planet Index fell 69% between 1970 and 2018 (this does not mean 69% of animals
+    disappeared).
   verified: true
 - role: debate
   author: A. Toszogyova
@@ -43,6 +49,7 @@ references:
   doi: 10.1038/s41467-024-49070-x
   url: https://doi.org/10.1038/s41467-024-49070-x
   finding_es: Decisiones de cálculo sobrestiman la caída del Índice Planeta Vivo.
+  finding_en: Calculation choices overstate the Living Planet Index decline.
   verified: true
 - role: scenario
   author: H. Pereira
@@ -52,5 +59,8 @@ references:
   venue: Science
   doi: 10.1126/science.adn3441
   url: https://doi.org/10.1126/science.adn3441
-  finding_es: 'Escenarios a 2050: pérdidas mucho menores en una vía sostenible.'
+  finding_es: 'Escenarios a 2050: las políticas de sostenibilidad pueden frenar la pérdida por uso del
+    suelo, pero el cambio climático la agrava.'
+  finding_en: 'Scenarios to 2050: sustainability policies can slow losses from land use, but climate change
+    makes them worse.'
   verified: true

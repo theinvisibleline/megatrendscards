@@ -12,6 +12,9 @@ updates:
   text_es: 'MT15 Consumo: serie mundial = huella material por persona (PNUMA, ODS 12.2.1, vía Our World
     in Data), 2000–2022: de 9,0 a 13,8 t. El mapa sigue mostrando consumo de los hogares por persona como
     aproximación.'
+  text_en: 'MT15 Consumption: world series = material footprint per person (UNEP, SDG 12.2.1, via Our
+    World in Data), 2000–2022: from 9.0 to 13.8 t. The map still shows household consumption per person
+    as an approximation.'
   url: https://ourworldindata.org/grapher/material-footprint-per-capita
 references:
 - role: measurement
@@ -22,6 +25,7 @@ references:
   doi: 10.1073/pnas.1220362110
   url: https://doi.org/10.1073/pnas.1220362110
   finding_es: 'La huella material de las naciones: 10,5 toneladas por persona en 2008.'
+  finding_en: 'The material footprint of nations: 10.5 tonnes per person in 2008.'
   verified: true
 - role: data
   author: H. Schandl
@@ -30,7 +34,8 @@ references:
   venue: Journal of Industrial Ecology
   doi: 10.1111/jiec.13593
   url: https://doi.org/10.1111/jiec.13593
-  finding_es: La extracción crece más lento desde 2014, pero no baja en términos absolutos.
+  finding_es: La extracción mundial de materiales crece más despacio desde 2014.
+  finding_en: Global material extraction has been growing more slowly since around 2014.
   verified: true
 - role: scenario
   author: S. Hatfield-Dodds
@@ -42,4 +47,5 @@ references:
   url: https://doi.org/10.1016/j.jclepro.2016.12.170
   finding_es: Con tendencias actuales, el uso de materiales pasa de 84 a 184 mil millones de toneladas
     en 2050.
+  finding_en: On current trends, material use goes from 84 to 184 billion tonnes by 2050.
   verified: true

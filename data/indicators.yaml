@@ -90,8 +90,8 @@ MT26:
   world: {provider: manual, unit: "% of population", source: "V-Dem Democracy Report 2026", note: "74% lived in autocracies in 2025"}
   country: {provider: owid, code: electoral-democracy-index, unit: "index 0–1", source: "V-Dem via OWID", relation: proxy}
 MT27:
-  world: {provider: manual, unit: "US$ bn", source: "OECD final ODA statistics (18-12-2026)", note: "180.1 bn, −20.5% in real terms in 2025"}
-  country: {provider: wdi, code: DT.ODA.ODAT.GN.ZS, unit: "% of GNI", source: "OECD DAC via World Bank", relation: proxy, note: "Aid received; the card text says the map shows aid given — to resolve"}
+  world: {provider: manual, unit: "US$ bn", source: "OECD final ODA statistics (18-12-2026)", note: "180.1 bn, −20.5% in real terms in 2025; 0.27% of GNI"}
+  country: {provider: manual, unit: "% of GNI", source: "OECD DAC via Our World in Data", relation: direct, note: "Aid given by each donor, 2025; 48 donors"}
 MT28:
   world: {provider: manual, unit: shutdowns, source: "Access Now #KeepItOn", note: "313 shutdowns in 52 countries in 2025"}
   country: {provider: owid, code: freedom-of-expression-index, unit: "index 0–1", source: "V-Dem via OWID", relation: proxy}

@@ -15,6 +15,7 @@ references:
   doi: 10.1596/978-1-4648-0671-1
   url: https://doi.org/10.1596/978-1-4648-0671-1
   finding_es: 'Usuarios de internet: de 1.000 millones (2005) a 3.200 millones (2015).'
+  finding_en: 'Internet users: from 1 billion (2005) to 3.2 billion (2015).'
   verified: true
 - role: measurement
   author: Matthew Sharp
@@ -24,6 +25,7 @@ references:
   doi: 10.1093/wbro/lkad007
   url: https://doi.org/10.1093/wbro/lkad007
   finding_es: Cómo medir la inclusión digital más allá del acceso.
+  finding_en: How to measure digital inclusion beyond access.
   verified: true
 - role: data
   author: Hao Yang
@@ -33,4 +35,5 @@ references:
   doi: 10.1177/02666669211035479
   url: https://doi.org/10.1177/02666669211035479
   finding_es: Las diferencias entre países se redujeron de 1996 a 2017.
+  finding_en: Differences between countries narrowed from 1996 to 2017.
   verified: true

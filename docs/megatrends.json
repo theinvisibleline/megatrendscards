@@ -136,6 +136,7 @@
         "doi": "10.5194/essd-18-3889-2026",
         "url": "https://doi.org/10.5194/essd-18-3889-2026",
         "finding_es": "Calentamiento observado de 1,26 °C en 2016–2025 frente a 1850–1900; casi todo es de origen humano.",
+        "finding_en": "Observed warming of 1.26 °C in 2016–2025 vs 1850–1900; almost all of it human-caused.",
         "verified": true
        },
        {
@@ -147,6 +148,7 @@
         "doi": "10.1029/2018jd029522",
         "url": "https://doi.org/10.1029/2018jd029522",
         "finding_es": "Incertidumbre de GISTEMP: unos ±0,05 °C en años recientes.",
+        "finding_en": "GISTEMP uncertainty: about ±0.05 °C in recent years.",
         "verified": true
        },
        {
@@ -158,6 +160,7 @@
         "doi": "10.5194/gmd-15-9075-2022",
         "url": "https://doi.org/10.5194/gmd-15-9075-2022",
         "finding_es": "Trayectorias compatibles con París que tocan 1,5–1,6 °C entre 2035 y 2055.",
+        "finding_en": "Paris-compatible pathways peaking at 1.5–1.6 °C between 2035 and 2055.",
         "verified": true
        }
       ]
@@ -295,6 +298,7 @@
         "doi": "10.3390/w10121711",
         "url": "https://doi.org/10.3390/w10121711",
         "finding_es": "Cómo se define «gestionada de forma segura» y sus vacíos de datos.",
+        "finding_en": "How “safely managed” is defined and where data is missing.",
         "verified": true
        },
        {
@@ -305,7 +309,8 @@
         "venue": "Science",
         "doi": "10.1126/science.adh9578",
         "url": "https://doi.org/10.1126/science.adh9578",
-        "finding_es": "Un modelo estima 4.400 millones sin agua segura en países de ingreso bajo y medio, frente a 2.000 millones del JMP.",
+        "finding_es": "Un modelo estima 4.400 millones sin agua segura solo en países de ingreso bajo y medio, más del doble de los 2.000 millones que el JMP calcula para todo el mundo (2020).",
+        "finding_en": "A model estimates 4.4 billion people without safe water in low- and middle-income countries alone, more than double the JMP's global figure of 2 billion (2020).",
         "verified": true
        },
        {
@@ -317,6 +322,7 @@
         "doi": "10.1038/srep38495",
         "url": "https://doi.org/10.1038/srep38495",
         "finding_es": "La población con escasez pasó de 238 millones (1900s) a 3.800 millones (2000s).",
+        "finding_en": "People facing scarcity rose from 238 million (1900s) to 3.8 billion (2000s).",
         "verified": true
        },
        {
@@ -327,7 +333,8 @@
         "venue": "Scientific Reports",
         "doi": "10.1038/s41598-024-65155-5",
         "url": "https://doi.org/10.1038/s41598-024-65155-5",
-        "finding_es": "Según el indicador, la escasez va de 1.200 a 1.900 millones de personas.",
+        "finding_es": "Entre 2010 y 2019, según se mida la escasez (promedio mensual o al menos un mes al año), afecta a entre 1.200 y 1.900 millones de personas.",
+        "finding_en": "Between 2010 and 2019, depending on how scarcity is counted (monthly average or at least one month a year), it affects 1.2 to 1.9 billion people.",
         "verified": true
        }
       ]
@@ -462,7 +469,8 @@
         "year": 2023,
         "title": "The State of Food Security and Nutrition in the World 2023",
         "url": "https://www.semanticscholar.org/paper/6b714aa4a7c327a8126353b8a93bfa5a29696d9d",
-        "finding_es": "El hambre quedó por encima del nivel previo a la pandemia.",
+        "finding_es": "En 2022, el hambre seguía muy por encima del nivel previo a la pandemia.",
+        "finding_en": "In 2022, hunger was still far above pre-pandemic levels.",
         "verified": false
        },
        {
@@ -474,6 +482,7 @@
         "doi": "10.3945/an.113.004119",
         "url": "https://doi.org/10.3945/an.113.004119",
         "finding_es": "Qué mide y qué no cada indicador de seguridad alimentaria.",
+        "finding_en": "What each food-security indicator does and does not measure.",
         "verified": true
        },
        {
@@ -483,7 +492,8 @@
         "title": "Systematic review and meta-analysis of global food security projections to 2050",
         "doi": "10.21203/rs.3.rs-530565/v1",
         "url": "https://doi.org/10.21203/rs.3.rs-530565/v1",
-        "finding_es": "Para 2050, la población en riesgo de hambre varía entre −91 % y +30 % según el escenario.",
+        "finding_es": "Para 2050, la población en riesgo de hambre varía entre −91 % y +30 % según el escenario, contando el cambio climático.",
+        "finding_en": "By 2050, the population at risk of hunger changes by −91% to +30% depending on the scenario, including climate change.",
         "verified": true
        }
       ]
@@ -623,7 +633,8 @@
         "venue": "Earth System Science Data",
         "doi": "10.5194/essd-18-3211-2026",
         "url": "https://doi.org/10.5194/essd-18-3211-2026",
-        "finding_es": "425,6 ppm en 2025, un 53 % por encima del nivel preindustrial.",
+        "finding_es": "Concentración media mundial: 425,6 ppm en 2025, un 53 % por encima del nivel preindustrial.",
+        "finding_en": "Global mean concentration: 425.6 ppm in 2025, 53% above pre-industrial levels.",
         "verified": true
        },
        {
@@ -635,6 +646,7 @@
         "doi": "10.1021/acs.est.0c01764",
         "url": "https://doi.org/10.1021/acs.est.0c01764",
         "finding_es": "La exposición mundial a PM2.5 subió algo entre 1998 y 2018, con regiones en sentidos opuestos.",
+        "finding_en": "Global PM2.5 exposure rose slightly in 1998–2018, with regions moving in opposite directions.",
         "verified": true
        },
        {
@@ -646,6 +658,7 @@
         "doi": "10.1126/sciadv.1700782",
         "url": "https://doi.org/10.1126/sciadv.1700782",
         "finding_es": "La producción de plástico pasó de 2 a 380 millones de toneladas entre 1950 y 2015.",
+        "finding_en": "Plastic production went from 2 to 380 million tonnes between 1950 and 2015.",
         "verified": true
        },
        {
@@ -657,6 +670,7 @@
         "doi": "10.1126/science.adr3837",
         "url": "https://doi.org/10.1126/science.adr3837",
         "finding_es": "Sin políticas, los residuos plásticos mal gestionados casi se duplican hacia 2050.",
+        "finding_en": "Without policy, mismanaged plastic waste nearly doubles by 2050.",
         "verified": true
        }
       ]
@@ -787,6 +801,7 @@
        {
         "date": "2026-12-18",
         "text_es": "MT06 Biodiversidad: la capa por país pasa a ser el Índice de la Lista Roja (BirdLife International y UICN vía Our World in Data, ODS 15.5.1), directo; 2025, 220 países; serie mundial 0,75. La superficie forestal queda como capa secundaria.",
+        "text_en": "MT06 Biodiversity: the country layer becomes the Red List Index (BirdLife International and IUCN via Our World in Data, SDG 15.5.1), direct; 2025, 220 countries; world series 0.75. Forest area stays as a secondary layer.",
         "url": "https://ourworldindata.org/grapher/red-list-index"
        }
       ],
@@ -800,6 +815,7 @@
         "doi": "10.1098/rstb.2023.0206",
         "url": "https://doi.org/10.1098/rstb.2023.0206",
         "finding_es": "Dos décadas del Índice de la Lista Roja: separa cambios reales de cambios de conocimiento.",
+        "finding_en": "Two decades of the Red List Index: it separates real changes from changes in knowledge.",
         "verified": true
        },
        {
@@ -811,6 +827,7 @@
         "doi": "10.1038/s44185-023-00017-3",
         "url": "https://doi.org/10.1038/s44185-023-00017-3",
         "finding_es": "El Índice Planeta Vivo cayó 69 % entre 1970 y 2018 (no significa que desapareció el 69 % de los animales).",
+        "finding_en": "The Living Planet Index fell 69% between 1970 and 2018 (this does not mean 69% of animals disappeared).",
         "verified": true
        },
        {
@@ -822,6 +839,7 @@
         "doi": "10.1038/s41467-024-49070-x",
         "url": "https://doi.org/10.1038/s41467-024-49070-x",
         "finding_es": "Decisiones de cálculo sobrestiman la caída del Índice Planeta Vivo.",
+        "finding_en": "Calculation choices overstate the Living Planet Index decline.",
         "verified": true
        },
        {
@@ -832,7 +850,8 @@
         "venue": "Science",
         "doi": "10.1126/science.adn3441",
         "url": "https://doi.org/10.1126/science.adn3441",
-        "finding_es": "Escenarios a 2050: pérdidas mucho menores en una vía sostenible.",
+        "finding_es": "Escenarios a 2050: las políticas de sostenibilidad pueden frenar la pérdida por uso del suelo, pero el cambio climático la agrava.",
+        "finding_en": "Scenarios to 2050: sustainability policies can slow losses from land use, but climate change makes them worse.",
         "verified": true
        }
       ]
@@ -999,6 +1018,7 @@
         "doi": "10.18356/9789211065138",
         "url": "https://doi.org/10.18356/9789211065138",
         "finding_es": "Estimaciones y proyecciones por edad para 237 países y áreas.",
+        "finding_en": "Age estimates and projections for 237 countries and areas.",
         "verified": true
        },
        {
@@ -1010,6 +1030,7 @@
         "doi": "10.1371/journal.pmed.1003138",
         "url": "https://doi.org/10.1371/journal.pmed.1003138",
         "finding_es": "La población de 65+ pasó del 6,1 % (1990) al 8,8 % (2017).",
+        "finding_en": "The 65+ population went from 6.1% (1990) to 8.8% (2017).",
         "verified": true
        },
        {
@@ -1021,6 +1042,7 @@
         "doi": "10.1371/journal.pone.0179171",
         "url": "https://doi.org/10.1371/journal.pone.0179171",
         "finding_es": "La «edad prospectiva» usa los años de vida restantes y cambia el panorama.",
+        "finding_en": "“Prospective age” uses remaining life years and changes the picture.",
         "verified": true
        },
        {
@@ -1032,6 +1054,7 @@
         "doi": "10.1073/pnas.1211452109",
         "url": "https://doi.org/10.1073/pnas.1211452109",
         "finding_es": "Proyecciones probabilísticas de población de la ONU.",
+        "finding_en": "UN probabilistic population projections.",
         "verified": true
        }
       ]
@@ -1175,7 +1198,8 @@
         "title": "Taking stock of progress on gender equality using the Global State of Democracy Indices: Twenty-five years since the Beijing World Conference on Women",
         "doi": "10.31752/idea.2020.9",
         "url": "https://doi.org/10.31752/idea.2020.9",
-        "finding_es": "Mujeres en parlamentos: de 10 % (1995) a 24 % (2019).",
+        "finding_es": "La mayor presencia de mujeres en los parlamentos es lo que más impulsó el avance en igualdad de género desde 1995; 28 de los 29 países con mejor puntuación en 2018 son democracias.",
+        "finding_en": "Greater representation of women in parliaments has driven most of the progress on gender equality since 1995; 28 of the 29 top-scoring countries in 2018 are democracies.",
         "verified": true
        },
        {
@@ -1187,6 +1211,7 @@
         "doi": "10.1111/j.1475-6765.2009.01886.x",
         "url": "https://doi.org/10.1111/j.1475-6765.2009.01886.x",
         "finding_es": "Sistemas proporcionales y cuotas se asocian a más representación.",
+        "finding_en": "Proportional systems and quotas are associated with more representation.",
         "verified": true
        },
        {
@@ -1198,6 +1223,7 @@
         "doi": "10.1093/wbro/lkz005",
         "url": "https://doi.org/10.1093/wbro/lkz005",
         "finding_es": "La participación laboral femenina no sigue una curva universal.",
+        "finding_en": "Female labour participation does not follow a universal curve.",
         "verified": true
        }
       ]
@@ -1335,6 +1361,7 @@
         "doi": "10.1016/s0140-6736(25)01330-3",
         "url": "https://doi.org/10.1016/s0140-6736(25)01330-3",
         "finding_es": "Mujeres: de 51,2 años (1950) a 76,3 (2023); hombres: de 47,9 a 71,5.",
+        "finding_en": "Women: from 51.2 years (1950) to 76.3 (2023); men: from 47.9 to 71.5.",
         "verified": true
        },
        {
@@ -1346,6 +1373,7 @@
         "doi": "10.1016/s0140-6736(25)01637-x",
         "url": "https://doi.org/10.1016/s0140-6736(25)01637-x",
         "finding_es": "La carga de enfermedades no transmisibles sube con la edad de la población.",
+        "finding_en": "The burden of non-communicable diseases rises as populations age.",
         "verified": true
        },
        {
@@ -1357,6 +1385,7 @@
         "doi": "10.1016/s0140-6736(24)00685-8",
         "url": "https://doi.org/10.1016/s0140-6736(24)00685-8",
         "finding_es": "Pronóstico GBD: 78,2 años en 2050.",
+        "finding_en": "GBD forecast: 78.2 years by 2050.",
         "verified": true
        }
       ]
@@ -1495,6 +1524,7 @@
         "doi": "10.1016/j.jue.2020.103312",
         "url": "https://doi.org/10.1016/j.jue.2020.103312",
         "finding_es": "El «grado de urbanización»: una definición común para todo el planeta.",
+        "finding_en": "The “degree of urbanisation”: one common definition for the whole planet.",
         "verified": true
        },
        {
@@ -1505,7 +1535,8 @@
         "venue": "iScience",
         "doi": "10.1016/j.isci.2024.110125",
         "url": "https://doi.org/10.1016/j.isci.2024.110125",
-        "finding_es": "Con distintas definiciones, la población urbana de 2020 va del 45,3 % al 86,8 %.",
+        "finding_es": "Con 90 definiciones armonizadas, la población urbana mundial de 2020 va del 45,3 % al 86,8 %.",
+        "finding_en": "Under 90 harmonised definitions, the world's 2020 urban population ranges from 45.3% to 86.8%.",
         "verified": true
        },
        {
@@ -1516,7 +1547,8 @@
         "venue": "Population and Development Review",
         "doi": "10.1111/padr.12661",
         "url": "https://doi.org/10.1111/padr.12661",
-        "finding_es": "Dos tercios del crecimiento de las ciudades vienen de nacimientos, no de migración.",
+        "finding_es": "1980–2020: dos tercios del crecimiento de las ciudades se deben al crecimiento natural, el 29 % a la reclasificación y solo el 4 % a la migración.",
+        "finding_en": "1980–2020: two-thirds of city growth came from natural increase, 29% from reclassification and only 4% from migration.",
         "verified": true
        }
       ]
@@ -1654,6 +1686,7 @@
         "doi": "10.18356/9789292780647",
         "url": "https://doi.org/10.18356/9789292780647",
         "finding_es": "304 millones de migrantes internacionales en 2024: el 3,7 % del mundo.",
+        "finding_en": "304 million international migrants in 2024: 3.7% of the world.",
         "verified": true
        },
        {
@@ -1665,6 +1698,7 @@
         "doi": "10.3390/su13074032",
         "url": "https://doi.org/10.3390/su13074032",
         "finding_es": "Por qué las estadísticas migratorias no encajan entre países.",
+        "finding_en": "Why migration statistics do not match across countries.",
         "verified": true
        },
        {
@@ -1675,6 +1709,7 @@
         "doi": "10.1596/36248",
         "url": "https://doi.org/10.1596/36248",
         "finding_es": "Hasta 216 millones de migrantes climáticos internos en 2050, en seis regiones y un escenario adverso.",
+        "finding_en": "Up to 216 million internal climate migrants by 2050, in six regions and an adverse scenario.",
         "verified": true
        },
        {
@@ -1686,6 +1721,7 @@
         "doi": "10.3389/fclim.2023.1189125",
         "url": "https://doi.org/10.3389/fclim.2023.1189125",
         "finding_es": "Los modelos de migración climática sirven para comparar escenarios, no para contar personas.",
+        "finding_en": "Climate-migration models are for comparing scenarios, not counting people.",
         "verified": true
        }
       ]
@@ -1841,6 +1877,7 @@
         "doi": "10.1073/pnas.2015826118",
         "url": "https://doi.org/10.1073/pnas.2015826118",
         "finding_es": "Años de escolaridad: de 4,81 (1970) a 8,53 (2015); la brecha de habilidades crece.",
+        "finding_en": "Years of schooling: from 4.81 (1970) to 8.53 (2015); the skills gap is widening.",
         "verified": true
        },
        {
@@ -1852,6 +1889,7 @@
         "doi": "10.1016/j.jdeveco.2012.10.001",
         "url": "https://doi.org/10.1016/j.jdeveco.2012.10.001",
         "finding_es": "La base Barro-Lee de logro educativo, 1950–2010.",
+        "finding_en": "The Barro-Lee educational attainment dataset, 1950–2010.",
         "verified": true
        },
        {
@@ -1863,6 +1901,7 @@
         "doi": "10.1038/s41586-021-03323-7",
         "url": "https://doi.org/10.1038/s41586-021-03323-7",
         "finding_es": "Resultados de aprendizaje armonizados para 164 países.",
+        "finding_en": "Harmonized learning outcomes for 164 countries.",
         "verified": true
        },
        {
@@ -1873,6 +1912,7 @@
         "doi": "10.1596/1813-9450-9588",
         "url": "https://doi.org/10.1596/1813-9450-9588",
         "finding_es": "Antes del COVID, el 53 % de los niños de países de ingreso bajo y medio no leía bien a los 10 años.",
+        "finding_en": "Before COVID, 53% of children in low- and middle-income countries could not read well by age 10.",
         "verified": true
        }
       ]
@@ -2009,7 +2049,8 @@
         "venue": "World Employment and Social Outlook",
         "doi": "10.1002/wow3.204",
         "url": "https://doi.org/10.1002/wow3.204",
-        "finding_es": "En 2024 el empleo volvió a niveles de 2019 en casi todas las regiones.",
+        "finding_es": "En 2024, la proporción de personas con empleo se acercaba a los niveles de 2019 en la mayoría de las regiones.",
+        "finding_en": "In 2024, employment-to-population ratios were approaching 2019 levels in most regions.",
         "verified": true
        },
        {
@@ -2020,7 +2061,8 @@
         "venue": "The American Economic Review",
         "doi": "10.1257/aer.104.8.2509",
         "url": "https://doi.org/10.1257/aer.104.8.2509",
-        "finding_es": "Polarización: los empleos de salario medio caen y suben los de salario alto y bajo.",
+        "finding_es": "Polarización en 16 países de Europa occidental (1993–2010): caen los empleos de salario medio y suben los de salario alto y bajo.",
+        "finding_en": "Polarisation in 16 Western European countries (1993–2010): middle-wage jobs shrink while high- and low-wage jobs grow.",
         "verified": true
        },
        {
@@ -2032,6 +2074,7 @@
         "doi": "10.1111/joes.12699",
         "url": "https://doi.org/10.1111/joes.12699",
         "finding_es": "Meta-análisis: los robots tienen un efecto pequeño sobre el empleo total.",
+        "finding_en": "Meta-analysis: robots have a small effect on total employment.",
         "verified": true
        }
       ]
@@ -2168,6 +2211,7 @@
         "doi": "10.1596/978-1-4648-0671-1",
         "url": "https://doi.org/10.1596/978-1-4648-0671-1",
         "finding_es": "Usuarios de internet: de 1.000 millones (2005) a 3.200 millones (2015).",
+        "finding_en": "Internet users: from 1 billion (2005) to 3.2 billion (2015).",
         "verified": true
        },
        {
@@ -2179,6 +2223,7 @@
         "doi": "10.1093/wbro/lkad007",
         "url": "https://doi.org/10.1093/wbro/lkad007",
         "finding_es": "Cómo medir la inclusión digital más allá del acceso.",
+        "finding_en": "How to measure digital inclusion beyond access.",
         "verified": true
        },
        {
@@ -2190,6 +2235,7 @@
         "doi": "10.1177/02666669211035479",
         "url": "https://doi.org/10.1177/02666669211035479",
         "finding_es": "Las diferencias entre países se redujeron de 1996 a 2017.",
+        "finding_en": "Differences between countries narrowed from 1996 to 2017.",
         "verified": true
        }
       ]
@@ -2320,6 +2366,7 @@
        {
         "date": "2026-12-18",
         "text_es": "MT15 Consumo: serie mundial = huella material por persona (PNUMA, ODS 12.2.1, vía Our World in Data), 2000–2022: de 9,0 a 13,8 t. El mapa sigue mostrando consumo de los hogares por persona como aproximación.",
+        "text_en": "MT15 Consumption: world series = material footprint per person (UNEP, SDG 12.2.1, via Our World in Data), 2000–2022: from 9.0 to 13.8 t. The map still shows household consumption per person as an approximation.",
         "url": "https://ourworldindata.org/grapher/material-footprint-per-capita"
        }
       ],
@@ -2333,6 +2380,7 @@
         "doi": "10.1073/pnas.1220362110",
         "url": "https://doi.org/10.1073/pnas.1220362110",
         "finding_es": "La huella material de las naciones: 10,5 toneladas por persona en 2008.",
+        "finding_en": "The material footprint of nations: 10.5 tonnes per person in 2008.",
         "verified": true
        },
        {
@@ -2343,7 +2391,8 @@
         "venue": "Journal of Industrial Ecology",
         "doi": "10.1111/jiec.13593",
         "url": "https://doi.org/10.1111/jiec.13593",
-        "finding_es": "La extracción crece más lento desde 2014, pero no baja en términos absolutos.",
+        "finding_es": "La extracción mundial de materiales crece más despacio desde 2014.",
+        "finding_en": "Global material extraction has been growing more slowly since around 2014.",
         "verified": true
        },
        {
@@ -2355,6 +2404,7 @@
         "doi": "10.1016/j.jclepro.2016.12.170",
         "url": "https://doi.org/10.1016/j.jclepro.2016.12.170",
         "finding_es": "Con tendencias actuales, el uso de materiales pasa de 84 a 184 mil millones de toneladas en 2050.",
+        "finding_en": "On current trends, material use goes from 84 to 184 billion tonnes by 2050.",
         "verified": true
        }
       ]
@@ -2489,6 +2539,7 @@
        {
         "date": "2026-12-18",
         "text_es": "MT16 Soledad y nuevos hogares: capa por país = hogares de una persona (% de los hogares), ONU, institutos nacionales y OCDE vía Our World in Data; 148 países, censos de años distintos hasta 2018. Serie mundial = estimación propia ponderada por población, interpolando entre censos (≈12 % en 2018).",
+        "text_en": "MT16 Loneliness and new households: country layer = one-person households (% of households), UN, national statistics offices and OECD via Our World in Data; 148 countries, censuses from different years up to 2018. World series = own population-weighted estimate, interpolating between censuses (≈12% in 2018).",
         "url": "https://ourworldindata.org/grapher/one-person-households"
        }
       ],
@@ -2502,6 +2553,7 @@
         "doi": "10.1186/s41118-024-00211-6",
         "url": "https://doi.org/10.1186/s41118-024-00211-6",
         "finding_es": "El tamaño del hogar bajó en 113 de 128 países.",
+        "finding_en": "Household size fell in 113 of 128 countries.",
         "verified": true
        },
        {
@@ -2513,6 +2565,7 @@
         "doi": "10.1177/23780231211062315",
         "url": "https://doi.org/10.1177/23780231211062315",
         "finding_es": "Los hogares de una persona crecieron en 53 de 75 países; van de 2,6 % a 38 %.",
+        "finding_en": "One-person households grew in 53 of 75 countries; they range from 2.6% to 38%.",
         "verified": true
        },
        {
@@ -2524,6 +2577,7 @@
         "doi": "10.1001/jamanetworkopen.2025.32008",
         "url": "https://doi.org/10.1001/jamanetworkopen.2025.32008",
         "finding_es": "Adultos sin nadie con quien contar: de 19,2 % (2009) a 21,8 % (2024).",
+        "finding_en": "Adults with no one to count on: from 19.2% (2009) to 21.8% (2024).",
         "verified": true
        },
        {
@@ -2535,6 +2589,7 @@
         "doi": "10.1136/bmj-2021-067068",
         "url": "https://doi.org/10.1136/bmj-2021-067068",
         "finding_es": "No hay evidencia suficiente de una tendencia mundial de la soledad.",
+        "finding_en": "There is not enough evidence of a global loneliness trend.",
         "verified": true
        }
       ]
@@ -2689,7 +2744,8 @@
         "venue": "IEEE Journal of Photovoltaics",
         "doi": "10.1109/jphotov.2025.3604876",
         "url": "https://doi.org/10.1109/jphotov.2025.3604876",
-        "finding_es": "En 2024 la solar sumó 461 TWh, pero la demanda total creció 1.293 TWh.",
+        "finding_es": "En 2024 la solar sumó 461 TWh, pero la generación eléctrica mundial creció 1.293 TWh.",
+        "finding_en": "In 2024 solar added 461 TWh, but global electricity generation grew by 1,293 TWh.",
         "verified": true
        },
        {
@@ -2700,7 +2756,8 @@
         "venue": "Energy Strategy Reviews",
         "doi": "10.1016/j.esr.2019.01.006",
         "url": "https://doi.org/10.1016/j.esr.2019.01.006",
-        "finding_es": "Costos, redes e inversión marcan el ritmo de la transición.",
+        "finding_es": "La eficiencia y las renovables son el núcleo de la transición; hace falta multiplicar por seis el ritmo de crecimiento renovable.",
+        "finding_en": "Efficiency and renewables are the core of the transition; renewable growth needs to accelerate six-fold.",
         "verified": true
        },
        {
@@ -2712,6 +2769,7 @@
         "doi": "10.1016/j.apenergy.2022.120401",
         "url": "https://doi.org/10.1016/j.apenergy.2022.120401",
         "finding_es": "Trayectorias hacia electricidad 100 % renovable en 2050, según supuestos.",
+        "finding_en": "Pathways to 100% renewable electricity by 2050, depending on assumptions.",
         "verified": true
        }
       ]
@@ -2846,6 +2904,7 @@
        {
         "date": "2026-12-18",
         "text_es": "MT17 Inteligencia artificial: serie mundial = cómputo de entrenamiento del mayor modelo registrado hasta cada año (log10 FLOP), Epoch AI vía Our World in Data; 2025 ≈ 10^26,7 FLOP. Sin mapa por país.",
+        "text_en": "MT17 Artificial intelligence: world series = training compute of the largest model recorded up to each year (log10 FLOP), Epoch AI via Our World in Data; 2025 ≈ 10^26.7 FLOP. No country map.",
         "url": "https://ourworldindata.org/grapher/artificial-intelligence-training-computation"
        }
       ],
@@ -2859,6 +2918,7 @@
         "doi": "10.1109/ijcnn55064.2022.9891914",
         "url": "https://doi.org/10.1109/ijcnn55064.2022.9891914",
         "finding_es": "En la era del deep learning, el cómputo se duplica cada ~6 meses.",
+        "finding_en": "In the deep-learning era, compute doubles every ~6 months.",
         "verified": true
        },
        {
@@ -2870,6 +2930,7 @@
         "doi": "10.1109/access.2026.3737414",
         "url": "https://doi.org/10.1109/access.2026.3737414",
         "finding_es": "Los modelos récord crecen 4,6 veces al año en cómputo.",
+        "finding_en": "Record models grow 4.6× a year in compute.",
         "verified": true
        },
        {
@@ -2881,6 +2942,7 @@
         "doi": "10.48550/arxiv.2403.05812",
         "url": "https://doi.org/10.48550/arxiv.2403.05812",
         "finding_es": "El progreso algorítmico reduce a la mitad el cómputo necesario cada 8,4 meses.",
+        "finding_en": "Algorithmic progress halves the compute needed every 8.4 months.",
         "verified": false
        },
        {
@@ -2892,6 +2954,7 @@
         "doi": "10.48550/arxiv.2405.21015",
         "url": "https://doi.org/10.48550/arxiv.2405.21015",
         "finding_es": "Extrapolando, un entrenamiento de 1.000 millones de dólares hacia 2027.",
+        "finding_en": "By extrapolation, a 1-billion-dollar training run by around 2027.",
         "verified": false
        }
       ]
@@ -3026,6 +3089,7 @@
         "doi": "10.1126/science.1200970",
         "url": "https://doi.org/10.1126/science.1200970",
         "finding_es": "Capacidad mundial de almacenamiento: 290 exabytes en 2007, +23 % al año.",
+        "finding_en": "World storage capacity: 290 exabytes in 2007, +23% a year.",
         "verified": true
        },
        {
@@ -3036,6 +3100,7 @@
         "doi": "10.2139/ssrn.2984851",
         "url": "https://doi.org/10.2139/ssrn.2984851",
         "finding_es": "De 2,6 exabytes (1986) a 4,6 zettabytes (2014).",
+        "finding_en": "From 2.6 exabytes (1986) to 4.6 zettabytes (2014).",
         "verified": true
        },
        {
@@ -3047,6 +3112,7 @@
         "doi": "10.1002/bltj.21625",
         "url": "https://doi.org/10.1002/bltj.21625",
         "finding_es": "El crecimiento del tráfico de internet se desacelera con el tiempo.",
+        "finding_en": "Internet traffic growth slows over time.",
         "verified": true
        }
       ]
@@ -3184,6 +3250,7 @@
         "doi": "10.3390/jpm5040470",
         "url": "https://doi.org/10.3390/jpm5040470",
         "finding_es": "Secuenciar un genoma costaba unos 10 millones de dólares en 2007.",
+        "finding_en": "Sequencing a genome cost about 10 million dollars in 2007.",
         "verified": true
        },
        {
@@ -3195,6 +3262,7 @@
         "doi": "10.1186/gb-2011-12-8-125",
         "url": "https://doi.org/10.1186/gb-2011-12-8-125",
         "finding_es": "El costo real de secuenciar es mayor que el de la máquina.",
+        "finding_en": "The real cost of sequencing is higher than the machine’s.",
         "verified": true
        },
        {
@@ -3205,7 +3273,8 @@
         "venue": "Genetics in Medicine",
         "doi": "10.1038/s41436-019-0618-7",
         "url": "https://doi.org/10.1038/s41436-019-0618-7",
-        "finding_es": "Costo clínico completo: 2.350 £ por genoma (Reino Unido, 2016).",
+        "finding_es": "Costo clínico completo en el Reino Unido (precios de 2016): unas 2.350 £ por genoma en enfermedades raras y 3.420 £ en cáncer.",
+        "finding_en": "Full clinical cost in the UK (2016 prices): about £2,350 per genome for rare diseases and £3,420 for cancer.",
         "verified": true
        },
        {
@@ -3216,7 +3285,8 @@
         "venue": "The CRISPR Journal",
         "doi": "10.1177/25731599261470096",
         "url": "https://doi.org/10.1177/25731599261470096",
-        "finding_es": "Más de 20.000 plásmidos CRISPR depositados desde 43 países.",
+        "finding_es": "Más de 20.000 plásmidos CRISPR depositados por más de 1.000 laboratorios de 43 países.",
+        "finding_en": "Over 20,000 CRISPR plasmids deposited by more than 1,000 labs in 43 countries.",
         "verified": true
        }
       ]
@@ -3347,6 +3417,7 @@
        {
         "date": "2026-12-18",
         "text_es": "MT20 El hombre y el espacio: capa por país y serie mundial = objetos lanzados al espacio por año (UNOOSA vía Our World in Data); 2024: 2.849; 2025: 4.510.",
+        "text_en": "MT20 Humans and space: country layer and world series = objects launched into space per year (UNOOSA via Our World in Data); 2024: 2,849; 2025: 4,510.",
         "url": "https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space"
        }
       ],
@@ -3360,6 +3431,7 @@
         "doi": "10.1016/j.jsse.2020.07.027",
         "url": "https://doi.org/10.1016/j.jsse.2020.07.027",
         "finding_es": "Naves comerciales: de 34 de 742 (1980s) a 1.292 de 2.325 (2010s).",
+        "finding_en": "Commercial spacecraft: from 34 of 742 (1980s) to 1,292 of 2,325 (2010s).",
         "verified": true
        },
        {
@@ -3371,6 +3443,7 @@
         "doi": "10.2514/6.2026-3051",
         "url": "https://doi.org/10.2514/6.2026-3051",
         "finding_es": "4.466 pequeños satélites lanzados en 2025.",
+        "finding_en": "4,466 small satellites launched in 2025.",
         "verified": true
        },
        {
@@ -3382,6 +3455,7 @@
         "doi": "10.52912/jsta.2026.6.2.177",
         "url": "https://doi.org/10.52912/jsta.2026.6.2.177",
         "finding_es": "Las constelaciones anunciadas podrían triplicar o quintuplicar los satélites activos en órbita baja hacia 2035.",
+        "finding_en": "Announced constellations could triple to quintuple active satellites in low orbit by 2035.",
         "verified": true
        }
       ]
@@ -3542,6 +3616,7 @@
         "doi": "10.1111/j.1748-3131.2008.00090.x",
         "url": "https://doi.org/10.1111/j.1748-3131.2008.00090.x",
         "finding_es": "Dos siglos de divergencia y convergencia entre naciones, 1820–2030.",
+        "finding_en": "Two centuries of divergence and convergence between nations, 1820–2030.",
         "verified": true
        },
        {
@@ -3553,6 +3628,7 @@
         "doi": "10.1257/mac.2.4.1",
         "url": "https://doi.org/10.1257/mac.2.4.1",
         "finding_es": "Qué son las PPA y por qué cambian con cada revisión.",
+        "finding_en": "What PPPs are and why they change with each revision.",
         "verified": true
        },
        {
@@ -3562,7 +3638,8 @@
         "title": "Asia 2050 : realizing the Asian century",
         "doi": "10.4135/9781446270349",
         "url": "https://doi.org/10.4135/9781446270349",
-        "finding_es": "Asia podría ser el 51 % del PIB mundial en 2050 si sigue creciendo.",
+        "finding_es": "Asia podría pasar del 27 % del PIB mundial en 2010 al 51 % en 2050 si mantiene su ritmo de crecimiento.",
+        "finding_en": "Asia could rise from 27% of world GDP in 2010 to 51% by 2050 if it keeps its growth pace.",
         "verified": true
        }
       ]
@@ -3700,6 +3777,7 @@
         "doi": "10.5089/9781484353592.001",
         "url": "https://doi.org/10.5089/9781484353592.001",
         "finding_es": "Base de deuda global del FMI: 225 % del PIB mundial en 2016.",
+        "finding_en": "IMF Global Debt Database: 225% of world GDP in 2016.",
         "verified": true
        },
        {
@@ -3711,6 +3789,7 @@
         "doi": "10.2139/ssrn.3943012",
         "url": "https://doi.org/10.2139/ssrn.3943012",
         "finding_es": "La pandemia disparó la deuda pública y privada.",
+        "finding_en": "The pandemic sent public and private debt soaring.",
         "verified": true
        },
        {
@@ -3722,6 +3801,7 @@
         "doi": "10.1257/aer.101.5.1676",
         "url": "https://doi.org/10.1257/aer.101.5.1676",
         "finding_es": "Los booms de crédito suelen preceder crisis bancarias y de deuda.",
+        "finding_en": "Credit booms often precede banking and debt crises.",
         "verified": true
        }
       ]
@@ -3858,6 +3938,7 @@
         "doi": "10.2307/j.ctv3006zpt",
         "url": "https://doi.org/10.2307/j.ctv3006zpt",
         "finding_es": "El 10 % más rico del mundo recibe el 52 % del ingreso; la mitad más pobre, el 8,5 %.",
+        "finding_en": "The richest 10% of the world receive 52% of income; the poorest half, 8.5%.",
         "verified": true
        },
        {
@@ -3869,6 +3950,7 @@
         "doi": "10.24187/ecostat.2020.517t.2018",
         "url": "https://doi.org/10.24187/ecostat.2020.517t.2018",
         "finding_es": "Cuentas nacionales distributivas: encuestas, impuestos y cuentas nacionales juntas.",
+        "finding_en": "Distributional national accounts: surveys, taxes and national accounts combined.",
         "verified": true
        },
        {
@@ -3880,6 +3962,7 @@
         "doi": "10.1016/j.worlddev.2024.106607",
         "url": "https://doi.org/10.1016/j.worlddev.2024.106607",
         "finding_es": "La desigualdad relativa mundial bajó tras 2000; la absoluta subió.",
+        "finding_en": "Relative global inequality fell after 2000; absolute inequality rose.",
         "verified": true
        },
        {
@@ -3891,6 +3974,7 @@
         "doi": "10.3386/w28890",
         "url": "https://doi.org/10.3386/w28890",
         "finding_es": "Las encuestas pierden a los más ricos; los impuestos, la evasión.",
+        "finding_en": "Surveys miss the richest; tax records miss evasion.",
         "verified": true
        }
       ]
@@ -4027,6 +4111,7 @@
         "doi": "10.1596/978-1-4648-2123-3",
         "url": "https://doi.org/10.1596/978-1-4648-2123-3",
         "finding_es": "De 38 % (1990) a 8,5 % (2024) con la línea anterior; el avance se frenó.",
+        "finding_en": "From 38% (1990) to 8.5% (2024) on the old line; progress has slowed.",
         "verified": true
        },
        {
@@ -4037,6 +4122,7 @@
         "doi": "10.1596/1813-9450-11137",
         "url": "https://doi.org/10.1596/1813-9450-11137",
         "finding_es": "La nueva línea de 3 US$ sumó unos 125 millones de pobres a la cuenta de 2022.",
+        "finding_en": "The new $3 line added about 125 million poor people to the 2022 count.",
         "verified": true
        },
        {
@@ -4047,6 +4133,7 @@
         "doi": "10.1596/44626",
         "url": "https://doi.org/10.1596/44626",
         "finding_es": "Actualización de marzo de 2026 de la Plataforma de Pobreza (PIP).",
+        "finding_en": "March 2026 update of the Poverty and Inequality Platform (PIP).",
         "verified": true
        },
        {
@@ -4058,6 +4145,7 @@
         "doi": "10.1057/s41599-024-03260-6",
         "url": "https://doi.org/10.1057/s41599-024-03260-6",
         "finding_es": "Una prueba de estrés da un rango de 6,2 % a 17 % para 2017.",
+        "finding_en": "A stress test gives a 6.2% to 17% range for 2017.",
         "verified": true
        }
       ]
@@ -4194,7 +4282,8 @@
         "venue": "National Bureau of Economic Research",
         "doi": "10.3386/w28115",
         "url": "https://doi.org/10.3386/w28115",
-        "finding_es": "Comercio mundial: de 27 % (1970) a 59 % (2018) del PIB; después, «slowbalization».",
+        "finding_es": "El comercio mundial respecto del PIB se duplicó con creces entre 1970 y 2018; desde la Gran Recesión crece más despacio que el PIB.",
+        "finding_en": "World trade relative to GDP more than doubled between 1970 and 2018; since the Great Recession it has grown more slowly than GDP.",
         "verified": true
        },
        {
@@ -4206,6 +4295,7 @@
         "doi": "10.5089/9798400272745.001",
         "url": "https://doi.org/10.5089/9798400272745.001",
         "finding_es": "Tras la invasión de Ucrania, el comercio entre bloques cayó ~12 % frente al interno.",
+        "finding_en": "After the invasion of Ukraine, trade between blocs fell ~12% relative to within blocs.",
         "verified": true
        },
        {
@@ -4217,6 +4307,7 @@
         "doi": "10.3917/e.ecofi.160.0025",
         "url": "https://doi.org/10.3917/e.ecofi.160.0025",
         "finding_es": "La fragmentación se concentra en Rusia y EE. UU.–China; no es general.",
+        "finding_en": "Fragmentation is concentrated in Russia and US–China flows; it is not general.",
         "verified": true
        },
        {
@@ -4227,7 +4318,8 @@
         "venue": "IMF Working Papers",
         "doi": "10.5089/9798400269646.001",
         "url": "https://doi.org/10.5089/9798400269646.001",
-        "finding_es": "Un relocalizado extremo costaría 4,5 % del PIB mundial.",
+        "finding_es": "Volver a la integración comercial de 2000 mediante relocalización costaría a largo plazo un 4,5 % del PIB mundial.",
+        "finding_en": "Reshoring back to 2000 levels of integration would cost 4.5% of world GDP in the long run.",
         "verified": true
        }
       ]
@@ -4383,7 +4475,8 @@
         "venue": "Democratization",
         "doi": "10.1080/13510347.2024.2341435",
         "url": "https://doi.org/10.1080/13510347.2024.2341435",
-        "finding_es": "En 2023, el 29 % de la población vivía en democracias, frente a ~52 % una década antes.",
+        "finding_es": "En 2023, el 71 % de la población mundial vivía en autocracias, frente al 48 % diez años antes.",
+        "finding_en": "In 2023, 71% of the world's population lived in autocracies, up from 48% ten years earlier.",
         "verified": true
        },
        {
@@ -4395,6 +4488,7 @@
         "doi": "10.17645/pag.v6i1.1214",
         "url": "https://doi.org/10.17645/pag.v6i1.1214",
         "finding_es": "Regímenes del Mundo: cómo se clasifica a cada país.",
+        "finding_en": "Regimes of the World: how each country is classified.",
         "verified": true
        },
        {
@@ -4406,6 +4500,7 @@
         "doi": "10.1017/s104909652300063x",
         "url": "https://doi.org/10.1017/s104909652300063x",
         "finding_es": "Los indicadores electorales observables muestran menos retroceso que los expertos.",
+        "finding_en": "Observable electoral indicators show less backsliding than experts do.",
         "verified": true
        },
        {
@@ -4417,6 +4512,7 @@
         "doi": "10.1017/s104909652300077x",
         "url": "https://doi.org/10.1017/s104909652300077x",
         "finding_es": "Respuesta: las elecciones no captan la erosión de medios y contrapesos.",
+        "finding_en": "Response: elections miss the erosion of media and checks and balances.",
         "verified": true
        }
       ]
@@ -4540,10 +4636,17 @@
       "undermind_search": "https://app.undermind.ai/projects/b753659b-2940-45c4-8f04-2975f6b68bba?path=/Megatrends+Atlas/C06+Politica+megatrends+evidence+and+indicators",
       "framework_indicator_2026_12_18": "Ayuda oficial al desarrollo (% del INB) (OCDE)",
       "atlas_data_es": [
-       "Capa por país (aproximación): Ayuda oficial recibida (% del INB), 2023 — OCDE CAD vía Banco Mundial (WDI) · código WDI DT.ODA.ODAT.GN.ZS · 133 países"
+       "Capa por país: Ayuda oficial dada (% del INB), 2025 — OCDE CAD vía Our World in Data · 48 donantes"
       ],
-      "not_measured_es": "El mapa muestra ayuda recibida por los países. El indicador del marco es la ayuda dada (% del INB donante).",
-      "updates": [],
+      "not_measured_es": "El mapa muestra la ayuda que da cada donante. Un país en blanco también puede ser donante.",
+      "updates": [
+       {
+        "date": "2026-12-24",
+        "text_es": "MT27 Cooperación internacional: la cifra mundial pasa de 0,34 % del INB (2024) a 0,27 % (2025), dato final de la OCDE para los países del CAD (tabla DAC1, equivalente en donación).",
+        "text_en": "MT27 International cooperation: the world figure moves from 0.34% of GNI (2024) to 0.27% (2025), final OECD data for DAC countries (table DAC1, grant equivalent).",
+        "url": "https://sdmx.oecd.org/public/rest/dataflow/OECD.DCD.FSD/DSD_DAC1@DF_DAC1?references=none"
+       }
+      ],
       "references": [
        {
         "role": "data",
@@ -4553,7 +4656,8 @@
         "venue": "OECD Policy Briefs",
         "doi": "10.1787/d7c74fa2-en",
         "url": "https://doi.org/10.1787/d7c74fa2-en",
-        "finding_es": "La ayuda oficial cayó 23,3 % en 2025 y se proyecta otra caída de 6,9 % en 2026.",
+        "finding_es": "La OCDE proyecta que la ayuda neta caiga otro 6,9 % en 2026, y la bilateral a los países menos adelantados, un 10,9 %.",
+        "finding_en": "The OECD projects net aid will fall a further 6.9% in 2026, and bilateral aid to least developed countries by 10.9%.",
         "verified": true
        },
        {
@@ -4565,6 +4669,7 @@
         "doi": "10.1080/16549716.2023.2258707",
         "url": "https://doi.org/10.1080/16549716.2023.2258707",
         "finding_es": "La ayuda/INB promedió ~0,375 % en 2011–2021.",
+        "finding_en": "Aid/GNI averaged ~0.375% in 2011–2021.",
         "verified": true
        },
        {
@@ -4575,6 +4680,7 @@
         "doi": "10.1787/5k3v1dv3f024-en",
         "url": "https://doi.org/10.1787/5k3v1dv3f024-en",
         "finding_es": "Cómo evolucionó la definición de ayuda oficial al desarrollo.",
+        "finding_en": "How the definition of official development assistance evolved.",
         "verified": true
        },
        {
@@ -4586,6 +4692,7 @@
         "doi": "10.1177/0022343320943920",
         "url": "https://doi.org/10.1177/0022343320943920",
         "finding_es": "Los organismos informales crecen; los formales se estancan.",
+        "finding_en": "Informal bodies grow; formal ones stall.",
         "verified": true
        }
       ]
@@ -4595,15 +4702,14 @@
        "provider": "manual",
        "unit": "US$ bn",
        "source": "OECD final ODA statistics (18-12-2026)",
-       "note": "180.1 bn, −20.5% in real terms in 2025"
+       "note": "180.1 bn, −20.5% in real terms in 2025; 0.27% of GNI"
       },
       "country": {
-       "provider": "wdi",
-       "code": "DT.ODA.ODAT.GN.ZS",
+       "provider": "manual",
        "unit": "% of GNI",
-       "source": "OECD DAC via World Bank",
-       "relation": "proxy",
-       "note": "Aid received; the card text says the map shows aid given — to resolve"
+       "source": "OECD DAC via Our World in Data",
+       "relation": "direct",
+       "note": "Aid given by each donor, 2025; 48 donors"
       }
      },
      "world_latest": null
@@ -4717,6 +4823,7 @@
        {
         "date": "2026-12-18",
         "text_es": "MT28 Seguridad y vigilancia: capa por país = índice de libertad de expresión de V-Dem vía Our World in Data (aproximación; 174 países, 2025). Los cortes de internet de Access Now siguen sin conectar: Our World in Data no publica esa serie.",
+        "text_en": "MT28 Security and surveillance: country layer = V-Dem freedom of expression index via Our World in Data (approximation; 174 countries, 2025). Access Now’s internet shutdowns are still not connected: Our World in Data does not publish that series.",
         "url": "https://ourworldindata.org/grapher/freedom-of-expression-index"
        }
       ],
@@ -4729,7 +4836,8 @@
         "venue": "Data & Policy",
         "doi": "10.1017/dap.2023.5",
         "url": "https://doi.org/10.1017/dap.2023.5",
-        "finding_es": "Tres fuentes coinciden en el 64 % de los países-año (2016–2020).",
+        "finding_es": "Tres fuentes coinciden, con o sin corte, en el 64 % de los países-año (2016–2020).",
+        "finding_en": "Three sources agree, shutdown or not, on 64% of country-years (2016–2020).",
         "verified": true
        },
        {
@@ -4741,6 +4849,7 @@
         "doi": "10.1145/3603269.3604883",
         "url": "https://doi.org/10.1145/3603269.3604883",
         "finding_es": "Los cortes son más probables en días de elecciones, protestas o golpes.",
+        "finding_en": "Shutdowns are more likely on days of elections, protests or coups.",
         "verified": true
        },
        {
@@ -4751,7 +4860,8 @@
         "venue": "Journal of Information Technology & Politics",
         "doi": "10.1080/19331681.2024.2350495",
         "url": "https://doi.org/10.1080/19331681.2024.2350495",
-        "finding_es": "Digital Society Project: filtrado, vigilancia y arrestos por actividad en línea.",
+        "finding_es": "Digital Society Project: 35 indicadores sobre censura en línea, vigilancia de la política interna y capacidad cibernética de los gobiernos (2000–2021).",
+        "finding_en": "Digital Society Project: 35 indicators on online censorship, monitoring of domestic politics and government cyber capacity (2000–2021).",
         "verified": true
        }
       ]
@@ -4889,6 +4999,7 @@
         "doi": "10.1177/00223433251345636",
         "url": "https://doi.org/10.1177/00223433251345636",
         "finding_es": "En 2024, 61 conflictos estatales y casi 160.000 muertes por violencia organizada.",
+        "finding_en": "In 2024, 61 state-based conflicts and almost 160,000 deaths from organized violence.",
         "verified": true
        },
        {
@@ -4899,7 +5010,8 @@
         "venue": "Journal of Peace Research",
         "doi": "10.1177/00223433221108428",
         "url": "https://doi.org/10.1177/00223433221108428",
-        "finding_es": "1.983 ataques letales con drones en 26 países (2001–2021).",
+        "finding_es": "1.983 hechos letales con drones armados en al menos 26 países (2001–2021).",
+        "finding_en": "1,983 lethal events involving armed drones in at least 26 countries (2001–2021).",
         "verified": true
        },
        {
@@ -4911,6 +5023,7 @@
         "doi": "10.1177/0022343302039005007",
         "url": "https://doi.org/10.1177/0022343302039005007",
         "finding_es": "El conjunto de datos UCDP/PRIO de conflictos armados desde 1946.",
+        "finding_en": "The UCDP/PRIO armed conflict dataset since 1946.",
         "verified": true
        },
        {
@@ -4920,6 +5033,7 @@
         "title": "The underreported death toll of wars: a probabilistic reassessment from a structured expert elicitation",
         "url": "https://arxiv.org/abs/2409.08779",
         "finding_es": "El costo humano de las guerras está subregistrado.",
+        "finding_en": "The human toll of wars is underreported.",
         "verified": false
        }
       ]
@@ -5050,6 +5164,7 @@
        {
         "date": "2026-12-18",
         "text_es": "MT30 Confianza en las instituciones: capa por país = confianza en el gobierno nacional (% que responde sí), Gallup World Poll vía OCDE y Our World in Data; 47 países, cada 3 años (2007–2024). Serie mundial = promedio ponderado por población de esos 47 países (≈46 % en 2024; sube unos 4 puntos en 10 años, en contra de la narrativa de caída).",
+        "text_en": "MT30 Trust in institutions: country layer = trust in the national government (% answering yes), Gallup World Poll via OECD and Our World in Data; 47 countries, every 3 years (2007–2024). World series = population-weighted average of those 47 countries (≈46% in 2024; up about 4 points in 10 years, against the narrative of decline).",
         "url": "https://ourworldindata.org/grapher/oecd-average-trust-in-governments"
        }
       ],
@@ -5062,7 +5177,8 @@
         "venue": "British Journal of Political Science",
         "doi": "10.1017/s0007123424000498",
         "url": "https://doi.org/10.1017/s0007123424000498",
-        "finding_es": "1958–2019: baja la confianza en gobierno y parlamento, sube en policía.",
+        "finding_es": "En las democracias, 1990–2019: baja la confianza en gobierno y parlamento y sube en la policía.",
+        "finding_en": "In democracies, 1990–2019: trust in government and parliament falls, while trust in the police rises.",
         "verified": true
        },
        {
@@ -5074,6 +5190,7 @@
         "doi": "10.1177/20531680261432469",
         "url": "https://doi.org/10.1177/20531680261432469",
         "finding_es": "TrustGov: 115 países, 1973–2020, armonizando 189 encuestas.",
+        "finding_en": "TrustGov: 115 countries, 1973–2020, harmonizing 189 surveys.",
         "verified": true
        },
        {
@@ -5084,6 +5201,7 @@
         "doi": "10.1787/d839bd50-en",
         "url": "https://doi.org/10.1787/d839bd50-en",
         "finding_es": "La OCDE evalúa qué tan fiables son las preguntas de confianza.",
+        "finding_en": "The OECD assesses how reliable trust questions are.",
         "verified": true
        },
        {
@@ -5094,7 +5212,8 @@
         "venue": "Quality & Quantity",
         "doi": "10.1007/s11135-019-00913-6",
         "url": "https://doi.org/10.1007/s11135-019-00913-6",
-        "finding_es": "Confiar en el gobierno y en la policía no es lo mismo.",
+        "finding_es": "La confianza política no es una sola actitud ni se compara igual entre países.",
+        "finding_en": "Political trust is not a single attitude, nor is it equivalent across countries.",
         "verified": true
        }
       ]

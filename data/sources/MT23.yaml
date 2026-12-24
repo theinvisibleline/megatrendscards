@@ -16,6 +16,7 @@ references:
   doi: 10.2307/j.ctv3006zpt
   url: https://doi.org/10.2307/j.ctv3006zpt
   finding_es: El 10 % más rico del mundo recibe el 52 % del ingreso; la mitad más pobre, el 8,5 %.
+  finding_en: The richest 10% of the world receive 52% of income; the poorest half, 8.5%.
   verified: true
 - role: measurement
   author: Facundo Alvaredo
@@ -26,6 +27,7 @@ references:
   doi: 10.24187/ecostat.2020.517t.2018
   url: https://doi.org/10.24187/ecostat.2020.517t.2018
   finding_es: 'Cuentas nacionales distributivas: encuestas, impuestos y cuentas nacionales juntas.'
+  finding_en: 'Distributional national accounts: surveys, taxes and national accounts combined.'
   verified: true
 - role: debate
   author: C. Gradín
@@ -35,6 +37,7 @@ references:
   doi: 10.1016/j.worlddev.2024.106607
   url: https://doi.org/10.1016/j.worlddev.2024.106607
   finding_es: La desigualdad relativa mundial bajó tras 2000; la absoluta subió.
+  finding_en: Relative global inequality fell after 2000; absolute inequality rose.
   verified: true
 - role: debate
   author: M. Ravallion
@@ -44,4 +47,5 @@ references:
   doi: 10.3386/w28890
   url: https://doi.org/10.3386/w28890
   finding_es: Las encuestas pierden a los más ricos; los impuestos, la evasión.
+  finding_en: Surveys miss the richest; tax records miss evasion.
   verified: true

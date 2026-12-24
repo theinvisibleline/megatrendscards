@@ -14,7 +14,8 @@ references:
   year: 2023
   title: The State of Food Security and Nutrition in the World 2023
   url: https://www.semanticscholar.org/paper/6b714aa4a7c327a8126353b8a93bfa5a29696d9d
-  finding_es: El hambre quedó por encima del nivel previo a la pandemia.
+  finding_es: En 2022, el hambre seguía muy por encima del nivel previo a la pandemia.
+  finding_en: In 2022, hunger was still far above pre-pandemic levels.
   verified: false
 - role: measurement
   author: Andrew D. Jones
@@ -24,6 +25,7 @@ references:
   doi: 10.3945/an.113.004119
   url: https://doi.org/10.3945/an.113.004119
   finding_es: Qué mide y qué no cada indicador de seguridad alimentaria.
+  finding_en: What each food-security indicator does and does not measure.
   verified: true
 - role: scenario
   author: M. van Dijk
@@ -31,5 +33,8 @@ references:
   title: Systematic review and meta-analysis of global food security projections to 2050
   doi: 10.21203/rs.3.rs-530565/v1
   url: https://doi.org/10.21203/rs.3.rs-530565/v1
-  finding_es: Para 2050, la población en riesgo de hambre varía entre −91 % y +30 % según el escenario.
+  finding_es: Para 2050, la población en riesgo de hambre varía entre −91 % y +30 % según el escenario,
+    contando el cambio climático.
+  finding_en: By 2050, the population at risk of hunger changes by −91% to +30% depending on the scenario,
+    including climate change.
   verified: true

@@ -16,6 +16,7 @@ references:
   doi: 10.1177/00223433251345636
   url: https://doi.org/10.1177/00223433251345636
   finding_es: En 2024, 61 conflictos estatales y casi 160.000 muertes por violencia organizada.
+  finding_en: In 2024, 61 state-based conflicts and almost 160,000 deaths from organized violence.
   verified: true
 - role: data
   author: Shawn Davies
@@ -24,7 +25,8 @@ references:
   venue: Journal of Peace Research
   doi: 10.1177/00223433221108428
   url: https://doi.org/10.1177/00223433221108428
-  finding_es: 1.983 ataques letales con drones en 26 países (2001–2021).
+  finding_es: 1.983 hechos letales con drones armados en al menos 26 países (2001–2021).
+  finding_en: 1,983 lethal events involving armed drones in at least 26 countries (2001–2021).
   verified: true
 - role: measurement
   author: N. Gleditsch
@@ -34,6 +36,7 @@ references:
   doi: 10.1177/0022343302039005007
   url: https://doi.org/10.1177/0022343302039005007
   finding_es: El conjunto de datos UCDP/PRIO de conflictos armados desde 1946.
+  finding_en: The UCDP/PRIO armed conflict dataset since 1946.
   verified: true
 - role: debate
   author: Paola Vesco
@@ -42,4 +45,5 @@ references:
     elicitation'
   url: https://arxiv.org/abs/2409.08779
   finding_es: El costo humano de las guerras está subregistrado.
+  finding_en: The human toll of wars is underreported.
   verified: false

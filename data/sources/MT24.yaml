@@ -16,6 +16,7 @@ references:
   doi: 10.1596/978-1-4648-2123-3
   url: https://doi.org/10.1596/978-1-4648-2123-3
   finding_es: De 38 % (1990) a 8,5 % (2024) con la línea anterior; el avance se frenó.
+  finding_en: From 38% (1990) to 8.5% (2024) on the old line; progress has slowed.
   verified: true
 - role: measurement
   author: Elizabeth Foster
@@ -24,6 +25,7 @@ references:
   doi: 10.1596/1813-9450-11137
   url: https://doi.org/10.1596/1813-9450-11137
   finding_es: La nueva línea de 3 US$ sumó unos 125 millones de pobres a la cuenta de 2022.
+  finding_en: The new $3 line added about 125 million poor people to the 2022 count.
   verified: true
 - role: data
   author: R. A. Castaneda Aguilar
@@ -32,6 +34,7 @@ references:
   doi: 10.1596/44626
   url: https://doi.org/10.1596/44626
   finding_es: Actualización de marzo de 2026 de la Plataforma de Pobreza (PIP).
+  finding_en: March 2026 update of the Poverty and Inequality Platform (PIP).
   verified: true
 - role: debate
   author: M. Moatsos
@@ -41,4 +44,5 @@ references:
   doi: 10.1057/s41599-024-03260-6
   url: https://doi.org/10.1057/s41599-024-03260-6
   finding_es: Una prueba de estrés da un rango de 6,2 % a 17 % para 2017.
+  finding_en: A stress test gives a 6.2% to 17% range for 2017.
   verified: true

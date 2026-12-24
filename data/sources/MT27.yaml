@@ -3,11 +3,15 @@ cluster: C06
 undermind_search: https://app.undermind.ai/projects/b753659b-2940-45c4-8f04-2975f6b68bba?path=/Megatrends+Atlas/C06+Politica+megatrends+evidence+and+indicators
 framework_indicator_2026_12_18: Ayuda oficial al desarrollo (% del INB) (OCDE)
 atlas_data_es:
-- 'Capa por país (aproximación): Ayuda oficial recibida (% del INB), 2023 — OCDE CAD vía Banco Mundial
-  (WDI) · código WDI DT.ODA.ODAT.GN.ZS · 133 países'
-not_measured_es: El mapa muestra ayuda recibida por los países. El indicador del marco es la ayuda dada
-  (% del INB donante).
-updates: []
+- 'Capa por país: Ayuda oficial dada (% del INB), 2025 — OCDE CAD vía Our World in Data · 48 donantes'
+not_measured_es: El mapa muestra la ayuda que da cada donante. Un país en blanco también puede ser donante.
+updates:
+- date: '2026-12-24'
+  text_es: 'MT27 Cooperación internacional: la cifra mundial pasa de 0,34 % del INB (2024) a 0,27 % (2025),
+    dato final de la OCDE para los países del CAD (tabla DAC1, equivalente en donación).'
+  text_en: 'MT27 International cooperation: the world figure moves from 0.34% of GNI (2024) to 0.27% (2025),
+    final OECD data for DAC countries (table DAC1, grant equivalent).'
+  url: https://sdmx.oecd.org/public/rest/dataflow/OECD.DCD.FSD/DSD_DAC1@DF_DAC1?references=none
 references:
 - role: data
   author: OECD
@@ -16,7 +20,10 @@ references:
   venue: OECD Policy Briefs
   doi: 10.1787/d7c74fa2-en
   url: https://doi.org/10.1787/d7c74fa2-en
-  finding_es: La ayuda oficial cayó 23,3 % en 2025 y se proyecta otra caída de 6,9 % en 2026.
+  finding_es: La OCDE proyecta que la ayuda neta caiga otro 6,9 % en 2026, y la bilateral a los países
+    menos adelantados, un 10,9 %.
+  finding_en: The OECD projects net aid will fall a further 6.9% in 2026, and bilateral aid to least developed
+    countries by 10.9%.
   verified: true
 - role: data
   author: S. Nomura
@@ -27,6 +34,7 @@ references:
   doi: 10.1080/16549716.2023.2258707
   url: https://doi.org/10.1080/16549716.2023.2258707
   finding_es: La ayuda/INB promedió ~0,375 % en 2011–2021.
+  finding_en: Aid/GNI averaged ~0.375% in 2011–2021.
   verified: true
 - role: measurement
   author: W. Hynes
@@ -35,6 +43,7 @@ references:
   doi: 10.1787/5k3v1dv3f024-en
   url: https://doi.org/10.1787/5k3v1dv3f024-en
   finding_es: Cómo evolucionó la definición de ayuda oficial al desarrollo.
+  finding_en: How the definition of official development assistance evolved.
   verified: true
 - role: data
   author: Felicity Vabulas
@@ -45,4 +54,5 @@ references:
   doi: 10.1177/0022343320943920
   url: https://doi.org/10.1177/0022343320943920
   finding_es: Los organismos informales crecen; los formales se estancan.
+  finding_en: Informal bodies grow; formal ones stall.
   verified: true

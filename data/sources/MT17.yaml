@@ -10,6 +10,8 @@ updates:
 - date: '2026-12-18'
   text_es: 'MT17 Inteligencia artificial: serie mundial = cómputo de entrenamiento del mayor modelo registrado
     hasta cada año (log10 FLOP), Epoch AI vía Our World in Data; 2025 ≈ 10^26,7 FLOP. Sin mapa por país.'
+  text_en: 'MT17 Artificial intelligence: world series = training compute of the largest model recorded
+    up to each year (log10 FLOP), Epoch AI via Our World in Data; 2025 ≈ 10^26.7 FLOP. No country map.'
   url: https://ourworldindata.org/grapher/artificial-intelligence-training-computation
 references:
 - role: data
@@ -20,6 +22,7 @@ references:
   doi: 10.1109/ijcnn55064.2022.9891914
   url: https://doi.org/10.1109/ijcnn55064.2022.9891914
   finding_es: En la era del deep learning, el cómputo se duplica cada ~6 meses.
+  finding_en: In the deep-learning era, compute doubles every ~6 months.
   verified: true
 - role: data
   author: Asif Alam
@@ -29,6 +32,7 @@ references:
   doi: 10.1109/access.2026.3737414
   url: https://doi.org/10.1109/access.2026.3737414
   finding_es: Los modelos récord crecen 4,6 veces al año en cómputo.
+  finding_en: Record models grow 4.6× a year in compute.
   verified: true
 - role: debate
   author: Anson Ho
@@ -38,6 +42,7 @@ references:
   doi: 10.48550/arxiv.2403.05812
   url: https://doi.org/10.48550/arxiv.2403.05812
   finding_es: El progreso algorítmico reduce a la mitad el cómputo necesario cada 8,4 meses.
+  finding_en: Algorithmic progress halves the compute needed every 8.4 months.
   verified: false
 - role: scenario
   author: Benjamin Cottier
@@ -47,4 +52,5 @@ references:
   doi: 10.48550/arxiv.2405.21015
   url: https://doi.org/10.48550/arxiv.2405.21015
   finding_es: Extrapolando, un entrenamiento de 1.000 millones de dólares hacia 2027.
+  finding_en: By extrapolation, a 1-billion-dollar training run by around 2027.
   verified: false

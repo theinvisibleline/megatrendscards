@@ -18,6 +18,7 @@ references:
   doi: 10.3390/w10121711
   url: https://doi.org/10.3390/w10121711
   finding_es: Cómo se define «gestionada de forma segura» y sus vacíos de datos.
+  finding_en: How “safely managed” is defined and where data is missing.
   verified: true
 - role: debate
   author: E. Greenwood
@@ -26,8 +27,10 @@ references:
   venue: Science
   doi: 10.1126/science.adh9578
   url: https://doi.org/10.1126/science.adh9578
-  finding_es: Un modelo estima 4.400 millones sin agua segura en países de ingreso bajo y medio, frente
-    a 2.000 millones del JMP.
+  finding_es: Un modelo estima 4.400 millones sin agua segura solo en países de ingreso bajo y medio,
+    más del doble de los 2.000 millones que el JMP calcula para todo el mundo (2020).
+  finding_en: A model estimates 4.4 billion people without safe water in low- and middle-income countries
+    alone, more than double the JMP's global figure of 2 billion (2020).
   verified: true
 - role: data
   author: M. Kummu
@@ -38,6 +41,7 @@ references:
   doi: 10.1038/srep38495
   url: https://doi.org/10.1038/srep38495
   finding_es: La población con escasez pasó de 238 millones (1900s) a 3.800 millones (2000s).
+  finding_en: People facing scarcity rose from 238 million (1900s) to 3.8 billion (2000s).
   verified: true
 - role: debate
   author: Fitsume T. Wolkeba
@@ -46,5 +50,8 @@ references:
   venue: Scientific Reports
   doi: 10.1038/s41598-024-65155-5
   url: https://doi.org/10.1038/s41598-024-65155-5
-  finding_es: Según el indicador, la escasez va de 1.200 a 1.900 millones de personas.
+  finding_es: Entre 2010 y 2019, según se mida la escasez (promedio mensual o al menos un mes al año),
+    afecta a entre 1.200 y 1.900 millones de personas.
+  finding_en: Between 2010 and 2019, depending on how scarcity is counted (monthly average or at least
+    one month a year), it affects 1.2 to 1.9 billion people.
   verified: true

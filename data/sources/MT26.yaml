@@ -16,7 +16,9 @@ references:
   venue: Democratization
   doi: 10.1080/13510347.2024.2341435
   url: https://doi.org/10.1080/13510347.2024.2341435
-  finding_es: En 2023, el 29 % de la población vivía en democracias, frente a ~52 % una década antes.
+  finding_es: En 2023, el 71 % de la población mundial vivía en autocracias, frente al 48 % diez años
+    antes.
+  finding_en: In 2023, 71% of the world's population lived in autocracies, up from 48% ten years earlier.
   verified: true
 - role: measurement
   author: Anna Lührmann
@@ -26,6 +28,7 @@ references:
   doi: 10.17645/pag.v6i1.1214
   url: https://doi.org/10.17645/pag.v6i1.1214
   finding_es: 'Regímenes del Mundo: cómo se clasifica a cada país.'
+  finding_en: 'Regimes of the World: how each country is classified.'
   verified: true
 - role: debate
   author: Andrew T. Little
@@ -35,6 +38,7 @@ references:
   doi: 10.1017/s104909652300063x
   url: https://doi.org/10.1017/s104909652300063x
   finding_es: Los indicadores electorales observables muestran menos retroceso que los expertos.
+  finding_en: Observable electoral indicators show less backsliding than experts do.
   verified: true
 - role: debate
   author: C. H. Knutsen
@@ -44,4 +48,5 @@ references:
   doi: 10.1017/s104909652300077x
   url: https://doi.org/10.1017/s104909652300077x
   finding_es: 'Respuesta: las elecciones no captan la erosión de medios y contrapesos.'
+  finding_en: 'Response: elections miss the erosion of media and checks and balances.'
   verified: true

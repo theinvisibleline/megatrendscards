@@ -16,7 +16,8 @@ references:
   venue: IEEE Journal of Photovoltaics
   doi: 10.1109/jphotov.2025.3604876
   url: https://doi.org/10.1109/jphotov.2025.3604876
-  finding_es: En 2024 la solar sumó 461 TWh, pero la demanda total creció 1.293 TWh.
+  finding_es: En 2024 la solar sumó 461 TWh, pero la generación eléctrica mundial creció 1.293 TWh.
+  finding_en: In 2024 solar added 461 TWh, but global electricity generation grew by 1,293 TWh.
   verified: true
 - role: measurement
   author: Dolf Gielen
@@ -25,7 +26,10 @@ references:
   venue: Energy Strategy Reviews
   doi: 10.1016/j.esr.2019.01.006
   url: https://doi.org/10.1016/j.esr.2019.01.006
-  finding_es: Costos, redes e inversión marcan el ritmo de la transición.
+  finding_es: La eficiencia y las renovables son el núcleo de la transición; hace falta multiplicar por
+    seis el ritmo de crecimiento renovable.
+  finding_en: Efficiency and renewables are the core of the transition; renewable growth needs to accelerate
+    six-fold.
   verified: true
 - role: scenario
   author: A. Aghahosseini
@@ -36,4 +40,5 @@ references:
   doi: 10.1016/j.apenergy.2022.120401
   url: https://doi.org/10.1016/j.apenergy.2022.120401
   finding_es: Trayectorias hacia electricidad 100 % renovable en 2050, según supuestos.
+  finding_en: Pathways to 100% renewable electricity by 2050, depending on assumptions.
   verified: true

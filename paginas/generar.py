@@ -90,7 +90,7 @@ def desc_de(d, l):
     p = [x.strip() for x in d['valSub'].split(' · ')] if d['valSub'] else []
     t = d['def'].strip()
     if d['val'] and len(p) >= 2:
-        x = f"{t} {p[-1]}: {d['val']} ({p[-2].lower().replace(' ', ', ')})."
+        x = f"{t} {p[-1]}: {d['val']} ({(p[-2][0].lower() + p[-2][1:] if p[-2].startswith(('Mundo', 'World')) else p[-2]).replace(' ', ', ')})."
         if len(x) <= 175: t = x
     return t
 def recorte(x):
@@ -113,7 +113,7 @@ def main():
             d, id_, n = x['d'], x['id'], x['id'].lower(); alt = {k: RUTA[k][id_] for k in RUTA}; al = x['still']['alt'][0 if l == 'es' else 1]
             refs = yaml.safe_load(open(R / f'data/sources/{id_}.yaml'))['references']
             sec = lambda p: f'<section><h2>{e(p[0])}</h2>' + (f"<ul>{''.join(f'<li>{e(q)}</li>' for q in p[1])}</ul>" if isinstance(p[1], list) else f'<p>{e(p[1])}</p>') + '</section>'
-            rf = ''.join(f'''<li><span class="px">{e(t['roles'].get(r['role'], r['role']))}</span>{e(r['author'])} ({r['year']}). {f'<a href="{e(r["url"])}" target="_blank" rel="noopener">{e(r["title"])}</a>' if r.get('url') else e(r['title'])}{'. ' + e(r['venue']) if r.get('venue') else ''}.{'<em>' + e(r['finding_es']) + '</em>' if l == 'es' and r.get('finding_es') else ''}</li>''' for r in refs)
+            rf = ''.join(f'''<li><span class="px">{e(t['roles'].get(r['role'], r['role']))}</span>{e(r['author'])} ({r['year']}). {f'<a href="{e(r["url"])}" target="_blank" rel="noopener">{e(r["title"])}</a>' if r.get('url') else e(r['title'])}{'. ' + e(r['venue']) if r.get('venue') else ''}.{'<em>' + e(r['finding_' + l]) + '</em>' if r.get('finding_' + l) else ''}</li>''' for r in refs)
             her = ''.join(f'<a href="{RUTA[l][y["id"]]}"><span class="px">{y["id"]}</span>{e(y["d"]["title"])}</a>' for y in L if y['cl'] == x['cl'] and y is not x)
             a, z = L[i - 1], L[(i + 1) % 30]
             c = f'''<article>

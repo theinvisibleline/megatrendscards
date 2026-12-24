@@ -11,6 +11,9 @@ updates:
   text_es: 'MT28 Seguridad y vigilancia: capa por país = índice de libertad de expresión de V-Dem vía
     Our World in Data (aproximación; 174 países, 2025). Los cortes de internet de Access Now siguen sin
     conectar: Our World in Data no publica esa serie.'
+  text_en: 'MT28 Security and surveillance: country layer = V-Dem freedom of expression index via Our
+    World in Data (approximation; 174 countries, 2025). Access Now’s internet shutdowns are still not
+    connected: Our World in Data does not publish that series.'
   url: https://ourworldindata.org/grapher/freedom-of-expression-index
 references:
 - role: debate
@@ -21,7 +24,8 @@ references:
   venue: Data & Policy
   doi: 10.1017/dap.2023.5
   url: https://doi.org/10.1017/dap.2023.5
-  finding_es: Tres fuentes coinciden en el 64 % de los países-año (2016–2020).
+  finding_es: Tres fuentes coinciden, con o sin corte, en el 64 % de los países-año (2016–2020).
+  finding_en: Three sources agree, shutdown or not, on 64% of country-years (2016–2020).
   verified: true
 - role: data
   author: Z. Bischof
@@ -31,6 +35,7 @@ references:
   doi: 10.1145/3603269.3604883
   url: https://doi.org/10.1145/3603269.3604883
   finding_es: Los cortes son más probables en días de elecciones, protestas o golpes.
+  finding_en: Shutdowns are more likely on days of elections, protests or coups.
   verified: true
 - role: measurement
   author: Valeriya Mechkova
@@ -39,5 +44,8 @@ references:
   venue: Journal of Information Technology & Politics
   doi: 10.1080/19331681.2024.2350495
   url: https://doi.org/10.1080/19331681.2024.2350495
-  finding_es: 'Digital Society Project: filtrado, vigilancia y arrestos por actividad en línea.'
+  finding_es: 'Digital Society Project: 35 indicadores sobre censura en línea, vigilancia de la política
+    interna y capacidad cibernética de los gobiernos (2000–2021).'
+  finding_en: 'Digital Society Project: 35 indicators on online censorship, monitoring of domestic politics
+    and government cyber capacity (2000–2021).'
   verified: true

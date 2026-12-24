@@ -19,6 +19,7 @@ references:
   doi: 10.1016/s0140-6736(25)01330-3
   url: https://doi.org/10.1016/s0140-6736(25)01330-3
   finding_es: 'Mujeres: de 51,2 años (1950) a 76,3 (2023); hombres: de 47,9 a 71,5.'
+  finding_en: 'Women: from 51.2 years (1950) to 76.3 (2023); men: from 47.9 to 71.5.'
   verified: true
 - role: data
   author: GBD 2023 Diseases and Injuries Collaborators
@@ -30,6 +31,7 @@ references:
   doi: 10.1016/s0140-6736(25)01637-x
   url: https://doi.org/10.1016/s0140-6736(25)01637-x
   finding_es: La carga de enfermedades no transmisibles sube con la edad de la población.
+  finding_en: The burden of non-communicable diseases rises as populations age.
   verified: true
 - role: scenario
   author: GBD 2021 Forecasting Collaborators
@@ -40,4 +42,5 @@ references:
   doi: 10.1016/s0140-6736(24)00685-8
   url: https://doi.org/10.1016/s0140-6736(24)00685-8
   finding_es: 'Pronóstico GBD: 78,2 años en 2050.'
+  finding_en: 'GBD forecast: 78.2 years by 2050.'
   verified: true

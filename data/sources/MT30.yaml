@@ -12,6 +12,10 @@ updates:
     que responde sí), Gallup World Poll vía OCDE y Our World in Data; 47 países, cada 3 años (2007–2024).
     Serie mundial = promedio ponderado por población de esos 47 países (≈46 % en 2024; sube unos 4 puntos
     en 10 años, en contra de la narrativa de caída).'
+  text_en: 'MT30 Trust in institutions: country layer = trust in the national government (% answering
+    yes), Gallup World Poll via OECD and Our World in Data; 47 countries, every 3 years (2007–2024). World
+    series = population-weighted average of those 47 countries (≈46% in 2024; up about 4 points in 10
+    years, against the narrative of decline).'
   url: https://ourworldindata.org/grapher/oecd-average-trust-in-governments
 references:
 - role: data
@@ -21,7 +25,10 @@ references:
   venue: British Journal of Political Science
   doi: 10.1017/s0007123424000498
   url: https://doi.org/10.1017/s0007123424000498
-  finding_es: '1958–2019: baja la confianza en gobierno y parlamento, sube en policía.'
+  finding_es: 'En las democracias, 1990–2019: baja la confianza en gobierno y parlamento y sube en la
+    policía.'
+  finding_en: 'In democracies, 1990–2019: trust in government and parliament falls, while trust in the
+    police rises.'
   verified: true
 - role: data
   author: Y. Tai
@@ -32,6 +39,7 @@ references:
   doi: 10.1177/20531680261432469
   url: https://doi.org/10.1177/20531680261432469
   finding_es: 'TrustGov: 115 países, 1973–2020, armonizando 189 encuestas.'
+  finding_en: 'TrustGov: 115 countries, 1973–2020, harmonizing 189 surveys.'
   verified: true
 - role: measurement
   author: Santiago González
@@ -41,6 +49,7 @@ references:
   doi: 10.1787/d839bd50-en
   url: https://doi.org/10.1787/d839bd50-en
   finding_es: La OCDE evalúa qué tan fiables son las preguntas de confianza.
+  finding_en: The OECD assesses how reliable trust questions are.
   verified: true
 - role: debate
   author: T. V. D. van der Meer
@@ -50,5 +59,6 @@ references:
   venue: Quality & Quantity
   doi: 10.1007/s11135-019-00913-6
   url: https://doi.org/10.1007/s11135-019-00913-6
-  finding_es: Confiar en el gobierno y en la policía no es lo mismo.
+  finding_es: La confianza política no es una sola actitud ni se compara igual entre países.
+  finding_en: Political trust is not a single attitude, nor is it equivalent across countries.
   verified: true

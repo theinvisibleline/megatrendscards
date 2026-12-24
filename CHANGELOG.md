@@ -7,6 +7,18 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ---
 
+## 24-12-2026 · auditoría externa, bloque 1
+
+- `hotfix` Si `content.js` o `data.json` no cargan, el sitio reintenta una vez y muestra un aviso con «Volver a intentar». Antes se quedaba cargando sin fin.
+- `data` MT27: la cifra mundial pasa de 0,34 % (2024) a 0,27 % del INB (2025), dato final de la OCDE (tabla DAC1). La carta pasa de subir a bajar: −0,02 puntos en 10 años.
+- `data` MT23 y MT30 dicen «Sin serie comparable», sin flecha. MT30 es «OCDE 2025», no «Mundo 2025». El recuento es ahora 19 suben, 6 bajan, 2 se mantienen y 3 no tienen serie comparable (MT16, MT23 y MT30).
+- `text` Las 106 notas de fuente de las páginas fijas y de `/fuentes/` son las mismas de las fichas, en español y en inglés (26 eran distintas). `scripts/sync_notes.py` las copia y la publicación falla si alguna difiere.
+- `data` MT27: la ficha de datos describía el mapa como ayuda recibida; es ayuda dada.
+- `text` Inglés: sin español en MT Mixer, MT Quiz, la carga y `/fuentes/`.
+- `design` Imágenes para compartir: dirección megatrends.cards y objeto entero en las 30 cartas y los 3 formatos.
+- `text` Glosario (Cluster) sin energía en Planeta Tierra; Cómo funciona describe el Mixer con cartas; `#mtc-player` abre el reproductor.
+- `PDF` Rehechos los 60 PDF y las 60 páginas.
+
 ## 24-12-2026 · texto
 
 - MT09: nueva descripción de la imagen en español.

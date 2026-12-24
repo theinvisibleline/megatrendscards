@@ -17,6 +17,7 @@ references:
   doi: 10.18356/9789211065138
   url: https://doi.org/10.18356/9789211065138
   finding_es: Estimaciones y proyecciones por edad para 237 países y áreas.
+  finding_en: Age estimates and projections for 237 countries and areas.
   verified: true
 - role: data
   author: Xun-Jie Cheng
@@ -26,6 +27,7 @@ references:
   doi: 10.1371/journal.pmed.1003138
   url: https://doi.org/10.1371/journal.pmed.1003138
   finding_es: La población de 65+ pasó del 6,1 % (1990) al 8,8 % (2017).
+  finding_en: The 65+ population went from 6.1% (1990) to 8.8% (2017).
   verified: true
 - role: debate
   author: W. Sanderson
@@ -35,6 +37,7 @@ references:
   doi: 10.1371/journal.pone.0179171
   url: https://doi.org/10.1371/journal.pone.0179171
   finding_es: La «edad prospectiva» usa los años de vida restantes y cambia el panorama.
+  finding_en: “Prospective age” uses remaining life years and changes the picture.
   verified: true
 - role: scenario
   author: A. Raftery
@@ -44,4 +47,5 @@ references:
   doi: 10.1073/pnas.1211452109
   url: https://doi.org/10.1073/pnas.1211452109
   finding_es: Proyecciones probabilísticas de población de la ONU.
+  finding_en: UN probabilistic population projections.
   verified: true

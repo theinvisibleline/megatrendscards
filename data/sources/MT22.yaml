@@ -17,6 +17,7 @@ references:
   doi: 10.5089/9781484353592.001
   url: https://doi.org/10.5089/9781484353592.001
   finding_es: 'Base de deuda global del FMI: 225 % del PIB mundial en 2016.'
+  finding_en: 'IMF Global Debt Database: 225% of world GDP in 2016.'
   verified: true
 - role: data
   author: M. Kose
@@ -26,6 +27,7 @@ references:
   doi: 10.2139/ssrn.3943012
   url: https://doi.org/10.2139/ssrn.3943012
   finding_es: La pandemia disparó la deuda pública y privada.
+  finding_en: The pandemic sent public and private debt soaring.
   verified: true
 - role: debate
   author: C. Reinhart
@@ -35,4 +37,5 @@ references:
   doi: 10.1257/aer.101.5.1676
   url: https://doi.org/10.1257/aer.101.5.1676
   finding_es: Los booms de crédito suelen preceder crisis bancarias y de deuda.
+  finding_en: Credit booms often precede banking and debt crises.
   verified: true

@@ -67,7 +67,7 @@ def main():
         if not src.get("references"):
             errors.append(f"{mt}: sin referencias")
         for i, r in enumerate(src.get("references", []), 1):
-            for k in ("role", "author", "year", "title", "url"):
+            for k in ("role", "author", "year", "title", "url", "finding_es", "finding_en"):
                 if not r.get(k):
                     errors.append(f"{mt} ref {i}: falta {k}")
             if r.get("role") not in ROLES:

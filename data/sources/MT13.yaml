@@ -15,7 +15,9 @@ references:
   venue: World Employment and Social Outlook
   doi: 10.1002/wow3.204
   url: https://doi.org/10.1002/wow3.204
-  finding_es: En 2024 el empleo volvió a niveles de 2019 en casi todas las regiones.
+  finding_es: En 2024, la proporción de personas con empleo se acercaba a los niveles de 2019 en la mayoría
+    de las regiones.
+  finding_en: In 2024, employment-to-population ratios were approaching 2019 levels in most regions.
   verified: true
 - role: data
   author: M. Goos
@@ -24,7 +26,10 @@ references:
   venue: The American Economic Review
   doi: 10.1257/aer.104.8.2509
   url: https://doi.org/10.1257/aer.104.8.2509
-  finding_es: 'Polarización: los empleos de salario medio caen y suben los de salario alto y bajo.'
+  finding_es: 'Polarización en 16 países de Europa occidental (1993–2010): caen los empleos de salario
+    medio y suben los de salario alto y bajo.'
+  finding_en: 'Polarisation in 16 Western European countries (1993–2010): middle-wage jobs shrink while
+    high- and low-wage jobs grow.'
   verified: true
 - role: debate
   author: D. Guarascio
@@ -34,4 +39,5 @@ references:
   doi: 10.1111/joes.12699
   url: https://doi.org/10.1111/joes.12699
   finding_es: 'Meta-análisis: los robots tienen un efecto pequeño sobre el empleo total.'
+  finding_en: 'Meta-analysis: robots have a small effect on total employment.'
   verified: true

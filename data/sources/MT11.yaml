@@ -16,6 +16,7 @@ references:
   doi: 10.18356/9789292780647
   url: https://doi.org/10.18356/9789292780647
   finding_es: '304 millones de migrantes internacionales en 2024: el 3,7 % del mundo.'
+  finding_en: '304 million international migrants in 2024: 3.7% of the world.'
   verified: true
 - role: measurement
   author: Ahmad Wali Ahmad-Yar
@@ -25,6 +26,7 @@ references:
   doi: 10.3390/su13074032
   url: https://doi.org/10.3390/su13074032
   finding_es: Por qué las estadísticas migratorias no encajan entre países.
+  finding_en: Why migration statistics do not match across countries.
   verified: true
 - role: scenario
   author: Viviane Clement
@@ -34,6 +36,7 @@ references:
   url: https://doi.org/10.1596/36248
   finding_es: Hasta 216 millones de migrantes climáticos internos en 2050, en seis regiones y un escenario
     adverso.
+  finding_en: Up to 216 million internal climate migrants by 2050, in six regions and an adverse scenario.
   verified: true
 - role: debate
   author: Kerilyn Schewel
@@ -43,4 +46,5 @@ references:
   doi: 10.3389/fclim.2023.1189125
   url: https://doi.org/10.3389/fclim.2023.1189125
   finding_es: Los modelos de migración climática sirven para comparar escenarios, no para contar personas.
+  finding_en: Climate-migration models are for comparing scenarios, not counting people.
   verified: true

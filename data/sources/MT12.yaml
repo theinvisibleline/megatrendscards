@@ -16,6 +16,7 @@ references:
   doi: 10.1073/pnas.2015826118
   url: https://doi.org/10.1073/pnas.2015826118
   finding_es: 'Años de escolaridad: de 4,81 (1970) a 8,53 (2015); la brecha de habilidades crece.'
+  finding_en: 'Years of schooling: from 4.81 (1970) to 8.53 (2015); the skills gap is widening.'
   verified: true
 - role: measurement
   author: R. Barro
@@ -25,6 +26,7 @@ references:
   doi: 10.1016/j.jdeveco.2012.10.001
   url: https://doi.org/10.1016/j.jdeveco.2012.10.001
   finding_es: La base Barro-Lee de logro educativo, 1950–2010.
+  finding_en: The Barro-Lee educational attainment dataset, 1950–2010.
   verified: true
 - role: measurement
   author: Noam Angrist
@@ -34,6 +36,7 @@ references:
   doi: 10.1038/s41586-021-03323-7
   url: https://doi.org/10.1038/s41586-021-03323-7
   finding_es: Resultados de aprendizaje armonizados para 164 países.
+  finding_en: Harmonized learning outcomes for 164 countries.
   verified: true
 - role: data
   author: João Pedro Azevedo
@@ -44,4 +47,6 @@ references:
   url: https://doi.org/10.1596/1813-9450-9588
   finding_es: Antes del COVID, el 53 % de los niños de países de ingreso bajo y medio no leía bien a los
     10 años.
+  finding_en: Before COVID, 53% of children in low- and middle-income countries could not read well by
+    age 10.
   verified: true

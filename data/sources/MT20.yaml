@@ -9,6 +9,8 @@ updates:
 - date: '2026-12-18'
   text_es: 'MT20 El hombre y el espacio: capa por país y serie mundial = objetos lanzados al espacio por
     año (UNOOSA vía Our World in Data); 2024: 2.849; 2025: 4.510.'
+  text_en: 'MT20 Humans and space: country layer and world series = objects launched into space per year
+    (UNOOSA via Our World in Data); 2024: 2,849; 2025: 4,510.'
   url: https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space
 references:
 - role: data
@@ -19,6 +21,7 @@ references:
   doi: 10.1016/j.jsse.2020.07.027
   url: https://doi.org/10.1016/j.jsse.2020.07.027
   finding_es: 'Naves comerciales: de 34 de 742 (1980s) a 1.292 de 2.325 (2010s).'
+  finding_en: 'Commercial spacecraft: from 34 of 742 (1980s) to 1,292 of 2,325 (2010s).'
   verified: true
 - role: data
   author: Renata Knittel Kommel
@@ -28,6 +31,7 @@ references:
   doi: 10.2514/6.2026-3051
   url: https://doi.org/10.2514/6.2026-3051
   finding_es: 4.466 pequeños satélites lanzados en 2025.
+  finding_en: 4,466 small satellites launched in 2025.
   verified: true
 - role: scenario
   author: Jaedong Seong
@@ -39,4 +43,5 @@ references:
   url: https://doi.org/10.52912/jsta.2026.6.2.177
   finding_es: Las constelaciones anunciadas podrían triplicar o quintuplicar los satélites activos en
     órbita baja hacia 2035.
+  finding_en: Announced constellations could triple to quintuple active satellites in low orbit by 2035.
   verified: true

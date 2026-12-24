@@ -18,6 +18,7 @@ references:
   doi: 10.1016/j.jue.2020.103312
   url: https://doi.org/10.1016/j.jue.2020.103312
   finding_es: 'El «grado de urbanización»: una definición común para todo el planeta.'
+  finding_en: 'The “degree of urbanisation”: one common definition for the whole planet.'
   verified: true
 - role: debate
   author: Wen-Yue Li
@@ -27,7 +28,10 @@ references:
   venue: iScience
   doi: 10.1016/j.isci.2024.110125
   url: https://doi.org/10.1016/j.isci.2024.110125
-  finding_es: Con distintas definiciones, la población urbana de 2020 va del 45,3 % al 86,8 %.
+  finding_es: Con 90 definiciones armonizadas, la población urbana mundial de 2020 va del 45,3 % al 86,8
+    %.
+  finding_en: Under 90 harmonised definitions, the world's 2020 urban population ranges from 45.3% to
+    86.8%.
   verified: true
 - role: data
   author: A. Alessandrini
@@ -36,5 +40,8 @@ references:
   venue: Population and Development Review
   doi: 10.1111/padr.12661
   url: https://doi.org/10.1111/padr.12661
-  finding_es: Dos tercios del crecimiento de las ciudades vienen de nacimientos, no de migración.
+  finding_es: '1980–2020: dos tercios del crecimiento de las ciudades se deben al crecimiento natural,
+    el 29 % a la reclasificación y solo el 4 % a la migración.'
+  finding_en: '1980–2020: two-thirds of city growth came from natural increase, 29% from reclassification
+    and only 4% from migration.'
   verified: true

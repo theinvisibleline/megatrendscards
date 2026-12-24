@@ -16,6 +16,7 @@ references:
   doi: 10.3390/jpm5040470
   url: https://doi.org/10.3390/jpm5040470
   finding_es: Secuenciar un genoma costaba unos 10 millones de dólares en 2007.
+  finding_en: Sequencing a genome cost about 10 million dollars in 2007.
   verified: true
 - role: measurement
   author: A. Sboner
@@ -25,6 +26,7 @@ references:
   doi: 10.1186/gb-2011-12-8-125
   url: https://doi.org/10.1186/gb-2011-12-8-125
   finding_es: El costo real de secuenciar es mayor que el de la máquina.
+  finding_en: The real cost of sequencing is higher than the machine’s.
   verified: true
 - role: measurement
   author: K. Schwarze
@@ -34,7 +36,10 @@ references:
   venue: Genetics in Medicine
   doi: 10.1038/s41436-019-0618-7
   url: https://doi.org/10.1038/s41436-019-0618-7
-  finding_es: 'Costo clínico completo: 2.350 £ por genoma (Reino Unido, 2016).'
+  finding_es: 'Costo clínico completo en el Reino Unido (precios de 2016): unas 2.350 £ por genoma en
+    enfermedades raras y 3.420 £ en cáncer.'
+  finding_en: 'Full clinical cost in the UK (2016 prices): about £2,350 per genome for rare diseases and
+    £3,420 for cancer.'
   verified: true
 - role: data
   author: Alyssa Shepard
@@ -43,5 +48,6 @@ references:
   venue: The CRISPR Journal
   doi: 10.1177/25731599261470096
   url: https://doi.org/10.1177/25731599261470096
-  finding_es: Más de 20.000 plásmidos CRISPR depositados desde 43 países.
+  finding_es: Más de 20.000 plásmidos CRISPR depositados por más de 1.000 laboratorios de 43 países.
+  finding_en: Over 20,000 CRISPR plasmids deposited by more than 1,000 labs in 43 countries.
   verified: true

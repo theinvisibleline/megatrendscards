@@ -12,6 +12,10 @@ updates:
     ONU, institutos nacionales y OCDE vía Our World in Data; 148 países, censos de años distintos hasta
     2018. Serie mundial = estimación propia ponderada por población, interpolando entre censos (≈12 %
     en 2018).'
+  text_en: 'MT16 Loneliness and new households: country layer = one-person households (% of households),
+    UN, national statistics offices and OECD via Our World in Data; 148 countries, censuses from different
+    years up to 2018. World series = own population-weighted estimate, interpolating between censuses
+    (≈12% in 2018).'
   url: https://ourworldindata.org/grapher/one-person-households
 references:
 - role: data
@@ -22,6 +26,7 @@ references:
   doi: 10.1186/s41118-024-00211-6
   url: https://doi.org/10.1186/s41118-024-00211-6
   finding_es: El tamaño del hogar bajó en 113 de 128 países.
+  finding_en: Household size fell in 113 of 128 countries.
   verified: true
 - role: data
   author: Philip N. Cohen
@@ -31,6 +36,7 @@ references:
   doi: 10.1177/23780231211062315
   url: https://doi.org/10.1177/23780231211062315
   finding_es: Los hogares de una persona crecieron en 53 de 75 países; van de 2,6 % a 38 %.
+  finding_en: One-person households grew in 53 of 75 countries; they range from 2.6% to 38%.
   verified: true
 - role: data
   author: Thomas E. Fuller-Rowell
@@ -40,6 +46,7 @@ references:
   doi: 10.1001/jamanetworkopen.2025.32008
   url: https://doi.org/10.1001/jamanetworkopen.2025.32008
   finding_es: 'Adultos sin nadie con quien contar: de 19,2 % (2009) a 21,8 % (2024).'
+  finding_en: 'Adults with no one to count on: from 19.2% (2009) to 21.8% (2024).'
   verified: true
 - role: debate
   author: D. Surkalim
@@ -49,4 +56,5 @@ references:
   doi: 10.1136/bmj-2021-067068
   url: https://doi.org/10.1136/bmj-2021-067068
   finding_es: No hay evidencia suficiente de una tendencia mundial de la soledad.
+  finding_en: There is not enough evidence of a global loneliness trend.
   verified: true

@@ -15,7 +15,10 @@ references:
   venue: National Bureau of Economic Research
   doi: 10.3386/w28115
   url: https://doi.org/10.3386/w28115
-  finding_es: 'Comercio mundial: de 27 % (1970) a 59 % (2018) del PIB; después, «slowbalization».'
+  finding_es: El comercio mundial respecto del PIB se duplicó con creces entre 1970 y 2018; desde la Gran
+    Recesión crece más despacio que el PIB.
+  finding_en: World trade relative to GDP more than doubled between 1970 and 2018; since the Great Recession
+    it has grown more slowly than GDP.
   verified: true
 - role: data
   author: G. Gopinath
@@ -25,6 +28,7 @@ references:
   doi: 10.5089/9798400272745.001
   url: https://doi.org/10.5089/9798400272745.001
   finding_es: Tras la invasión de Ucrania, el comercio entre bloques cayó ~12 % frente al interno.
+  finding_en: After the invasion of Ukraine, trade between blocs fell ~12% relative to within blocs.
   verified: true
 - role: debate
   author: S. Jean
@@ -35,6 +39,7 @@ references:
   doi: 10.3917/e.ecofi.160.0025
   url: https://doi.org/10.3917/e.ecofi.160.0025
   finding_es: La fragmentación se concentra en Rusia y EE. UU.–China; no es general.
+  finding_en: Fragmentation is concentrated in Russia and US–China flows; it is not general.
   verified: true
 - role: scenario
   author: Diego A. Cerdeiro
@@ -43,5 +48,7 @@ references:
   venue: IMF Working Papers
   doi: 10.5089/9798400269646.001
   url: https://doi.org/10.5089/9798400269646.001
-  finding_es: Un relocalizado extremo costaría 4,5 % del PIB mundial.
+  finding_es: Volver a la integración comercial de 2000 mediante relocalización costaría a largo plazo
+    un 4,5 % del PIB mundial.
+  finding_en: Reshoring back to 2000 levels of integration would cost 4.5% of world GDP in the long run.
   verified: true

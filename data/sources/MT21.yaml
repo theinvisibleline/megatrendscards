@@ -19,6 +19,7 @@ references:
   doi: 10.1111/j.1748-3131.2008.00090.x
   url: https://doi.org/10.1111/j.1748-3131.2008.00090.x
   finding_es: Dos siglos de divergencia y convergencia entre naciones, 1820–2030.
+  finding_en: Two centuries of divergence and convergence between nations, 1820–2030.
   verified: true
 - role: measurement
   author: A. Deaton
@@ -28,6 +29,7 @@ references:
   doi: 10.1257/mac.2.4.1
   url: https://doi.org/10.1257/mac.2.4.1
   finding_es: Qué son las PPA y por qué cambian con cada revisión.
+  finding_en: What PPPs are and why they change with each revision.
   verified: true
 - role: scenario
   author: H. Kohli
@@ -35,5 +37,7 @@ references:
   title: 'Asia 2050 : realizing the Asian century'
   doi: 10.4135/9781446270349
   url: https://doi.org/10.4135/9781446270349
-  finding_es: Asia podría ser el 51 % del PIB mundial en 2050 si sigue creciendo.
+  finding_es: Asia podría pasar del 27 % del PIB mundial en 2010 al 51 % en 2050 si mantiene su ritmo
+    de crecimiento.
+  finding_en: Asia could rise from 27% of world GDP in 2010 to 51% by 2050 if it keeps its growth pace.
   verified: true

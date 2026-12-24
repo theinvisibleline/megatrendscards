@@ -105,7 +105,7 @@ def card_html(card, color):
         li.append(
             f'<li><span class="role" data-role="{r["role"]}"></span>'
             f'<span class="ref">{mark} {esc(r["author"])} ({r["year"]}). {esc(r["title"])}.{venue} {doi}'
-            f'<span class="find" lang="es">{esc(r.get("finding_es", ""))}</span></span></li>')
+            f'<span class="find"><span class="en" lang="en">{esc(r.get("finding_en", ""))}</span><span class="es" lang="es">{esc(r.get("finding_es", ""))}</span></span></span></li>')
     series = card["series"]
     rows = world_series(mt)
     is_log = series.get("world", {}).get("unit", "").startswith("FLOP")
@@ -128,7 +128,7 @@ def card_html(card, color):
             body = f'{esc(sp["source"])}{code}{rel}{link}'
         data_li.append(f"<li>{label}: {body}</li>")
     upd = "".join(
-        f'<li lang="es"><time>{esc(u["date"])}</time> {esc(u["text_es"])}'
+        f'<li><time>{esc(u["date"])}</time> <span class="en" lang="en">{esc(u["text_en"])}</span><span class="es" lang="es">{esc(u["text_es"])}</span>'
         + (f' <a href="{esc(u["url"])}" target="_blank" rel="noopener">↗</a>' if u.get("url") else "")
         + "</li>" for u in s.get("updates", []))
     def bi(key):

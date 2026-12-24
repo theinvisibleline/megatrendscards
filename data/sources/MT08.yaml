@@ -16,7 +16,10 @@ references:
     years since the Beijing World Conference on Women'
   doi: 10.31752/idea.2020.9
   url: https://doi.org/10.31752/idea.2020.9
-  finding_es: 'Mujeres en parlamentos: de 10 % (1995) a 24 % (2019).'
+  finding_es: La mayor presencia de mujeres en los parlamentos es lo que más impulsó el avance en igualdad
+    de género desde 1995; 28 de los 29 países con mejor puntuación en 2018 son democracias.
+  finding_en: Greater representation of women in parliaments has driven most of the progress on gender
+    equality since 1995; 28 of the 29 top-scoring countries in 2018 are democracies.
   verified: true
 - role: measurement
   author: Pamela Paxton
@@ -27,6 +30,7 @@ references:
   doi: 10.1111/j.1475-6765.2009.01886.x
   url: https://doi.org/10.1111/j.1475-6765.2009.01886.x
   finding_es: Sistemas proporcionales y cuotas se asocian a más representación.
+  finding_en: Proportional systems and quotas are associated with more representation.
   verified: true
 - role: debate
   author: S. Klasen
@@ -36,4 +40,5 @@ references:
   doi: 10.1093/wbro/lkz005
   url: https://doi.org/10.1093/wbro/lkz005
   finding_es: La participación laboral femenina no sigue una curva universal.
+  finding_en: Female labour participation does not follow a universal curve.
   verified: true
