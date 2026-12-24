@@ -7,6 +7,12 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ---
 
+## 24-12-2026 · Auditoría externa, decisión C: rótulos de Fuerzas
+
+- «Lo empuja hacia arriba / abajo» pasa a «Acelera la tendencia / La frena» («Drives the trend / Holds it back»), porque las listas hablan de la tendencia y no de la cifra. En MT30, que no tiene una sola dirección, «Refuerza la confianza / La debilita» («Builds trust / Erodes it»).
+- Fuera «Se refiere al indicador» y las flechas de esos rótulos. Ninguna frase cambia de columna.
+- Regeneradas las 60 páginas fijas y los 60 PDF.
+
 ## 24-12-2026 · Glosario: «Horizonte»
 
 - La entrada ya no promete proyecciones a 2035 ni escenarios a 2100: el sitio muestra datos de hoy y el juego «Una vida en 2035» imagina el futuro. El dibujo de la entrada dice lo mismo.

@@ -2450,7 +2450,6 @@ svg.bc .ax{font:11px var(--fn),ui-monospace,monospace;fill:var(--k7D848F)}svg.bc
 @media(min-width:760px){.dp-mv{grid-template-columns:1fr 1fr}}
 .dp-mv .card{padding:16px 18px}.dp-mv h3{font-size:15px;font-weight:600;margin:0 0 8px}
 .dp-mv ul{margin:0;padding:0;list-style:none}.dp-mv li{padding:9px 0;border-top:1px solid var(--line);font-size:15px;line-height:1.4}.dp-mv li:first-child{border-top:0}
-.dp-mvn{font-size:12px;color:var(--mut);margin:8px 2px 0}
 .dp-now,.dp-q,.dp-rel{margin-top:34px;scroll-margin-top:120px}
 .dp-now p{font-size:clamp(18px,2vw,22px);line-height:1.55;font-weight:300;color:var(--kE4E6E9);max-width:62ch;margin:10px 0 0}
 .dp-q ol{margin:12px 0 0;padding:0;list-style:none;counter-reset:q}
@@ -6961,8 +6960,7 @@ function renderDeep(m){const el=$('f-deep');if(!el)return;const o=mom(m),d=DP(m.
   el.innerHTML=`<nav class="dp-tabs" aria-label="${L2('Secciones de la ficha','Profile sections')}">${tabs.map(([id,t],i)=>`<button type="button" data-jump="${id}"${i===0?' class="on"':''}>${t}</button>`).join('')}</nav>
   ${o.real?`<div class="dp-kpi">${o.nd?'':`<div><small>${L2('Dirección','Direction')}</small><b class="${DCL(o.dir)}">${ARW(o.dir)} ${dirW(o.dir)}</b></div>`}<div><small>${L2('Cambio en 10 años','10-year change')}</small><b>${fmtD(o)}</b>${o.nd?'':`<span>${o.y0}–${o.y}</span>`}</div><div><small>${L2('Último dato','Latest value')}</small><b>${fmt(o.v,o.dec)} <span>${esc(String(o.u).length>12?'':o.u)}</span></b><span>${o.geo?GEOL(o)+' ':''}${o.y}</span></div>${o.nd?'':`<div><small>${L2('Ritmo','Pace')}</small><b>${pc?pc[0]:'—'}</b><span>${pc?pc[1]:''}</span></div>`}</div>
   <div class="card dp-chart" id="dp-chart">${bigChart(m)}</div>`:''}
-  ${d?`<div class="dp-mv"><div class="card"><h3 class="up">▲ ${L2('Lo empuja hacia arriba','Pushing it up')}</h3><ul>${d.up.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div><div class="card"><h3 class="dn">▼ ${L2('Lo empuja hacia abajo','Pushing it down')}</h3><ul>${d.dn.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div></div>
-  <p class="dp-mvn">${L2('Se refiere al indicador:','Refers to the indicator:')} <span>${esc(o.real?o.lab:m.ind)}</span></p>
+  ${d?`<div class="dp-mv"><div class="card"><h3 class="up">${fwL(m)[0]}</h3><ul>${d.up.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div><div class="card"><h3 class="dn">${fwL(m)[1]}</h3><ul>${d.dn.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div></div>
   <section class="dp-now" id="dp-now"><div class="hk">${L2('La situación según los últimos datos','Where things stand, per the latest data')}</div><p>${esc(d.sit)}</p></section>
   <section class="dp-q"><div class="hk">${L2('Preguntas abiertas','Open questions')}</div><ol>${d.q.map(x=>`<li>${esc(x)}</li>`).join('')}</ol></section>`:''}
   ${rel.length?`<section class="dp-rel"><div class="hk">${L2('Megatendencias relacionadas','Related megatrends')}</div><div class="wl-box">${rel.map(id=>MT[id]).filter(Boolean).map(r=>wlRow(r)).join('')}</div></section>`:''}`;
@@ -7053,12 +7051,14 @@ const LSN_C={C01:['#00C46A','#0A0A0A'],C02:['#FF1F8E','#FFFFFF'],C03:['#FFB800',
 const LSN_WPS=2.5,LSN_PLAY='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z" fill="currentColor"/></svg>',LSN_PAUSE='<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5.5" y="4.5" width="4.5" height="15" rx="1" fill="currentColor"/><rect x="14" y="4.5" width="4.5" height="15" rx="1" fill="currentColor"/></svg>';
 const LSN_EXP='<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><g class="a" style="--dx:-2px;--dy:-2px"><path d="M4 9V4h5"/></g><g class="a" style="--dx:2px;--dy:-2px"><path d="M15 4h5v5"/></g><g class="a" style="--dx:2px;--dy:2px"><path d="M20 15v5h-5"/></g><g class="a" style="--dx:-2px;--dy:2px"><path d="M9 20H4v-5"/></g></svg>';
 const LSN={m:null,lines:[],wd:[],tot:0,li:0,ms:0,on:false,paused:false,t:null,sim:0,view:null,auto:false,jump:0,g:-1,im:null,aa:null};
+/* Rótulos de Fuerzas: respecto a la tendencia, no a la cifra. MT30 no tiene una sola dirección (24-12-2026, decisión C) */
+const fwL=m=>m.id==='MT30'?[L2('Refuerza la confianza','Builds trust'),L2('La debilita','Erodes it')]:[L2('Acelera la tendencia','Drives the trend'),L2('La frena','Holds it back')];
 function lsnLines(m){const en=LANG==='en',x=LSN_TX[m.id];if(x&&x[en?'en':'es'])return x[en?'en':'es'];
   const st=STILL[m.id],cv=COVER[m.id],c=cv&&cv[en?1:0],d=DP(m.id),q=QST[m.id],out=[];
   if(IMGTX[m.id])out.push(IMGTX[m.id][en?1:0]);else if(st&&st.alt)out.push(String(st.alt[en?1:0]).replace(/\.?$/,'.'));
   out.push(`${L2('Megatendencia','Megatrend')} ${+m.id.slice(2)}. ${en?T(m.n):m.n}.`);out.push(en?T(m.def):m.def);
   if(c){out.push(c[0],c[1],L2('Qué mide. ','What it measures. ')+c[2],L2('Cómo leerlo. ','How to read it. ')+c[3])}
-  if(d){if(d.sit)out.push(d.sit);if(d.up&&d.up.length)out.push(L2('Lo empuja hacia arriba: ','Pushing it up: ')+d.up.join('; ')+'.');if(d.dn&&d.dn.length)out.push(L2('Lo frena: ','Holding it back: ')+d.dn.join('; ')+'.');if(d.q&&d.q.length)out.push(L2('Preguntas abiertas. ','Open questions. ')+d.q.join(' '))}
+  if(d){if(d.sit)out.push(d.sit);if(d.up&&d.up.length)out.push(fwL(m)[0]+': '+d.up.join('; ')+'.');if(d.dn&&d.dn.length)out.push(fwL(m)[1]+': '+d.dn.join('; ')+'.');if(d.q&&d.q.length)out.push(L2('Preguntas abiertas. ','Open questions. ')+d.q.join(' '))}
   if(q)out.push(q[en?1:0]);return out.filter(Boolean)}
 function lsnLoad(m){if(LSN.m&&LSN.m.id===m.id)return;lsnStop();LSN.m=m;LSN.lines=lsnLines(m);LSN.wd=LSN.lines.map(s=>s.split(/\s+/).filter(Boolean).length);LSN.tot=LSN.wd.reduce((a,b)=>a+b,0);LSN.li=0;LSN.ms=0;LSN.g=-1}
 function lsnDone(){let w=0;for(let i=0;i<LSN.li&&i<LSN.wd.length;i++)w+=LSN.wd[i];if(LSN.li<LSN.wd.length)w+=Math.min(LSN.wd[LSN.li],LSN.ms/1000*LSN_WPS);return w}
@@ -7246,7 +7246,7 @@ function prLib(){if(window.jspdf)return Promise.resolve(window.jspdf);if(PRJS)re
 function prFonts(){if(PRF)return PRF;return PRF=Promise.all(['Geist-Light','Geist-Regular','Geist-Medium','RF-logo'].map(async n=>{const r=await fetch('fonts/'+n+'.ttf');if(!r.ok)throw new Error('font');const b=new Uint8Array(await r.arrayBuffer());let s='';for(let i=0;i<b.length;i+=0x8000)s+=String.fromCharCode.apply(null,b.subarray(i,i+0x8000));return [n,btoa(s)]})).then(a=>Object.fromEntries(a)).catch(e=>{PRF=null;throw e})}
 function prData(m){const en=LANG==='en',tr=s=>en?T(s):s,cv=COVER[m.id],c=cv&&cv[en?1:0],d=DP(m.id),o=mom(m),q=QST[m.id],L=[],R=[];
   if(c){L.push([L2('Contexto','Context'),c[0]],[L2('Por qué importa','Why it matters'),c[1]],[L2('Qué mide','What it measures'),c[2]],[L2('Cómo leerlo','How to read it'),c[3]])}else L.push([L2('Definición','Definition'),tr(m.def)]);
-  if(d){if(d.sit)R.push([L2('Situación','Situation'),d.sit]);if(d.up&&d.up.length)R.push([L2('Lo empuja hacia arriba','Pushing it up'),d.up]);if(d.dn&&d.dn.length)R.push([L2('Lo frena','Holding it back'),d.dn]);if(d.q&&d.q.length)R.push([L2('Preguntas abiertas','Open questions'),d.q])}
+  if(d){if(d.sit)R.push([L2('Situación','Situation'),d.sit]);if(d.up&&d.up.length)R.push([fwL(m)[0],d.up]);if(d.dn&&d.dn.length)R.push([fwL(m)[1],d.dn]);if(d.q&&d.q.length)R.push([L2('Preguntas abiertas','Open questions'),d.q])}
   const dt=new Date(),ds=`${String(dt.getDate()).padStart(2,'0')}-${String(dt.getMonth()+1).padStart(2,'0')}-${dt.getFullYear()}`;
   const url=`https://megatrends.cards/#ficha-${m.id.toLowerCase()}/${en?'sources':'fuentes'}`;
   return{col:COL[m.cl],url,urlS:url.replace('https://',''),ed:L2('Versión Atlas 1 · megatrends.cards','Atlas 1 edition · megatrends.cards'),date:ds,sumL:L2('En resumen','In short'),scan:L2('Escanea para ver las fuentes','Scan to see the sources'),scan2:L2('Referencias, datos y límites de esta megatendencia, en su ficha completa.','References, data and limits for this megatrend, in its full card.'),kick:`${m.id} · ${tr(CLN[m.cl])}`.toUpperCase(),title:tr(m.n),def:tr(m.def),val:o.real?`${fmt(o.v,o.dec)} ${T(o.u||'')}`.trim():'',
