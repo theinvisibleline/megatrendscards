@@ -7,6 +7,10 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ---
 
+## 24-12-2026 · texto
+
+- MT09: nueva descripción de la imagen en español.
+
 ## 23-12-2026 · texto
 
 - MT29: cambia la frase del precio en la descripción de la imagen (ES/EN).

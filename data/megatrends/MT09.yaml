@@ -14,10 +14,11 @@ image:
     In the animation, the slider tries to close it three times and jams, because the two sides don’t fit.
     On average, the gap represents more than ten years of full health lost to illness or disability, adjusted
     for severity.'
-  es: 'Una cremallera promete «PERFECT MATCH»: en un lado dice «LIFE · 73.3» y en el otro «HEALTHY LIFE
-    · 62.8». En la animación, el cursor intenta cerrarla tres veces y se traba, porque los dos lados no
-    encajan. La brecha equivale a más de diez años de plena salud perdidos en promedio por enfermedades
-    o discapacidades, según su gravedad.'
+  es: 'Una cremallera lleva impresa la frase «Combinación perfecta». Sus dos lados deberían encajar, pero
+    no miden lo mismo. De un lado dice «Vida: 73,3»: son los años que vive, en promedio, una persona en
+    el mundo. Del otro, «Vida saludable: 62,8»: son los años que se viven con plena salud. El tirador
+    intenta cerrarla tres veces y siempre se traba, porque un lado es más largo que el otro. Esa diferencia,
+    de más de diez años, es tiempo que se vive con enfermedad o discapacidad.'
 highlight:
   en: We have gained years of life, but not all of them are healthy years. The challenge is no longer
     just to live longer, but to make sure those extra years aren’t spent ill, with health systems stretched
