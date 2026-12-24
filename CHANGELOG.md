@@ -7,7 +7,7 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ---
 
-## 2026-12-24 · Sitio y audios dicen lo mismo
+## 24-12-2026 · Sitio y audios dicen lo mismo
 
 - `content` «La imagen»: textos nuevos en español e inglés en MT10–MT15, MT18–MT20 y MT29; en inglés en MT09; en español en MT23. MT16: «el plástico», no «la película».
 - `content` MT25: la pregunta pasa a «¿Qué precio tiene comerciar solo entre aliados estratégicos?» / «What is the price of trading only among strategic allies?». Ficha, página y PDF.
