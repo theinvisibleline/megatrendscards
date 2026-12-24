@@ -153,7 +153,7 @@ def card_html(card, color):
   <h4><span data-i18n="evidence"></span> <span class="count">{len(refs)}</span></h4>
   <ul class="refs">{"".join(li)}</ul>
   {f'<h4 data-i18n="updates"></h4><ul class="upd">{upd}</ul>' if upd else ""}
-  <p class="links"><a href="{REPO_URL}/blob/main/data/megatrends/{mt}.yaml" data-i18n="card_file"></a> · <a href="{REPO_URL}/blob/main/data/sources/{mt}.yaml" data-i18n="sources_file"></a>{f' · <a href="{esc(s["undermind_search"])}" target="_blank" rel="noopener" data-i18n="undermind"></a>' if s.get("undermind_search") else ""}</p>
+  <p class="links"><a href="{REPO_URL}/blob/main/data/megatrends/{mt}.yaml" data-i18n="card_file"></a> · <a href="{REPO_URL}/blob/main/data/sources/{mt}.yaml" data-i18n="sources_file"></a></p>
 </article>'''
 
 
@@ -162,33 +162,42 @@ I18N = {
            "indicator": "Indicator", "limitation": "Limitation", "data": "Data", "evidence": "Evidence", "updates": "Data updates",
            "world": "World series", "country": "Country map", "secondary": "Secondary layer", "direct": "direct", "proxy": "approximation",
            "pending_fetch": "series to download", "pending": "DOI not yet verified", "card_file": "Card text", "sources_file": "Sources file",
-           "undermind": "Literature search", "data_role": "Data", "measurement_role": "Measurement", "debate_role": "Debate", "scenario_role": "Scenario",
+           "back": "← Back to the cards", "data_role": "Data", "measurement_role": "Measurement", "debate_role": "Debate", "scenario_role": "Scenario",
            "roles": "Data quantifies the trend · Measurement defines or assesses the indicator · Debate questions its validity · Scenario is a conditional projection, not a forecast.",
            "verified": "✓ DOI checked against Crossref", "license": "Open data under CC BY 4.0. Credit: “Megatrends Cards · Albus Studio”.", "updated": "Updated", "all": "All"},
     "es": {"title": "Megatrends Cards · Fuentes", "lead": "Cada cifra de las cartas y de dónde sale. 30 megatendencias en 6 clústeres, con sus indicadores, series de datos y la investigación que las respalda.",
            "indicator": "Indicador", "limitation": "Limitación", "data": "Datos", "evidence": "Evidencia", "updates": "Actualizaciones de datos",
            "world": "Serie mundial", "country": "Mapa por país", "secondary": "Capa secundaria", "direct": "directa", "proxy": "aproximación",
            "pending_fetch": "serie por descargar", "pending": "DOI aún sin verificar", "card_file": "Texto de la carta", "sources_file": "Archivo de fuentes",
-           "undermind": "Búsqueda bibliográfica", "data_role": "Dato", "measurement_role": "Medición", "debate_role": "Debate", "scenario_role": "Escenario",
+           "back": "← Volver a las cartas", "data_role": "Dato", "measurement_role": "Medición", "debate_role": "Debate", "scenario_role": "Escenario",
            "roles": "Dato cuantifica la tendencia · Medición define o evalúa el indicador · Debate discute su validez · Escenario es una proyección condicional, no un pronóstico.",
            "verified": "✓ DOI comprobado en Crossref", "license": "Datos abiertos bajo CC BY 4.0. Crédito: «Megatrends Cards · Albus Studio».", "updated": "Actualizado", "all": "Todos"},
 }
 
+# misma cabecera que las páginas fijas (paginas/generar.py)
+LOGO = '<svg viewBox="0 0 100 140" aria-hidden="true"><g transform="translate(0 20)" font-family="RF" fill="currentColor" font-size="45"><text x="9.35" y="44">M</text><text x="53.75" y="44">T</text><text x="9.35" y="88.4">C</text></g></svg>'
+
 CSS = """
+@font-face{font-family:G;src:url(/fonts/Geist-Regular.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:G;src:url(/fonts/Geist-Medium.woff2) format("woff2");font-weight:500 700;font-display:swap}
+@font-face{font-family:P;src:url(/fonts/GeistPixel-Square.woff2) format("woff2");font-display:swap}
+@font-face{font-family:RF;src:url(/fonts/RF-Regular-logo.woff2) format("woff2");font-display:block}
 :root{--bg:#ECECEC;--ink:#0A0A0A;--mute:#5b5b5b;--line:#cfcfcf;--card:#fff}
 *{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Inter,Arial,sans-serif}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 G,system-ui,sans-serif}
 a{color:inherit;text-underline-offset:2px}
 .wrap{max-width:1080px;margin:0 auto;padding:20px 16px 64px}
-.top{display:flex;justify-content:space-between;align-items:center;gap:12px}
-.logo{display:inline-grid;place-items:center;width:44px;height:30px;background:var(--ink);color:var(--bg);font:700 11px/1 inherit;letter-spacing:.06em;border-radius:3px}
-.lang button{border:1px solid var(--ink);background:none;padding:4px 10px;font:600 12px inherit;cursor:pointer;border-radius:99px}
-.lang button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+header.hd .w{max-width:1080px;margin:0 auto;padding:0 20px;display:flex;align-items:center;justify-content:space-between;height:64px}
+.lg{display:flex;align-items:center;gap:12px;text-decoration:none;font:400 12px/1 RF,sans-serif;letter-spacing:.2em}
+.lg svg{width:24px;height:33px;border-radius:5px;box-shadow:inset 0 0 0 1.4px var(--ink);flex:none}
+.lan{border:0;background:none;padding:12px 0;font:400 12px/1.4 P,monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--ink);cursor:pointer}
+.back{display:inline-block;padding:10px 0;font-size:15px;text-decoration:none}
+a:focus-visible,button:focus-visible{outline:2px solid var(--ink);outline-offset:3px;border-radius:4px}
 h1{font-size:clamp(28px,6vw,44px);line-height:1.05;margin:28px 0 10px;letter-spacing:-.02em}
 .lead{max-width:640px;color:var(--mute);margin:0 0 8px}
 .meta{font-size:12px;color:var(--mute)}
 nav.cl{position:sticky;top:0;z-index:5;background:var(--bg);display:flex;gap:6px;overflow-x:auto;padding:12px 0;margin:16px 0 8px;border-bottom:1px solid var(--line);scrollbar-width:none}
-nav.cl a{white-space:nowrap;text-decoration:none;font:600 13px inherit;padding:6px 12px;border-radius:99px;border:1px solid var(--ink)}
+nav.cl a{white-space:nowrap;text-decoration:none;font:500 13px G,sans-serif;padding:6px 12px;border-radius:99px;border:1px solid var(--ink)}
 nav.cl a i{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--c);margin-right:6px;border:1px solid var(--ink)}
 section.cluster{margin-top:36px;scroll-margin-top:64px}
 section.cluster>h2{display:flex;align-items:center;gap:10px;font-size:22px;margin:0 0 4px}
@@ -196,7 +205,7 @@ section.cluster>h2 i{width:16px;height:16px;border-radius:50%;background:var(--c
 section.cluster>p{color:var(--mute);margin:0 0 14px;max-width:640px}
 .grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(320px,1fr))}
 .mt{background:var(--card);border-radius:10px;padding:16px;border-top:6px solid var(--c);scroll-margin-top:64px}
-.num{margin:0;font:700 12px inherit;letter-spacing:.08em}
+.num{margin:0;font:700 12px G,sans-serif;letter-spacing:.08em}
 .mt h3{margin:2px 0 4px;font-size:20px;line-height:1.15}
 .q{margin:0 0 10px;color:var(--mute);font-style:italic}
 dl{margin:0;font-size:13px}dt{font-weight:700;font-size:11px;text-transform:uppercase;letter-spacing:.06em;margin-top:8px}dd{margin:2px 0 0}
@@ -210,7 +219,7 @@ ul{list-style:none;padding:0;margin:0;font-size:13px}
 code{font:12px ui-monospace,Menlo,monospace;background:#f1f1f1;padding:0 4px;border-radius:3px}
 .rel{font-size:11px;color:var(--mute)}.note{color:var(--mute)}
 .refs li{display:grid;grid-template-columns:96px 1fr;gap:8px;padding:7px 0;border-top:1px solid #eee}
-.role{font:700 10px inherit;text-transform:uppercase;letter-spacing:.03em;padding-top:3px;overflow-wrap:anywhere}
+.role{font:400 10px P,monospace;text-transform:uppercase;letter-spacing:.03em;padding-top:3px;overflow-wrap:anywhere}
 .role[data-role=data]{color:var(--ink)}.role[data-role=scenario]{color:var(--mute)}
 .ref a{word-break:break-all}
 .find{display:block;color:var(--mute);margin-top:2px}
@@ -227,10 +236,10 @@ function setLang(l){document.body.dataset.lang=l;document.documentElement.lang=l
  document.querySelectorAll('[data-i18n]').forEach(e=>{e.textContent=T[l][e.dataset.i18n]||''});
  document.querySelectorAll('[data-i18n-title]').forEach(e=>{e.title=T[l][e.dataset.i18nTitle]||''});
  document.querySelectorAll('.role').forEach(e=>{e.textContent=T[l][e.dataset.role+'_role']||e.dataset.role});
- document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l));
- document.title=T[l].title;try{localStorage.setItem('mtc-lang',l)}catch(e){}}
-let l='en';try{l=localStorage.getItem('mtc-lang')||((navigator.language||'').startsWith('es')?'es':'en')}catch(e){}
-document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>setLang(b.dataset.l));setLang(l);
+ {const b=document.querySelector('.lan'),o=l==='es'?'en':'es';b.dataset.l=o;b.lang=o;b.textContent=o==='es'?'Español':'English'}
+ document.title=T[l].title;try{localStorage.setItem('ma-lang',l)}catch(e){}}
+let l=(navigator.language||'').startsWith('es')?'es':'en';try{const v=localStorage.getItem('ma-lang');if(v==='es'||v==='en')l=v}catch(e){}
+document.querySelector('.lan').onclick=e=>setLang(e.currentTarget.dataset.l);setLang(l);
 """
 
 
@@ -254,9 +263,13 @@ def build_html(clusters, mts):
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Megatrends Cards · Sources</title>
 <meta name="description" content="Open data behind Megatrends Cards: 30 megatrends in 6 clusters, with indicators, sources and evidence.">
+<meta name="theme-color" content="#ECECEC">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="96x96" href="/icons/favicon-96.png">
+<link rel="canonical" href="https://megatrends.cards/fuentes/">
 <style>{CSS}</style></head>
-<body data-lang="en"><div class="wrap">
-<div class="top"><span class="logo">MTC</span><div class="lang"><button data-l="en">EN</button> <button data-l="es">ES</button></div></div>
+<body data-lang="en"><header class="hd"><div class="w"><a class="lg" href="/" aria-label="Megatrends Cards">{LOGO}<span>MEGATRENDS CARDS</span></a><button type="button" class="lan"></button></div></header>
+<div class="wrap"><a class="back" href="/" data-i18n="back"></a>
 <h1 data-i18n="title"></h1>
 <p class="lead" data-i18n="lead"></p>
 <p class="meta">30 · 6 · {nrefs} refs · <span data-i18n="verified"></span>: {nver}/{nrefs} · <span data-i18n="updated"></span> {today} · <a href="{REPO_URL}">GitHub</a> · <a href="megatrends.json">JSON</a></p>

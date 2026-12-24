@@ -7,6 +7,15 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ---
 
+## 24-12-2026 · auditoría externa, bloque 2
+
+- `data` Cada «Mundo» de las páginas de país y del MT Quiz lleva su año. Se quitan del código las frases de carga con cifras viejas (no llegaban a verse).
+- `design` Láminas de cada carta: botón de pausa y más tiempo de lectura (280 ms por palabra, sin máximo). Si el dispositivo pide menos movimiento, empiezan en pausa.
+- `code` El buscador encuentra también por definición, contexto, indicador y sinónimos, en español e inglés: hambre, guerra, inflación, ChatGPT…
+- `code` Idioma de entrada: español si el navegador está en español; si no, inglés. Título y descripción en el idioma activo, y un título por página.
+- `code` Accesibilidad: foco visible y limpio, «Compartir» fuera del enlace de cada carta y textos con contraste de 4,5 o más.
+- `design` `/fuentes/`: la cabecera, la tipografía y el icono de las páginas fijas, y enlace para volver a las cartas. Sin los enlaces a Undermind.
+
 ## 24-12-2026 · corrección urgente
 
 - `hotfix` La página de cada país no se dibujaba desde la entrega anterior (una función nueva tapaba la librería del globo). Corregido.
