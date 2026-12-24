@@ -10,10 +10,11 @@ question:
   en: Will we live more years, or more years sick?
   es: ¿Viviremos más años, o más años enfermos?
 image:
-  en: 'A zip promises a “PERFECT MATCH”: one side reads “LIFE · 73.3” and the other “HEALTHY LIFE · 62.8”.
-    In the animation, the slider tries to close it three times and jams, because the two sides don’t fit.
-    On average, the gap represents more than ten years of full health lost to illness or disability, adjusted
-    for severity.'
+  en: 'A zip carries the words “PERFECT MATCH”. Its two sides should fit together, but they don’t measure
+    the same. One side reads “LIFE · 73.3”: it is average life expectancy in the world. The other reads
+    “HEALTHY LIFE · 62.8”: it is that average after subtracting the weight of illness and disability.
+    The zip pull tries to close it three times and jams every time. The difference, a little over ten
+    years, is what poor health takes, on average, from life.'
   es: 'Una cremallera lleva impresa la frase «Combinación perfecta». Sus dos lados deberían encajar, pero
     no miden lo mismo. De un lado dice «Vida: 73,3»: es la esperanza de vida promedio en el mundo. Del
     otro, «Vida saludable: 62,8»: es ese promedio después de descontar el peso de las enfermedades y discapacidades.
@@ -47,9 +48,10 @@ why_it_matters:
     como diabetes, cáncer o demencia, y sistemas de salud bajo presión.'
 what_it_measures:
   en: Life expectancy at birth estimates how long a newborn would live at current mortality rates. Healthy
-    life expectancy expresses those years in terms of full health.
+    life expectancy starts from that average and subtracts the weight of illness and disability.
   es: La esperanza de vida al nacer estima cuántos años viviría un recién nacido con las tasas de mortalidad
-    actuales. La esperanza de vida saludable parte de ese promedio y descuenta el peso de las enfermedades y discapacidades.
+    actuales. La esperanza de vida saludable parte de ese promedio y descuenta el peso de las enfermedades
+    y discapacidades.
 how_to_read:
   en: It summarises today’s mortality; it doesn’t predict anyone’s life, and it doesn’t separate healthy
     years from years with illness.

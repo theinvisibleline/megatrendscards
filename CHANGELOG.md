@@ -7,6 +7,14 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ---
 
+## 2026-12-24 · Sitio y audios dicen lo mismo
+
+- `content` «La imagen»: textos nuevos en español e inglés en MT10–MT15, MT18–MT20 y MT29; en inglés en MT09; en español en MT23. MT16: «el plástico», no «la película».
+- `content` MT25: la pregunta pasa a «¿Qué precio tiene comerciar solo entre aliados estratégicos?» / «What is the price of trading only among strategic allies?». Ficha, página y PDF.
+- `content` MT09 (EN): «Healthy life expectancy starts from that average and subtracts the weight of illness and disability». Ficha, página y PDF.
+- `data` Los YAML de MT02, MT08 y MT16 tenían textos anteriores a los del sitio; ahora coinciden.
+- *EN: image descriptions and the MT25 question now match the audio scripts.*
+
 ## 24-12-2026 · Auditoría externa, decisión C: rótulos de Fuerzas
 
 - «Lo empuja hacia arriba / abajo» pasa a «Acelera la tendencia / La frena» («Drives the trend / Holds it back»), porque las listas hablan de la tendencia y no de la cifra. En MT30, que no tiene una sola dirección, «Refuerza la confianza / La debilita» («Builds trust / Erodes it»).

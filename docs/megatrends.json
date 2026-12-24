@@ -1129,12 +1129,12 @@
       "es": "Escaños no es poder: no mide ministerios, liderazgo ni resultados de las políticas. Es la cara más visible del cambio."
      },
      "limitation": {
-      "en": "Seats are not power: the figure doesn’t measure influence, cabinet posts or policies. Labour-market participation is another dimension.",
-      "es": "Escaños no es poder: no mide influencia, gabinete ni políticas. La participación laboral es otra dimensión."
+      "en": "Seats are not power: the figure doesn’t measure influence, cabinet posts or policies. Labour-market participation is another dimension. Gallup asks whether one’s own area is a good place for gay and lesbian people to live, not whether the respondent accepts them. The figures on transgender people come from surveys in 23 countries, not from a global sample.",
+      "es": "Escaños no es poder: no mide influencia, gabinete ni políticas. La participación laboral es otra dimensión. Gallup pregunta si la propia zona es un buen lugar para vivir para gais y lesbianas, no si la persona los acepta. Las cifras sobre personas trans vienen de encuestas en 23 países, no de una muestra mundial."
      },
      "situation": {
-      "en": "Women hold 27.5% of parliamentary seats worldwide (IPU, January 2026), five points more than in 2016, but in the past year the gain was just 0.3 points. In 2024, women outnumbered men in higher education worldwide, but the pay gap, unpaid care work and representation in power change slowly. In 2000, no jurisdiction allowed same-sex marriage; by June 2025, 39 did, according to Pew. Yet in May 2026, 65 UN member states criminalised consensual same-sex sexual acts, and in many countries changing the gender marker on official documents still requires a medical diagnosis or surgery.",
-      "es": "Las mujeres ocupan el 27,5 % de los escaños parlamentarios del mundo (UIP, enero de 2026), cinco puntos más que en 2016, pero en el último año el avance fue de apenas 0,3 puntos. En 2024 había más mujeres que hombres en la educación superior a escala mundial, pero la brecha salarial, el trabajo de cuidados no pagado y la representación en el poder cambian despacio. En 2000 ninguna jurisdicción permitía el matrimonio entre personas del mismo sexo; en junio de 2025 ya lo permitían 39, según Pew. Pero en mayo de 2026, 65 Estados miembros de la ONU penalizaban los actos sexuales consentidos entre personas del mismo sexo, y en muchos países cambiar el género en los documentos todavía exige un diagnóstico médico o una intervención quirúrgica."
+      "en": "Women hold 27.5% of parliamentary seats worldwide (IPU, January 2026), five points more than in 2016, but in the past year the gain was just 0.3 points. In 2024, women outnumbered men in higher education worldwide, but the pay gap, unpaid care work and representation in power change slowly. In 2000, no jurisdiction allowed same-sex marriage; by June 2025, 39 did, according to Pew. Yet in May 2026, 65 UN member states criminalised consensual same-sex sexual acts, and in many countries changing the gender marker on official documents still requires a medical diagnosis or surgery. In 2025, across 120 countries, a median of 40% said their city or area was a good place for gay and lesbian people to live, and 44% said it was not; in 2007 the figure was 23% (Gallup). The gap between regions is huge: 84% in North America, 12% in sub-Saharan Africa and 5% in the former Soviet Union. On transgender people, across 23 countries surveyed by Ipsos in 2025, 71% supported protecting them from discrimination in employment, housing and access to businesses, but only 22% supported trans athletes competing based on their gender identity, ten points fewer than in 2021. And acceptance doesn’t follow the same order everywhere: a 23-country study found that most Western countries accept gay and lesbian people more than transgender people, while in most non-Western countries the reverse is true (Napier, 2025).",
+      "es": "Las mujeres ocupan el 27,5 % de los escaños parlamentarios del mundo (UIP, enero de 2026), cinco puntos más que en 2016, pero en el último año el avance fue de apenas 0,3 puntos. En 2024 había más mujeres que hombres en la educación superior a escala mundial, pero la brecha salarial, el trabajo de cuidados no pagado y la representación en el poder cambian despacio. En 2000 ninguna jurisdicción permitía el matrimonio entre personas del mismo sexo; en junio de 2025 ya lo permitían 39, según Pew. Pero en mayo de 2026, 65 Estados miembros de la ONU penalizaban los actos sexuales consentidos entre personas del mismo sexo, y en muchos países cambiar el género en los documentos todavía exige un diagnóstico médico o una intervención quirúrgica. En 2025, en 120 países, una mediana del 40 % decía que su ciudad o zona era un buen lugar para vivir para gais y lesbianas, y un 44 % decía que no; en 2007 era el 23 % (Gallup). La brecha entre regiones es enorme: 84 % en Norteamérica, 12 % en África subsahariana y 5 % en la antigua Unión Soviética. Sobre las personas trans, en 23 países encuestados por Ipsos en 2025, el 71 % apoyaba protegerlas de la discriminación en el empleo, la vivienda y los comercios, pero solo el 22 % apoyaba que las atletas trans compitieran según su identidad de género, diez puntos menos que en 2021. Y la aceptación no sigue el mismo orden en todas partes: un estudio en 23 países encontró que en la mayoría de los países occidentales se acepta más a gais y lesbianas que a personas trans, y en la mayoría de los no occidentales, al revés (Napier, 2025)."
      },
      "accelerators": {
       "en": [
@@ -1260,7 +1260,7 @@
       "es": "¿Viviremos más años, o más años enfermos?"
      },
      "image": {
-      "en": "A zip promises a “PERFECT MATCH”: one side reads “LIFE · 73.3” and the other “HEALTHY LIFE · 62.8”. In the animation, the slider tries to close it three times and jams, because the two sides don’t fit. On average, the gap represents more than ten years of full health lost to illness or disability, adjusted for severity.",
+      "en": "A zip carries the words “PERFECT MATCH”. Its two sides should fit together, but they don’t measure the same. One side reads “LIFE · 73.3”: it is average life expectancy in the world. The other reads “HEALTHY LIFE · 62.8”: it is that average after subtracting the weight of illness and disability. The zip pull tries to close it three times and jams every time. The difference, a little over ten years, is what poor health takes, on average, from life.",
       "es": "Una cremallera lleva impresa la frase «Combinación perfecta». Sus dos lados deberían encajar, pero no miden lo mismo. De un lado dice «Vida: 73,3»: es la esperanza de vida promedio en el mundo. Del otro, «Vida saludable: 62,8»: es ese promedio después de descontar el peso de las enfermedades y discapacidades. El tirador intenta cerrarla tres veces y siempre se traba. La diferencia, de poco más de diez años, es lo que la mala salud le resta, en promedio, a la vida."
      },
      "highlight": {
@@ -1290,7 +1290,7 @@
       "es": "Ahora la carga se desplaza: menos muertes por infecciones, más años vividos con enfermedades crónicas como diabetes, cáncer o demencia, y sistemas de salud bajo presión."
      },
      "what_it_measures": {
-      "en": "Life expectancy at birth estimates how long a newborn would live at current mortality rates. Healthy life expectancy expresses those years in terms of full health.",
+      "en": "Life expectancy at birth estimates how long a newborn would live at current mortality rates. Healthy life expectancy starts from that average and subtracts the weight of illness and disability.",
       "es": "La esperanza de vida al nacer estima cuántos años viviría un recién nacido con las tasas de mortalidad actuales. La esperanza de vida saludable parte de ese promedio y descuenta el peso de las enfermedades y discapacidades."
      },
      "how_to_read": {
@@ -1423,8 +1423,8 @@
       "es": "¿Cómo viviremos en ciudades cada vez más pobladas?"
      },
      "image": {
-      "en": "An impeccably designed matchbox advertises “LUXURY CITY LIVING”. In the animation, the drawer slides out to reveal dozens of tightly packed matches, without a gap, and one lying crosswise that arrived and didn’t fit. It is the promise of the big city seen from the inside.",
-      "es": "Una caja de fósforos de diseño impecable anuncia «LUXURY CITY LIVING». En la animación, el cajón sale y deja ver decenas de fósforos apretados, sin un hueco, y uno atravesado que llegó y no cupo. Es la promesa de la gran ciudad vista desde dentro."
+      "en": "An impeccably designed matchbox is printed with the words “LUXURY CITY LIVING”. When the drawer slides open, dozens of matches appear, packed without a single gap. And one lies crosswise on top: it arrived and didn’t fit. This is what the promise of the big city looks like from the inside.",
+      "es": "Una caja de fósforos de diseño impecable lleva impresa la frase «Vida de lujo en la ciudad». Al abrirse el cajón, aparecen decenas de fósforos apretados, sin un solo hueco. Y hay uno atravesado encima: llegó y no cupo. Así se ve por dentro la promesa de la gran ciudad."
      },
      "highlight": {
       "en": "The city promises opportunities, and often delivers them. But when it grows faster than housing and services, the luxury on the label turns into overcrowding, and the last to arrive don’t fit.",
@@ -1585,8 +1585,8 @@
       "es": "¿Elegimos dónde vivir o nos toca?"
      },
      "image": {
-      "en": "A gleaming white claw machine is full of passports from invented countries, each with the word “passport” in a different language. The screen promises “CHANCE OF A LIFETIME” in six languages and a sticker on the glass recalls the eligibility conditions, but the claw goes down and comes back up empty. Where you are born looks more like luck than a choice.",
-      "es": "Una máquina de garra, blanca y reluciente, está llena de pasaportes de países inventados, cada uno con la palabra «pasaporte» en un idioma distinto. La pantalla promete «CHANCE OF A LIFETIME» en seis idiomas y una pegatina en el cristal recuerda las condiciones de elegibilidad, pero la garra baja y sube vacía. Dónde se nace se parece más a la suerte que a una elección."
+      "en": "A gleaming white claw machine is full of passports from invented countries. Each one has the word “passport” written in a different language. The screen reads “CHANCE OF A LIFETIME” in six languages. And a sticker on the glass recalls that there are conditions for taking part. The claw goes down and comes back up empty. Where you are born looks more like luck than a choice.",
+      "es": "Una máquina de garra, blanca y reluciente, está llena de pasaportes de países inventados. Cada uno lleva escrita la palabra «pasaporte» en un idioma distinto. En la pantalla se lee, en seis idiomas, «La oportunidad de tu vida». Y una pegatina en el cristal recuerda que hay condiciones para participar. La garra baja y sube vacía. El lugar donde naces se parece más a la suerte que a una elección."
      },
      "highlight": {
       "en": "Almost nobody chooses where to be born, and that chance decides much of the opportunity in a life. Migrating is trying to change that luck in a world where borders open for some and close for others.",
@@ -1776,8 +1776,8 @@
       "es": "¿Qué merece la pena aprender?"
      },
      "image": {
-      "en": "A minimalist white calculator in which every key is “=”. Results appear on the screen one after another, without anyone pressing anything and without an operation ever being shown. Answers are plentiful; what is scarce is knowing what to ask.",
-      "es": "Una calculadora blanca y minimalista en la que todas las teclas son «=». En la pantalla aparecen resultados uno tras otro, sin que nadie pulse nada ni se vea nunca una operación. Las respuestas sobran; lo que escasea es saber qué preguntar."
+      "en": "A plain white calculator in which every key is the equals sign. Results appear on the screen, one after another, without anyone pressing anything and without an operation ever being shown. Answers are plentiful. What is scarce is knowing what to ask.",
+      "es": "Una calculadora blanca y sencilla en la que todas las teclas son el signo igual. En la pantalla aparecen resultados, uno tras otro, sin que nadie pulse nada y sin que se vea nunca una operación. Las respuestas abundan. Lo que escasea es saber qué preguntar."
      },
      "highlight": {
       "en": "It has never been so easy to get an answer. That is why it matters more than ever to know what to ask, to understand the answer and to decide what is worth learning when machines can answer almost everything.",
@@ -1949,8 +1949,8 @@
       "es": "¿Bastará con tener empleo para vivir?"
      },
      "image": {
-      "en": "An e-ink work badge reads “EMPLOYED” and “ACTIVE”, with worker number 008421. Below it, a battery marked “WELL-BEING” drains to the last bar, while the badge keeps saying everything is in order. Having a job doesn’t guarantee being well.",
-      "es": "Una credencial laboral de tinta electrónica dice «EMPLOYED» y «ACTIVE», con el número de trabajador 008421. Debajo, una batería marcada «WELL-BEING» se vacía hasta la última barra, mientras la credencial sigue diciendo que todo está en orden. Tener empleo no garantiza estar bien."
+      "en": "A work badge with an electronic ink screen reads “EMPLOYED” and “ACTIVE”, with worker number 008421. Below it, a battery marked “WELL-BEING” drains to the last bar, but the badge keeps saying everything is in order. Having a job doesn’t guarantee being well.",
+      "es": "Una credencial de trabajo con pantalla de tinta electrónica dice «Empleado» y «Activo», y lleva el número de trabajador 008421. Debajo, una batería marcada «Bienestar» se vacía hasta la última barra, pero la credencial sigue diciendo que todo está en orden. Tener empleo no garantiza estar bien."
      },
      "highlight": {
       "en": "More than half of working-age people have a job, and that share barely moves. What is changing is what having work means: whether it is enough to live on, whether it gives security and whether it leaves energy for anything else.",
@@ -2111,8 +2111,8 @@
       "es": "¿Podemos estar conectados sin estar siempre disponibles?"
      },
      "image": {
-      "en": "A white pillow embroidered with “SLEEP MODE” has a switch in the middle, but both positions read “ONLINE”. In the animation, the pillow breathes and the switch rocks from side to side without the green light ever going off. Even rest comes in connected mode.",
-      "es": "Una almohada blanca con «SLEEP MODE» bordado lleva un interruptor en el centro, pero sus dos posiciones dicen «ONLINE». En la animación, la almohada respira y la tecla bascula de un lado a otro sin que la luz verde se apague nunca. Hasta el descanso viene en modo conectado."
+      "en": "A white pillow has the words “SLEEP MODE” embroidered on it. In the middle there is a switch with two positions, but both say “ONLINE”. The pillow breathes, and the switch rocks from side to side, without the green light ever going off. Even rest comes in connected mode.",
+      "es": "Una almohada blanca lleva bordada la frase «Modo de descanso». En el centro tiene un interruptor con dos posiciones, pero las dos dicen «Conectado». La almohada respira, y la tecla bascula de un lado a otro, sin que la luz verde se apague nunca. Hasta el descanso viene en modo conectado."
      },
      "highlight": {
       "en": "More than three in four people use the internet and can be reached at any hour. The question is no longer just who gets connected, but whether we can disconnect when we want to.",
@@ -2272,8 +2272,8 @@
       "es": "¿Quién decide cuánto es suficiente?"
      },
      "image": {
-      "en": "A supermarket trolley is full, not of products, but of what it takes to make them: iron ore, limestone, sand, wood, cotton and coal. On the handle, a screen tracks the annual material footprint per person, and in the animation it climbs from 9,000 to 13,800 kilos. It doesn’t criticise the wish to live better: it shows the part of the shopping we never see.",
-      "es": "Un carrito de supermercado lleno, pero no de productos, sino de lo que hace falta para fabricarlos: mineral de hierro, caliza, arena, madera, algodón y carbón. En el manillar, una pantalla lleva la cuenta de la huella material anual por persona, y en la animación sube de 9.000 a 13.800 kilos. No critica el deseo de vivir mejor: muestra la parte de la compra que nunca vemos."
+      "en": "A full supermarket trolley, not full of products, but of what it takes to make them: iron ore, limestone, sand, wood, cotton and coal. On the handle, a screen shows the material footprint: the weight of all the raw materials used each year for what one person consumes. And it climbs from 9,000 to 13,800 kilos. It doesn’t criticise the wish to live better: it shows the part of the shopping we never see.",
+      "es": "Un carrito de supermercado lleno, pero no de productos, sino de lo que hace falta para fabricarlos: mineral de hierro, caliza, arena, madera, algodón y carbón. En el manillar, una pantalla muestra la huella material: el peso de todas las materias primas que se usan al año para lo que consume una persona. Y sube de 9.000 a 13.800 kilos. No critica el deseo de vivir mejor: muestra la parte de la compra que nunca vemos."
      },
      "highlight": {
       "en": "What we buy weighs far more than what we can see. The question is not whether people have a right to live better, but how much a good life can weigh and who decides where the limit lies.",
@@ -2445,8 +2445,8 @@
       "es": "¿Con quién contamos cuando vivimos solos?"
      },
      "image": {
-      "en": "A single-serving microwave lasagne with a “SERVES 1” sleeve and a lit birthday candle in the middle. In the animation, steam fogs the film and the flame goes out by itself, without anyone blowing. It is a celebration nobody shares.",
-      "es": "Una lasaña de microondas para una persona, con la faja «SERVES 1» y una vela de cumpleaños encendida en el centro. En la animación, el vapor empaña la película y la llama se apaga sola, sin que nadie sople. Es una celebración que nadie comparte."
+      "en": "A single-serving microwave lasagne with a “SERVES 1” sleeve and a lit birthday candle in the middle. In the animation, steam fogs the plastic and the flame goes out by itself, without anyone blowing. It is a celebration nobody shares.",
+      "es": "Una lasaña de microondas para una persona, con un papel pegado al paquete que dice «Para uno» y una vela de cumpleaños encendida en el centro. En la animación, el vapor empaña el plástico que cubre la lasaña y la llama se apaga sola, sin que nadie sople. Es una celebración que nadie comparte."
      },
      "highlight": {
       "en": "Living alone can be a choice and a freedom. The problem begins when there is nobody to count on: loneliness is now a public health issue, not just a private matter.",
@@ -2471,8 +2471,8 @@
       "es": "Los hogares se achican en casi todo el mundo: menos hijos, parejas más tardías, vidas más largas. Más gente vive sola, y aparecen nuevas formas de familia y convivencia."
      },
      "why_it_matters": {
-      "en": "Living alone is not being lonely, but both matter: according to the WHO, one in six people in the world feels lonely, and in low-income countries the share is more than twice that in high-income countries. In Switzerland, 38% of households consisted of one person in 2018; in Cambodia, the latest figure in the same series was 3.4% in 2014.",
-      "es": "Vivir solo no es estar solo, pero ambas cosas importan: según la OMS, una de cada seis personas en el mundo se siente sola, y en los países de ingreso bajo la proporción es más del doble que en los de ingreso alto. En Suiza, el 38 % de los hogares eran unipersonales en 2018; en Camboya, el último dato de la misma serie era del 3,4 % en 2014."
+      "en": "Living alone is not being lonely, but both matter: according to the WHO, one in six people in the world feels lonely, and in low-income countries the share is more than twice that in high-income countries. In Switzerland, 37% of households were one-person households in 2023 (Federal Statistical Office); in Cambodia, the latest figure in the map’s series is 3.4%, from 2014.",
+      "es": "Vivir solo no es estar solo, pero ambas cosas importan: según la OMS, una de cada seis personas en el mundo se siente sola, y en los países de ingreso bajo la proporción es más del doble que en los de ingreso alto. En Suiza, el 37 % de los hogares eran unipersonales en 2023 (Oficina Federal de Estadística); en Camboya, el último dato de la serie del mapa es del 3,4 % en 2014."
      },
      "what_it_measures": {
       "en": "The percentage of households made up of a single person, based on each country’s censuses and surveys.",
@@ -2483,12 +2483,12 @@
       "es": "Vivir solo, sentirse solo y no tener apoyo son cosas distintas. El año de referencia varía entre países."
      },
      "limitation": {
-      "en": "Living alone, feeling lonely and lacking support are different things. The data come from censuses and surveys conducted in different years, up to 2018.",
-      "es": "Vivir solo, sentirse solo y no tener apoyo son cosas distintas. Los datos provienen de censos y encuestas de distintos años, hasta 2018."
+      "en": "Living alone, feeling lonely and lacking support are different things. Country data come from censuses and surveys from different years. The map’s series (Our World in Data) ends in 2018 and has not been updated since 2019: censuses are taken every ten years and compiling them takes time. More recent official figures exist, such as Switzerland’s (2023) or Eurostat’s (2025), but they are not on the map and their definitions may differ.",
+      "es": "Vivir solo, sentirse solo y no tener apoyo son cosas distintas. Los datos por país vienen de censos y encuestas de años distintos. La serie del mapa (Our World in Data) llega hasta 2018 y no se actualiza desde 2019: los censos se hacen cada diez años y reunirlos lleva tiempo. Hay cifras oficiales más recientes, como las de Suiza (2023) o Eurostat (2025), pero no están en el mapa y sus definiciones pueden diferir."
      },
      "situation": {
-      "en": "One-person households grew in 53 of the 75 countries studied, including every European one; in others, such as China and India, they declined (data from 1960 to 2019); in 2018, more than four in ten households in Norway, Denmark, Finland and Sweden were one-person households. Living alone is not the same as being lonely, but loneliness takes its toll: the WHO estimates that one in six people feels lonely and links it to more than 870,000 deaths a year. New and different households are forming: small families, couples without children, chosen living arrangements.",
-      "es": "Los hogares de una sola persona crecieron en 53 de los 75 países estudiados, incluidos todos los europeos; en otros, como China e India, bajaron (datos de 1960 a 2019); en 2018, más de cuatro de cada diez hogares eran unipersonales en Noruega, Dinamarca, Finlandia y Suecia. Vivir solo no es lo mismo que estar solo, pero la soledad pesa: la OMS estima que una de cada seis personas se siente sola y la vincula con más de 870.000 muertes al año. Se forman hogares nuevos y distintos: familias pequeñas, parejas sin hijos, convivencias elegidas."
+      "en": "One-person households grew in 53 of the 75 countries studied, including every European one; in others, such as China and India, they declined (data from 1960 to 2019). In 2018, more than four in ten households in Norway, Denmark, Finland and Sweden were one-person households; in 2025, nearly half of Finland’s households (47.9%) were a single adult without children (Eurostat). Living alone is not the same as being lonely, but loneliness takes its toll: the WHO estimates that one in six people feels lonely and links it to more than 870,000 deaths a year. New and different households are forming: small families, couples without children, chosen living arrangements.",
+      "es": "Los hogares de una sola persona crecieron en 53 de los 75 países estudiados, incluidos todos los europeos; en otros, como China e India, bajaron (datos de 1960 a 2019). En 2018, más de cuatro de cada diez hogares eran unipersonales en Noruega, Dinamarca, Finlandia y Suecia; en 2025, casi la mitad de los hogares de Finlandia (47,9 %) eran de un solo adulto sin hijos (Eurostat). Vivir solo no es lo mismo que estar solo, pero la soledad pesa: la OMS estima que una de cada seis personas se siente sola y la vincula con más de 870.000 muertes al año. Se forman hogares nuevos y distintos: familias pequeñas, parejas sin hijos, convivencias elegidas."
      },
      "accelerators": {
       "en": [
@@ -2649,8 +2649,8 @@
       "es": "¿Qué tan rápido podemos dejar atrás el carbón, el petróleo y el gas?"
      },
      "image": {
-      "en": "A light bulb filled with oil carries a proud label: “↑ NOW 34% GREEN”. In the animation, the oil level falls a little and the filament glows brighter, but the black is still there. Renewables are growing, but fossil fuels still generate more than half of the world’s electricity.",
-      "es": "Una bombilla llena de petróleo lleva una etiqueta orgullosa: «↑ NOW 34% GREEN». En la animación, el petróleo baja un poco y el filamento brilla más, pero el negro sigue ahí. Las renovables crecen, pero los combustibles fósiles aún generan más de la mitad de la electricidad del mundo."
+      "en": "A light bulb filled with oil carries a proud label: “↑ NOW 34% GREEN”. In the animation, the oil level falls a little and the filament glows brighter, but the oil is still there. Renewables are growing, but fossil fuels still generate more than half of the world’s electricity.",
+      "es": "Una bombilla llena de petróleo lleva una etiqueta orgullosa: «↑ NOW 34% GREEN». En la animación, el petróleo baja un poco y el filamento brilla más, pero el petróleo sigue ahí. Las renovables crecen, pero los combustibles fósiles aún generan más de la mitad de la electricidad del mundo."
      },
      "highlight": {
       "en": "For the first time in a century, renewables produce more electricity than coal. But demand keeps growing and fossil fuels still generate more than half of the world’s electricity: the question is not whether the transition is moving, but whether it is moving in time.",
@@ -2993,8 +2993,8 @@
       "es": "¿Para quién trabajan tus datos?"
      },
      "image": {
-      "en": "A honey dispenser like the ones on a hotel buffet: a honeycomb in a steel stand lets a thread of honey fall into a jar labelled “PURE INSIGHT · 100% USER GENERATED”. In the animation, the jar slowly fills. Something valuable, made by countless invisible hands, bottled by someone else.",
-      "es": "Un dispensador de miel como los de un bufé de hotel: un panal en un soporte de acero deja caer un hilo de miel en un frasco con la etiqueta «PURE INSIGHT · 100% USER GENERATED». En la animación, el frasco se va llenando poco a poco. Algo valioso, hecho por innumerables manos invisibles, que embotella otro."
+      "en": "A honey dispenser, like the ones on a hotel buffet. At the top, on a steel stand, a honeycomb lets a thread of honey fall into a jar. The jar’s label reads “PURE INSIGHT · 100% USER GENERATED”. The honey is data: something valuable that millions of people make almost without noticing, and that someone else bottles.",
+      "es": "Un dispensador de miel, como los de un bufé de hotel. Arriba, en un soporte de acero, un panal deja caer un hilo de miel dentro de un frasco. La etiqueta del frasco dice: «Conocimiento puro. 100 % generado por usuarios». La miel son los datos: algo valioso que hacen millones de personas casi sin notarlo y que envasa otro."
      },
      "highlight": {
       "en": "Data are like honey: they nourish and produce real knowledge, but millions of people make them without knowing it, and whoever holds the jar bottles them. The question is not whether data are useful, but whom they serve.",
@@ -3154,8 +3154,8 @@
       "es": "¿Quién decide qué se edita y quién se beneficia?"
      },
      "image": {
-      "en": "An aubergine has a steel slider built into its skin, “CUSTOM SETTINGS”, and a holographic label: “GENE-EDITED · PATENTED · LOT 019”. In the animation, the slider moves up and the purple becomes deeper and glossier, like an optimised feature. Life can be adjusted, and what is adjusted has an owner.",
-      "es": "Una berenjena tiene integrado en la piel un selector de acero, «CUSTOM SETTINGS», y una etiqueta holográfica: «GENE-EDITED · PATENTED · LOT 019». En la animación, el selector sube y el morado se vuelve más profundo y brillante, como una característica optimizada. La vida se puede ajustar, y lo ajustado tiene dueño."
+      "en": "An aubergine has a steel slider built into its skin, like the ones on an appliance. The slider reads “CUSTOM SETTINGS”. The aubergine also has a shiny label: “GENE-EDITED · PATENTED · LOT 019”. The slider moves up, and the purple becomes deeper and glossier. Life can be adjusted. And what is adjusted has an owner.",
+      "es": "Una berenjena trae, metido en la piel, un selector deslizante de acero, como los de un aparato. El selector dice «Ajustes a medida». La berenjena lleva además una etiqueta brillante: «Editada genéticamente. Patentada. Lote 019». El selector sube, y el morado se vuelve más intenso y brillante. La vida se puede ajustar. Y lo ajustado tiene dueño."
      },
      "highlight": {
       "en": "Editing life is no longer science fiction: it cures diseases, improves crops and makes materials. But every advance brings the same question: who decides what gets changed, within what limits, and who keeps the benefit.",
@@ -3328,8 +3328,8 @@
       "es": "¿De quién es el cielo?"
      },
      "image": {
-      "en": "A red ticket dispenser reads “FIRST COME, FIRST SERVED”; above it, the screen shows “NOW SERVING 4510” and a strip of “ORBIT SLOT” tickets comes out of the slot. In the animation, one ticket after another is torn off, faster and faster, and the counter climbs. Orbit is handed out like the queue at the supermarket counter: first served is whoever can pay for the rocket.",
-      "es": "Un dispensador de turnos rojo dice «FIRST COME, FIRST SERVED»; arriba, la pantalla marca «NOW SERVING 4510» y de la ranura sale una tira de tickets «ORBIT SLOT». En la animación se arranca un ticket tras otro, cada vez más rápido, y el contador sube. La órbita se reparte como la fila del supermercado: llega primero quien puede pagar el cohete."
+      "en": "A red ticket dispenser, like the ones for a service queue, has a sign that says “FIRST COME, FIRST SERVED”. Above it, a screen shows “NOW SERVING 4510”. And out of the slot comes a strip of tickets that read “ORBIT SLOT”. One ticket after another is torn off, faster and faster, and the counter climbs. The space around the Earth is shared out like a queue: first served is whoever can pay for the rocket.",
+      "es": "Un dispensador de turnos rojo, como los de una fila de atención, tiene un letrero que dice «Por orden de llegada». Encima, una pantalla marca «Atendiendo al número 4510». Y de la ranura sale una tira de tiquetes que dicen «Turno en órbita». Se arranca un tiquete tras otro, cada vez más rápido, y el contador sube. El espacio alrededor de la Tierra se reparte como una fila: llega primero quien puede pagar el cohete."
      },
      "highlight": {
       "en": "The sky above us is filling up fast. International rules are already in place, but those who can launch thousands of satellites have a head start. What is at stake is not only business, but a space that belongs to everyone and could become unusable.",
@@ -3850,7 +3850,7 @@
      },
      "image": {
       "en": "A power strip promises “POWER FOR ALL”, but a silver “PRIORITY ACCESS” block takes up seven of its ten sockets. In the three that remain, a tower of cheap adapters piles up with a tangle of cables, and one is already burnt. “Power” means both electricity and influence: the strip promises both to everyone, but most of the sockets are reserved.",
-      "es": "Una regleta eléctrica promete «POWER FOR ALL», pero un bloque plateado de «PRIORITY ACCESS» ocupa siete de sus diez tomas. En las tres que quedan se amontona una torre de ladrones baratos con una maraña de cables, y uno ya está quemado. «Power» es energía y es poder: la regleta promete ambos para todos, pero la mayoría de las tomas están reservadas."
+      "es": "Una regleta eléctrica promete «Poder para todos». Pero un bloque plateado de «Acceso prioritario» ocupa siete de sus diez tomas. En las tres que quedan se amontona una torre de adaptadores baratos, con una maraña de cables, y uno ya está quemado. En inglés, «power» es electricidad, y también es poder. La regleta da electricidad y promete poder para todos, pero la mayoría de las tomas están reservadas."
      },
      "highlight": {
       "en": "A society can grow and, at the same time, concentrate almost all its wealth in very few hands. When that happens, access to energy, education or politics stops being for everyone, and the question is how much a democracy can take before it overheats.",
@@ -4195,16 +4195,16 @@
       "es": "Comercio y fragmentación"
      },
      "question": {
-      "en": "What is the price of trading among friends?",
-      "es": "¿Qué precio tiene comerciar entre amigos?"
+      "en": "What is the price of trading only among strategic allies?",
+      "es": "¿Qué precio tiene comerciar solo entre aliados estratégicos?"
      },
      "image": {
       "en": "A white running shoe reads “MADE IN THE WORLD”, but it is cut in two, right between “MADE IN” and “THE WORLD”. In the animation, the two halves slowly move apart and the phrase is left split. A product made by the whole world no longer fits in a divided world.",
       "es": "Una zapatilla blanca de correr lleva escrito «MADE IN THE WORLD», pero está cortada en dos, justo entre «MADE IN» y «THE WORLD». En la animación, las dos mitades se separan despacio hacia los lados y la frase queda partida. Un producto hecho por todo el mundo ya no cabe en un mundo dividido."
      },
      "highlight": {
-      "en": "For decades, trading with whoever produced most cheaply made everything more affordable. Now security and rivalry between powers push countries to buy from friendly nations, even if it costs more. The question is who pays that difference and what is lost when the world stops making things together.",
-      "es": "Durante décadas, comerciar con quien produjera más barato hizo todo más accesible. Ahora la seguridad y la rivalidad entre potencias empujan a comprar a los países amigos, aunque cueste más. La pregunta es quién paga esa diferencia y qué se pierde cuando el mundo deja de fabricar en conjunto."
+      "en": "For decades, trading with whoever produced most cheaply made everything more affordable. Now security and rivalry between powers push countries to buy from strategic allies, even if it costs more. The question is who pays that difference: the end consumer, companies or governments? And what is lost when the world stops making things together.",
+      "es": "Durante décadas, comerciar con quien produjera más barato hizo todo más accesible. Ahora la seguridad y la rivalidad entre potencias empujan a comprar a los aliados estratégicos, aunque cueste más. La pregunta es quién paga esa diferencia: ¿el consumidor final, las empresas o los gobiernos? Y qué se pierde cuando el mundo deja de fabricar en conjunto."
      },
      "definition": {
       "en": "Global trade is increasingly reorganising around geopolitical alliances.",
@@ -4915,8 +4915,8 @@
       "es": "¿Qué ocurre cuando hacer la guerra es cada vez más fácil?"
      },
      "image": {
-      "en": "A white and black consumer drone carries an orange sale sticker, “WAR — BUDGET EDITION”, and one propeller stained with dried blood. It used to cost four hundred ninety-nine dollars; now, one hundred ninety-nine. And the tag warns, with bitter irony, that the price does not include the casualties. War is sold like any other gadget, and ever cheaper.",
-      "es": "Un dron de consumo, blanco y negro, lleva una pegatina naranja de oferta, «WAR — BUDGET EDITION», y una hélice manchada de sangre seca. Antes costaba cuatrocientos noventa y nueve dólares; ahora, ciento noventa y nueve. Y la etiqueta advierte, con amarga ironía, que el precio no incluye a las víctimas. La guerra se vende como un aparato más, y cada vez más barata."
+      "en": "A white and black consumer drone carries an orange sale sticker, “WAR — BUDGET EDITION”, and one propeller stained with dried blood. A tag with the price hangs from it. It used to cost four hundred and ninety-nine dollars; now, a hundred and ninety-nine. And the tag warns, with bitter irony, that casualties are not included in the price. War is sold like any other gadget, and ever cheaper.",
+      "es": "Un dron de consumo, blanco y negro, lleva una pegatina naranja de oferta, «WAR — BUDGET EDITION», y una hélice manchada de sangre seca. De él cuelga una etiqueta con el precio. Antes costaba cuatrocientos noventa y nueve dólares; ahora, ciento noventa y nueve. Y la etiqueta advierte, con amarga ironía, que el precio no incluye a las víctimas. La guerra se vende como un aparato más, y cada vez más barata."
      },
      "highlight": {
       "en": "When killing becomes cheap and remote, war is easier to start and harder to end. In 2025 organised violence left about 244,600 dead: the second bloodiest year since the Rwandan genocide in 1994 (Uppsala).",

@@ -1751,7 +1751,7 @@
     "f": "img/p23",
     "still": 1,
     "alt": [
-     "Regleta «POWER FOR ALL» con un bloque plateado «PRIORITY ACCESS» junto a una maraña de ladrones con una quemadura",
+     "Regleta «POWER FOR ALL» con un bloque plateado «PRIORITY ACCESS» junto a una maraña de adaptadores con una quemadura",
      "A \"POWER FOR ALL\" power strip with a silver \"PRIORITY ACCESS\" block next to a scorched tangle of adapters"
     ]
    },
@@ -1927,7 +1927,7 @@
     "def": "El comercio mundial se reorganiza cada vez más en torno a alianzas geopolíticas.",
     "val": "57 % del PIB",
     "valSub": "▼ −1 pts en 10 años · Mundo 2024 · Comercio",
-    "q": "¿Qué precio tiene comerciar entre amigos?",
+    "q": "¿Qué precio tiene comerciar solo entre aliados estratégicos?",
     "left": [
      [
       "Contexto",
@@ -3052,7 +3052,7 @@
      ],
      [
       "What it measures",
-      "Life expectancy at birth estimates how long a newborn would live at current mortality rates. Healthy life expectancy expresses those years in terms of full health."
+      "Life expectancy at birth estimates how long a newborn would live at current mortality rates. Healthy life expectancy starts from that average and subtracts the weight of illness and disability."
      ],
      [
       "How to read it",
@@ -4128,7 +4128,7 @@
     "f": "img/p23",
     "still": 1,
     "alt": [
-     "Regleta «POWER FOR ALL» con un bloque plateado «PRIORITY ACCESS» junto a una maraña de ladrones con una quemadura",
+     "Regleta «POWER FOR ALL» con un bloque plateado «PRIORITY ACCESS» junto a una maraña de adaptadores con una quemadura",
      "A \"POWER FOR ALL\" power strip with a silver \"PRIORITY ACCESS\" block next to a scorched tangle of adapters"
     ]
    },
@@ -4304,7 +4304,7 @@
     "def": "Global trade is increasingly reorganising around geopolitical alliances.",
     "val": "57 % of GDP",
     "valSub": "▼ −1 pts in 10 years · World 2024 · Trade",
-    "q": "What is the price of trading among friends?",
+    "q": "What is the price of trading only among strategic allies?",
     "left": [
      [
       "Context",

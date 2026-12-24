@@ -7,8 +7,8 @@ name:
   en: Trade and fragmentation
   es: Comercio y fragmentación
 question:
-  en: What is the price of trading among friends?
-  es: ¿Qué precio tiene comerciar entre amigos?
+  en: What is the price of trading only among strategic allies?
+  es: ¿Qué precio tiene comerciar solo entre aliados estratégicos?
 image:
   en: A white running shoe reads “MADE IN THE WORLD”, but it is cut in two, right between “MADE IN” and
     “THE WORLD”. In the animation, the two halves slowly move apart and the phrase is left split. A product
@@ -17,12 +17,14 @@ image:
     entre «MADE IN» y «THE WORLD». En la animación, las dos mitades se separan despacio hacia los lados
     y la frase queda partida. Un producto hecho por todo el mundo ya no cabe en un mundo dividido.
 highlight:
-  en: For decades, trading with whoever produced most cheaply made everything more affordable. Now security
-    and rivalry between powers push countries to buy from friendly nations, even if it costs more. The
-    question is who pays that difference and what is lost when the world stops making things together.
-  es: Durante décadas, comerciar con quien produjera más barato hizo todo más accesible. Ahora la seguridad
-    y la rivalidad entre potencias empujan a comprar a los países amigos, aunque cueste más. La pregunta
-    es quién paga esa diferencia y qué se pierde cuando el mundo deja de fabricar en conjunto.
+  en: 'For decades, trading with whoever produced most cheaply made everything more affordable. Now security
+    and rivalry between powers push countries to buy from strategic allies, even if it costs more. The
+    question is who pays that difference: the end consumer, companies or governments? And what is lost
+    when the world stops making things together.'
+  es: 'Durante décadas, comerciar con quien produjera más barato hizo todo más accesible. Ahora la seguridad
+    y la rivalidad entre potencias empujan a comprar a los aliados estratégicos, aunque cueste más. La
+    pregunta es quién paga esa diferencia: ¿el consumidor final, las empresas o los gobiernos? Y qué se
+    pierde cuando el mundo deja de fabricar en conjunto.'
 definition:
   en: Global trade is increasingly reorganising around geopolitical alliances.
   es: El comercio mundial se reorganiza cada vez más en torno a alianzas geopolíticas.
