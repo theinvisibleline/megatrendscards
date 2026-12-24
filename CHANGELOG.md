@@ -7,6 +7,10 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ---
 
+## 24-12-2026 · Glosario: «Horizonte»
+
+- La entrada ya no promete proyecciones a 2035 ni escenarios a 2100: el sitio muestra datos de hoy y el juego «Una vida en 2035» imagina el futuro. El dibujo de la entrada dice lo mismo.
+
 ## 24-12-2026 · Auditoría externa, decisiones D y F
 
 - Se retiran cuatro «promedios mundiales» que calculaba el estudio: hogares de una persona (MT16), deuda del gobierno central (MT22), ingreso del 10 % más rico (MT23) y confianza en el gobierno (MT30). En «Por país» se lee un país, con los años en que hay dato; en Países, esas filas no se comparan con el mundo ni entran en el recuento.
