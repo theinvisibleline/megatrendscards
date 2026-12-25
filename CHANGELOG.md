@@ -7,6 +7,12 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ---
 
+## 24-12-2026 · Tour de bienvenida
+
+- `diseño` En la primera visita, un tour de cuatro cartas cuenta qué es Megatrends Cards y termina en el aviso de privacidad, ahora una hoja inferior con el mismo texto. Sustituye el saludo de la intro y la tarjeta negra. Las demás visitas no cambian.
+- `código` `site/bienvenida.js`: sin librerías, y solo se descarga cuando hace falta. La tarjeta retirada queda en `archivo/portada/`.
+- *EN: first-time visitors get a four-card welcome tour, ending in the same privacy notice as a bottom sheet.*
+
 ## 24-12-2026 · Sitio y audios dicen lo mismo
 
 - `content` «La imagen»: textos nuevos en español e inglés en MT10–MT15, MT18–MT20 y MT29; en inglés en MT09; en español en MT23. MT16: «el plástico», no «la película».

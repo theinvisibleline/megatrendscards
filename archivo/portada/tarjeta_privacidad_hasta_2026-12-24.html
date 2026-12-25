@@ -1,0 +1,63 @@
+<div class="ck00" id="ck00" hidden role="dialog" aria-labelledby="ck00-h" aria-describedby="ck00-t">
+  <div class="ck00-top"><span class="ck00-k" id="ck00-k"></span><span class="ck00-logo" aria-hidden="true">MT<br>C▲</span></div>
+  <div class="ck00-msg"><h2 id="ck00-h"></h2><p id="ck00-t"></p><div class="ck00-hr"></div></div>
+  <button type="button" class="ck00-ok" id="ck00-ok"></button>
+  <div class="ck00-row"><a class="ck00-more" id="ck00-more" href="#privacidad"></a><span class="ck00-n">00</span></div>
+</div>
+<script id="ck00-js">
+/* Aviso de cookies · carta 00 (B2 v3). Sustituye la cápsula .ck. Se monta sobre la carta superior del mazo de la portada. */
+(function(){
+  var L=function(es,en){try{return LANG==='en'?en:es}catch(e){return (document.documentElement.lang==='en')?en:es}};
+  var el=document.getElementById('ck00'),cur=null,ttlEl=null,ttlHTML=null,tick=null,bound=false;
+  function seen(){try{return localStorage.getItem('ma-ck')==='1'}catch(e){return false}}
+  function markSeen(){try{localStorage.setItem('ma-ck','1')}catch(e){}}
+  function fill(){
+    document.getElementById('ck00-k').textContent=L('Antes de empezar','Before you start');
+    document.getElementById('ck00-h').innerHTML=L('Solo recordamos<br>lo justo.','We only remember<br>what’s needed.');
+    document.getElementById('ck00-t').textContent=L('Tu idioma y tu país, para que todo siga como lo dejaste. Se quedan en tu dispositivo. Sin rastreo ni publicidad.','Your language and country, so everything stays as you left it. They stay on your device. No tracking, no ads.');
+    document.getElementById('ck00-ok').textContent=L('Entendido','Got it');
+    document.getElementById('ck00-more').textContent=L('Qué guardamos →','What we store →');
+  }
+  /* carta superior del mazo de la portada: la .c3 con mayor z-index */
+  function front(){var h=document.getElementById('hv-A');if(!h||h.offsetParent===null||h.dataset.mode&&h.dataset.mode!=='pila')return null;
+    var W=innerWidth,best=null,bz=-1;h.querySelectorAll('.stg .c3').forEach(function(c){var r=c.getBoundingClientRect(),cx=r.left+r.width/2;if(cx<0||cx>W||r.width<40||getComputedStyle(c).opacity<.5)return;var z=parseInt(c.style.zIndex||getComputedStyle(c).zIndex)||0;if(z>bz){bz=z;best=c}});return best}
+  function place(top){
+    var host=el.offsetParent||el.parentNode,hr=host.getBoundingClientRect(),r=top.getBoundingClientRect();
+    /* 1 px de más por lado: el borde de la carta de debajo no asoma */
+    el.style.left=(r.left-hr.left-1)+'px';el.style.top=(r.top-hr.top-1)+'px';
+    el.style.width=(r.width+2)+'px';el.style.height=(r.height+2)+'px';
+  }
+  function follow(){if(el.hidden||el.classList.contains('ck00-out'))return;var t=front();if(!t){el.style.visibility='hidden';return}el.style.visibility='';cur=t;place(t)}
+  function discard(dir){
+    markSeen();window.__ck00On=false;document.body.classList.remove('ck00-on');clearInterval(tick);tick=null;removeEventListener('resize',follow);
+    if(ttlEl&&ttlHTML!==null)ttlEl.innerHTML=ttlHTML;
+    el.classList.remove('ck00-in');el.style.transform='none';void el.offsetWidth;el.classList.add('ck00-out');
+    el.style.transform='translate('+(dir*120)+'%,30px) rotate('+(dir*18)+'deg)';
+    setTimeout(function(){el.hidden=true;el.style.transform='';el.classList.remove('ck00-out');/* recorrido guiado retirado (20-12-2026): mtcTour queda en #tour-js sin llamarse */},620);
+  }
+  function bind(){if(bound)return;bound=true;
+    document.getElementById('ck00-ok').addEventListener('click',function(){discard(-1)});
+    document.getElementById('ck00-more').addEventListener('click',function(){markSeen();discard(-1)});
+    /* deslizar para descartar, como cualquier carta */
+    var x0=null,dx=0;
+    el.addEventListener('pointerdown',function(e){if(e.target.closest('button,a'))return;x0=e.clientX;dx=0;try{el.setPointerCapture(e.pointerId)}catch(_){}el.style.transition='none'});
+    el.addEventListener('pointermove',function(e){if(x0===null)return;dx=e.clientX-x0;el.style.transform='translateX('+dx+'px) rotate('+(dx/20)+'deg)'});
+    var up=function(){if(x0===null)return;x0=null;el.style.transition='';if(Math.abs(dx)>90)discard(dx<0?-1:1);else el.style.transform=''};
+    el.addEventListener('pointerup',up);el.addEventListener('pointercancel',up);
+  }
+  window.ck00Mount=function(top,ttl){
+    if(seen()||!top||!el.hidden)return;
+    fill();bind();cur=top;
+    ttlEl=ttl||null;ttlHTML=ttl?ttl.innerHTML:null;
+    if(ttl)ttl.innerHTML=L('Privacidad','Privacy')+'<small>MTC · 00</small>';
+    el.hidden=false;place(top);el.classList.add('ck00-in');window.__ck00On=true;document.body.classList.add('ck00-on');
+    addEventListener('resize',follow);tick=setInterval(follow,400);
+  };
+  /* montaje automático en la portada, cuando termina la carga y el mazo ya está repartido */
+  window.ck00Auto=function(){if(seen()||!el.hidden)return;var I=document.getElementById('intro');if(I&&!I.classList.contains('done'))return;
+    var t=front();if(t)ck00Mount(t,null)};
+  window.ck00Again=function(){try{localStorage.removeItem('ma-ck')}catch(e){}var h=(location.hash.slice(1)||'inicio').split('/')[0];
+    if(h!=='inicio')location.hash='inicio';setTimeout(function(){scrollTo(0,0);ck00Auto()},h!=='inicio'?700:60)};
+  addEventListener('hashchange',function(){setTimeout(ck00Auto,500)});
+})();
+</script>

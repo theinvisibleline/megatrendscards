@@ -2705,7 +2705,8 @@ html[data-theme=dia] .thm .i-sun,html[data-theme=noche] .thm .i-moon{display:non
 <script>(function(){
 /* Señal de carga. Todo ocurre en este aparato: no mide ni envía nada. */
 var I=document.getElementById('intro'),h=(location.hash.slice(1).toLowerCase()||'inicio').split('/')[0],home=h==='inicio',lg=window.__LG;
-I.classList.add(home?'full':'mini');
+var pri=(function(){try{return home&&!localStorage.getItem('ma-ck')}catch(e){return false}})();/* primera visita: solo el símbolo; el saludo es el tour */
+I.classList.add(home&&!pri?'full':'mini');
 var rm=matchMedia('(prefers-reduced-motion: reduce)').matches;if(rm)I.classList.add('rm');
 /* símbolo: tarjetita MT/C en canvas, bucle de 4,5 s (contorno → M T C → . = % ▲ ▼ → baja) */
 var cv=document.getElementById('in-cv'),SY=['.','=','%','up','dn'],CY=4.5,t0=performance.now(),raf=0;
@@ -2742,7 +2743,7 @@ en:[
 function mtcHi(lang){var d=new Date(),h=d.getHours(),day=d.getDay(),s;
  if(h<5){day=(day+6)%7;s=2}else s=h<12?0:h<19?1:2;
  return MTC_HI[lang==='en'?'en':'es'][day][s]}
-var HL=document.getElementById('in-hl'),hiTxt=(function(){try{return !localStorage.getItem('ma-ck')}catch(e){return false}})()?(lg==='en'?'Welcome to Megatrends Cards':'Bienvenido a Megatrends Cards'):mtcHi(lg),hiCard='<svg viewBox="0 0 16 22" aria-hidden="true"><rect x=".45" y=".45" width="15.1" height="21.1" rx="3.4" fill="none" stroke="currentColor" stroke-width=".8"/><g fill="currentColor"><text x="2.4" y="9.7">M</text><text x="9.1" y="9.7">T</text><text x="2.4" y="17.2">C</text><text class="sy" x="9.1" y="17.2">.</text><path class="tr" d=""/></g></svg>';
+var HL=document.getElementById('in-hl'),hiTxt=mtcHi(lg),hiCard='<svg viewBox="0 0 16 22" aria-hidden="true"><rect x=".45" y=".45" width="15.1" height="21.1" rx="3.4" fill="none" stroke="currentColor" stroke-width=".8"/><g fill="currentColor"><text x="2.4" y="9.7">M</text><text x="9.1" y="9.7">T</text><text x="2.4" y="17.2">C</text><text class="sy" x="9.1" y="17.2">.</text><path class="tr" d=""/></g></svg>';
 if(HL){HL.innerHTML='<div class="hl b">'+hiCard+'<span class="ph"></span></div><div class="hl t" aria-hidden="true">'+hiCard+'<span class="ph"></span></div>';HL.querySelectorAll('.ph').forEach(function(p){p.textContent=hiTxt})}
 var HSY=['.','=','%','up','dn','?','×'],hk=0,hiv=0;
 function hiSym(){var s=HSY[hk%HSY.length],tri=s==='up'?'M9.3 17L13.9 17L11.6 12.4Z':s==='dn'?'M9.3 12.4L13.9 12.4L11.6 17Z':'';if(!HL)return;
@@ -5038,73 +5039,37 @@ body.pg-dk .top:not(.xcov)::before{content:"";position:absolute;left:0;right:0;t
 .ck00.ck00-out{transition:transform .5s cubic-bezier(.4,0,.2,1),opacity .5s;opacity:0}
 @media (prefers-reduced-motion:reduce){.ck00.ck00-in{animation:none}.ck00.ck00-out{transition:opacity .2s}}
 </style>
-<div class="ck00" id="ck00" hidden role="dialog" aria-labelledby="ck00-h" aria-describedby="ck00-t">
-  <div class="ck00-top"><span class="ck00-k" id="ck00-k"></span><span class="ck00-logo" aria-hidden="true">MT<br>C▲</span></div>
-  <div class="ck00-msg"><h2 id="ck00-h"></h2><p id="ck00-t"></p><div class="ck00-hr"></div></div>
-  <button type="button" class="ck00-ok" id="ck00-ok"></button>
-  <div class="ck00-row"><a class="ck00-more" id="ck00-more" href="#privacidad"></a><span class="ck00-n">00</span></div>
-</div>
 <div class="ck00 pw00" id="pw00" hidden role="dialog" aria-labelledby="pw00-h" aria-describedby="pw00-t">
   <div class="ck00-top"><span class="ck00-k"></span><span class="ck00-logo" aria-hidden="true">MT<br>C▲</span></div>
   <div class="ck00-msg"><h2 id="pw00-h"></h2><p id="pw00-t"></p><ol class="pw00-st" hidden></ol><div class="ck00-hr"></div></div>
   <button type="button" class="ck00-ok"></button>
   <div class="ck00-row"><button type="button" class="pw00-no"></button><span class="ck00-n">00</span></div>
 </div>
-<script id="ck00-js">
-/* Aviso de cookies · carta 00 (B2 v3). Sustituye la cápsula .ck. Se monta sobre la carta superior del mazo de la portada. */
+<script id="bv-js">
+/* Bienvenida (24-12-2026): tour de 4 cartas y hoja de privacidad, en bienvenida.js. Sale en la primera visita a la portada, mientras no exista ma-ck. */
 (function(){
-  var L=function(es,en){try{return LANG==='en'?en:es}catch(e){return (document.documentElement.lang==='en')?en:es}};
-  var el=document.getElementById('ck00'),cur=null,ttlEl=null,ttlHTML=null,tick=null,bound=false;
-  function seen(){try{return localStorage.getItem('ma-ck')==='1'}catch(e){return false}}
-  function markSeen(){try{localStorage.setItem('ma-ck','1')}catch(e){}}
-  function fill(){
-    document.getElementById('ck00-k').textContent=L('Antes de empezar','Before you start');
-    document.getElementById('ck00-h').innerHTML=L('Solo recordamos<br>lo justo.','We only remember<br>what’s needed.');
-    document.getElementById('ck00-t').textContent=L('Tu idioma y tu país, para que todo siga como lo dejaste. Se quedan en tu dispositivo. Sin rastreo ni publicidad.','Your language and country, so everything stays as you left it. They stay on your device. No tracking, no ads.');
-    document.getElementById('ck00-ok').textContent=L('Entendido','Got it');
-    document.getElementById('ck00-more').textContent=L('Qué guardamos →','What we store →');
-  }
-  /* carta superior del mazo de la portada: la .c3 con mayor z-index */
-  function front(){var h=document.getElementById('hv-A');if(!h||h.offsetParent===null||h.dataset.mode&&h.dataset.mode!=='pila')return null;
-    var W=innerWidth,best=null,bz=-1;h.querySelectorAll('.stg .c3').forEach(function(c){var r=c.getBoundingClientRect(),cx=r.left+r.width/2;if(cx<0||cx>W||r.width<40||getComputedStyle(c).opacity<.5)return;var z=parseInt(c.style.zIndex||getComputedStyle(c).zIndex)||0;if(z>bz){bz=z;best=c}});return best}
-  function place(top){
-    var host=el.offsetParent||el.parentNode,hr=host.getBoundingClientRect(),r=top.getBoundingClientRect();
-    /* 1 px de más por lado: el borde de la carta de debajo no asoma */
-    el.style.left=(r.left-hr.left-1)+'px';el.style.top=(r.top-hr.top-1)+'px';
-    el.style.width=(r.width+2)+'px';el.style.height=(r.height+2)+'px';
-  }
-  function follow(){if(el.hidden||el.classList.contains('ck00-out'))return;var t=front();if(!t){el.style.visibility='hidden';return}el.style.visibility='';cur=t;place(t)}
-  function discard(dir){
-    markSeen();window.__ck00On=false;document.body.classList.remove('ck00-on');clearInterval(tick);tick=null;removeEventListener('resize',follow);
-    if(ttlEl&&ttlHTML!==null)ttlEl.innerHTML=ttlHTML;
-    el.classList.remove('ck00-in');el.style.transform='none';void el.offsetWidth;el.classList.add('ck00-out');
-    el.style.transform='translate('+(dir*120)+'%,30px) rotate('+(dir*18)+'deg)';
-    setTimeout(function(){el.hidden=true;el.style.transform='';el.classList.remove('ck00-out');/* recorrido guiado retirado (20-12-2026): mtcTour queda en #tour-js sin llamarse */},620);
-  }
-  function bind(){if(bound)return;bound=true;
-    document.getElementById('ck00-ok').addEventListener('click',function(){discard(-1)});
-    document.getElementById('ck00-more').addEventListener('click',function(){markSeen();discard(-1)});
-    /* deslizar para descartar, como cualquier carta */
-    var x0=null,dx=0;
-    el.addEventListener('pointerdown',function(e){if(e.target.closest('button,a'))return;x0=e.clientX;dx=0;try{el.setPointerCapture(e.pointerId)}catch(_){}el.style.transition='none'});
-    el.addEventListener('pointermove',function(e){if(x0===null)return;dx=e.clientX-x0;el.style.transform='translateX('+dx+'px) rotate('+(dx/20)+'deg)'});
-    var up=function(){if(x0===null)return;x0=null;el.style.transition='';if(Math.abs(dx)>90)discard(dx<0?-1:1);else el.style.transform=''};
-    el.addEventListener('pointerup',up);el.addEventListener('pointercancel',up);
-  }
-  window.ck00Mount=function(top,ttl){
-    if(seen()||!top||!el.hidden)return;
-    fill();bind();cur=top;
-    ttlEl=ttl||null;ttlHTML=ttl?ttl.innerHTML:null;
-    if(ttl)ttl.innerHTML=L('Privacidad','Privacy')+'<small>MTC · 00</small>';
-    el.hidden=false;place(top);el.classList.add('ck00-in');window.__ck00On=true;document.body.classList.add('ck00-on');
-    addEventListener('resize',follow);tick=setInterval(follow,400);
-  };
-  /* montaje automático en la portada, cuando termina la carga y el mazo ya está repartido */
-  window.ck00Auto=function(){if(seen()||!el.hidden)return;var I=document.getElementById('intro');if(I&&!I.classList.contains('done'))return;
-    var t=front();if(t)ck00Mount(t,null)};
-  window.ck00Again=function(){try{localStorage.removeItem('ma-ck')}catch(e){}var h=(location.hash.slice(1)||'inicio').split('/')[0];
-    if(h!=='inicio')location.hash='inicio';setTimeout(function(){scrollTo(0,0);ck00Auto()},h!=='inicio'?700:60)};
-  addEventListener('hashchange',function(){setTimeout(ck00Auto,500)});
+  var on=false,pend=null;
+  function seen(){try{return !!localStorage.getItem('ma-ck')}catch(e){return true}}
+  function home(){return (location.hash.slice(1).toLowerCase()||'inicio').split('/')[0]==='inicio'}
+  function load(){if(window.mtcWelcome)return Promise.resolve(true);
+    return pend||(pend=new Promise(function(ok){var s=document.createElement('script');s.src='bienvenida.js';s.onload=function(){ok(!!window.mtcWelcome)};s.onerror=function(){pend=null;ok(false)};document.head.appendChild(s)}))}
+  /* la baraja de la portada, con las mismas cuentas de d3Lay: carta del frente y las tres de atrás */
+  function geo(){var h=document.getElementById('hv-A'),st=h&&h.querySelector('.stg');if(!st||h.offsetParent===null||h.dataset.mode!=='pila')return null;
+    var r=st.getBoundingClientRect(),v=function(n){return parseFloat(h.style.getPropertyValue(n))},w=v('--cw'),c=v('--ch'),t=v('--top');if(!(w>0&&c>0))return null;
+    var box=function(d,y){var k=1-d*.055;return [r.left+(r.width-w*k)/2,r.top+t-Math.min(t-4,y),w*k,c*k]};return {front:box(0,0),back:[box(1,34),box(2,61.9),box(3,84.7)]}}
+  function open(start){if(on||!window.mtcWelcome)return;var h=document.getElementById('hv-A'),f=h&&h._list&&h._d3?h._list[h._d3.i]:null,w,root;
+    on=window.__ck00On=true;scrollTo(0,0);document.body.classList.add('locked');
+    w=mtcWelcome({lang:document.documentElement.lang==='es'?'es':'en',front:f?f.id:null,geo:geo,start:start||0,
+      onDone:function(){try{localStorage.setItem('ma-ck','1')}catch(e){}on=window.__ck00On=false;document.body.classList.remove('locked')},
+      onMore:function(){location.hash='privacidad';w.close()}});
+    return w}
+  window.mtcPrimera=function(){return home()&&!seen()};
+  window.mtcBienvenida={load:load,open:open};
+  window.ck00Auto=function(){if(on||!mtcPrimera())return;var I=document.getElementById('intro');if(I&&!I.classList.contains('done'))return;load().then(function(ok){if(ok&&mtcPrimera())open(0)})};
+  /* «Preferencias de cookies»: abre directamente la hoja de privacidad */
+  window.ck00Again=function(){var h=home();if(!h)location.hash='inicio';load().then(function(ok){setTimeout(function(){if(ok)open(4)},h?0:500)})};
+  addEventListener('hashchange',function(){setTimeout(ck00Auto,60)});
+  if(mtcPrimera())load();
 })();
 </script>
 <script id="tour-js">
@@ -7677,7 +7642,7 @@ function pwaFront(){const h=$('hv-A');if(!h||h.offsetParent===null||h.dataset.mo
   h.querySelectorAll('.stg .c3').forEach(c=>{const r=c.getBoundingClientRect(),cx=r.left+r.width/2;if(cx<0||cx>W||r.width<40||getComputedStyle(c).opacity<.5)return;const z=parseInt(c.style.zIndex||getComputedStyle(c).zIndex)||0;if(z>bz){bz=z;best=c}});return best}
 function pwaPlace(){const el=$('pw00'),t=pwaFront();if(!el||el.hidden||PWA.ov)return;if(!t){el.style.visibility='hidden';return}el.style.visibility='';const host=el.offsetParent||el.parentNode,hr=host.getBoundingClientRect(),r=t.getBoundingClientRect();
   el.style.left=(r.left-hr.left-1)+'px';el.style.top=(r.top-hr.top-1)+'px';el.style.width=(r.width+2)+'px';el.style.height=(r.height+2)+'px'}
-function pwaMount(){const el=$('pw00');if(!el||!el.hidden||!pwaFront()||!$('ck00').hidden)return false;pwaFill();el.hidden=false;pwaPlace();el.classList.add('ck00-in');PWA.open=true;document.body.classList.add('ck00-on');
+function pwaMount(){const el=$('pw00');if(!el||!el.hidden||!pwaFront()||window.__ck00On)return false;pwaFill();el.hidden=false;pwaPlace();el.classList.add('ck00-in');PWA.open=true;document.body.classList.add('ck00-on');
   addEventListener('resize',pwaPlace);PWA.tk=setInterval(pwaPlace,400);return true}
 function pwaClose(dir){const el=$('pw00');if(!el||el.hidden)return;PWA.open=false;clearInterval(PWA.tk);removeEventListener('resize',pwaPlace);document.body.classList.remove('ck00-on');if(PWA.ov){const bg=$('pw00-bg');if(bg){bg.classList.remove('on');setTimeout(()=>bg.hidden=true,300)}document.body.classList.remove('locked')}
   el.classList.remove('ck00-in');el.style.transform='none';void el.offsetWidth;el.classList.add('ck00-out');el.style.transform='translate('+(dir*120)+'%,30px) rotate('+(dir*18)+'deg)';
@@ -8721,7 +8686,9 @@ document.addEventListener('click',e=>{const el=$('hv-A');if(!el)return;
   const v=e.target.closest('[data-hvset]');if(v&&el.contains(v)){e.preventDefault();e.stopPropagation();const k=v.dataset.hvset,i=el._d3?el._d3.i:0;hvPop(false);el._mode=k;el._flat=false;d3Mount(el,el._args[0],i,el._args[2]);hfMountBar();el.classList.remove('hf-in');void el.offsetWidth;el.classList.add('hf-in');if(k!=='pila'){const c=el.querySelectorAll('.c3')[i];if(c)c.scrollIntoView({block:'center',inline:'center'})}else scrollTo(0,0);return}
   if(el.querySelector('.hvpop')&&!e.target.closest('.hvpop'))hvPop(false)},true);
 /* ===== intro ===== */
-function introDone(){const I=$('intro');if(!I||I.dataset.go)return;I.dataset.go=1;const full=I.classList.contains('full'),rm=!!window.__inRM||matchMedia('(prefers-reduced-motion: reduce)').matches;
+function introDone(){const I=$('intro');if(!I||I.dataset.go)return;I.dataset.go=1;
+  if(window.mtcPrimera&&mtcPrimera()){const fin=ok=>{if(I.classList.contains('done'))return;if(ok)try{mtcBienvenida.open(0)}catch{}I.classList.add('done');try{window.__inSym.stop()}catch{}};mtcBienvenida.load().then(fin);setTimeout(()=>fin(false),4000);return}
+  const full=I.classList.contains('full'),rm=!!window.__inRM||matchMedia('(prefers-reduced-motion: reduce)').matches;
   const el=Date.now()-(window.__inT0||Date.now()),tSale=rm?300:full?3600:700,tEntra=rm?400:full?4000:1000;
   setTimeout(()=>I.classList.add('sale'),Math.max(0,tSale-el));
   setTimeout(()=>{I.classList.add('done');try{window.__inSym.stop()}catch{}document.body.classList.add('deck-in');setTimeout(()=>document.body.classList.remove('deck-in'),1000);[rm?120:160,420,760,1100].forEach(d=>setTimeout(()=>{try{ck00Auto()}catch{}},d));if(full&&!rm)setTimeout(swipeHint,1300)},Math.max(0,tEntra-el))}
