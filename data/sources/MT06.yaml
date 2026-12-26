@@ -16,6 +16,12 @@ updates:
     IUCN via Our World in Data, SDG 15.5.1), direct; 2025, 220 countries; world series 0.75. Forest area
     stays as a secondary layer.'
   url: https://ourworldindata.org/grapher/red-list-index
+- date: '2026-12-26'
+  text_es: 'MT06 Biodiversidad: la cifra mundial pasa de 0,750 a 0,745 (2025) y el cambio en 10 años,
+    de −0,020 a −0,023. La serie sale ahora de la base de datos de los ODS de la ONU (15.5.1), sin redondear.'
+  text_en: 'MT06 Biodiversity: the world figure moves from 0.750 to 0.745 (2025) and the 10-year change
+    from −0.020 to −0.023. The series now comes from the UN SDG database (15.5.1), unrounded.'
+  url: https://unstats.un.org/sdgs/dataportal
 references:
 - role: measurement
   author: S. Butchart

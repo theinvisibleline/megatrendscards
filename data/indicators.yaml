@@ -27,7 +27,7 @@ MT05:
   world: {provider: url, code: "https://gml.noaa.gov/webdata/ccgg/trends/co2/co2_annmean_mlo.csv", unit: ppm, source: "NOAA GML, Mauna Loa"}
   country: {provider: wdi, code: EN.ATM.PM25.MC.M3, unit: "µg/m³", source: "GBD via World Bank", relation: proxy}
 MT06:
-  world: {provider: owid, code: red-list-index, entity: World, unit: "index 0–1", source: "BirdLife & IUCN via OWID (SDG 15.5.1)"}
+  world: {provider: manual, unit: "index 0–1", source: "BirdLife & IUCN, UN SDG database (15.5.1, ER_RSK_LST)", note: "Unrounded world series, read on 26 Dec 2026; OWID publishes it with two decimals"}
   country: {provider: owid, code: red-list-index, unit: "index 0–1", source: "BirdLife & IUCN via OWID (SDG 15.5.1)", relation: direct}
   secondary: {provider: wdi, code: AG.LND.FRST.ZS, unit: "% of land", source: "FAO via World Bank", relation: proxy}
 MT07:

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24",
+ "generated": "2026-12-26",
  "license": "CC BY 4.0",
  "credit": "Megatrends Cards · Albus Studio",
  "clusters": [
@@ -803,6 +803,12 @@
         "text_es": "MT06 Biodiversidad: la capa por país pasa a ser el Índice de la Lista Roja (BirdLife International y UICN vía Our World in Data, ODS 15.5.1), directo; 2025, 220 países; serie mundial 0,75. La superficie forestal queda como capa secundaria.",
         "text_en": "MT06 Biodiversity: the country layer becomes the Red List Index (BirdLife International and IUCN via Our World in Data, SDG 15.5.1), direct; 2025, 220 countries; world series 0.75. Forest area stays as a secondary layer.",
         "url": "https://ourworldindata.org/grapher/red-list-index"
+       },
+       {
+        "date": "2026-12-26",
+        "text_es": "MT06 Biodiversidad: la cifra mundial pasa de 0,750 a 0,745 (2025) y el cambio en 10 años, de −0,020 a −0,023. La serie sale ahora de la base de datos de los ODS de la ONU (15.5.1), sin redondear.",
+        "text_en": "MT06 Biodiversity: the world figure moves from 0.750 to 0.745 (2025) and the 10-year change from −0.020 to −0.023. The series now comes from the UN SDG database (15.5.1), unrounded.",
+        "url": "https://unstats.un.org/sdgs/dataportal"
        }
       ],
       "references": [
@@ -858,11 +864,10 @@
      },
      "series": {
       "world": {
-       "provider": "owid",
-       "code": "red-list-index",
-       "entity": "World",
+       "provider": "manual",
        "unit": "index 0–1",
-       "source": "BirdLife & IUCN via OWID (SDG 15.5.1)"
+       "source": "BirdLife & IUCN, UN SDG database (15.5.1, ER_RSK_LST)",
+       "note": "Unrounded world series, read on 26 Dec 2026; OWID publishes it with two decimals"
       },
       "country": {
        "provider": "owid",
@@ -881,7 +886,7 @@
      },
      "world_latest": {
       "year": 2025,
-      "value": 0.74
+      "value": 0.74491
      }
     }
    ]

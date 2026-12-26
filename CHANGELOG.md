@@ -7,6 +7,13 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ---
 
+## 26-12-2026 · Carta al azar, MT06 al día y pantalla de MT11
+
+- `código` La primera visita también abre en una carta al azar; antes abría siempre en MT01.
+- `datos` MT06: el Índice de la Lista Roja mundial pasa de 0,750 a 0,745 (2025) y su cambio en 10 años, de −0,020 a −0,023. La serie sale de la [base de datos de los ODS de la ONU](https://unstats.un.org/sdgs/dataportal) (15.5.1, `ER_RSK_LST`), sin redondear; la anterior venía con dos decimales. Ficha, gráfica, página, imagen para compartir y PDF, en español e inglés.
+- `diseño` MT11: en español, la pantalla de la máquina dice «LA OPORTUNIDAD DE TU VIDA», igual que el texto y el audio; antes, «OPORTUNIDAD ÚNICA». Los otros cinco idiomas no cambian.
+- *EN: first visits open on a random card too; MT06 now shows the unrounded UN figure (0.745, −0.023 in 10 years); the Spanish line on the MT11 screen matches its audio.*
+
 ## 24-12-2026 · Tour de bienvenida
 
 - `diseño` En la primera visita, un tour de cuatro cartas cuenta qué es Megatrends Cards y termina en el aviso de privacidad, ahora una hoja inferior con el mismo texto. Sustituye el saludo de la intro y la tarjeta negra. Las demás visitas no cambian.
