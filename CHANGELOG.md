@@ -7,6 +7,12 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ---
 
+## 27-12-2026 · Avisos de Google
+
+- `código` Google pedía dos páginas que nunca existieron, `/inicio` y `/final`: las deducía de dos avisos internos del reproductor de audio. Los avisos se escriben ahora de otra forma; el contador recibe lo mismo.
+- `datos` La fecha del video de la portada lleva hora y zona horaria, como pide Google.
+- *EN: Google was requesting two pages that never existed, guessed from internal audio-player events; those are now written differently. The video date includes time and time zone.*
+
 ## 26-12-2026 · Carta al azar, MT06 al día y pantalla de MT11
 
 - `código` La primera visita también abre en una carta al azar; antes abría siempre en MT01.
