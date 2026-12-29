@@ -7,6 +7,14 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ---
 
+## 29-12-2026 · Los 60 audios
+
+- `audio` Las 30 megatendencias se escuchan en español y en inglés: 60 episodios narrados, de 3 a 6 minutos, en estéreo. En cada ficha y en el MTC Player, que pasa solo a la siguiente.
+- `código` El texto se ilumina al ritmo de la voz y, al tocar un párrafo, el audio salta ahí. La pantalla de bloqueo muestra la carta, con pausa y, en el MTC Player, anterior y siguiente. Si el audio no carga, se avisa y el texto avanza solo.
+- `código` Archivos en `site/audio/mtNN_es.mp3` y `mtNN_en.mp3`; `tiempos.json` une el texto con la voz.
+- `texto` MT01: en el MTC Player en español, las preguntas abiertas van después del dilema, en el mismo orden que el audio.
+- *EN: all 30 megatrends can now be heard in Spanish and English (60 narrated episodes), with the text following the voice and lock-screen controls.*
+
 ## 27-12-2026 · Avisos de Google
 
 - `código` Google pedía dos páginas que nunca existieron, `/inicio` y `/final`: las deducía de dos avisos internos del reproductor de audio. Los avisos se escriben ahora de otra forma; el contador recibe lo mismo.
