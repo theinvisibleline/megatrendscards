@@ -3128,17 +3128,68 @@ select{border-radius:999px;font-size:14px;min-height:38px}
 @media(min-width:900px){.gmt .tl{grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}.gmt .tl::before{content:"";position:absolute;left:0;right:0;top:6px;height:1px;background:var(--k2A2E35)}}
 </style>
 <style id="acc-css">
+/* menú «B · Sin líneas» (29-12-2026). Clases propias mnu- */
+#menu .mpanel.mpanel.mpanel.mpanel{background:rgb(242,242,242)!important;min-height:100%!important;border:0}
+#menu .mpanel>:not(#m-h){display:none!important}
+#m-h{box-sizing:border-box;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;padding:0 20px;max-width:1220px;width:100%;margin:0 auto;color:rgb(10,10,10);font:400 16px/1 "MA Card",sans-serif}
+#m-h a:where(:not(.mres a)),#m-h button{all:unset;box-sizing:border-box;cursor:pointer;color:inherit;-webkit-tap-highlight-color:transparent;text-decoration:none!important}
+#m-h a:focus-visible,#m-h button:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+#m-h .mnu-top{height:56px;flex:none;display:flex;align-items:center;justify-content:space-between}
+#m-h .mnu-top>span{display:flex;align-items:center}
+#m-h .mnu-w{font:400 13px/44px "MA RF",sans-serif;letter-spacing:.04em}
+#m-h .mnu-l,#m-h .mnu-tabs button,#m-h .mnu-h,#m-h em,#m-h small{font:400 12px/1 "MA Pixel Sq",sans-serif;letter-spacing:.05em;font-style:normal;text-transform:uppercase}
+#m-h .mnu-l{min-width:44px;height:44px;text-align:center;line-height:44px;color:rgb(102,102,102)}
+#m-h .mnu-x,#m-h .mnu-ib{width:44px;height:44px;display:flex;align-items:center;justify-content:center;flex:none}
+#m-h .mnu-x{margin-right:-14px}#m-h .mnu-ib{margin-right:-13px}
+#m-h .mnu-row,#m-h .mnu-q{height:48px;flex:none;display:flex;align-items:center;justify-content:space-between}
+#m-h .mnu-tabs{display:flex;gap:24px}
+#m-h .mnu-tabs button{height:44px;line-height:44px;color:rgb(102,102,102)}
+#m-h .mnu-tabs button[aria-selected=true]{color:inherit}
+#m-h .mnu-tabs button[aria-selected=true]::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:currentColor;margin-right:7px;vertical-align:1px}
+#m-h .mnu-q{display:none;gap:12px}#m-h .mnu-q svg{flex:none}
+#menu.searching #m-h .mnu-row,#menu.searching #m-h .mnu-b,#menu.searching #m-h .mnu-t{display:none}
+#menu.searching #m-h .mnu-q{display:flex}
+#m-h .mnu-q input{all:unset;flex:1;min-width:0;height:44px;font:400 16px/44px "MA Card",sans-serif}
+#m-h .mnu-q input::placeholder{color:rgb(102,102,102)}#m-h .mnu-q input::-webkit-search-cancel-button{display:none}
+#m-h .mres{margin:8px 0 24px}
+#m-h .mnu-b{flex:1 0 auto;display:flex;flex-direction:column;padding-top:clamp(4px,2.1dvh,16px)}
+#m-h .mnu-big a{display:flex;align-items:center;height:48px;font-size:32px;letter-spacing:-.03em;text-indent:-1px}
+#m-h .mnu-cl{margin-top:clamp(12px,calc((100dvh - 640px)*.42),48px)}
+#m-h .mnu-h{display:flex;justify-content:space-between;align-items:center;height:16px;margin-bottom:8px;color:rgb(102,102,102)}
+#m-h .mnu-h a{padding:14px 0 14px 20px;color:rgb(10,10,10)}
+#m-h .mnu-cl nav a{display:flex;align-items:center;gap:11px;height:32px;letter-spacing:-.01em}
+#m-h .mnu-cl i{width:9px;height:9px;border-radius:50%;flex:none}#m-h .mnu-cl em{margin-left:auto;color:rgb(102,102,102)}
+#m-h .mnu-rows a{display:flex;flex-direction:column;justify-content:center;gap:7px;height:72px}
+#m-h .mnu-rows b{font-size:24px;font-weight:400;letter-spacing:-.025em}
+#m-h .mnu-rows a>span{font-size:13px;color:rgb(92,92,97);letter-spacing:-.005em}
+#m-h .mnu-cr{margin:auto 0 8px;padding-top:32px;font-size:12px;line-height:18px;color:rgb(102,102,102)}
+#m-h .mnu-be{font:400 10px/1 "MA Pixel Sq",sans-serif;letter-spacing:.05em;margin-left:8px;vertical-align:8px;color:rgb(92,92,97)}#m-h .tm{font-size:.45em;vertical-align:.7em}
+#m-h .mnu-t{flex:none;display:flex;gap:8px;padding:16px 0 calc(19px + env(safe-area-inset-bottom,0px));position:sticky;bottom:0;background:rgb(242,242,242)}
+#m-h .mnu-ins,#m-h .mnu-ply{position:relative;flex:1 1 0;min-width:0;height:96px;border-radius:24px;overflow:hidden}
+#m-h .mnu-ins{background:rgb(14,15,20);color:white}#m-h .mnu-ins svg{position:absolute;left:16px;top:15px}
+#m-h .mnu-ply{background:rgb(231,231,231);isolation:isolate}
+#m-h .mnu-ply canvas{position:absolute;left:16px;top:14px;width:calc(100% - 82px);height:26px}
+#m-h .mnu-op{position:absolute;inset:0}
+#m-h .mnu-ins>span,#m-h .mnu-op>span{position:absolute;left:16px;right:14px;bottom:14px;display:flex;flex-direction:column;gap:5px}
+#m-h .mnu-t b{display:block;font-size:16px;line-height:19px;font-weight:400;letter-spacing:-.015em;white-space:nowrap;overflow:hidden}
+#m-h .mnu-t u{display:inline-block;text-decoration:none}
+#m-h .mnu-t small{font-size:11px;color:rgb(85,85,85)}#m-h .mnu-ins small{color:rgb(185,187,193)}
+#m-h .mnu-pp{position:absolute;right:6px;top:5px;width:44px;height:44px;display:flex;align-items:center;justify-content:center}
+#m-h .mnu-pp i{width:36px;height:36px;border-radius:50%;background:white;display:flex;align-items:center;justify-content:center}#m-h .mnu-pp svg{width:11px;height:12px}
+#m-h .mnu-ply.mv b{-webkit-mask-image:linear-gradient(90deg,black 86%,transparent);mask-image:linear-gradient(90deg,black 86%,transparent)}
+#m-h .mnu-ply.mv u{animation:mhPasea 11s ease-in-out infinite;min-width:100%}
+@keyframes mhPasea{0%,18%{transform:none}48%,66%{transform:translateX(calc(-100% + 120px))}96%,100%{transform:none}}
+@media (prefers-reduced-motion:reduce){#m-h .mnu-ply.mv u{animation:none}}
+@media (min-width:900px){#m-h .mnu-b{display:grid;grid-template-columns:1fr 360px;gap:64px;align-items:start;padding-top:40px}#m-h .mnu-cr{grid-column:1/-1}#m-h .mnu-rows{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;column-gap:64px}#m-h .mnu-cl{margin-top:16px}#m-h .mnu-big a{height:64px;font-size:44px}#m-h .mnu-t{padding-bottom:32px}#m-h .mnu-ins,#m-h .mnu-ply{flex:0 0 260px}}
+
 /* MTC Player: fila «Escucha» de la ficha y pausa en el menú (30-12-2026) */
 .fshr-row .lsn{display:flex;align-items:center;flex:1;min-width:0;margin-right:16px}
 .lsn-pb{all:unset;box-sizing:border-box;flex:none;width:40px;height:40px;border-radius:50%;background:var(--ink);color:var(--bg);display:grid;place-items:center;cursor:pointer;-webkit-tap-highlight-color:transparent}
 .lsn-go{all:unset;box-sizing:border-box;flex:1;min-width:0;height:48px;margin-left:14px;display:flex;align-items:center;cursor:pointer;-webkit-tap-highlight-color:transparent}
 .lsn-go canvas{width:22px;height:21px;flex:none;opacity:.86;margin:0 5px 0 -7px}
 .lsn-t{font:400 12.5px/1 "MA Card",sans-serif;letter-spacing:.1em;color:var(--ink);white-space:nowrap}
-.lsn-pb:focus-visible,.lsn-go:focus-visible,.mn-pp:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.lsn-pb:focus-visible,.lsn-go:focus-visible{outline:2px solid currentColor;outline-offset:3px}
 .lsn~.fshr>span{display:none}.lsn~.fshr{padding:8px 0!important}.lsn~.fshr svg{width:18px!important;height:18px!important}
-#menu #m-c3 a.mn-ply{position:relative}
-#menu #m-c3 .mn-pp{all:unset;box-sizing:border-box;position:absolute;right:8px;top:6px;width:44px;height:44px;display:grid;place-items:center;border-radius:50%;cursor:pointer}
-#menu #m-c3 .mn-pp[hidden]{display:none}#menu #m-c3 .mn-pp svg{width:14px;height:15px}
 
 .d3 .c3.c3z .c3m,.d3 .c3.c3z .c3f::before,.d3 .c3.c3z .c3f::after,.d3 .c3.c3z .c3g::before{background-image:none!important;-webkit-mask-image:none!important;mask-image:none!important}
 @media(max-height:700px) and (max-width:700px){.xcov .fk .fk-ind .fk-n{font-size:44px}.xcov .fk .fk-ind .fk-p{font-size:13.5px;line-height:1.36}}
@@ -3192,38 +3243,6 @@ html body #m-light#m-light#m-light{display:none!important}
 .ab-vid figcaption{font:400 11px/1.3 "MA Pixel Sq",monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--mut)}
 
 /* Menú principal v2 · opción A «Índice + clústeres en lista» (21-12-2026) */
-#menu .mpanel:not(.xcov):has(#m-c3){background:var(--bg)!important}
-#menu .mpanel:has(#m-c3) .msearch{flex:none}
-#menu .mpanel:has(#m-c3) .msearch .msq:not(.xcov){box-shadow:inset 0 0 0 1px var(--line)}
-#menu #m-c3 .mn-tabs{display:flex;gap:22px}
-#menu #m-c3 .mn-tabs button{flex-direction:row;align-items:center;gap:8px;padding:10px 0;border-radius:0;background:none!important;color:var(--mut);font-family:"MA Pixel Sq",monospace;font-size:12px;font-weight:400;letter-spacing:.16em;text-transform:uppercase}
-#menu #m-c3 .mn-tabs button .n{display:none}
-#menu #m-c3 .mn-tabs button[aria-selected=true]{color:var(--ink)}
-#menu #m-c3 .mn-tabs button[aria-selected=true]::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--ink)}
-#menu #m-c3 .mn-card{background:none;box-shadow:none!important;border-radius:0;padding:0;gap:0}
-#menu #m-c3 .mn-ck{display:none}
-#menu #m-c3 .mn-big{border-top:1.5px solid var(--ink)}
-#menu #m-c3 .mn-b{min-height:0;padding:8px 0;font-size:34px;font-weight:400;letter-spacing:-.02em;line-height:1.12;border-bottom:1px solid var(--line)!important}
-#menu #m-c3 .mn-b .mn-ar{font-size:20px;opacity:1;color:var(--ink)}
-#menu #m-c3 .mn-ar svg{display:block}
-#menu #m-c3 .mn-b .mn-dot{width:9px;height:9px}
-#menu #m-c3 .mn-clh{border-top:0;padding:22px 0 4px}
-#menu #m-c3 .mn-clh span{font-size:11px}
-#menu #m-c3 .mn-clh a{font-family:"MA Pixel Sq",monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink)}
-#menu #m-c3 .mn-cls{display:flex;flex-direction:column}
-#menu #m-c3 .mn-cl{display:flex;align-items:center;gap:12px;min-height:44px;border-bottom:1px solid var(--line);color:var(--ink);font-size:17px;font-weight:400;text-decoration:none!important}
-#menu #m-c3 .mn-cl i{width:12px;height:12px;border-radius:50%;flex:none}
-#menu #m-c3 .mn-cl span{flex:1}
-#menu #m-c3 .mn-cl em{font-style:normal;font-family:"MA Pixel Sq",monospace;font-size:11px;letter-spacing:.08em;color:var(--mut)}
-#menu #m-c3 .mn-cl[aria-current=page] span{text-decoration:underline;text-underline-offset:4px}
-#menu #m-c3 .mn-tl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:18px}
-#menu #m-c3 .mn-tl>:only-child{grid-column:1/-1}
-#menu #m-c3 .mn-ply,#menu #m-c3 .mn-ins{all:unset;box-sizing:border-box;cursor:pointer;display:flex;flex-direction:column;justify-content:space-between;gap:18px;min-height:118px;padding:16px;border-radius:16px;text-decoration:none!important}
-#menu #m-c3 .mn-ply{background:var(--ink);color:var(--bg)}
-#menu #m-c3 .mn-ins{box-shadow:inset 0 0 0 1px var(--line);color:var(--ink)}
-#menu #m-c3 .mn-ply b,#menu #m-c3 .mn-ins b{display:block;font-size:17px;font-weight:400;line-height:1.2}
-#menu #m-c3 .mn-ply span span,#menu #m-c3 .mn-ins span span{display:block;margin-top:4px;font-family:"MA Pixel Sq",monospace;font-size:10px;letter-spacing:.12em;text-transform:uppercase;opacity:.7}
-#menu #m-c3 .mn-ply:focus-visible,#menu #m-c3 .mn-ins:focus-visible,#menu #m-c3 .mn-cl:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
 
 /* Aviso si el audio no carga (antes, «Audio en camino»; 29-12-2026) */
 #mtc-soon{position:fixed;left:50%;top:calc(env(safe-area-inset-top,0px) + 64px);transform:translate(-50%,-12px);z-index:2147483647;display:flex;flex-direction:column;gap:3px;width:min(340px,calc(100vw - 32px));padding:12px 16px;border-radius:14px;background:rgba(10,10,10,.92);color:white;box-shadow:0 10px 30px rgba(0,0,0,.35);font:500 14px/1.35 "MA Card",system-ui,sans-serif;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s}
@@ -3264,40 +3283,6 @@ body:has(#menu.open) main{visibility:hidden}
 #menu .msearch:not(.xcov){margin-top:14px!important}
 #menu .msq input::placeholder{text-transform:none!important;letter-spacing:0!important;font-family:"MA Card",sans-serif}
 #m-c3{display:flex;flex-direction:column;gap:14px;padding-top:14px;padding-bottom:6px}
-#m-c3 .mn-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
-#m-c3 .mn-tabs button{all:unset;box-sizing:border-box;cursor:pointer;display:flex;flex-direction:column;gap:4px;padding:10px 12px;border-radius:14px;background:var(--bg);color:var(--ink);font-family:"MA Card",sans-serif;font-size:15px;font-weight:500;line-height:1.15}
-#m-c3 .mn-tabs button .n{font-family:"MA Pixel Sq",monospace;font-size:10px;letter-spacing:.14em;opacity:.6;font-weight:400}
-#m-c3 .mn-tabs button[aria-selected=true]{background:var(--ink);color:var(--bg)}
-#m-c3 .mn-tabs button:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
-#m-c3 .mn-card{background:var(--bg);border-radius:22px;box-shadow:0 14px 34px rgba(0,0,0,.08);padding:18px 20px 20px;display:flex;flex-direction:column;gap:10px}
-[data-theme=noche] #m-c3 .mn-card{box-shadow:0 0 0 1px rgba(255,255,255,.08)}
-#m-c3 .mn-ck{display:flex;justify-content:space-between;font-family:"MA Pixel Sq",monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--mut)}
-#m-c3 .mn-big{display:flex;flex-direction:column}
-#m-c3 .mn-b{display:flex;align-items:center;justify-content:space-between;min-height:46px;font-family:"MA Card",sans-serif;font-size:24px;font-weight:500;letter-spacing:-.015em;color:var(--ink);text-decoration:none!important;border:0!important}
-#m-c3 .mn-ar{font-style:normal;color:var(--mut);opacity:.6;font-size:18px}
-#m-c3 .mn-dot{width:7px;height:7px;border-radius:50%;background:var(--ink);flex:none}
-#m-c3 .mn-clh{display:flex;justify-content:space-between;align-items:baseline;padding-top:12px;border-top:1px solid var(--line)}
-#m-c3 .mn-clh span{font-family:"MA Pixel Sq",monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--mut)}
-#m-c3 .mn-clh a{font-size:13px;color:var(--mut);text-decoration:none}
-#m-c3 .mn-caps{display:flex;flex-wrap:wrap;gap:6px}
-#m-c3 .mn-cap{display:inline-flex;align-items:center;gap:7px;height:36px;padding:0 13px;border-radius:999px;background:color-mix(in srgb,var(--ink) 6%,var(--bg));color:var(--ink);font-size:13.5px;font-weight:500;text-decoration:none!important}
-#m-c3 .mn-cap i{width:7px;height:7px;border-radius:50%;flex:none}
-#m-c3 .mn-cap[aria-current=page]{box-shadow:inset 0 0 0 1.5px var(--ink)}
-#m-c3 .mn-rows{display:flex;flex-direction:column}
-#m-c3 .mn-r{display:flex;align-items:center;gap:12px;min-height:58px;padding:6px 0;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none!important}
-#m-c3 .mn-r:last-child{border-bottom:0}
-#m-c3 .mn-rt{flex:1;display:flex;flex-direction:column;gap:2px}
-#m-c3 .mn-rt b{font-size:18px;font-weight:500}
-#m-c3 .mn-rt>span{font-size:12.5px;color:var(--mut)}
-#m-c3 .mn-rt .beta{margin-left:6px}
-#m-c3 .mn-inst{all:unset;box-sizing:border-box;cursor:pointer;display:flex;align-items:center;gap:12px;padding:14px 16px;border-radius:18px;background:rgb(13,16,21);color:rgb(244,244,241)}
-[data-theme=noche] #m-c3 .mn-inst{box-shadow:0 0 0 1px rgba(255,255,255,.14)}
-#m-c3 .mn-inst .mn-it{flex:1;display:flex;flex-direction:column;gap:3px}
-#m-c3 .mn-inst .k,#m-c3 .mn-inst .n{font-family:"MA Pixel Sq",monospace;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:rgb(138,143,151)}
-#m-c3 .mn-inst .n{font-size:12px}
-#m-c3 .mn-inst b{font-size:16px;font-weight:500}
-#m-c3 .mn-inst i{font-style:normal}
-#m-c3 .mn-inst:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
 #menu .mpanel:not(.xcov){background:color-mix(in srgb,var(--ink) 7%,var(--bg))!important}
 #menu .mlight:not(.xcov) button,#menu #m-lang button{font-family:"MA Pixel Sq",monospace}
 /* ===== PWA · carta 00 de instalación (usa el estilo de la carta de cookies) ===== */
@@ -6439,7 +6424,7 @@ $('m-q').addEventListener('keydown',e=>{if(e.key==='Enter'){const a=$('m-res').q
 $('m-qx').addEventListener('click',()=>{if($('m-q').value){$('m-q').value='';mSearch('');$('m-q').focus()}else{mOpen=false;mSearch('');$('m-q').blur()}});
 menu.addEventListener('click',e=>{if(e.target.closest('#m-res a')){$('m-q').value='';mOpen=false;mSearch('')}});
 
-function openMenu(o){if(o)try{mpCarga().catch(()=>{})}catch(e){}if(o)setTimeout(()=>{try{mpPinta()}catch(e){}},0);if(!o&&typeof mOpen!=='undefined'){mOpen=false;$('m-q').value='';mSearch('')}menu.classList.toggle('open',o);document.body.classList.toggle('locked',o);$('burger').setAttribute('aria-expanded',o);if(o)$('menu-x').focus()}
+function openMenu(o){if(o)try{mpCarga().catch(()=>{})}catch(e){}if(o)setTimeout(()=>{try{mpPinta()}catch(e){}},0);if(!o&&typeof mOpen!=='undefined'){mOpen=false;$('m-q').value='';mSearch('')}menu.classList.toggle('open',o);document.body.classList.toggle('locked',o);$('burger').setAttribute('aria-expanded',o);if(o)(document.querySelector('.mnu-x')||$('menu-x')).focus()}
 $('burger').addEventListener('click',()=>openMenu(true));$('menu-x').addEventListener('click',()=>openMenu(false));
 menu.addEventListener('click',e=>{if(e.target.closest('[data-mtcp]'))return;if(e.target===menu){openMenu(false);return}const hd=e.target.closest('.mcol h4');if(hd&&innerWidth<900){const c=hd.parentElement;c.classList.toggle('on');hd.querySelector('.mh').setAttribute('aria-expanded',c.classList.contains('on'));return}const pb=e.target.closest('[data-pb]');if(pb){$('m-tick').scrollBy({left:+pb.dataset.pb*360});return}if(e.target.closest('a'))openMenu(false);const ck=e.target.closest('[data-cardk]');if(ck){document.documentElement.dataset.card=ck.dataset.cardk;try{localStorage.setItem('ma-card',ck.dataset.cardk)}catch{};renderMenu(location.hash.slice(1)||'inicio');return}const f=e.target.closest('button[data-font],a[data-font]');if(f){setFont(f.dataset.font);renderMenu(location.hash.slice(1)||'inicio');route()}});
 addEventListener('keydown',e=>{if(e.key==='Escape'&&menu.classList.contains('open'))openMenu(false)});
@@ -6966,8 +6951,8 @@ window.MTC_SITIO={au:mpAu,archivo:mpFile,suena:()=>!MPL.mudo,
   pinta:e=>{MPL.e=e;mpPinta()}};
 /* carga el player una sola vez */
 function mpCarga(){if(MPL.p)return MPL.p;const js=u=>new Promise((ok,no)=>{const s=document.createElement('script');s.src=u;s.async=false;s.onload=ok;s.onerror=()=>{s.remove();no(u)};document.head.appendChild(s)});
-  const cs=new Promise((ok,no)=>{const l=document.createElement('link');l.rel='stylesheet';l.href='mp/mp.css?v=2';l.onload=ok;l.onerror=()=>{l.remove();no('css')};document.head.appendChild(l)});
-  MPL.p=Promise.all([cs,js('mp/mp-'+mpL()+'.js?v=2').then(()=>js('mp/mp.js?v=2'))]).then(()=>{MPL.ok=true;const F=[['400','20px Geist'],['500','20px Geist'],['600','20px Geist'],['400','12px GeistPixel'],['400','12px RF']];F.forEach(x=>{try{document.fonts.load(x[0]+' '+x[1])}catch(e){}});mpPinta()}).catch(e=>{MPL.p=null;throw e});return MPL.p}
+  const cs=new Promise((ok,no)=>{const l=document.createElement('link');l.rel='stylesheet';l.href='mp/mp.css?v=3';l.onload=ok;l.onerror=()=>{l.remove();no('css')};document.head.appendChild(l)});
+  MPL.p=Promise.all([cs,js('mp/mp-'+mpL()+'.js?v=3').then(()=>js('mp/mp.js?v=3'))]).then(()=>{MPL.ok=true;const F=[['400','20px Geist'],['500','20px Geist'],['600','20px Geist'],['400','12px GeistPixel'],['400','12px RF']];F.forEach(x=>{try{document.fonts.load(x[0]+' '+x[1])}catch(e){}});mpPinta()}).catch(e=>{MPL.p=null;throw e});return MPL.p}
 /* si el player aún no ha llegado, el audio arranca ya con el toque (el iPhone lo exige) y la pantalla lo alcanza */
 function mpVe(f,n){if(MPL.ok){f();return}if(n&&!MPL.mudo){const a=mpAu();a.__f=mpFile(n);a.src=a.__f;const p=a.play();if(p)p.catch(()=>{})}
   mpCarga().then(f,()=>{if(MPL.au)MPL.au.pause();const d=document.querySelector('.lsn-t');if(d)d.textContent=L2('Sin conexión','No connection')})}
@@ -6977,8 +6962,11 @@ function mpPinta(){const e=MPL.e,act=!!(e&&e.activo);document.querySelectorAll('
     if(b.dataset.k!==k){b.dataset.k=k;b.innerHTML=s?MP_PAU:MP_PLAY;b.setAttribute('aria-label',s?L2('Pausar','Pause'):L2('Escucha esta megatendencia','Listen to this megatrend'));g.setAttribute('aria-label',mia?L2('Abrir el reproductor','Open the player'):L2('Escucha esta megatendencia','Listen to this megatrend'))}
     const x=mia?e.ya+' / '+e.total:L2('ESCUCHA','LISTEN');if(t.textContent!==x)t.textContent=x;
     const c=r.querySelector('canvas');if(MPL.ok&&c&&!c.__mtc&&c.isConnected){const n=mpN(r.dataset.id);MTC.lienzo({__l:{},r:{get despierto(){return !!(MPL.e&&MPL.e.suena)}}},'ray',(q,w,h,z)=>MTC.r3.rayas(q,w,h,z,n,{suena:!!(MPL.e&&MPL.e.suena&&MPL.e.mt===n),tipo:'sube',m:3,g:1.15,T:2.3,b:.9}))(c)}});
-  const p=document.querySelector('#menu .mn-ply');if(p){const b=p.querySelector('b'),q=p.querySelector('b+span'),x=act?e.nombre:L2('Escucha las megatendencias','Listen to the megatrends'),y=act?e.ya+' / '+e.total:'30 · ES / EN',u=p.querySelector('.mn-pp');if(b.textContent!==x)b.textContent=x;if(q.textContent!==y)q.textContent=y;if(u){u.hidden=!act;const k=act&&e.suena?'p':'r';if(u.dataset.k!==k){u.dataset.k=k;u.innerHTML=k==='p'?MP_PAU:MP_PLAY;u.setAttribute('aria-label',k==='p'?L2('Pausar','Pause'):L2('Reproducir','Play'))}}}}
-document.addEventListener('click',e=>{const pp=e.target.closest('.mn-pp');if(pp){e.preventDefault();e.stopPropagation();if(MPL.ok)MTC.menuPausa();return}
+  const p=document.querySelector('#m-h .mnu-ply');if(p){const b=p.querySelector('u'),q=p.querySelector('small'),u=p.querySelector('.mnu-pp'),o=p.querySelector('.mnu-op'),x=act?e.nombre:L2('Escuchar','Listen'),y=act?(e.carga===2?L2('Sin audio','No audio'):e.ya+' / '+e.total):L2('30 episodios · 2 h','30 episodes · 2 h'),k=act&&e.suena?'p':'r';
+    if(b.textContent!==x){b.textContent=x;p.classList.toggle('mv',act&&x.length>17);o.setAttribute('aria-label',act?L2('Abrir el reproductor','Open the player'):L2('Escuchar las 30 megatendencias','Listen to the 30 megatrends'))}if(q.textContent!==y)q.textContent=y;
+    if(u.dataset.k!==k){u.dataset.k=k;u.firstChild.innerHTML=k==='p'?MP_PAU:MP_PLAY;u.setAttribute('aria-label',k==='p'?L2('Pausar','Pause'):L2('Reproducir','Play'))}
+    const c=p.querySelector('canvas');if(MPL.ok&&!c.__mtc&&c.isConnected){let lc=null;MTC.lienzo({__l:{},r:{get despierto(){return !!(MPL.e&&MPL.e.suena)}}},'cap',(g,w,h,t)=>{const z=MPL.e||{},m=w-h,l=z.activo&&z.suena?m*(.25+.75*MTC.app.r.voz()):m*(.42+.3*Math.sin(t*.8));lc=lc==null?l:lc+(l-lc)*.16;MTC.r2.capsula(g,h/2,h/2,h/2+lc,h/2,h/2-.5,t*.05,.34,MTC.r2.fino(z.activo?z.mt:0))})(c)}}}
+document.addEventListener('click',e=>{const pp=e.target.closest('.mnu-pp');if(pp){e.preventDefault();e.stopPropagation();mpVe(()=>MTC.menuPausa());return}
   const mp=e.target.closest('[data-mtcp]');if(mp){e.preventDefault();e.stopPropagation();mpVe(()=>MTC.menu());return}
   const b=e.target.closest('[data-lsn]');if(!b)return;e.preventDefault();const r=b.closest('.lsn'),n=r&&mpN(r.dataset.id);if(!n)return;
   if(b.dataset.lsn==='pp')mpVe(()=>MTC.escucha(n,'ficha'),n);else mpVe(()=>MTC.linea(n,'ficha'),n)});
@@ -7458,28 +7446,28 @@ var MNTAB=null;
 function mnTabOf(cur){const c=String(cur||'').split('/')[0];
   if(['como-funciona','glosario','about','metodos','methods','research','investigacion'].includes(c))return 'pro';
   if(['play','juega','lab','mezclar','jugar','duelo'].includes(c))return 'pla';return 'exp'}
-function mnC3(cur){const host0=$('m-cols');if(!host0)return;const w0=host0.parentElement;w0.hidden=true;
-  let w=$('m-c3');if(!w){w=document.createElement('div');w.className='wrap';w.id='m-c3';w0.after(w)}
+/* menú «B · Sin líneas» (elegido por David el 29-12-2026): módulo de 8 px, margen de 20, sin filetes ni flechas.
+   #m-h vive dentro de #menu; el buscador (#m-q, #m-res) es el de siempre, movido a su sitio. El menú anterior está en archivo/ */
+const MH_X='<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M1 1l14 14M15 1L1 15"/></svg>',MH_L='<svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><circle cx="7.8" cy="7.8" r="6"/><path d="M12.3 12.3L17 17"/></svg>';
+function mnH(cur){const P=document.querySelector('#menu .mpanel');if(!P)return;let w=$('m-h');
+  if(!w){w=document.createElement('div');w.id='m-h';w.innerHTML=`<div class="mnu-top"><a href="#inicio" class="mnu-w" aria-label="Megatrends Cards, ${L2('inicio','home')}">MEGATRENDS CARDS</a><span><button type="button" class="mnu-l" data-setlang="${LANG==='en'?'es':'en'}" aria-label="${LANG==='en'?'Español':'English'}">${LANG==='en'?'ES':'EN'}</button><button type="button" class="mnu-x" data-mhx aria-label="${L2('Cerrar el menú','Close the menu')}">${MH_X}</button></span></div>
+    <div class="mnu-row"><div class="mnu-tabs" role="tablist" aria-label="${L2('Secciones del menú','Menu sections')}"></div><button type="button" class="mnu-ib" data-mhq="1" aria-label="${L2('Buscar','Search')}">${MH_L}</button></div>
+    <div class="mnu-q">${MH_L}<button type="button" class="mnu-ib" data-mhq="0" aria-label="${L2('Cerrar la búsqueda','Close the search')}">${MH_X.replace(/"16"/g,'"12"').replace('viewBox="0 0 12 12"','viewBox="0 0 16 16"')}</button></div><div class="mnu-b" id="mnu-b" role="tabpanel"></div><div class="mnu-t"></div>`;P.appendChild(w);
+    const q=$('m-q');q.placeholder=L2('Número, tema o país','Number, topic or country');q.setAttribute('aria-label',L2('Buscar por número, tema o país','Search by number, topic or country'));w.querySelector('.mnu-q svg').after(q);w.querySelector('.mnu-q').after($('m-res'))}
   const c0=String(cur||'inicio').split('/')[0];if(!MNTAB)MNTAB=mnTabOf(c0);
-  const on=h=>h===c0||(h==='inicio'&&!c0)||(h==='metodos'&&['methods','research','investigacion'].includes(c0));
-  const B='<span class="beta">beta</span>';
-  const big=(h,n)=>`<a href="#${h}" class="mn-b" aria-current="${on(h)?'page':'false'}"><span>${n}</span>${on(h)?'<i class="mn-dot" aria-hidden="true"></i>':'<i class="mn-ar" aria-hidden="true"><svg class="mn-arsv" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></i>'}</a>`;
-  const row=(h,n,d,x='')=>`<a href="#${h}" class="mn-r" aria-current="${on(h)?'page':'false'}"${x}><span class="mn-rt"><b>${n}</b><span>${d}</span></span>${on(h)?'<i class="mn-dot" aria-hidden="true"></i>':'<i class="mn-ar" aria-hidden="true">→</i>'}</a>`;
-  const caps=CLS.map(([id,n,c])=>`<a href="#cluster-${id.toLowerCase()}" class="mn-cap" aria-current="${c0==='cluster-'+id.toLowerCase()?'page':'false'}"><i style="background:${c}"></i>${esc(T(n))}</a>`).join('');
-  const T3=[['exp',L2('Explorar','Explore'),'01'],['pro',L2('Proyecto','Project'),'02'],['pla',L2('Juega','Play'),'03']];
-  const card=(k,n,body)=>`<div class="mn-card" role="tabpanel" id="mn-p-${k}" aria-labelledby="mn-t-${k}"><div class="mn-ck"><span>MTC · ${T3.find(t=>t[0]===k)[1]}</span><span>${n} / 03</span></div>${body}</div>`;
-  let body='';
-  if(MNTAB==='exp')body=card('exp','01',`<nav class="mn-big">${big('inicio',L2('Inicio','Home'))}${big('megatendencias',L2('Megatendencias','Megatrends'))}${big('capas',L2('Cruces','Crossings'))}${big('pais',L2('Países','Countries'))}</nav>
-    <div class="mn-clh"><span>${L2('Clústeres','Clusters')} · 6</span><a href="#clusters">${L2('Ver todos','See all')} →</a></div><nav class="mn-cls" aria-label="${L2('Clústeres','Clusters')}">${CLS.map(([id,n,c])=>`<a href="#cluster-${id.toLowerCase()}" class="mn-cl" aria-current="${c0==='cluster-'+id.toLowerCase()?'page':'false'}"><i style="background:${c}" aria-hidden="true"></i><span>${esc(T(n))}</span><em>${id} · 5 MT</em></a>`).join('')}</nav>
-    <div class="mn-tl"><a href="#mtc-player" class="mn-ply" data-mtcp><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/></svg><span><b>${L2('Escucha las megatendencias','Listen to the megatrends')}</b><span>30 · ES / EN</span></span><button type="button" class="mn-pp" hidden></button></a>${pwaShowMenu()?`<button type="button" class="mn-ins" data-pwaopen><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M12 8v6M9.5 11.5 12 14l2.5-2.5"/></svg><span><b>${L2('Instalar la app','Install the app')}</b><span>${L2('En tu pantalla','On your screen')}</span></span></button>`:''}</div>`);
-  else if(MNTAB==='pro')body=card('pro','02',`<nav class="mn-rows">${row('como-funciona',L2('Cómo funciona','How it works'),L2('Las cartas, los datos y las vistas','The cards, the data and the views'))}${row('metodos',L2('Métodos de investigación','Research methods'),L2('De 1.764 artículos a 107 afirmaciones','From 1,764 papers to 107 claims'))}${row('about',L2('Acerca del proyecto','About the project'),L2('Qué es y quién lo hace','What it is and who makes it'))}${row('glosario',L2('Glosario','Glossary'),L2('Las palabras de la prospectiva','The words of foresight'))}${row('mtc-player','MTC Player',L2('Escucha las cartas','Listen to the cards'),' data-mtcp')}</nav>`);
-  else body=card('pla','03',`<nav class="mn-rows">${row('play',L2('Todas las actividades','All activities'),L2('Mixer, Quiz y Una vida en 2035','Mixer, Quiz and A life in 2035'))}${row('mezclar','MT Mixer<sup class="tm">™</sup>'+B,L2('Combina megatendencias y mira su impacto','Combine megatrends and see their impact'))}${row('jugar',L2('Una vida en 2035','A life in 2035')+B,L2('Un lugar, un personaje, tres cartas','A place, a character, three cards'))}${row('duelo','MT Quiz'+B,L2('Trivia diaria: ¿cuál es más alto?','Daily trivia: which is higher?'))}</nav>`);
-  {const q=$('m-q');if(q)q.placeholder=L2('Buscar por número, tema o país','Search by number, topic or country')}
-  const inst=pwaShowMenu()?`<button type="button" class="mn-inst" data-pwaopen><span class="mn-it"><span class="k">${L2('En tu pantalla','On your screen')}</span><b>${L2('Instalar la app','Install the app')}</b></span><i aria-hidden="true">→</i></button>`:'';
-  w.innerHTML=`<div class="mn-tabs" role="tablist" aria-label="${L2('Secciones del menú','Menu sections')}">${T3.map(([k,n,i])=>`<button type="button" role="tab" id="mn-t-${k}" aria-controls="mn-p-${k}" aria-selected="${MNTAB===k}" data-mtab="${k}"><span class="n">${i}</span><span>${n}</span></button>`).join('')}</div>${body}${MNTAB==='exp'?'':inst}`}
-{const _rm=renderMenu;renderMenu=function(cur){const r=_rm.apply(this,arguments);try{if(!$('menu').classList.contains('open'))MNTAB=null;mnC3(cur)}catch(e){console.error(e)}return r}}
-document.addEventListener('click',e=>{const t=e.target.closest&&e.target.closest('[data-mtab]');if(!t)return;MNTAB=t.dataset.mtab;mnC3((location.hash.slice(1)||'inicio').toLowerCase());const n=document.querySelector(`#m-c3 [data-mtab="${MNTAB}"]`);if(n)n.focus()});
-try{mnC3((location.hash.slice(1)||'inicio').toLowerCase())}catch(e){}
+  const on=h=>h===c0||(h==='inicio'&&!c0)||(h==='metodos'&&['methods','research','investigacion'].includes(c0)),ac=h=>` aria-current="${on(h)?'page':'false'}"`;
+  w.querySelector('.mnu-tabs').innerHTML=[['exp',L2('Explorar','Explore')],['pro',L2('Proyecto','Project')],['pla',L2('Juega','Play')]].map(([k,n])=>`<button type="button" role="tab" aria-controls="mnu-b" aria-selected="${MNTAB===k}" data-mtab="${k}">${n}</button>`).join('');
+  const big=(h,n)=>`<a href="#${h}"${ac(h)}>${n}</a>`,row=(h,n,d,x='')=>`<a href="#${h}"${ac(h)}${x}><b>${n}</b><span>${d}</span></a>`,B='<sup class="mnu-be">beta</sup>';
+  w.querySelector('.mnu-b').innerHTML=MNTAB==='exp'?`<nav class="mnu-big">${big('inicio',L2('Inicio','Home'))}${big('megatendencias',L2('Megatendencias','Megatrends'))}${big('capas',L2('Cruces','Crossings'))}${big('pais',L2('Países','Countries'))}</nav><div class="mnu-cl"><div class="mnu-h"><span>${L2('Clústeres','Clusters')} · 6</span><a href="#clusters">${L2('Ver todos','See all')}</a></div><nav aria-label="${L2('Clústeres','Clusters')}">${CLS.map(([id,n,c])=>`<a href="#cluster-${id.toLowerCase()}"${ac('cluster-'+id.toLowerCase())}><i style="background:${c}" aria-hidden="true"></i><span>${esc(T(n))}</span><em>${id}</em></a>`).join('')}</nav></div>`
+   :MNTAB==='pro'?`<nav class="mnu-rows">${row('como-funciona',L2('Cómo funciona','How it works'),L2('Las cartas, los datos y las vistas','The cards, the data and the views'))}${row('metodos',L2('Métodos de investigación','Research methods'),L2('De 1.764 artículos a 107 afirmaciones','From 1,764 papers to 107 claims'))}${row('about',L2('Acerca del proyecto','About the project'),L2('Qué es y quién lo hace','What it is and who makes it'))}${row('glosario',L2('Glosario','Glossary'),L2('Las palabras de la prospectiva','The words of foresight'))}${row('mtc-player','MTC Player',L2('Escucha las cartas','Listen to the cards'),' data-mtcp')}</nav><p class="mnu-cr">${L2('Un proyecto de Albus Studio · en desarrollo','A project by Albus Studio · in development')}<br>${L2('Versión Atlas 1 · datos abiertos','Version Atlas 1 · open data')}</p>`
+   :`<nav class="mnu-rows">${row('play',L2('Todas las actividades','All activities'),L2('Mixer, Quiz y Una vida en 2035','Mixer, Quiz and A life in 2035'))}${row('mezclar','MT Mixer<sup class="tm">™</sup>'+B,L2('Combina megatendencias y mira su impacto','Combine megatrends and see their impact'))}${row('jugar',L2('Una vida en 2035','A life in 2035')+B,L2('Un lugar, un personaje, tres cartas','A place, a character, three cards'))}${row('duelo','MT Quiz'+B,L2('Trivia diaria: ¿cuál es más alto?','Daily trivia: which is higher?'))}</nav>`;
+  const t=w.querySelector('.mnu-t'),ins=pwaShowMenu();if(t.dataset.k!==String(ins)){t.dataset.k=String(ins);
+    t.innerHTML=(ins?`<button type="button" class="mnu-ins" data-pwaopen><svg width="16.7" height="23" viewBox="0 0 16 22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="1" y="1" width="14" height="20" rx="3"/><path d="M8 6v8M4.8 11L8 14.2 11.2 11"/></svg><span><b>${L2('Instalar la app','Install the app')}</b><small>${L2('En tu pantalla','On your screen')}</small></span></button>`:'')+`<div class="mnu-ply"><canvas aria-hidden="true"></canvas><button type="button" class="mnu-op" data-mtcp aria-label="${L2('Escuchar las 30 megatendencias','Listen to the 30 megatrends')}"><span><b><u></u></b><small></small></span></button><button type="button" class="mnu-pp" aria-label="${L2('Reproducir','Play')}"><i>${MP_PLAY}</i></button></div>`;try{mpPinta()}catch(e){}}}
+{const _rm=renderMenu;renderMenu=function(cur){const r=_rm.apply(this,arguments);try{if(!$('menu').classList.contains('open'))MNTAB=null;mnH(cur)}catch(e){console.error(e)}return r}}
+document.addEventListener('click',e=>{const c=e.target.closest&&e.target;if(!c)return;if(c.closest('[data-mhx]')){openMenu(false);return}
+  const q=c.closest('[data-mhq]');if(q){const si=q.dataset.mhq==='1',f=$('m-q');f.value='';if(si){menu.classList.add('searching');f.focus()}else{mOpen=false;mSearch('');f.blur()}return}
+  const t=c.closest('[data-mtab]');if(!t)return;MNTAB=t.dataset.mtab;mnH((location.hash.slice(1)||'inicio').toLowerCase());const n=document.querySelector(`#m-h [data-mtab="${MNTAB}"]`);if(n)n.focus()});
+try{mnH((location.hash.slice(1)||'inicio').toLowerCase())}catch(e){}
 
 /* ===== PWA · carta 00 «Lleva la baraja contigo» (20-12-2026). Mismo lenguaje que el aviso de cookies B2.
    Sale en la tercera visita, nunca en la misma visita que la de cookies, y no sale si ya está instalada,

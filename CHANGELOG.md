@@ -7,6 +7,13 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ---
 
+## 30-12-2026 · Menú principal «B · Sin líneas»
+
+- Menú nuevo, elegido el 29-12-2026: sin caja de búsqueda (solo la lupa), sin filetes ni flechas, clústeres con su código, módulo de 8 px y márgenes de 20 px. «Instalar la app» en negro y el MTC Player en gris, con la cápsula de color.
+- La tarjeta del player reproduce y pausa sin abrirlo; tocar el resto de la tarjeta lo abre. Al cerrarlo se vuelve al menú.
+- El cambio de idioma pasa a la cabecera del menú y los créditos, a la pestaña Proyecto.
+- El menú anterior (21-12-2026) queda en `archivo/menu_anterior_2026-12-21.js`.
+
 ## 30-12-2026 · MTC Player: diseño nuevo
 
 - Player nuevo, aprobado por David el 30-12-2026: cuatro vistas (Portada, Datos, Texto y Palabras), lista de las 30, favoritas, velocidad, orden, repetir y apagado. En teléfono y en computador, en español e inglés.
