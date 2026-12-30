@@ -7,6 +7,15 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ---
 
+## 30-12-2026 · MTC Player: diseño nuevo
+
+- Player nuevo, aprobado por David el 30-12-2026: cuatro vistas (Portada, Datos, Texto y Palabras), lista de las 30, favoritas, velocidad, orden, repetir y apagado. En teléfono y en computador, en español e inglés.
+- Suenan los 60 episodios. El segundo de cada palabra y el volumen de la voz se midieron en cada audio con su guion exacto.
+- Con la pantalla bloqueada pasa directo al siguiente. Título y carátula en la pantalla de bloqueo.
+- «Ver las fuentes» abre «Fuentes y evidencia» de la ficha. Enlaces nuevos: `#escucha-mt06` y `#escucha-mt06-80` (segundo 80).
+- El player se carga solo al abrir una ficha o el menú. Código en `player/`; se arma con `scripts/build_player.py`. El anterior queda en `archivo/`.
+- Cuatro fuentes nuevas en «Fuentes y evidencia»: MT04 (ONU, WPP 2024), MT05 (OMM, boletín 22), MT08 (ILGA World, 2026) y MT13 (OCDE, 2020). El repositorio reúne 110 referencias.
+
 ## 29-12-2026 · Los 60 audios
 
 - `audio` Las 30 megatendencias se escuchan en español y en inglés: 60 episodios narrados, de 3 a 6 minutos, en estéreo. En cada ficha y en el MTC Player, que pasa solo a la siguiente.
