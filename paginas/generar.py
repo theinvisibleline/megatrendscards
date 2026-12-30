@@ -8,7 +8,9 @@ R = pathlib.Path(__file__).resolve().parent.parent; S = R / 'site'; B = 'https:/
 D = json.load(open(R / 'paginas/datos.json')); HOY = datetime.date.today().isoformat()
 e = lambda t: html.escape(str(t), quote=True)
 def slug(t): return re.sub(r'[^a-z0-9]+', '-', unicodedata.normalize('NFD', t).encode('ascii', 'ignore').decode().lower()).strip('-')
-RUTA = {l: {x['id']: f"/{l}/{x['id'].lower()}-{slug(x['d']['title'])}/" for x in D[l]} for l in D}
+# las direcciones no cambian aunque cambie el título (ya están en Google y en enlaces compartidos)
+FIJAS = {('en', 'MT14'): 'virtualization-and-ubiquity'}
+RUTA = {l: {x['id']: f"/{l}/{x['id'].lower()}-{FIJAS.get((l, x['id'])) or slug(x['d']['title'])}/" for x in D[l]} for l in D}
 TX = {
  'es': dict(open='Abrir la carta interactiva', pdf='Descargar en PDF', src='Fuentes', all='Las 30 megatendencias', otra='English', q='La pregunta', cl='Del mismo clúster', mt='Megatendencia', prev='Anterior', next='Siguiente',
    roles=dict(data='Dato', measurement='Medición', debate='Debate', scenario='Escenario'), more='Ver todas las fuentes', priv='Privacidad', ix_t='Las 30 megatendencias, con datos abiertos', ix_d='Treinta megatendencias en seis clústeres: qué son, cuánto han cambiado y qué fuentes lo respaldan. En español y en inglés.', home='Ir a la baraja'),
@@ -117,7 +119,7 @@ def main():
             d, id_, n = x['d'], x['id'], x['id'].lower(); alt = {k: RUTA[k][id_] for k in RUTA}; al = x['still']['alt'][0 if l == 'es' else 1]
             refs = yaml.safe_load(open(R / f'data/sources/{id_}.yaml'))['references']
             sec = lambda p: f'<section><h2>{e(p[0])}</h2>' + (f"<ul>{''.join(f'<li>{e(q)}</li>' for q in p[1])}</ul>" if isinstance(p[1], list) else f'<p>{e(p[1])}</p>') + '</section>'
-            rf = ''.join(f'''<li><span class="px">{e(t['roles'].get(r['role'], r['role']))}</span>{e(r['author'])} ({r['year']}). {f'<a href="{e(r["url"])}" target="_blank" rel="noopener">{e(r["title"])}</a>' if r.get('url') else e(r['title'])}{'. ' + e(r['venue']) if r.get('venue') else ''}.{'<em>' + e(r['finding_' + l]) + '</em>' if r.get('finding_' + l) else ''}</li>''' for r in refs)
+            rf = ''.join(f'''<li><span class="px">{e(t['roles'].get(r['role'], r['role']))}</span>{e(r['author'])} ({r['year']}). {f'<a href="{e(r["url"])}" target="_blank" rel="noopener">{e(r["title"])}</a>' if r.get('url') else e(r['title'])}{('' if r['title'][-1] in '.?!' else '.') + ' ' + e(r['venue']) if r.get('venue') else ''}{'' if str(r.get('venue') or r['title'])[-1] in '.?!' else '.'}{'<em>' + e(r['finding_' + l]) + '</em>' if r.get('finding_' + l) else ''}</li>''' for r in refs)
             her = ''.join(f'<a href="{RUTA[l][y["id"]]}"><span class="px">{y["id"]}</span>{e(y["d"]["title"])}</a>' for y in L if y['cl'] == x['cl'] and y is not x)
             a, z = L[i - 1], L[(i + 1) % 30]
             c = f'''<article>

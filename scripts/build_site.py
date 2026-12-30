@@ -116,7 +116,7 @@ def card_html(card, color):
         venue = f' <i>{esc(r["venue"])}</i>.' if r.get("venue") else ""
         li.append(
             f'<li><span class="role" data-role="{r["role"]}"></span>'
-            f'<span class="ref">{mark} {esc(r["author"])} ({r["year"]}). {esc(r["title"])}.{venue} {doi}'
+            f'<span class="ref">{mark} {esc(r["author"])} ({r["year"]}). {esc(r["title"])}{"" if str(r["title"])[-1] in ".?!" else "."}{venue} {doi}'
             f'<span class="find"><span class="en" lang="en">{esc(r.get("finding_en", ""))}</span><span class="es" lang="es">{esc(r.get("finding_es", ""))}</span></span></span></li>')
     series = card["series"]
     rows = world_series(mt)

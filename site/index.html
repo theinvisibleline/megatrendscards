@@ -3131,6 +3131,7 @@ select{border-radius:999px;font-size:14px;min-height:38px}
 @media(min-width:900px){.gmt .tl{grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}.gmt .tl::before{content:"";position:absolute;left:0;right:0;top:6px;height:1px;background:var(--k2A2E35)}}
 </style>
 <style id="acc-css">
+@media(min-width:1000px){.xcov.fkdeck .fk[data-mt=MT23] .fk-m .anv{-webkit-mask-image:linear-gradient(90deg,transparent 0,rgb(0,0,0) 9%,rgb(0,0,0) 84%,transparent 100%);mask-image:linear-gradient(90deg,transparent 0,rgb(0,0,0) 9%,rgb(0,0,0) 84%,transparent 100%)}}
 .solo-lector{position:absolute!important;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 /* 30-12-2026 · informe de revisión */
 .hsheet .hsearch::placeholder,#pk-q::placeholder{color:rgb(74,76,82)!important;opacity:1!important}
@@ -5110,7 +5111,7 @@ html.snap{scroll-snap-type:y proximity}
 <footer class="wrap foot"></footer>
 </main>
 
-<script src="world.js"></script><script src="globe.js"></script><script src="content.js?v=6"></script><script>window.__MAC&&window.__MAC.EN||document.write('<script src="content.js?r=1"><\/script>')</script><script src="anim.js?v=6"></script><script src="cuenta.js"></script>
+<script src="world.js"></script><script src="globe.js"></script><script src="content.js?v=7"></script><script>window.__MAC&&window.__MAC.EN||document.write('<script src="content.js?r=1"><\/script>')</script><script src="anim.js?v=6"></script><script src="cuenta.js"></script>
 <script>
 {
 if(!window.__MAC||!window.__MAC.EN){window.__mtcFail();throw new Error('content.js')}
@@ -5618,7 +5619,7 @@ function renderFicha(){
   const m=MT[fid],l=byId[m.layer];
   $('f-hero').innerHTML=mtCardBig(m);$('f-def').textContent=m.def;const k=MTS.indexOf(m),pv=MTS[(k+29)%30],nx=MTS[(k+1)%30];$('f-nav').innerHTML=`<a href="#ficha-${pv.id.toLowerCase()}">‹ ${pv.id}</a><span>${k+1} / 30</span><a href="#ficha-${nx.id.toLowerCase()}">${nx.id} ›</a>`;
   $('f-datawrap').hidden=!l;$('f-nodata').hidden=!!l;$('f-crossbox').hidden=!l;
-  $('f-drv').innerHTML=relRows(driversOf(m.id),'d');$('f-wc').innerHTML=relRows(wcsOf(m.id),'w');renderSources(m);try{renderEvLine(m)}catch(e){}renderCover(m);{setTimeout(()=>{mpPinta();mpCarga().catch(()=>{})},0);document.querySelectorAll('.fshr-row').forEach(x=>x.remove());const fc=$('f-cover'),dk=$('v-ficha').classList.contains('v-deck');if(fc&&dk)fc.insertAdjacentHTML('afterend',`<div class="wrap fshr-row">${mpRow(m)}<button type="button" class="fshr" data-share="${m.id}" aria-label="${L2('Compartir','Share')} ${esc(m.n)}">${shrIco()}<span>${L2('Compartir','Share')}</span></button></div>`);else if(fc&&!fc.querySelector('.fshr'))fc.insertAdjacentHTML('beforeend',`<button type="button" class="fshr" data-share="${m.id}" aria-label="${L2('Compartir','Share')} ${esc(m.n)}">${shrIco()}<span>${L2('Compartir','Share')}</span></button>`)}renderDeep(m);$('f-sty').innerHTML=(STORY_IMG[m.id]?`<button type="button" class="sty-btn" data-story="${m.id}"><i>▶</i>${L2('Ver en historia','Watch as a story')}</button>`:'');
+  $('f-drv').innerHTML=relRows(driversOf(m.id),'d');$('f-wc').innerHTML=relRows(wcsOf(m.id),'w');renderSources(m);try{renderEvLine(m)}catch(e){}renderCover(m);{setTimeout(()=>{mpPinta()},0);setTimeout(()=>mpCarga().catch(()=>{}),1200);document.querySelectorAll('.fshr-row').forEach(x=>x.remove());const fc=$('f-cover'),dk=$('v-ficha').classList.contains('v-deck');if(fc&&dk)fc.insertAdjacentHTML('afterend',`<div class="wrap fshr-row">${mpRow(m)}<button type="button" class="fshr" data-share="${m.id}" aria-label="${L2('Compartir','Share')} ${esc(m.n)}">${shrIco()}<span>${L2('Compartir','Share')}</span></button></div>`);else if(fc&&!fc.querySelector('.fshr'))fc.insertAdjacentHTML('beforeend',`<button type="button" class="fshr" data-share="${m.id}" aria-label="${L2('Compartir','Share')} ${esc(m.n)}">${shrIco()}<span>${L2('Compartir','Share')}</span></button>`)}renderDeep(m);$('f-sty').innerHTML=(STORY_IMG[m.id]?`<button type="button" class="sty-btn" data-story="${m.id}"><i>▶</i>${L2('Ver en historia','Watch as a story')}</button>`:'');
   if(!l){$('f-nodata').innerHTML=`<div class="lbl">${L2('Indicador','Indicator')}</div><b>${esc(T(m.ind))}</b><div class="lbl">${L2('Fuente','Source')}: ${esc(T(m.src))}</div>`;$('f-src').textContent='';return}
   const own=noW(l),fc0=own?fOwn(l):null,w=own?(fc0?worldNow({s:D.ts[l.id][fc0]},frange===10?10:24):null):worldNow(l,frange===10?10:24);
   $('f-ind').textContent=own?`${l.n}${fc0?` · ${N[fc0]} ${w.y}`:''}`:`${l.n} · ${l.id==='btl'?L2('total mundial','world total'):l.id==='oda'?L2('total de los donantes del CAD','total of DAC donors'):m.id==='MT20'?L2('total mundial','world total'):L2('promedio mundial','world average')} ${w.y}`;
@@ -6520,7 +6521,9 @@ function anMount(){for(const o of document.querySelectorAll('.anv:not([data-on])
 let anGo=0;
 function anStill(x){if(x.gx){MTX.f(x.id,x.gx,MTX.st(x.id));return}if(x.id==='MT03')anWater(x,6);if(x.id==='MT02')anBulbSet(x,anBL(68),.75);if(x.id==='MT01')anClim(x,9)}
 const FKTE={"MT01": 4.5, "MT02": 8.6, "MT03": 6, "MT04": 16, "MT05": 8, "MT06": 11, "MT08": 5.2, "MT09": 5.6, "MT10": 12, "MT11": 9, "MT12": 6, "MT13": 9.5, "MT14": 6, "MT15": 6, "MT16": 6, "MT17": 3, "MT18": 6.2, "MT19": 5, "MT20": 9, "MT21": 8, "MT22": 6.5, "MT23": 2, "MT24": 5, "MT25": 4, "MT26": 8.8, "MT27": 5.3, "MT28": 5.5, "MT29": 4, "MT30": 7};
-function anTick(now){for(let i=anL.length-1;i>=0;i--){const x=anL[i];if(!x.el.isConnected){anIO.unobserve(x.el);anL.splice(i,1);continue}if(!x.vis){x.t0=0;continue}if(!x.t0){x.t0=now;if(x.gx&&!x.done)MTX.rs(x.id,x.gx)}let t=(now-x.t0)/1000+(x.sk||0);if(x.fk===undefined)x.fk=!!x.el.closest('#f-cover .fk');if(x.fk&&FKTE[x.id]!=null){if(x.done)continue;if(t>=FKTE[x.id]){t=FKTE[x.id];x.done=1}}
+/* con el menú abierto la carta se queda quieta: así el menú responde antes */
+function anTick(now){const pa=menu.classList.contains('open'),dt=now-(anTick.u||now);anTick.u=now;if(pa){anL.forEach(x=>{if(x.t0)x.t0+=dt});requestAnimationFrame(anTick);return}
+  for(let i=anL.length-1;i>=0;i--){const x=anL[i];if(!x.el.isConnected){anIO.unobserve(x.el);anL.splice(i,1);continue}if(!x.vis){x.t0=0;continue}if(!x.t0){x.t0=now;if(x.gx&&!x.done)MTX.rs(x.id,x.gx)}let t=(now-x.t0)/1000+(x.sk||0);if(x.fk===undefined)x.fk=!!x.el.closest('#f-cover .fk');if(x.fk&&FKTE[x.id]!=null){if(x.done)continue;if(t>=FKTE[x.id]){t=FKTE[x.id];x.done=1}}
   if(x.gx){MTX.f(x.id,x.gx,t);continue}
   if(x.id==='MT01')anClim(x,t);
   if(x.id==='MT02')anBulb(x,t);
@@ -7822,7 +7825,7 @@ const lk=t=>{const k=Object.keys(SRCU).find(k=>t.includes(k));return k?` <a href
 const PAP=window.__MAC.PAP;
 const REFS=window.__MAC.REFS;
 const ROLE={dato:['Dato','Data'],mide:['Medición','Measurement'],debate:['Debate','Debate'],futuro:['Escenario','Scenario']};
-const cite=k=>{const r=REFS[k];if(!r)return esc(k);const t=`${r.a?esc(r.a)+' ':''}(${r.y}). ${r.u?`<a href="${r.u}" target="_blank" rel="noopener">${esc(r.t)}</a>`:esc(r.t)}${r.v?`. <i>${esc(r.v)}</i>`:''}.`;return t};
+const cite=k=>{const r=REFS[k];if(!r)return esc(k);const t=`${r.a?esc(r.a)+' ':''}(${r.y}). ${r.u?`<a href="${r.u}" target="_blank" rel="noopener">${esc(r.t)}</a>`:esc(r.t)}${r.v?`${/[.?!]$/.test(r.t)?'':'.'} <i>${esc(r.v)}</i>`:''}${/[.?!]$/.test(r.v||r.t)?'':'.'}`;return t};
 function renderSources(m){const o=mom(m),l=m.layer&&byId[m.layer],items=[],pp=PAP[m.id];
   if(WSX[m.id])items.push([`${esc(WSX[m.id].src)}${lk(WSX[m.id].src)}`,L2('Serie mundial que muestra la ficha.','World series shown in this profile.'),'ok',L2('Conectada','Connected')]);
   if(l)items.push([`${esc(l.src)}${lk(l.src)}`,L2(`Capa por país: ${l.n} (${l.yr}).`,`Country layer: ${l.n} (${l.yr}).`)+(l.wdi?` WDI ${l.wdi}.`:''),'ok',L2('Conectada','Connected')]);
