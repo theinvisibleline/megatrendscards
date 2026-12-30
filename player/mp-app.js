@@ -76,7 +76,7 @@
   MTC.pausa = function () { if (app.state.suena) app.r.alterna(); };
   function estado() { var s = app.state; return { mt: s.mt, activo: !!app.r.activo, suena: !!s.suena || !!s.paso, ya: MTC.mmss(s.t), total: MTC.mmss(app.r.dur()), nombre: MTC.D.es[s.mt - 1] }; }
   var tono = ''; function pinta() {
-    caratula(); if (MTC.abierto) { MTC.escena(app); var f = app.vv && app.vv.fondo, l = app.state.pan === 'lista'; f = l ? '#F2F2F2' : app.state.pan === 'player' && app.state.modo === 'texto' ? MTC_LUZ.plano(app.state.mt) : f || '#FFFFFF'; if (MTC.esc) f = '#FFFFFF'; if (f !== tono) { tono = f; S.tono(f); if (innerWidth < 600 && !MTC.esc) host.style.background = f; else host.style.background = ''; } } else tono = '';
+    caratula(); if (MTC.abierto) { MTC.escena(app); var f = app.vv && app.vv.fondo, l = app.state.pan === 'lista'; f = l ? '#F2F2F2' : app.state.pan === 'player' && app.state.modo === 'texto' ? MTC_LUZ.plano(app.state.mt) : f || '#FFFFFF'; var pf = f; if (MTC.esc) f = '#FFFFFF'; if (f !== tono) { tono = f; S.tono(f); if (innerWidth < 600 && !MTC.esc) host.style.background = f; else host.style.background = MTC.esc ? pf : ''; } if (MTC.esc && host.__pf !== pf) { host.__pf = pf; host.style.background = pf; } } else tono = '';
     S.pinta(estado());
   }
   function mide() {
