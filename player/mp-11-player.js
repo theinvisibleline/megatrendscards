@@ -17,7 +17,7 @@ class Component extends MPR.C {
     this.dedoB = (e) => { const d = this.d0; this.d0 = null; if (!d) return; const x = e.clientX - d[0], y = e.clientY - d[1]; if (Math.abs(x) < 56 || Math.abs(x) < 2 * Math.abs(y)) return; const L = ['portada', 'color', 'texto', 'palabras'], i = L.indexOf(this.state.modo) + (x < 0 ? 1 : -1); if (L[i]) { this.desliza = Date.now(); this.modo(L[i]); } };
     this.rA = this.r.avanza; this.r.avanza = (d, solo) => { const s = this.state, r = this.r; r.toca(); if (s.paso) { this.pasaYa(); return; } if (d < 0 && s.t > 4) { r.busca(0); return; }
       const n = r.vecino(d), va = s.suena || !!solo; if (r.audio) r.audio.pause(); clearTimeout(this.tp);
-      if (matchMedia('(prefers-reduced-motion: reduce)').matches || document.hidden || (!MTC.esc && s.pan !== 'player')) { r.pon(n, { suena: va, carga: 0 }); return; }
+      if (matchMedia('(prefers-reduced-motion: reduce)').matches || document.hidden || !MTC.abierto || (!MTC.esc && s.pan !== 'player')) { r.pon(n, { suena: va, carga: 0 }); return; }
       this.pt0 = performance.now(); this.pd = solo ? 3200 : 1500; this.setState({ paso: d, pasoN: n, pasoS: va, comp: false, limpia: false, carga: 0 }); this.tp = setTimeout(() => this.pasaYa(), this.pd); };
     this.pasaYa = (va) => { clearTimeout(this.tp); const s = this.state; if (!s.paso) return; this.r.pon(s.pasoN, { suena: va == null ? s.pasoS : va }); };
     document.addEventListener('visibilitychange', () => { if (document.hidden) { this.pasaYa(); this.guardaOi(true); } });

@@ -216,7 +216,7 @@
     }
     /* deslizar */
     var sx = 0, sy = 0, act = false, lock = 0, moved = false;
-    root.addEventListener('pointerdown', function (e) { if (pos === 4 || e.target.closest('button')) return; act = true; lock = 0; moved = false; sx = e.clientX; sy = e.clientY; drag = 0 });
+    root.addEventListener('pointerdown', function (e) { moved = false; if (pos === 4 || e.target.closest('button')) return; act = true; lock = 0; moved = false; sx = e.clientX; sy = e.clientY; drag = 0 });
     root.addEventListener('pointermove', function (e) {
       if (!act) return; var dx = e.clientX - sx, dy = e.clientY - sy;
       if (!lock) { if (Math.abs(dx) > 8 || Math.abs(dy) > 8) lock = Math.abs(dx) > Math.abs(dy) ? 1 : 2; else return }

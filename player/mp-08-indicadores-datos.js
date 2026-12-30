@@ -70,7 +70,7 @@ var D = MTC_DATO, N = {
   { t: 109, s: '▲', w: 'Sube', v: '47 %', k: 42, q: 42, ic: 'moneda', n: 100, a: 47, l: 'del PIB mundial (PPA), de Asia y el Pacífico: cinco puntos más en diez años' },
   { t: 125, s: '%', w: 'Hoy', v: '2 países', ic: 'globo', n: 2, a: 2, l: 'China e India explican la mayor parte' }] },
  22: { f: 'Fondo Monetario Internacional, 2024 · UNCTAD, 2023', h: 1, x: [
-  { t: 105.9, s: '▼', w: 'Baja', v: '235 %', k: 258, ic: 'moneda', n: 0, l: 'del PIB mundial suma toda la deuda. En 2020, el 258 %' },
+  { t: 105.9, s: '%', w: 'Hoy', v: '235 %', k: 258, ic: 'moneda', n: 0, l: 'del PIB mundial suma toda la deuda. En 2020, el 258 %' },
   { t: 114, s: '▲', w: 'Sube', v: '93 %', ic: 'banco', n: 100, a: 93, l: 'del PIB mundial es deuda pública, otra vez al alza' },
   { t: 129, s: '%', w: 'Hoy', v: '3.700', ic: 'moneda', n: 0, l: 'millones, en países que gastan más en intereses que en salud o educación' }] },
  23: { f: 'World Inequality Lab, informe de 2026', h: 0, x: [
@@ -84,7 +84,7 @@ var D = MTC_DATO, N = {
  27: { f: 'OCDE, datos finales de 2025', h: 2, x: [
   { t: 53, s: '▼', w: 'Va a bajar', v: '2026', ic: 'globo', n: 0, l: 'la OCDE prevé otra caída de la ayuda neta' },
   { t: 74.4, s: '%', w: 'La meta', v: '0,7 %', ic: 'globo', n: 0, l: 'del ingreso nacional para ayuda al desarrollo' },
-  { t: 98.5, s: '▼', w: 'Baja', v: '−20,5 %', q: 100, ic: 'moneda', n: 100, a: 79.5, l: 'menos ayuda de los donantes del CAD en 2025' }] },
+  { t: 98.5, s: '▼', w: 'Baja', v: '−20,5 %', q: 100, ic: 'moneda', n: 100, a: 79.5, l: 'ayuda de los donantes del CAD en 2025' }] },
  28: { f: 'Access Now, datos de 2025 · V-Dem', h: 1, x: [
   { t: 47.8, s: '▼', w: 'Baja', v: 'La libre expresión', ic: 'ojo', n: 0, l: 'es lo que más retrocede dentro de la democracia' },
   { t: 95, s: '▲', w: 'Sube', v: '313', ic: 'wifi', n: 0, l: 'cortes de internet en 2025, el máximo desde que hay registro' },

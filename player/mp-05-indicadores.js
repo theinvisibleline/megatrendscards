@@ -10,7 +10,7 @@ var MT = {
   { s: '▲', w: 'Tiene que subir', v: '30 %', ic: 'hoja', n: 100, a: 30, l: 'de tierra y mar conservados: la meta a 2030' }],
   z: 'Cada especie que desaparece es un hilo menos en una red que también nos sostiene.', q: '¿Cuánta vida podemos perder antes de que el sistema falle?' },
  9: { n: 'Salud pública', c: 'C02', h: 0, f: 'Organización Mundial de la Salud, datos de 2023', x: [
-  { s: '▲', w: 'Sube', v: '73,3', k: 50, q: 50, ic: 'corazon', n: 100, a: 73.3, l: 'años de vida, en promedio. En 1950, menos de 50' },
+  { s: '%', w: 'Hoy', v: '73,3', k: 50, q: 50, ic: 'corazon', n: 100, a: 73.3, l: 'años de vida, en promedio. En 1950, menos de 50' },
   { s: '▼', w: 'Baja', v: '62,8', k: 73.3, q: 73.3, ic: 'corazon', n: 100, a: 62.8, l: 'años, si se cuentan solo los que se viven con salud' },
   { s: '%', w: 'Hoy', v: '74 %', ic: 'persona', n: 100, a: 74, l: 'de las muertes, por enfermedades no transmisibles' }],
   z: 'Ganamos años de vida, pero no todos son años sanos.', q: '¿Viviremos más años, o más años enfermos?' },

@@ -229,6 +229,7 @@
   function mmss(s) { s = Math.max(0, Math.floor(s)); return Math.floor(s / 60) + ':' + ('0' + s % 60).slice(-2); }
 
   /* ---------- reproductor ---------- */
+  var CORTE = 'mp/paso.mp3?v=1';
   function Repro(comp, ini) {
     var me = this; me.comp = comp; me.despierto = false; me.audio = null; me.previo = null;
     me.orden = []; for (var i = 1; i <= 30; i++) me.orden.push(i);
@@ -247,16 +248,26 @@
       if (this.audio) return this.audio; var me = this, a = this.audio = MTC.au(), c = this.comp, esp = 0, muerto = 0;
       function quita() { clearTimeout(esp); clearTimeout(muerto); esp = muerto = 0; if (c.state.carga === 1) me.set({ carga: 0 }); }
       function espera() { if (!esp && !a.paused) esp = setTimeout(function () { esp = 0; if (c.state.suena && !c.state.paso && a.readyState < 3) { me.set({ carga: 1 }); clearTimeout(muerto); muerto = setTimeout(function () { muerto = 0; if (c.state.carga === 1) falla(); }, 25000); } }, 350); }
-      function falla() { clearTimeout(esp); clearTimeout(muerto); esp = muerto = 0; if (!a.__f) return; a.__f = ''; if (!c.state.suena && !c.state.carga) return; MTC.cuenta('sin-audio', c.state.mt); me.set({ carga: 2, suena: false }); }
+      function falla() { clearTimeout(esp); clearTimeout(muerto); esp = muerto = 0; if (!a.__f) return; if (a.__f === 'paso') { a.__f = ''; if (!c.state.paso && c.state.suena) me.acaba(); return; } a.__f = ''; if (!c.state.suena && !c.state.carga) return; MTC.cuenta('sin-audio', c.state.mt); me.set({ carga: 2, suena: false }); }
       a.addEventListener('loadedmetadata', function () { if (a.__k != null) { var k = a.__k; a.__k = null; if (k > 0) try { a.currentTime = k; } catch (e) { } } });
       a.addEventListener('waiting', espera); a.addEventListener('loadstart', espera); ['playing', 'canplay', 'canplaythrough'].forEach(function (x) { a.addEventListener(x, quita); }); a.addEventListener('error', falla);
       /* pausa que llega de fuera: audífonos, llamada, otra app */
       a.addEventListener('pause', function () { if (a.paused && !a.ended && a.__f && c.state.suena && !c.state.paso) me.set({ suena: false }); });
       a.addEventListener('play', function () { if (!c.state.suena && !c.state.paso && !a.paused && a.__f === MTC.archivo(c.state.mt)) me.set({ suena: true }); });
-      a.addEventListener('timeupdate', function () { if (document.hidden) c.r.late(); }); a.addEventListener('ended', function () { if (a.__f === MTC.archivo(c.state.mt)) me.acaba(); });
+      a.addEventListener('timeupdate', function () { if (document.hidden) c.r.late(); }); a.addEventListener('ended', function () { if (a.__f === MTC.archivo(c.state.mt)) me.corte(); else if (a.__f === 'paso') { a.__f = ''; if (!c.state.paso && c.state.suena) me.acaba(); } });
+      try { fetch(CORTE); } catch (e) { }
       return a;
     },
     lleva: function (t) { var a = this.audio; if (!a) return; if (a.readyState > 0) { a.__k = null; try { a.currentTime = t; } catch (e) { } } else a.__k = t; },
+    /* sonido de corte entre episodios (30-12-2026): sale por el mismo elemento de audio, para que también suene con el teléfono bloqueado.
+       Con la pantalla a la vista suena durante el paso; si no hay paso, primero el sonido y luego el episodio */
+    corte: function () {
+      var me = this, a = me.audio, c = me.comp, s = c.state, L = c.mias, suyas = s.soloM && L.length > 1 && L.indexOf(s.mt) >= 0;
+      if (s.rep === 2 || (s.rep === 0 && (suyas ? L.indexOf(s.mt) === L.length - 1 : (s.azar ? s.cola : me.orden).indexOf(s.mt) === 29))) { me.acaba(); return; }
+      function suena() { a.__f = 'paso'; a.__k = null; a.src = CORTE; a.defaultPlaybackRate = a.playbackRate = 1; var p = a.play(); if (p && p.catch) p.catch(function () { if (a.__f === 'paso') { a.__f = ''; if (!c.state.paso && c.state.suena) me.acaba(); } }); }
+      if (quieto.matches || document.hidden || (!MTC.esc && s.pan !== 'player') || !MTC.abierto) { suena(); return; }
+      me.acaba(); suena();
+    },
     acaba: function () { var s = this.comp.state, L = this.comp.mias, suyas = s.soloM && L.length > 1 && L.indexOf(s.mt) >= 0; if (s.rep === 2) { this.busca(0); this.suenaReal(true); } else if (s.rep === 0 && (suyas ? L.indexOf(s.mt) === L.length - 1 : (s.azar ? s.cola : this.orden).indexOf(s.mt) === 29)) { this.set({ suena: false, t: 0 }); this.suenaReal(false); } else this.avanza(1, true); },
     late: function () {
       var s = this.comp.state, a = Date.now(), d = (a - (this.ult || a)) / 1000, u = this.audio, t; this.ult = a;
