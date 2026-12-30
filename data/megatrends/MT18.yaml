@@ -26,7 +26,7 @@ highlight:
     de personas sin saberlo y los envasa quien tiene el frasco. La pregunta no es si los datos sirven,
     sino a quién sirven.'
 definition:
-  en: Almost everything we do leaves data, and whoever holds them gains power.
+  en: Almost everything we do leaves a data trail, and whoever holds it gains power.
   es: Casi todo lo que hacemos deja datos, y quien los tiene gana poder.
 indicator:
   en:
@@ -36,7 +36,7 @@ indicator:
     name: Suscripciones a banda ancha fija (por cada 100 personas)
     source: UIT vía Banco Mundial
 context:
-  en: 'Almost everything we do leaves data: purchases, journeys, messages, searches, heartbeats. The world’s
+  en: 'Almost everything we do leaves a data trail: purchases, journeys, messages, searches, heartbeats. The world’s
     capacity to store information grew from 2.6 exabytes in 1986 to 4.6 zettabytes in 2014, and it keeps
     growing.'
   es: 'Casi todo lo que hacemos deja datos: compras, trayectos, mensajes, búsquedas, latidos. La capacidad

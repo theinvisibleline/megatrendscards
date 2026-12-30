@@ -12,8 +12,8 @@ question:
 image:
   en: A gleaming white claw machine is full of passports from invented countries. Each one has the word
     “passport” written in a different language. The screen reads “CHANCE OF A LIFETIME” in six languages.
-    And a sticker on the glass recalls that there are conditions for taking part. The claw goes down and
-    comes back up empty. Where you are born looks more like luck than a choice.
+    And a sticker on the glass reminds you that there are conditions for taking part. The claw goes down and
+    comes back up empty. Where you are born is more a matter of luck than choice.
   es: Una máquina de garra, blanca y reluciente, está llena de pasaportes de países inventados. Cada uno
     lleva escrita la palabra «pasaporte» en un idioma distinto. En la pantalla se lee, en seis idiomas,
     «La oportunidad de tu vida». Y una pegatina en el cristal recuerda que hay condiciones para participar.
@@ -45,7 +45,7 @@ why_it_matters:
     one of the most divisive issues in politics.
   es: La migración sostiene economías que envejecen. En 2023, los países de ingreso bajo y medio recibieron
     en conjunto más remesas que ayuda oficial al desarrollo. A la vez, la migración se ha convertido en
-    uno de los temas que más divide la política.
+    uno de los temas que más dividen la política.
 what_it_measures:
   en: 'International migrants as a percentage of the population: how many people live in a country other
     than the one where they were born.'
@@ -62,7 +62,7 @@ limitation:
 situation:
   en: 304 million people, 3.7% of humanity, were living outside their country of birth in 2024 (UN DESA).
     In a count that partly overlaps with the first, UNHCR estimated that about 118 million people were
-    living in forced displacement due to war, violence and persecution, within or outside their country,
+    forcibly displaced by war, violence and persecution, within or outside their country,
     at mid-2026. Migration has become a central political issue in Europe, the US and Latin America, while
     ageing countries need workers.
   es: 304 millones de personas, el 3,7 % de la humanidad, vivían fuera de su país de nacimiento en 2024
@@ -92,7 +92,7 @@ open_questions:
   en:
   - How many people will the climate displace?
   - How can migrants be integrated in ageing societies?
-  - Will migration become the great electoral issue?
+  - Will migration become the defining election issue?
   es:
   - ¿Cuántas personas desplazará el clima?
   - ¿Cómo integrar migrantes en sociedades que envejecen?

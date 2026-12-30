@@ -5,7 +5,7 @@ framework_indicator_2026_12_18: Usuarios de internet (%) (UIT / Banco Mundial)
 atlas_data_es:
 - 'Capa por país (directa): Usuarios de internet (%), 2024 — UIT vía Banco Mundial (WDI) · código WDI
   IT.NET.USER.ZS · 189 países'
-not_measured_es: 'Estar conectado no es inclusión digital: faltan calidad, costo y habilidades.'
+not_measured_es: 'Estar conectado no es inclusión digital: también cuentan la calidad, el costo y las habilidades.'
 updates: []
 references:
 - role: data

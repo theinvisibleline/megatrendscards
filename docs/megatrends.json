@@ -30,7 +30,7 @@
       "es": "Cambio climático"
      },
      "question": {
-      "en": "How much more will the planet warm, and who will pay the cost?",
+      "en": "How much more will the planet warm, and who will bear the cost?",
       "es": "¿Cuánto más se calentará el planeta, y quién pagará el costo?"
      },
      "image": {
@@ -56,7 +56,7 @@
       }
      },
      "context": {
-      "en": "Since the Industrial Revolution we have burned coal, oil and gas faster than the planet can absorb them. Carbon dioxide traps heat. In 2016–2025 the global average temperature was 1.26 °C above the 1850–1900 average, and human activity caused almost all of that warming.",
+      "en": "Since the Industrial Revolution we have burned coal, oil and gas faster than the planet can absorb the emissions. Carbon dioxide traps heat. In 2016–2025 the global average temperature was 1.26 °C above the 1850–1900 average, and human activity caused almost all of that warming.",
       "es": "Desde la Revolución Industrial quemamos carbón, petróleo y gas a un ritmo que el planeta no puede absorber. El dióxido de carbono atrapa calor. En 2016–2025 la temperatura media mundial superó en 1,26 °C la de 1850–1900, y casi todo ese calentamiento se debió a la actividad humana."
      },
      "why_it_matters": {
@@ -180,7 +180,16 @@
        "relation": "proxy"
       }
      },
-     "world_latest": null
+     "figure": {
+      "es": {
+       "value": "1,19 °C",
+       "detail": "▲ +0,29 °C en 10 años · Mundo 2025 · Anomalía de temperatura global vs 1951–1980"
+      },
+      "en": {
+       "value": "1.19 °C",
+       "detail": "▲ +0.29 °C in 10 years · World 2025 · Global temperature anomaly vs 1951–1980"
+      }
+     }
     },
     {
      "id": "MT03",
@@ -321,7 +330,7 @@
         "venue": "Scientific Reports",
         "doi": "10.1038/srep38495",
         "url": "https://doi.org/10.1038/srep38495",
-        "finding_es": "La población con escasez pasó de 238 millones (1900s) a 3.800 millones (2000s).",
+        "finding_es": "La población con escasez pasó de 238 millones (década de 1900) a 3.800 millones (década de 2000).",
         "finding_en": "People facing scarcity rose from 238 million (1900s) to 3.8 billion (2000s).",
         "verified": true
        },
@@ -354,7 +363,16 @@
        "relation": "direct"
       }
      },
-     "world_latest": null
+     "figure": {
+      "es": {
+       "value": "74 %",
+       "detail": "▲ +6 pts desde 2015 · Mundo 2024 · Agua potable gestionada de forma segura"
+      },
+      "en": {
+       "value": "74%",
+       "detail": "▲ +6 pts since 2015 · World 2024 · Safely managed drinking water"
+      }
+     }
     },
     {
      "id": "MT04",
@@ -419,7 +437,7 @@
      "accelerators": {
       "en": [
        "Better seeds and irrigation",
-       "Social protection programmes and food kitchens",
+       "Social protection programmes and community kitchens",
        "Rising incomes in Asia"
       ],
       "es": [
@@ -524,7 +542,16 @@
        "relation": "direct"
       }
      },
-     "world_latest": null
+     "figure": {
+      "es": {
+       "value": "7,8 %",
+       "detail": "▼ −0,2 pts en 10 años · Mundo 2025 · Prevalencia de subalimentación"
+      },
+      "en": {
+       "value": "7.8%",
+       "detail": "▼ −0.2 pts in 10 years · World 2025 · Prevalence of undernourishment"
+      }
+     }
     },
     {
      "id": "MT05",
@@ -712,7 +739,16 @@
        "relation": "proxy"
       }
      },
-     "world_latest": null
+     "figure": {
+      "es": {
+       "value": "427,4 ppm",
+       "detail": "▲ +26,3 ppm en 10 años · Mundo 2025 · CO₂ en la atmósfera (Mauna Loa)"
+      },
+      "en": {
+       "value": "427.4 ppm",
+       "detail": "▲ +26.3 ppm in 10 years · World 2025 · CO₂ in the atmosphere (Mauna Loa)"
+      }
+     }
     },
     {
      "id": "MT06",
@@ -772,7 +808,7 @@
      },
      "situation": {
       "en": "The Red List Index, which measures how close species are to extinction, keeps falling: below 0.75 out of 1 in 2025, down from 0.80 in 1993 (UN, SDG Report 2026). Around one million species are threatened with extinction, according to the IPBES global assessment (2019). The Kunming-Montreal agreement (2022) sets a 2030 target of effectively conserving at least 30% of land and inland waters and 30% of marine and coastal areas; both are still short of the target.",
-      "es": "El Índice de la Lista Roja, que mide cuán cerca de la extinción están las especies, sigue bajando: menos de 0,75 sobre 1 en 2025, frente a 0,80 en 1993 (ONU, informe ODS 2026). Cerca de un millón de especies están amenazadas de extinción, según la evaluación mundial del IPBES (2019). El acuerdo de Kunming-Montreal (2022) fija para 2030 la meta de conservar eficazmente al menos el 30 % de las tierras y aguas continentales y el 30 % de las zonas marinas y costeras; en ambos ámbitos falta camino para llegar."
+      "es": "El Índice de la Lista Roja, que mide cuán cerca de la extinción están las especies, sigue bajando: menos de 0,75 sobre 1 en 2025, frente a 0,80 en 1993 (ONU, informe ODS 2026). Cerca de un millón de especies están amenazadas de extinción, según la evaluación mundial del IPBES (2019). El acuerdo de Kunming-Montreal (2022) fija para 2030 la meta de conservar eficazmente al menos el 30 % de las tierras y aguas continentales y el 30 % de las zonas marinas y costeras; en ninguno de los dos se ha llegado todavía."
      },
      "accelerators": {
       "en": [
@@ -906,9 +942,15 @@
        "relation": "proxy"
       }
      },
-     "world_latest": {
-      "year": 2025,
-      "value": 0.74491
+     "figure": {
+      "es": {
+       "value": "0,745 índice 0–1",
+       "detail": "▼ −0,023 en 10 años · Mundo 2025 · Índice de la Lista Roja"
+      },
+      "en": {
+       "value": "0.745 index 0–1",
+       "detail": "▼ −0.023 in 10 years · World 2025 · Red List Index"
+      }
      }
     }
    ]
@@ -1045,7 +1087,7 @@
         "doi": "10.18356/9789211065138",
         "url": "https://doi.org/10.18356/9789211065138",
         "finding_es": "Estimaciones y proyecciones por edad para 237 países y áreas.",
-        "finding_en": "Age estimates and projections for 237 countries and areas.",
+        "finding_en": "Estimates and projections by age for 237 countries and areas.",
         "verified": true
        },
        {
@@ -1101,7 +1143,16 @@
        "relation": "direct"
       }
      },
-     "world_latest": null
+     "figure": {
+      "es": {
+       "value": "10,4 %",
+       "detail": "▲ +2,1 pts en 10 años · Mundo 2025 · Población de 65 años o más"
+      },
+      "en": {
+       "value": "10.4%",
+       "detail": "▲ +2.1 pts in 10 years · World 2025 · Population aged 65 and over"
+      }
+     }
     },
     {
      "id": "MT08",
@@ -1281,7 +1332,16 @@
        "relation": "direct"
       }
      },
-     "world_latest": null
+     "figure": {
+      "es": {
+       "value": "27,5 %",
+       "detail": "▲ +4,9 pts en 10 años · Mundo 2026 · Mujeres en parlamentos (todas las cámaras)"
+      },
+      "en": {
+       "value": "27.5%",
+       "detail": "▲ +4.9 pts in 10 years · World 2026 · Women in parliaments (all chambers)"
+      }
+     }
     },
     {
      "id": "MT09",
@@ -1294,7 +1354,7 @@
       "es": "Salud pública"
      },
      "question": {
-      "en": "Will we live more years, or more years sick?",
+      "en": "Will we live more years, or more years in poor health?",
       "es": "¿Viviremos más años, o más años enfermos?"
      },
      "image": {
@@ -1444,7 +1504,16 @@
        "note": "Decision 19-12-2026: switch the map to WHO series at build time"
       }
      },
-     "world_latest": null
+     "figure": {
+      "es": {
+       "value": "73,3 años",
+       "detail": "= −0,1 años desde 2019 · Mundo 2023 · Esperanza de vida al nacer"
+      },
+      "en": {
+       "value": "73.3 years",
+       "detail": "= −0.1 years since 2019 · World 2023 · Life expectancy at birth"
+      }
+     }
     },
     {
      "id": "MT10",
@@ -1606,7 +1675,16 @@
        "relation": "direct"
       }
      },
-     "world_latest": null
+     "figure": {
+      "es": {
+       "value": "58 %",
+       "detail": "▲ +3 pts en 10 años · Mundo 2025 · Población urbana"
+      },
+      "en": {
+       "value": "58%",
+       "detail": "▲ +3 pts in 10 years · World 2025 · Urban population"
+      }
+     }
     },
     {
      "id": "MT11",
@@ -1623,7 +1701,7 @@
       "es": "¿Elegimos dónde vivir o nos toca?"
      },
      "image": {
-      "en": "A gleaming white claw machine is full of passports from invented countries. Each one has the word “passport” written in a different language. The screen reads “CHANCE OF A LIFETIME” in six languages. And a sticker on the glass recalls that there are conditions for taking part. The claw goes down and comes back up empty. Where you are born looks more like luck than a choice.",
+      "en": "A gleaming white claw machine is full of passports from invented countries. Each one has the word “passport” written in a different language. The screen reads “CHANCE OF A LIFETIME” in six languages. And a sticker on the glass reminds you that there are conditions for taking part. The claw goes down and comes back up empty. Where you are born is more a matter of luck than choice.",
       "es": "Una máquina de garra, blanca y reluciente, está llena de pasaportes de países inventados. Cada uno lleva escrita la palabra «pasaporte» en un idioma distinto. En la pantalla se lee, en seis idiomas, «La oportunidad de tu vida». Y una pegatina en el cristal recuerda que hay condiciones para participar. La garra baja y sube vacía. El lugar donde naces se parece más a la suerte que a una elección."
      },
      "highlight": {
@@ -1650,7 +1728,7 @@
      },
      "why_it_matters": {
       "en": "Migration supports ageing economies. In 2023, low- and middle-income countries together received more in remittances than in official development assistance. At the same time, migration has become one of the most divisive issues in politics.",
-      "es": "La migración sostiene economías que envejecen. En 2023, los países de ingreso bajo y medio recibieron en conjunto más remesas que ayuda oficial al desarrollo. A la vez, la migración se ha convertido en uno de los temas que más divide la política."
+      "es": "La migración sostiene economías que envejecen. En 2023, los países de ingreso bajo y medio recibieron en conjunto más remesas que ayuda oficial al desarrollo. A la vez, la migración se ha convertido en uno de los temas que más dividen la política."
      },
      "what_it_measures": {
       "en": "International migrants as a percentage of the population: how many people live in a country other than the one where they were born.",
@@ -1665,7 +1743,7 @@
       "es": "Es un stock (quién vive fuera), no un flujo. No mide la migración climática."
      },
      "situation": {
-      "en": "304 million people, 3.7% of humanity, were living outside their country of birth in 2024 (UN DESA). In a count that partly overlaps with the first, UNHCR estimated that about 118 million people were living in forced displacement due to war, violence and persecution, within or outside their country, at mid-2026. Migration has become a central political issue in Europe, the US and Latin America, while ageing countries need workers.",
+      "en": "304 million people, 3.7% of humanity, were living outside their country of birth in 2024 (UN DESA). In a count that partly overlaps with the first, UNHCR estimated that about 118 million people were forcibly displaced by war, violence and persecution, within or outside their country, at mid-2026. Migration has become a central political issue in Europe, the US and Latin America, while ageing countries need workers.",
       "es": "304 millones de personas, el 3,7 % de la humanidad, vivían fuera de su país de nacimiento en 2024 (ONU DESA). En un recuento que se solapa en parte con el anterior, ACNUR estimó que a mediados de 2026 unos 118 millones de personas vivían desplazadas por guerras, violencia y persecución, dentro o fuera de su país. La migración se ha vuelto un tema político central en Europa, EE. UU. y América Latina, mientras los países que envejecen necesitan trabajadores."
      },
      "accelerators": {
@@ -1696,7 +1774,7 @@
       "en": [
        "How many people will the climate displace?",
        "How can migrants be integrated in ageing societies?",
-       "Will migration become the great electoral issue?"
+       "Will migration become the defining election issue?"
       ],
       "es": [
        "¿Cuántas personas desplazará el clima?",
@@ -1779,7 +1857,16 @@
        "relation": "direct"
       }
      },
-     "world_latest": null
+     "figure": {
+      "es": {
+       "value": "3,7 % de la población",
+       "detail": "▲ +0,4 pts desde 2015 · Mundo 2024 · Migrantes internacionales"
+      },
+      "en": {
+       "value": "3.7% of population",
+       "detail": "▲ +0.4 pts since 2015 · World 2024 · International migrants"
+      }
+     }
     }
    ]
   },
@@ -1939,7 +2026,7 @@
         "doi": "10.1038/s41586-021-03323-7",
         "url": "https://doi.org/10.1038/s41586-021-03323-7",
         "finding_es": "Resultados de aprendizaje armonizados para 164 países.",
-        "finding_en": "Harmonized learning outcomes for 164 countries.",
+        "finding_en": "Harmonised learning outcomes for 164 countries.",
         "verified": true
        },
        {
@@ -1970,7 +2057,16 @@
        "relation": "direct"
       }
      },
-     "world_latest": null
+     "figure": {
+      "es": {
+       "value": "44 % bruto",
+       "detail": "▲ +7 pts en 10 años · Mundo 2025 · Matrícula en educación superior"
+      },
+      "en": {
+       "value": "44% gross",
+       "detail": "▲ +7 pts in 10 years · World 2025 · Enrolment in higher education"
+      }
+     }
     },
     {
      "id": "MT13",
@@ -2060,7 +2156,7 @@
       "en": [
        "Will AI create more jobs than it destroys?",
        "How can platform workers be protected?",
-       "Towards a four-day week?"
+       "Are we heading for a four-day week?"
       ],
       "es": [
        "¿Creará la IA más empleos de los que destruye?",
@@ -2111,7 +2207,7 @@
         "venue": "Journal of Economic Surveys",
         "doi": "10.1111/joes.12699",
         "url": "https://doi.org/10.1111/joes.12699",
-        "finding_es": "Meta-análisis: los robots tienen un efecto pequeño sobre el empleo total.",
+        "finding_es": "Metaanálisis: los robots tienen un efecto pequeño sobre el empleo total.",
         "finding_en": "Meta-analysis: robots have a small effect on total employment.",
         "verified": true
        },
@@ -2143,7 +2239,16 @@
        "relation": "direct"
       }
      },
-     "world_latest": null
+     "figure": {
+      "es": {
+       "value": "58,1 %",
+       "detail": "= +0,1 pts en 10 años · Mundo 2025 · Relación empleo-población"
+      },
+      "en": {
+       "value": "58.1%",
+       "detail": "= +0.1 pts in 10 years · World 2025 · Employment-to-population ratio"
+      }
+     }
     },
     {
      "id": "MT14",
@@ -2152,7 +2257,7 @@
      "status": "approved",
      "approved": "2026-12-19",
      "name": {
-      "en": "Virtualization and ubiquity",
+      "en": "Virtualisation and ubiquity",
       "es": "Virtualización y ubicuidad"
      },
      "question": {
@@ -2198,8 +2303,8 @@
       "es": "Estar conectado no es inclusión digital. Una conexión lenta y cara por el teléfono cuenta igual que la fibra óptica."
      },
      "limitation": {
-      "en": "Being connected is not digital inclusion: quality, cost and skills are missing.",
-      "es": "Estar conectado no es inclusión digital: faltan calidad, costo y habilidades."
+      "en": "Being connected is not digital inclusion: it also takes quality, affordability and skills.",
+      "es": "Estar conectado no es inclusión digital: también cuentan la calidad, el costo y las habilidades."
      },
      "situation": {
       "en": "More than three in four people use the internet (76% in 2026, ITU), compared with less than half in 2016. In low- and middle-income countries, billions of people access the internet on their phones. Even so, about 2 billion remain unconnected, and life on screens raises questions about attention, teenagers’ mental health and who controls the platforms.",
@@ -2249,7 +2354,7 @@
       "atlas_data_es": [
        "Capa por país (directa): Usuarios de internet (%), 2024 — UIT vía Banco Mundial (WDI) · código WDI IT.NET.USER.ZS · 189 países"
       ],
-      "not_measured_es": "Estar conectado no es inclusión digital: faltan calidad, costo y habilidades.",
+      "not_measured_es": "Estar conectado no es inclusión digital: también cuentan la calidad, el costo y las habilidades.",
       "updates": [],
       "references": [
        {
@@ -2304,7 +2409,16 @@
        "relation": "direct"
       }
      },
-     "world_latest": null
+     "figure": {
+      "es": {
+       "value": "76 %",
+       "detail": "▲ +32 pts en 10 años · Mundo 2026 · Usuarios de internet"
+      },
+      "en": {
+       "value": "76%",
+       "detail": "▲ +32 pts in 10 years · World 2026 · Internet users"
+      }
+     }
     },
     {
      "id": "MT15",
@@ -2452,7 +2566,7 @@
         "venue": "Journal of Cleaner Production",
         "doi": "10.1016/j.jclepro.2016.12.170",
         "url": "https://doi.org/10.1016/j.jclepro.2016.12.170",
-        "finding_es": "Con tendencias actuales, el uso de materiales pasa de 84 a 184 mil millones de toneladas en 2050.",
+        "finding_es": "Con tendencias actuales, el uso de materiales pasa de 84.000 a 184.000 millones de toneladas en 2050.",
         "finding_en": "On current trends, material use goes from 84 to 184 billion tonnes by 2050.",
         "verified": true
        }
@@ -2474,9 +2588,15 @@
        "relation": "proxy"
       }
      },
-     "world_latest": {
-      "year": 2022,
-      "value": 13.76
+     "figure": {
+      "es": {
+       "value": "13,8 t",
+       "detail": "▲ +2,0 t en 10 años · Mundo 2022 · Huella material por persona"
+      },
+      "en": {
+       "value": "13.8 t",
+       "detail": "▲ +2.0 t in 10 years · World 2022 · Material footprint per capita"
+      }
      }
     },
     {
@@ -2663,7 +2783,16 @@
        "relation": "direct"
       }
      },
-     "world_latest": null
+     "figure": {
+      "es": {
+       "value": "",
+       "detail": ""
+      },
+      "en": {
+       "value": "",
+       "detail": ""
+      }
+     }
     }
    ]
   },
@@ -2776,7 +2905,7 @@
       "es": [
        "¿Llegarán las redes a tiempo para tanta energía nueva?",
        "¿Quién controlará los minerales de la transición?",
-       "¿Cómo se electrifica la industria pesada y la aviación?"
+       "¿Cómo se electrifican la industria pesada y la aviación?"
       ]
      },
      "sources": {
@@ -2844,9 +2973,15 @@
        "relation": "direct"
       }
      },
-     "world_latest": {
-      "year": 2025,
-      "value": 33.760456
+     "figure": {
+      "es": {
+       "value": "33,8 %",
+       "detail": "▲ +10,8 pts en 10 años · Mundo 2025 · Renovables en la generación eléctrica"
+      },
+      "en": {
+       "value": "33.8%",
+       "detail": "▲ +10.8 pts in 10 years · World 2025 · Renewables in electricity generation"
+      }
      }
     },
     {
@@ -3007,8 +3142,8 @@
         "venue": "ArXiv",
         "doi": "10.48550/arxiv.2405.21015",
         "url": "https://doi.org/10.48550/arxiv.2405.21015",
-        "finding_es": "Extrapolando, un entrenamiento de 1.000 millones de dólares hacia 2027.",
-        "finding_en": "By extrapolation, a 1-billion-dollar training run by around 2027.",
+        "finding_es": "Si la tendencia sigue, un entrenamiento costará 1.000 millones de dólares hacia 2027.",
+        "finding_en": "If the trend holds, a training run will cost $1 billion by around 2027.",
         "verified": false
        }
       ]
@@ -3022,9 +3157,15 @@
        "note": "Per-model data; the script keeps the yearly maximum"
       }
      },
-     "world_latest": {
-      "year": 2026,
-      "value": 9.4e+26
+     "figure": {
+      "es": {
+       "value": "26,7 log₁₀ FLOP",
+       "detail": "▲ +6,1 en 10 años · Mundo 2025 · Cómputo de entrenamiento del mayor modelo registrado (log₁₀ FLOP)"
+      },
+      "en": {
+       "value": "26.7 log₁₀ FLOP",
+       "detail": "▲ +6.1 in 10 years · World 2025 · Training compute of the largest recorded model (log₁₀ FLOP)"
+      }
      }
     },
     {
@@ -3050,7 +3191,7 @@
       "es": "Los datos se parecen a la miel: alimentan y producen conocimiento real, pero los hacen millones de personas sin saberlo y los envasa quien tiene el frasco. La pregunta no es si los datos sirven, sino a quién sirven."
      },
      "definition": {
-      "en": "Almost everything we do leaves data, and whoever holds them gains power.",
+      "en": "Almost everything we do leaves a data trail, and whoever holds it gains power.",
       "es": "Casi todo lo que hacemos deja datos, y quien los tiene gana poder."
      },
      "indicator": {
@@ -3064,7 +3205,7 @@
       }
      },
      "context": {
-      "en": "Almost everything we do leaves data: purchases, journeys, messages, searches, heartbeats. The world’s capacity to store information grew from 2.6 exabytes in 1986 to 4.6 zettabytes in 2014, and it keeps growing.",
+      "en": "Almost everything we do leaves a data trail: purchases, journeys, messages, searches, heartbeats. The world’s capacity to store information grew from 2.6 exabytes in 1986 to 4.6 zettabytes in 2014, and it keeps growing.",
       "es": "Casi todo lo que hacemos deja datos: compras, trayectos, mensajes, búsquedas, latidos. La capacidad mundial de guardar información pasó de 2,6 exabytes en 1986 a 4,6 zettabytes en 2014, y sigue creciendo."
      },
      "why_it_matters": {
@@ -3186,7 +3327,16 @@
        "relation": "direct"
       }
      },
-     "world_latest": null
+     "figure": {
+      "es": {
+       "value": "20,1 por 100 hab.",
+       "detail": "▲ +8,8 en 10 años · Mundo 2025 · Banda ancha fija"
+      },
+      "en": {
+       "value": "20.1 per 100 people",
+       "detail": "▲ +8.8 in 10 years · World 2025 · Fixed broadband"
+      }
+     }
     },
     {
      "id": "MT19",
@@ -3245,7 +3395,7 @@
       "es": "Incluye toda la I+D, no solo biotecnología. Un genoma barato no significa acceso clínico equitativo."
      },
      "situation": {
-      "en": "Global spending on research and development accounted for 2.6% of GDP in 2023, according to the World Bank; UNESCO, which calculates the world total differently, puts it at 1.92%. In biotechnology came the first approved CRISPR therapy, messenger RNA vaccines and AI-based prediction of protein structures, recognised with half of the 2024 Nobel Prize in Chemistry. The ability to edit life is advancing faster than the rules for using it.",
+      "en": "Global spending on research and development accounted for 2.6% of GDP in 2023, according to the World Bank; UNESCO, which calculates the world total differently, puts it at 1.92%. Biotechnology brought the first approved CRISPR therapy, messenger RNA vaccines and AI-based prediction of protein structures, recognised with half of the 2024 Nobel Prize in Chemistry. The ability to edit life is advancing faster than the rules for using it.",
       "es": "El gasto mundial en investigación y desarrollo representó el 2,6 % del PIB en 2023, según el Banco Mundial; la UNESCO, con otro cálculo del total mundial, da el 1,92 %. En biotecnología llegaron la primera terapia CRISPR aprobada, las vacunas de ARN mensajero y la predicción de la estructura de las proteínas mediante IA, reconocida con la mitad del Nobel de Química de 2024. La capacidad de editar la vida avanza más rápido que las reglas para usarla."
      },
      "accelerators": {
@@ -3327,7 +3477,7 @@
         "venue": "Genetics in Medicine",
         "doi": "10.1038/s41436-019-0618-7",
         "url": "https://doi.org/10.1038/s41436-019-0618-7",
-        "finding_es": "Costo clínico completo en el Reino Unido (precios de 2016): unas 2.350 £ por genoma en enfermedades raras y 3.420 £ en cáncer.",
+        "finding_es": "Costo clínico completo en el Reino Unido (precios de 2016): unas 2.350 libras por genoma en enfermedades raras y 3.420 libras en cáncer.",
         "finding_en": "Full clinical cost in the UK (2016 prices): about £2,350 per genome for rare diseases and £3,420 for cancer.",
         "verified": true
        },
@@ -3360,7 +3510,16 @@
        "relation": "direct"
       }
      },
-     "world_latest": null
+     "figure": {
+      "es": {
+       "value": "2,60 % del PIB",
+       "detail": "▲ +0,62 pts en 10 años · Mundo 2023 · Gasto en I+D"
+      },
+      "en": {
+       "value": "2.60% of GDP",
+       "detail": "▲ +0.62 pts in 10 years · World 2023 · R&D spending"
+      }
+     }
     },
     {
      "id": "MT20",
@@ -3403,7 +3562,7 @@
       "es": "El espacio dejó de ser solo de los Estados. Empresas privadas lanzan constelaciones de miles de satélites para internet, observación de la Tierra y navegación."
      },
      "why_it_matters": {
-      "en": "In 2025 more than 4,500 objects were launched into space, compared with 86 in 2001. Low orbit is filling up, and with it the risk of space debris and collisions.",
+      "en": "In 2025 more than 4,500 objects were launched into space, compared with 86 in 2001. Low Earth orbit is filling up, and with it the risk of space debris and collisions.",
       "es": "En 2025 se lanzaron más de 4.500 objetos al espacio, frente a 86 en 2001. La órbita baja se llena, y con ella el riesgo de basura espacial y colisiones."
      },
      "what_it_measures": {
@@ -3484,7 +3643,7 @@
         "venue": "Journal of Space Safety Engineering",
         "doi": "10.1016/j.jsse.2020.07.027",
         "url": "https://doi.org/10.1016/j.jsse.2020.07.027",
-        "finding_es": "Naves comerciales: de 34 de 742 (1980s) a 1.292 de 2.325 (2010s).",
+        "finding_es": "Naves comerciales: de 34 de 742 (década de 1980) a 1.292 de 2.325 (década de 2010).",
         "finding_en": "Commercial spacecraft: from 34 of 742 (1980s) to 1,292 of 2,325 (2010s).",
         "verified": true
        },
@@ -3530,9 +3689,15 @@
        "relation": "direct"
       }
      },
-     "world_latest": {
-      "year": 2025,
-      "value": 4510.0
+     "figure": {
+      "es": {
+       "value": "4.510 objetos al año",
+       "detail": "▲ +4.288 en 10 años · Mundo 2025 · Objetos lanzados al espacio"
+      },
+      "en": {
+       "value": "4,510 objects a year",
+       "detail": "▲ +4,288 in 10 years · World 2025 · Objects launched into space"
+      }
      }
     }
    ]
@@ -3606,7 +3771,7 @@
       "es": "La PPA descuenta las diferencias de precios entre países, para comparar cuánto se produce. La cuota del PIB refleja el peso de la producción, sin medir la influencia política ni el bienestar por persona. Cambia con cada revisión de precios internacionales."
      },
      "limitation": {
-      "en": "The global series is the Asia and Pacific share of world GDP at PPP (IMF); the map shows GDP per person. The GDP share does not measure political influence. The region is the one defined by the IMF: it also includes Central Asia, the Caucasus, Turkey, Australia and New Zealand, but not the Middle East.",
+      "en": "The global series is the Asia and Pacific share of world GDP at PPP (IMF); the map shows GDP per person. The GDP share does not measure political influence. The region is the one defined by the IMF: it also includes Central Asia, the Caucasus, Türkiye, Australia and New Zealand, but not the Middle East.",
       "es": "La serie mundial es la participación de Asia y el Pacífico en el PIB mundial a PPA (FMI); el mapa, PIB por persona. La cuota del PIB no mide influencia política. La región es la que define el FMI: incluye también Asia Central, el Cáucaso, Turquía, Australia y Nueva Zelanda, pero no Oriente Medio."
      },
      "situation": {
@@ -3713,7 +3878,16 @@
        "relation": "proxy"
       }
      },
-     "world_latest": null
+     "figure": {
+      "es": {
+       "value": "47,0 %",
+       "detail": "▲ +5,1 pts en 10 años · Mundo 2026 · Participación de Asia y el Pacífico en el PIB mundial (PPA)"
+      },
+      "en": {
+       "value": "47.0%",
+       "detail": "▲ +5.1 pts in 10 years · World 2026 · Asia and Pacific share of world GDP (PPP)"
+      }
+     }
     },
     {
      "id": "MT22",
@@ -3881,7 +4055,16 @@
        "relation": "proxy"
       }
      },
-     "world_latest": null
+     "figure": {
+      "es": {
+       "value": "235 % del PIB",
+       "detail": "▲ +5 pts desde 2019 · Mundo 2024 · Deuda mundial pública y privada no financiera"
+      },
+      "en": {
+       "value": "235% of GDP",
+       "detail": "▲ +5 pts since 2019 · World 2024 · Global public and private non-financial debt"
+      }
+     }
     },
     {
      "id": "MT23",
@@ -4060,7 +4243,16 @@
        "relation": "proxy"
       }
      },
-     "world_latest": null
+     "figure": {
+      "es": {
+       "value": "75 %",
+       "detail": "Sin serie comparable · Mundo 2025 · Riqueza del 10 % con más patrimonio"
+      },
+      "en": {
+       "value": "75%",
+       "detail": "No comparable series · World 2025 · Wealth held by the richest 10%"
+      }
+     }
     },
     {
      "id": "MT24",
@@ -4231,7 +4423,16 @@
        "relation": "direct"
       }
      },
-     "world_latest": null
+     "figure": {
+      "es": {
+       "value": "10,1 %",
+       "detail": "▼ −4,4 pts en 10 años · Mundo 2024 · Pobreza extrema"
+      },
+      "en": {
+       "value": "10.1%",
+       "detail": "▼ −4.4 pts in 10 years · World 2024 · Extreme poverty"
+      }
+     }
     },
     {
      "id": "MT25",
@@ -4406,7 +4607,16 @@
        "relation": "direct"
       }
      },
-     "world_latest": null
+     "figure": {
+      "es": {
+       "value": "57 % del PIB",
+       "detail": "▼ −1 pts en 10 años · Mundo 2024 · Comercio"
+      },
+      "en": {
+       "value": "57% of GDP",
+       "detail": "▼ −1 pts in 10 years · World 2024 · Trade"
+      }
+     }
     }
    ]
   },
@@ -4598,7 +4808,16 @@
        "relation": "proxy"
       }
      },
-     "world_latest": null
+     "figure": {
+      "es": {
+       "value": "26,5 %",
+       "detail": "▼ −25,4 pts en 10 años · Mundo 2025 · Población que vive en democracias"
+      },
+      "en": {
+       "value": "26.5%",
+       "detail": "▼ −25.4 pts in 10 years · World 2025 · Population living in democracies"
+      }
+     }
     },
     {
      "id": "MT27",
@@ -4778,7 +4997,16 @@
        "note": "Aid given by each donor, 2025; 48 donors"
       }
      },
-     "world_latest": null
+     "figure": {
+      "es": {
+       "value": "0,27 % del INB",
+       "detail": "▼ −0,02 pts en 10 años · Mundo 2025 · Ayuda oficial dada por los donantes del CAD"
+      },
+      "en": {
+       "value": "0.27% of GNI",
+       "detail": "▼ −0.02 pts in 10 years · World 2025 · Official aid given by DAC donors"
+      }
+     }
     },
     {
      "id": "MT28",
@@ -4947,7 +5175,16 @@
        "relation": "proxy"
       }
      },
-     "world_latest": null
+     "figure": {
+      "es": {
+       "value": "313 cortes al año",
+       "detail": "▲ +235 desde 2016 · Mundo 2025 · Cortes de internet documentados"
+      },
+      "en": {
+       "value": "313 shutdowns a year",
+       "detail": "▲ +235 since 2016 · World 2025 · Documented internet shutdowns"
+      }
+     }
     },
     {
      "id": "MT29",
@@ -5065,7 +5302,7 @@
         "doi": "10.1177/00223433251345636",
         "url": "https://doi.org/10.1177/00223433251345636",
         "finding_es": "En 2024, 61 conflictos estatales y casi 160.000 muertes por violencia organizada.",
-        "finding_en": "In 2024, 61 state-based conflicts and almost 160,000 deaths from organized violence.",
+        "finding_en": "In 2024, 61 state-based conflicts and almost 160,000 deaths from organised violence.",
         "verified": true
        },
        {
@@ -5119,7 +5356,16 @@
        "relation": "direct"
       }
      },
-     "world_latest": null
+     "figure": {
+      "es": {
+       "value": "153.643 personas",
+       "detail": "▲ +49.164 en 10 años · Mundo 2025 · Muertes en combate en conflictos con participación estatal"
+      },
+      "en": {
+       "value": "153,643 people",
+       "detail": "▲ +49,164 in 10 years · World 2025 · Battle-related deaths in state-based conflicts"
+      }
+     }
     },
     {
      "id": "MT30",
@@ -5304,7 +5550,16 @@
        "relation": "proxy"
       }
      },
-     "world_latest": null
+     "figure": {
+      "es": {
+       "value": "40 %",
+       "detail": "Sin serie comparable · OCDE 2025 · Confianza en el gobierno nacional"
+      },
+      "en": {
+       "value": "40%",
+       "detail": "No comparable series · OECD 2025 · Trust in the national government"
+      }
+     }
     }
    ]
   }

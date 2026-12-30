@@ -7,6 +7,16 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ---
 
+## 2026-12-30 (tarde) · Revisión completa del sitio
+
+- **Correcciones graves:** la portada recupera la baraja al volver; el aviso de bienvenida se cierra al primer toque; el panel de país y clúster ya no se sale de la pantalla; la página de fuentes muestra la cifra vigente de cada ficha; MT20 se rotula «total mundial».
+- **Player:** sonido propio entre episodio y episodio; líneas negras con un brillo suave en «Escucha»; MT09 y MT22 dicen «Hoy», sin flecha.
+- **Fichas:** imagen de portada grande en las 30 y última lámina al 100 %; eje desde 0 en las series que no bajan de cero; MT16 «sin serie comparable»; «=» para lo estable.
+- **Textos y datos:** correcciones del informe en 20 fichas (ES y EN), inglés británico, separador de miles en las cifras de cuatro dígitos, artículos en Mixer y Una vida en 2035.
+- **Diseño:** Geist y Geist Pixel en todo el sitio; el mismo gris de la portada en las cuatro páginas de Juega; pie de Países visible.
+- **Navegación:** Atrás cierra el menú y el player; el buscador admite una letra equivocada, otros nombres de países y las páginas del sitio; `#pais-xxx` abre ese país sin preguntar; los enlaces que no existen llevan a la página 404; solo la carta de arriba recibe el foco del teclado.
+- **Regenerado:** 60 PDF, 60 páginas fijas, imágenes para compartir y `/fuentes/`.
+
 ## 30-12-2026 · Menú principal «B · Sin líneas»
 
 - Menú nuevo, elegido el 29-12-2026: sin caja de búsqueda (solo la lupa), sin filetes ni flechas, clústeres con su código, módulo de 8 px y márgenes de 20 px. «Instalar la app» en negro y el MTC Player en gris, con la cápsula de color.

@@ -7,7 +7,7 @@ name:
   en: Climate change
   es: Cambio climático
 question:
-  en: How much more will the planet warm, and who will pay the cost?
+  en: How much more will the planet warm, and who will bear the cost?
   es: ¿Cuánto más se calentará el planeta, y quién pagará el costo?
 image:
   en: 'A clinical thermometer has a till receipt clipped to it, a “CLIMATE INVOICE” that bills 1.19 °C
@@ -37,7 +37,7 @@ indicator:
     source: NASA GISTEMP / NOAA
 context:
   en: Since the Industrial Revolution we have burned coal, oil and gas faster than the planet can absorb
-    them. Carbon dioxide traps heat. In 2016–2025 the global average temperature was 1.26 °C above the
+    the emissions. Carbon dioxide traps heat. In 2016–2025 the global average temperature was 1.26 °C above the
     1850–1900 average, and human activity caused almost all of that warming.
   es: Desde la Revolución Industrial quemamos carbón, petróleo y gas a un ritmo que el planeta no puede
     absorber. El dióxido de carbono atrapa calor. En 2016–2025 la temperatura media mundial superó en

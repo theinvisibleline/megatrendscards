@@ -4,7 +4,7 @@ order_in_cluster: 3
 status: approved
 approved: '2026-12-19'
 name:
-  en: Virtualization and ubiquity
+  en: Virtualisation and ubiquity
   es: Virtualización y ubicuidad
 question:
   en: Can we be connected without always being available?
@@ -54,8 +54,8 @@ how_to_read:
   es: Estar conectado no es inclusión digital. Una conexión lenta y cara por el teléfono cuenta igual
     que la fibra óptica.
 limitation:
-  en: 'Being connected is not digital inclusion: quality, cost and skills are missing.'
-  es: 'Estar conectado no es inclusión digital: faltan calidad, costo y habilidades.'
+  en: 'Being connected is not digital inclusion: it also takes quality, affordability and skills.'
+  es: 'Estar conectado no es inclusión digital: también cuentan la calidad, el costo y las habilidades.'
 situation:
   en: More than three in four people use the internet (76% in 2026, ITU), compared with less than half
     in 2016. In low- and middle-income countries, billions of people access the internet on their phones.

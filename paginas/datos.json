@@ -150,7 +150,7 @@
       [
        "¿Llegarán las redes a tiempo para tanta energía nueva?",
        "¿Quién controlará los minerales de la transición?",
-       "¿Cómo se electrifica la industria pesada y la aviación?"
+       "¿Cómo se electrifican la industria pesada y la aviación?"
       ]
      ]
     ],
@@ -227,7 +227,7 @@
      [
       "Preguntas abiertas",
       [
-       "¿Cuántas ciudades llegarán a un 'día cero' sin agua?",
+       "¿Cuántas ciudades llegarán a un «día cero» sin agua?",
        "¿Puede la agricultura producir más con menos agua?",
        "¿Habrá conflictos por ríos compartidos?"
       ]
@@ -444,7 +444,7 @@
     "right": [
      [
       "Situación",
-      "El Índice de la Lista Roja, que mide cuán cerca de la extinción están las especies, sigue bajando: menos de 0,75 sobre 1 en 2025, frente a 0,80 en 1993 (ONU, informe ODS 2026). Cerca de un millón de especies están amenazadas de extinción, según la evaluación mundial del IPBES (2019). El acuerdo de Kunming-Montreal (2022) fija para 2030 la meta de conservar eficazmente al menos el 30 % de las tierras y aguas continentales y el 30 % de las zonas marinas y costeras; en ambos ámbitos falta camino para llegar."
+      "El Índice de la Lista Roja, que mide cuán cerca de la extinción están las especies, sigue bajando: menos de 0,75 sobre 1 en 2025, frente a 0,80 en 1993 (ONU, informe ODS 2026). Cerca de un millón de especies están amenazadas de extinción, según la evaluación mundial del IPBES (2019). El acuerdo de Kunming-Montreal (2022) fija para 2030 la meta de conservar eficazmente al menos el 30 % de las tierras y aguas continentales y el 30 % de las zonas marinas y costeras; en ninguno de los dos se ha llegado todavía."
      ],
      [
       "Acelera la tendencia",
@@ -829,7 +829,7 @@
      ],
      [
       "Por qué importa",
-      "La migración sostiene economías que envejecen. En 2023, los países de ingreso bajo y medio recibieron en conjunto más remesas que ayuda oficial al desarrollo. A la vez, la migración se ha convertido en uno de los temas que más divide la política."
+      "La migración sostiene economías que envejecen. En 2023, los países de ingreso bajo y medio recibieron en conjunto más remesas que ayuda oficial al desarrollo. A la vez, la migración se ha convertido en uno de los temas que más dividen la política."
      ],
      [
       "Qué mide",
@@ -1530,8 +1530,8 @@
     "kick": "MT20 · TECNOLOGÍA",
     "title": "El hombre y el espacio",
     "def": "El espacio deja de ser solo de los Estados: satélites, empresas y nuevas misiones.",
-    "val": "4510 objetos al año",
-    "valSub": "▲ +4288 en 10 años · Mundo 2025 · Objetos lanzados al espacio",
+    "val": "4.510 objetos al año",
+    "valSub": "▲ +4.288 en 10 años · Mundo 2025 · Objetos lanzados al espacio",
     "q": "¿De quién es el cielo?",
     "left": [
      [
@@ -2403,11 +2403,11 @@
     "def": "The planet is warming because of the gases we emit, and the climate is becoming more extreme.",
     "val": "1.19 °C",
     "valSub": "▲ +0.29 °C in 10 years · World 2025 · Global temperature anomaly vs 1951–1980",
-    "q": "How much more will the planet warm, and who will pay the cost?",
+    "q": "How much more will the planet warm, and who will bear the cost?",
     "left": [
      [
       "Context",
-      "Since the Industrial Revolution we have burned coal, oil and gas faster than the planet can absorb them. Carbon dioxide traps heat. In 2016–2025 the global average temperature was 1.26 °C above the 1850–1900 average, and human activity caused almost all of that warming."
+      "Since the Industrial Revolution we have burned coal, oil and gas faster than the planet can absorb the emissions. Carbon dioxide traps heat. In 2016–2025 the global average temperature was 1.26 °C above the 1850–1900 average, and human activity caused almost all of that warming."
      ],
      [
       "Why it matters",
@@ -2480,7 +2480,7 @@
     "kick": "MT02 · TECHNOLOGY",
     "title": "Energy transition",
     "def": "The shift from coal, oil and gas to clean sources such as the sun and wind.",
-    "val": "33.8 %",
+    "val": "33.8%",
     "valSub": "▲ +10.8 pts in 10 years · World 2025 · Renewables in electricity generation",
     "q": "How fast can we leave coal, oil and gas behind?",
     "left": [
@@ -2559,7 +2559,7 @@
     "kick": "MT03 · PLANET EARTH",
     "title": "Water",
     "def": "More people and a more erratic climate put pressure on the fresh water available.",
-    "val": "74 %",
+    "val": "74%",
     "valSub": "▲ +6 pts since 2015 · World 2024 · Safely managed drinking water",
     "q": "Will there be enough fresh water for everyone?",
     "left": [
@@ -2638,7 +2638,7 @@
     "kick": "MT04 · PLANET EARTH",
     "title": "Food",
     "def": "Feeding more people with less land, less water and fewer emissions.",
-    "val": "7.8 %",
+    "val": "7.8%",
     "valSub": "▼ −0.2 pts in 10 years · World 2025 · Prevalence of undernourishment",
     "q": "How will we feed 10 billion people without exhausting the land?",
     "left": [
@@ -2668,7 +2668,7 @@
       "Drives the trend",
       [
        "Better seeds and irrigation",
-       "Social protection programmes and food kitchens",
+       "Social protection programmes and community kitchens",
        "Rising incomes in Asia"
       ]
      ],
@@ -2876,7 +2876,7 @@
     "kick": "MT07 · DEMOGRAPHY",
     "title": "Ageing",
     "def": "Fewer children are born and we live longer: the world has more and more older people.",
-    "val": "10.4 %",
+    "val": "10.4%",
     "valSub": "▲ +2.1 pts in 10 years · World 2025 · Population aged 65 and over",
     "q": "What will we do with the years we've gained?",
     "left": [
@@ -2955,7 +2955,7 @@
     "kick": "MT08 · DEMOGRAPHY",
     "title": "Gender roles and diversity",
     "def": "What is expected of women and men at work, at home and in power is changing, and recognition of sexual and gender diversity is expanding, unevenly.",
-    "val": "27.5 %",
+    "val": "27.5%",
     "valSub": "▲ +4.9 pts in 10 years · World 2026 · Women in parliaments (all chambers)",
     "q": "How far are we from power being shared equally?",
     "left": [
@@ -3040,7 +3040,7 @@
     "def": "We live longer, with new diseases and health systems under pressure.",
     "val": "73.3 years",
     "valSub": "= −0.1 years since 2019 · World 2023 · Life expectancy at birth",
-    "q": "Will we live more years, or more years sick?",
+    "q": "Will we live more years, or more years in poor health?",
     "left": [
      [
       "Context",
@@ -3117,7 +3117,7 @@
     "kick": "MT10 · DEMOGRAPHY",
     "title": "Urban development",
     "def": "More than half of humanity lives in urban areas, and the share keeps rising.",
-    "val": "58 %",
+    "val": "58%",
     "valSub": "▲ +3 pts in 10 years · World 2025 · Urban population",
     "q": "How will we live as city populations grow?",
     "left": [
@@ -3196,7 +3196,7 @@
     "kick": "MT11 · DEMOGRAPHY",
     "title": "Migration",
     "def": "More people live outside the country where they were born, because of work, conflict or climate.",
-    "val": "3.7 % of population",
+    "val": "3.7% of population",
     "valSub": "▲ +0.4 pts since 2015 · World 2024 · International migrants",
     "q": "Do we choose where we live, or is it chance?",
     "left": [
@@ -3220,7 +3220,7 @@
     "right": [
      [
       "Situation",
-      "304 million people, 3.7% of humanity, were living outside their country of birth in 2024 (UN DESA). In a count that partly overlaps with the first, UNHCR estimated that about 118 million people were living in forced displacement due to war, violence and persecution, within or outside their country, at mid-2026. Migration has become a central political issue in Europe, the US and Latin America, while ageing countries need workers."
+      "304 million people, 3.7% of humanity, were living outside their country of birth in 2024 (UN DESA). In a count that partly overlaps with the first, UNHCR estimated that about 118 million people were forcibly displaced by war, violence and persecution, within or outside their country, at mid-2026. Migration has become a central political issue in Europe, the US and Latin America, while ageing countries need workers."
      ],
      [
       "Drives the trend",
@@ -3243,7 +3243,7 @@
       [
        "How many people will the climate displace?",
        "How can migrants be integrated in ageing societies?",
-       "Will migration become the great electoral issue?"
+       "Will migration become the defining election issue?"
       ]
      ]
     ],
@@ -3275,7 +3275,7 @@
     "kick": "MT12 · SOCIETY",
     "title": "Education and knowledge",
     "def": "Learning stops being a stage of life and becomes lifelong.",
-    "val": "44 % gross",
+    "val": "44% gross",
     "valSub": "▲ +7 pts in 10 years · World 2025 · Enrolment in higher education",
     "q": "What is worth learning?",
     "left": [
@@ -3354,7 +3354,7 @@
     "kick": "MT13 · SOCIETY",
     "title": "Work",
     "def": "Technology and demographic change are reshaping which jobs exist, who does them and how the work is done.",
-    "val": "58.1 %",
+    "val": "58.1%",
     "valSub": "= +0.1 pts in 10 years · World 2025 · Employment-to-population ratio",
     "q": "Will having a job be enough to live on?",
     "left": [
@@ -3401,7 +3401,7 @@
       [
        "Will AI create more jobs than it destroys?",
        "How can platform workers be protected?",
-       "Towards a four-day week?"
+       "Are we heading for a four-day week?"
       ]
      ]
     ],
@@ -3431,9 +3431,9 @@
     "scan": "Scan to see the sources",
     "scan2": "References, data and limits for this megatrend, in its full card.",
     "kick": "MT14 · SOCIETY",
-    "title": "Virtualization and ubiquity",
+    "title": "Virtualisation and ubiquity",
     "def": "More and more of life happens through screens and networks, anywhere.",
-    "val": "76 %",
+    "val": "76%",
     "valSub": "▲ +32 pts in 10 years · World 2026 · Internet users",
     "q": "Can we be connected without always being available?",
     "left": [
@@ -3748,14 +3748,14 @@
     "scan2": "References, data and limits for this megatrend, in its full card.",
     "kick": "MT18 · TECHNOLOGY",
     "title": "Data revolution",
-    "def": "Almost everything we do leaves data, and whoever holds them gains power.",
+    "def": "Almost everything we do leaves a data trail, and whoever holds it gains power.",
     "val": "20.1 per 100 people",
     "valSub": "▲ +8.8 in 10 years · World 2025 · Fixed broadband",
     "q": "Who are your data working for?",
     "left": [
      [
       "Context",
-      "Almost everything we do leaves data: purchases, journeys, messages, searches, heartbeats. The world's capacity to store information grew from 2.6 exabytes in 1986 to 4.6 zettabytes in 2014, and it keeps growing."
+      "Almost everything we do leaves a data trail: purchases, journeys, messages, searches, heartbeats. The world's capacity to store information grew from 2.6 exabytes in 1986 to 4.6 zettabytes in 2014, and it keeps growing."
      ],
      [
       "Why it matters",
@@ -3828,7 +3828,7 @@
     "kick": "MT19 · TECHNOLOGY",
     "title": "Biotechnology",
     "def": "Reading DNA has become cheaper, and editing it opens up new possibilities in medicine, food and materials.",
-    "val": "2.60 % of GDP",
+    "val": "2.60% of GDP",
     "valSub": "▲ +0.62 pts in 10 years · World 2023 · R&D spending",
     "q": "Who decides what gets edited, and who benefits?",
     "left": [
@@ -3852,7 +3852,7 @@
     "right": [
      [
       "Situation",
-      "Global spending on research and development accounted for 2.6% of GDP in 2023, according to the World Bank; UNESCO, which calculates the world total differently, puts it at 1.92%. In biotechnology came the first approved CRISPR therapy, messenger RNA vaccines and AI-based prediction of protein structures, recognised with half of the 2024 Nobel Prize in Chemistry. The ability to edit life is advancing faster than the rules for using it."
+      "Global spending on research and development accounted for 2.6% of GDP in 2023, according to the World Bank; UNESCO, which calculates the world total differently, puts it at 1.92%. Biotechnology brought the first approved CRISPR therapy, messenger RNA vaccines and AI-based prediction of protein structures, recognised with half of the 2024 Nobel Prize in Chemistry. The ability to edit life is advancing faster than the rules for using it."
      ],
      [
       "Drives the trend",
@@ -3917,7 +3917,7 @@
      ],
      [
       "Why it matters",
-      "In 2025 more than 4,500 objects were launched into space, compared with 86 in 2001. Low orbit is filling up, and with it the risk of space debris and collisions."
+      "In 2025 more than 4,500 objects were launched into space, compared with 86 in 2001. Low Earth orbit is filling up, and with it the risk of space debris and collisions."
      ],
      [
       "What it measures",
@@ -3986,7 +3986,7 @@
     "kick": "MT21 · ECONOMY",
     "title": "Shift of economic power",
     "def": "The world economy's centre of gravity is moving toward Asia.",
-    "val": "47.0 %",
+    "val": "47.0%",
     "valSub": "▲ +5.1 pts in 10 years · World 2026 · Asia and Pacific share of world GDP (PPP)",
     "q": "How does the world order change when its economic centre shifts?",
     "left": [
@@ -4065,7 +4065,7 @@
     "kick": "MT22 · ECONOMY",
     "title": "Economic fragility",
     "def": "More debt and more connection make a crisis spread fast.",
-    "val": "235 % of GDP",
+    "val": "235% of GDP",
     "valSub": "▲ +5 pts since 2019 · World 2024 · Global public and private non-financial debt",
     "q": "Who ends up paying for a risk they didn't choose?",
     "left": [
@@ -4144,7 +4144,7 @@
     "kick": "MT23 · ECONOMY",
     "title": "Inequality",
     "def": "A small group holds a large share of income and wealth.",
-    "val": "75 %",
+    "val": "75%",
     "valSub": "No comparable series · World 2025 · Wealth held by the richest 10%",
     "q": "How much inequality is compatible with a democracy?",
     "left": [
@@ -4223,7 +4223,7 @@
     "kick": "MT24 · ECONOMY",
     "title": "Poverty and new horizons",
     "def": "Fewer and fewer people live in extreme poverty, but progress has slowed.",
-    "val": "10.1 %",
+    "val": "10.1%",
     "valSub": "▼ −4.4 pts in 10 years · World 2024 · Extreme poverty",
     "q": "Will what brought us this far be enough?",
     "left": [
@@ -4302,7 +4302,7 @@
     "kick": "MT25 · ECONOMY",
     "title": "Trade and fragmentation",
     "def": "Global trade is increasingly reorganising around geopolitical alliances.",
-    "val": "57 % of GDP",
+    "val": "57% of GDP",
     "valSub": "▼ −1 pts in 10 years · World 2024 · Trade",
     "q": "What is the price of trading only among strategic allies?",
     "left": [
@@ -4381,7 +4381,7 @@
     "kick": "MT26 · POLITICS",
     "title": "Political power",
     "def": "Democracy advanced for decades and is now retreating in many countries.",
-    "val": "26.5 %",
+    "val": "26.5%",
     "valSub": "▼ −25.4 pts in 10 years · World 2025 · Population living in democracies",
     "q": "How much democracy can be lost without elections stopping?",
     "left": [
@@ -4460,7 +4460,7 @@
     "kick": "MT27 · POLITICS",
     "title": "International cooperation",
     "def": "Problems are global, but agreeing is getting harder.",
-    "val": "0.27 % of GNI",
+    "val": "0.27% of GNI",
     "valSub": "▼ −0.02 pts in 10 years · World 2025 · Official aid given by DAC donors",
     "q": "How do we solve problems without borders with agreements that have them?",
     "left": [
@@ -4697,7 +4697,7 @@
     "kick": "MT30 · POLITICS",
     "title": "Trust in institutions",
     "def": "Trust in institutions moves differently by country and institution.",
-    "val": "40 %",
+    "val": "40%",
     "valSub": "No comparable series · OECD 2025 · Trust in the national government",
     "q": "To what extent should we trust our institutions?",
     "left": [

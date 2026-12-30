@@ -91,7 +91,10 @@ def desc_de(d, l):
     p = [x.strip() for x in d['valSub'].split(' · ')] if d['valSub'] else []
     t = d['def'].strip()
     if d['val'] and len(p) >= 2:
-        x = f"{t} {p[-1]}: {d['val']} ({(p[-2][0].lower() + p[-2][1:] if p[-2].startswith(('Mundo', 'World')) else p[-2]).replace(' ', ', ')})."
+        # sin repetir la unidad: «(log₁₀ FLOP): 26,7 log₁₀ FLOP», «Índice…: 0,745 índice 0–1»
+        rot = p[-1].replace(' (log₁₀ FLOP)', '')
+        val = re.sub(r' (índice|index) 0–1$', '', d['val'])
+        x = f"{t} {rot}: {val} ({(p[-2][0].lower() + p[-2][1:] if p[-2].startswith(('Mundo', 'World')) else p[-2]).replace(' ', ', ')})."
         if len(x) <= 175: t = x
     return t
 def recorte(x):

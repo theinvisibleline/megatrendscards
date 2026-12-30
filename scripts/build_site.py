@@ -35,6 +35,19 @@ def load():
     return clusters, mts
 
 
+def fichas():
+    """Cifra vigente de cada ficha (paginas/datos.json, extraído del sitio)."""
+    p = ROOT / "paginas" / "datos.json"
+    if not p.exists():
+        return {}
+    d = json.loads(p.read_text())
+    return {f"MT{i + 1:02d}": {l: {"value": d[l][i]["d"]["val"], "detail": d[l][i]["d"]["valSub"]} for l in ("es", "en")}
+            for i in range(30)}
+
+
+FICHAS = fichas()
+
+
 def world_series(mt):
     p = DATA / "series" / f"{mt}_world.csv"
     if not p.exists():
@@ -81,8 +94,7 @@ def build_payload(clusters, mts):
         for mt in c["megatrends"]:
             card = dict(mts[mt])
             card.pop("editorial_notes_es", None)
-            rows = world_series(mt)
-            card["world_latest"] = {"year": rows[-1][0], "value": rows[-1][1]} if rows else None
+            card["figure"] = FICHAS.get(mt)
             cc["megatrends"].append(card)
         out["clusters"].append(cc)
     return out
@@ -110,7 +122,8 @@ def card_html(card, color):
     rows = world_series(mt)
     is_log = series.get("world", {}).get("unit", "").startswith("FLOP")
     spark = sparkline(rows, color, log=is_log)
-    latest = f'<span class="latest">{rows[-1][0]}: <b>{fmt(rows[-1][1])}</b> {esc(series["world"].get("unit", ""))}</span>' if rows else ""
+    fig = FICHAS.get(mt)
+    latest = "".join(f'<span class="latest {l}" lang="{l}"><b>{esc(fig[l]["value"])}</b> {esc(fig[l]["detail"])}</span>' for l in ("en", "es")) if fig else ""
     data_li = []
     for kind in ("world", "country", "secondary"):
         sp = series.get(kind)
@@ -122,7 +135,7 @@ def card_html(card, color):
         else:
             csvf = DATA / "series" / f"{mt}_{kind}.csv"
             link = f' · <a href="{RAW_URL}/data/series/{mt}_{kind}.csv">CSV</a>' if csvf.exists() else \
-                   ' · <span class="note" data-i18n="pending_fetch"></span>'
+                   ''
             code = f' <code>{esc(sp.get("code", ""))}</code>' if sp["provider"] in ("wdi", "owid") else ""
             rel = f' <span class="rel" data-i18n="{sp.get("relation", "")}"></span>' if sp.get("relation") else ""
             body = f'{esc(sp["source"])}{code}{rel}{link}'
@@ -161,14 +174,14 @@ I18N = {
     "en": {"title": "Megatrends Cards · Sources", "lead": "Every figure on the cards, and where it comes from. 30 megatrends in 6 clusters, with their indicators, data series and the research behind them.",
            "indicator": "Indicator", "limitation": "Limitation", "data": "Data", "evidence": "Evidence", "updates": "Data updates",
            "world": "World series", "country": "Country map", "secondary": "Secondary layer", "direct": "direct", "proxy": "approximation",
-           "pending_fetch": "series to download", "pending": "DOI not yet verified", "card_file": "Card text", "sources_file": "Sources file",
+           "pending": "DOI not yet verified", "card_file": "Card text", "sources_file": "Sources file",
            "back": "← Back to the cards", "data_role": "Data", "measurement_role": "Measurement", "debate_role": "Debate", "scenario_role": "Scenario",
            "roles": "Data quantifies the trend · Measurement defines or assesses the indicator · Debate questions its validity · Scenario is a conditional projection, not a forecast.",
            "verified": "✓ DOI checked against Crossref", "license": "Open data under CC BY 4.0. Credit: “Megatrends Cards · Albus Studio”.", "updated": "Updated", "all": "All"},
     "es": {"title": "Megatrends Cards · Fuentes", "lead": "Cada cifra de las cartas y de dónde sale. 30 megatendencias en 6 clústeres, con sus indicadores, series de datos y la investigación que las respalda.",
            "indicator": "Indicador", "limitation": "Limitación", "data": "Datos", "evidence": "Evidencia", "updates": "Actualizaciones de datos",
            "world": "Serie mundial", "country": "Mapa por país", "secondary": "Capa secundaria", "direct": "directa", "proxy": "aproximación",
-           "pending_fetch": "serie por descargar", "pending": "DOI aún sin verificar", "card_file": "Texto de la carta", "sources_file": "Archivo de fuentes",
+           "pending": "DOI aún sin verificar", "card_file": "Texto de la carta", "sources_file": "Archivo de fuentes",
            "back": "← Volver a las cartas", "data_role": "Dato", "measurement_role": "Medición", "debate_role": "Debate", "scenario_role": "Escenario",
            "roles": "Dato cuantifica la tendencia · Medición define o evalúa el indicador · Debate discute su validez · Escenario es una proyección condicional, no un pronóstico.",
            "verified": "✓ DOI comprobado en Crossref", "license": "Datos abiertos bajo CC BY 4.0. Crédito: «Megatrends Cards · Albus Studio».", "updated": "Actualizado", "all": "Todos"},
@@ -190,7 +203,7 @@ a{color:inherit;text-underline-offset:2px}
 header.hd .w{max-width:1080px;margin:0 auto;padding:0 20px;display:flex;align-items:center;justify-content:space-between;height:64px}
 .lg{display:flex;align-items:center;gap:12px;text-decoration:none;font:400 12px/1 RF,sans-serif;letter-spacing:.2em}
 .lg svg{width:24px;height:33px;border-radius:5px;box-shadow:inset 0 0 0 1.4px var(--ink);flex:none}
-.lan{border:0;background:none;padding:12px 0;font:400 12px/1.4 P,monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--ink);cursor:pointer}
+.lan{border:0;background:none;padding:12px 0;font:400 12px/1.4 P,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--ink);cursor:pointer}
 .back{display:inline-block;padding:10px 0;font-size:15px;text-decoration:none}
 a:focus-visible,button:focus-visible{outline:2px solid var(--ink);outline-offset:3px;border-radius:4px}
 h1{font-size:clamp(28px,6vw,44px);line-height:1.05;margin:28px 0 10px;letter-spacing:-.02em}
@@ -211,15 +224,15 @@ section.cluster>p{color:var(--mute);margin:0 0 14px;max-width:640px}
 dl{margin:0;font-size:13px}dt{font-weight:700;font-size:11px;text-transform:uppercase;letter-spacing:.06em;margin-top:8px}dd{margin:2px 0 0}
 .trend{display:flex;align-items:center;gap:10px;margin:12px 0 4px;min-height:8px}
 .spark{width:140px;height:34px;flex:none}
-.latest{font-size:13px}
+.latest{font-size:13px}.latest b{font-weight:500}
 h4{font-size:11px;text-transform:uppercase;letter-spacing:.06em;margin:14px 0 6px}
 .count{display:inline-block;min-width:18px;text-align:center;background:var(--ink);color:#fff;border-radius:99px;font-size:10px;padding:1px 5px}
 ul{list-style:none;padding:0;margin:0;font-size:13px}
 .data li{padding:3px 0;border-top:1px solid #eee}
-code{font:12px ui-monospace,Menlo,monospace;background:#f1f1f1;padding:0 4px;border-radius:3px}
+code{font:12px G,sans-serif;background:#f1f1f1;padding:0 4px;border-radius:3px}
 .rel{font-size:11px;color:var(--mute)}.note{color:var(--mute)}
 .refs li{display:grid;grid-template-columns:96px 1fr;gap:8px;padding:7px 0;border-top:1px solid #eee}
-.role{font:400 10px P,monospace;text-transform:uppercase;letter-spacing:.03em;padding-top:3px;overflow-wrap:anywhere}
+.role{font:400 10px P,sans-serif;text-transform:uppercase;letter-spacing:.03em;padding-top:3px;overflow-wrap:anywhere}
 .role[data-role=data]{color:var(--ink)}.role[data-role=scenario]{color:var(--mute)}
 .ref a{word-break:break-all}
 .find{display:block;color:var(--mute);margin-top:2px}
@@ -243,6 +256,9 @@ document.querySelector('.lan').onclick=e=>setLang(e.currentTarget.dataset.l);set
 """
 
 
+DESC = "Los datos abiertos detrás de Megatrends Cards: 30 megatendencias en 6 clústeres, con sus indicadores, fuentes y evidencia."
+
+
 def build_html(clusters, mts):
     nrefs = sum(len(m["sources"]["references"]) for m in mts.values())
     nver = sum(1 for m in mts.values() for r in m["sources"]["references"] if r.get("verified"))
@@ -259,16 +275,23 @@ def build_html(clusters, mts):
             f'<div class="grid">{cards}</div></section>')
     today = date.today().isoformat()
     return f'''<!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8">
+<html lang="es"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Megatrends Cards · Sources</title>
-<meta name="description" content="Open data behind Megatrends Cards: 30 megatrends in 6 clusters, with indicators, sources and evidence.">
+<title>Megatrends Cards · Fuentes</title>
+<meta name="description" content="{DESC}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Megatrends Cards">
+<meta property="og:title" content="Megatrends Cards · Fuentes">
+<meta property="og:description" content="{DESC}">
+<meta property="og:url" content="https://megatrends.cards/fuentes/">
+<meta property="og:image" content="https://megatrends.cards/icons/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#ECECEC">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="96x96" href="/icons/favicon-96.png">
 <link rel="canonical" href="https://megatrends.cards/fuentes/">
 <style>{CSS}</style></head>
-<body data-lang="en"><header class="hd"><div class="w"><a class="lg" href="/" aria-label="Megatrends Cards">{LOGO}<span>MEGATRENDS CARDS</span></a><button type="button" class="lan"></button></div></header>
+<body data-lang="es"><header class="hd"><div class="w"><a class="lg" href="/" aria-label="Megatrends Cards">{LOGO}<span>MEGATRENDS CARDS</span></a><button type="button" class="lan"></button></div></header>
 <div class="wrap"><a class="back" href="/" data-i18n="back"></a>
 <h1 data-i18n="title"></h1>
 <p class="lead" data-i18n="lead"></p>

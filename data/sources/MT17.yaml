@@ -51,6 +51,6 @@ references:
   venue: ArXiv
   doi: 10.48550/arxiv.2405.21015
   url: https://doi.org/10.48550/arxiv.2405.21015
-  finding_es: Extrapolando, un entrenamiento de 1.000 millones de dólares hacia 2027.
-  finding_en: By extrapolation, a 1-billion-dollar training run by around 2027.
+  finding_es: Si la tendencia sigue, un entrenamiento costará 1.000 millones de dólares hacia 2027.
+  finding_en: If the trend holds, a training run will cost $1 billion by around 2027.
   verified: false
