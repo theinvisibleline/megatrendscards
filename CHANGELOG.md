@@ -16,6 +16,7 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 - **Diseño:** Geist y Geist Pixel en todo el sitio; el mismo gris de la portada en las cuatro páginas de Juega; pie de Países visible.
 - **Navegación:** Atrás cierra el menú y el player; el buscador admite una letra equivocada, otros nombres de países y las páginas del sitio; `#pais-xxx` abre ese país sin preguntar; los enlaces que no existen llevan a la página 404; solo la carta de arriba recibe el foco del teclado.
 - **Regenerado:** 60 PDF, 60 páginas fijas, imágenes para compartir y `/fuentes/`.
+- **Acerca y Métodos:** procedencia con sus cuatro proyectos anteriores y sus fechas; declaración completa del uso de IA en Créditos; aproximaciones y cifras corregidas precisadas.
 - **Audio:** frase corregida en MT24 (ES y EN) y MT14 (EN), con sus tiempos por palabra medidos de nuevo.
 
 ## 30-12-2026 · Menú principal «B · Sin líneas»
