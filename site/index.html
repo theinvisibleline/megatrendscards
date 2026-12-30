@@ -6995,7 +6995,7 @@ const LSN_C={C01:['#00C46A','#0A0A0A'],C02:['#FF1F8E','#FFFFFF'],C03:['#FFB800',
 const PDF_SOON=false;
 function mtcSoon(k){const P=[L2('PDF en camino','PDF on its way'),L2('Estamos terminando las fichas para imprimir. Vuelve pronto.','We are finishing the printable cards. Check back soon.')];let t=document.getElementById('mtc-soon');if(!t){t=document.createElement('div');t.id='mtc-soon';t.setAttribute('role','status');document.body.appendChild(t)}t.innerHTML='<b>'+P[0]+'</b><span>'+P[1]+'</span>';t.classList.add('on');clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove('on'),5200);t.onclick=()=>t.classList.remove('on')}
 const MPL={p:null,ok:false,au:null,open:false,lk:false,e:null,mudo:!!window.claude||/claude/.test(location.hostname)};
-const mpL=()=>LANG==='en'?'en':'es',mpFile=n=>'audio/mt'+String(n).padStart(2,'0')+'_'+mpL()+'.mp3',mpN=id=>+String(id).slice(2);
+const mpL=()=>LANG==='en'?'en':'es',AUD_V={'24_es':2,'24_en':2,'14_en':2},mpFile=n=>{const k=String(n).padStart(2,'0')+'_'+mpL();return 'audio/mt'+k+'.mp3'+(AUD_V[k]?'?v='+AUD_V[k]:'')},mpN=id=>+String(id).slice(2);
 function mpAu(){if(!MPL.au){const a=MPL.au=document.createElement('audio');a.preload='auto';a.setAttribute('playsinline','');a.setAttribute('x-webkit-airplay','allow')}return MPL.au}
 window.MTC_SITIO={au:mpAu,archivo:mpFile,suena:()=>!MPL.mudo,
   cuenta:(k,n)=>{if(window.mtcN)mtcN('audio','MT'+String(n).padStart(2,'0')+'/'+k)},
@@ -7005,10 +7005,11 @@ window.MTC_SITIO={au:mpAu,archivo:mpFile,suena:()=>!MPL.mudo,
   cierra:()=>{MPL.open=false;if(!MPL.lk)document.body.classList.remove('locked');tcLast='';[60,450].forEach(d=>setTimeout(()=>{try{tcSet()}catch(e){}},d))},
   tono:c=>{const t=document.getElementById('mtc-tc');if(t)t.setAttribute('content',c);document.documentElement.style.backgroundColor=c},
   pinta:e=>{MPL.e=e;mpPinta()}};
+/* AUD_V: al reemplazar un MP3, sumarle uno aquí para que nadie oiga el anterior guardado */
 /* carga el player una sola vez */
 function mpCarga(){if(MPL.p)return MPL.p;const js=u=>new Promise((ok,no)=>{const s=document.createElement('script');s.src=u;s.async=false;s.onload=ok;s.onerror=()=>{s.remove();no(u)};document.head.appendChild(s)});
-  const cs=new Promise((ok,no)=>{const l=document.createElement('link');l.rel='stylesheet';l.href='mp/mp.css?v=6';l.onload=ok;l.onerror=()=>{l.remove();no('css')};document.head.appendChild(l)});
-  MPL.p=Promise.all([cs,js('mp/mp-'+mpL()+'.js?v=6').then(()=>js('mp/mp.js?v=6'))]).then(()=>{MPL.ok=true;const F=[['400','20px Geist'],['500','20px Geist'],['600','20px Geist'],['400','12px GeistPixel'],['400','12px RF']];F.forEach(x=>{try{document.fonts.load(x[0]+' '+x[1])}catch(e){}});mpPinta()}).catch(e=>{MPL.p=null;throw e});return MPL.p}
+  const cs=new Promise((ok,no)=>{const l=document.createElement('link');l.rel='stylesheet';l.href='mp/mp.css?v=7';l.onload=ok;l.onerror=()=>{l.remove();no('css')};document.head.appendChild(l)});
+  MPL.p=Promise.all([cs,js('mp/mp-'+mpL()+'.js?v=7').then(()=>js('mp/mp.js?v=7'))]).then(()=>{MPL.ok=true;const F=[['400','20px Geist'],['500','20px Geist'],['600','20px Geist'],['400','12px GeistPixel'],['400','12px RF']];F.forEach(x=>{try{document.fonts.load(x[0]+' '+x[1])}catch(e){}});mpPinta()}).catch(e=>{MPL.p=null;throw e});return MPL.p}
 /* si el player aún no ha llegado, el audio arranca ya con el toque (el iPhone lo exige) y la pantalla lo alcanza */
 function mpVe(f,n){if(MPL.ok){f();return}if(n&&!MPL.mudo){const a=mpAu();a.__f=mpFile(n);a.src=a.__f;const p=a.play();if(p)p.catch(()=>{})}
   mpCarga().then(f,()=>{if(MPL.au)MPL.au.pause();const d=document.querySelector('.lsn-t');if(d)d.textContent=L2('Sin conexión','No connection')})}
