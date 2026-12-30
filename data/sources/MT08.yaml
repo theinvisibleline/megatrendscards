@@ -42,3 +42,13 @@ references:
   finding_es: La participación laboral femenina no sigue una curva universal.
   finding_en: Female labour participation does not follow a universal curve.
   verified: true
+- role: data
+  author: ILGA World
+  year: 2026
+  title: 'Pride Month: new ILGA World data and maps on laws affecting LGBTI people globally'
+  venue: ILGA World
+  url: https://ilga.org/news/pride-month-2026-lgbti-maps-data/
+  finding_es: 65 Estados miembros de la ONU aún penalizan los actos sexuales consentidos entre personas
+    del mismo sexo.
+  finding_en: 65 UN member states still criminalise consensual same-sex sexual acts.
+  verified: false

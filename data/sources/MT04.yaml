@@ -38,3 +38,13 @@ references:
   finding_en: By 2050, the population at risk of hunger changes by −91% to +30% depending on the scenario,
     including climate change.
   verified: true
+- role: scenario
+  author: UN DESA
+  year: 2024
+  title: 'World Population Prospects 2024: Summary of Results'
+  venue: United Nations, Population Division
+  url: https://population.un.org/WPP/Publications/Files/WPP2024_Key-Messages.pdf
+  finding_es: La población mundial llegaría a un máximo de unos 10.300 millones a mediados de la década
+    de 2080.
+  finding_en: The world population would peak at about 10.3 billion in the mid-2080s.
+  verified: false

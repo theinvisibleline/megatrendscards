@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26",
+ "generated": "2026-12-30",
  "license": "CC BY 4.0",
  "credit": "Megatrends Cards · Albus Studio",
  "clusters": [
@@ -495,6 +495,17 @@
         "finding_es": "Para 2050, la población en riesgo de hambre varía entre −91 % y +30 % según el escenario, contando el cambio climático.",
         "finding_en": "By 2050, the population at risk of hunger changes by −91% to +30% depending on the scenario, including climate change.",
         "verified": true
+       },
+       {
+        "role": "scenario",
+        "author": "UN DESA",
+        "year": 2024,
+        "title": "World Population Prospects 2024: Summary of Results",
+        "venue": "United Nations, Population Division",
+        "url": "https://population.un.org/WPP/Publications/Files/WPP2024_Key-Messages.pdf",
+        "finding_es": "La población mundial llegaría a un máximo de unos 10.300 millones a mediados de la década de 2080.",
+        "finding_en": "The world population would peak at about 10.3 billion in the mid-2080s.",
+        "verified": false
        }
       ]
      },
@@ -672,6 +683,17 @@
         "finding_es": "Sin políticas, los residuos plásticos mal gestionados casi se duplican hacia 2050.",
         "finding_en": "Without policy, mismanaged plastic waste nearly doubles by 2050.",
         "verified": true
+       },
+       {
+        "role": "data",
+        "author": "WMO",
+        "year": 2026,
+        "title": "WMO Greenhouse Gas Bulletin No. 22",
+        "venue": "World Meteorological Organization",
+        "url": "https://wmo.int/resources/publication-series/greenhouse-gas-bulletin/no-22",
+        "finding_es": "Promedio mundial de CO₂ en 2025: 426,8 ppm, un 53 % por encima del nivel preindustrial.",
+        "finding_en": "Global average CO₂ in 2025: 426.8 ppm, 53% above the pre-industrial level.",
+        "verified": false
        }
       ]
      },
@@ -1230,6 +1252,17 @@
         "finding_es": "La participación laboral femenina no sigue una curva universal.",
         "finding_en": "Female labour participation does not follow a universal curve.",
         "verified": true
+       },
+       {
+        "role": "data",
+        "author": "ILGA World",
+        "year": 2026,
+        "title": "Pride Month: new ILGA World data and maps on laws affecting LGBTI people globally",
+        "venue": "ILGA World",
+        "url": "https://ilga.org/news/pride-month-2026-lgbti-maps-data/",
+        "finding_es": "65 Estados miembros de la ONU aún penalizan los actos sexuales consentidos entre personas del mismo sexo.",
+        "finding_en": "65 UN member states still criminalise consensual same-sex sexual acts.",
+        "verified": false
        }
       ]
      },
@@ -2081,6 +2114,17 @@
         "finding_es": "Meta-análisis: los robots tienen un efecto pequeño sobre el empleo total.",
         "finding_en": "Meta-analysis: robots have a small effect on total employment.",
         "verified": true
+       },
+       {
+        "role": "data",
+        "author": "OECD",
+        "year": 2020,
+        "title": "What is happening to middle-skill workers?",
+        "venue": "OECD Employment Outlook 2020, chapter 4",
+        "url": "https://www.oecd.org/en/publications/2020/07/oecd-employment-outlook-2020_19b4fc0d/full-report/component-9.html",
+        "finding_es": "En las dos últimas décadas bajó en la OCDE la proporción de empleos con salarios intermedios.",
+        "finding_en": "Over the past two decades, the share of jobs with mid-range wages fell across the OECD.",
+        "verified": false
        }
       ]
      },

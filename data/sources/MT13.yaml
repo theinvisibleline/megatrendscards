@@ -41,3 +41,12 @@ references:
   finding_es: 'Meta-análisis: los robots tienen un efecto pequeño sobre el empleo total.'
   finding_en: 'Meta-analysis: robots have a small effect on total employment.'
   verified: true
+- role: data
+  author: OECD
+  year: 2020
+  title: What is happening to middle-skill workers?
+  venue: OECD Employment Outlook 2020, chapter 4
+  url: https://www.oecd.org/en/publications/2020/07/oecd-employment-outlook-2020_19b4fc0d/full-report/component-9.html
+  finding_es: En las dos últimas décadas bajó en la OCDE la proporción de empleos con salarios intermedios.
+  finding_en: Over the past two decades, the share of jobs with mid-range wages fell across the OECD.
+  verified: false

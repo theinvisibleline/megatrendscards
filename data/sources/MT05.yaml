@@ -50,3 +50,12 @@ references:
   finding_es: Sin políticas, los residuos plásticos mal gestionados casi se duplican hacia 2050.
   finding_en: Without policy, mismanaged plastic waste nearly doubles by 2050.
   verified: true
+- role: data
+  author: WMO
+  year: 2026
+  title: WMO Greenhouse Gas Bulletin No. 22
+  venue: World Meteorological Organization
+  url: https://wmo.int/resources/publication-series/greenhouse-gas-bulletin/no-22
+  finding_es: 'Promedio mundial de CO₂ en 2025: 426,8 ppm, un 53 % por encima del nivel preindustrial.'
+  finding_en: 'Global average CO₂ in 2025: 426.8 ppm, 53% above the pre-industrial level.'
+  verified: false
