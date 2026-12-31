@@ -7,6 +7,12 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ---
 
+## 31-12-2026 (mediodía) · Actividades, con lista de correos
+
+- `diseño` La pestaña «Juega» del menú pasa a «Actividades» y anuncia que se publicarán a lo largo de 2027, con un campo para suscribirse. MT Mixer, Una vida en 2035 y MT Quiz siguen en el footer y en el buscador.
+- `código` Los correos se guardan en Cloudflare (`lista/`): correo, idioma y día. Cada persona tiene su enlace para darse de baja.
+- `texto` Privacidad explica qué se guarda y cómo darse de baja.
+
 ## 31-12-2026 · footer más junto y enlaces a Albus Studio
 
 - `diseño` Los renglones del footer van más juntos en todo el sitio: en el teléfono pasan de 32 a 24 px. También en las páginas fijas y en `/fuentes/`.

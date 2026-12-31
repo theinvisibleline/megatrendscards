@@ -1,0 +1,33 @@
+// Prueba la función en local, sin tocar Cloudflare.  npx wrangler d1 execute mtc-lista --local --file esquema.sql && npx wrangler dev --local --port 8200
+// y en otra ventana:  node pruebas.mjs
+import http from 'node:http';
+import { execFileSync } from 'node:child_process';
+const O = 'https://megatrends.cards', UA = 'Mozilla/5.0';
+let mal = 0; const ve = (n, x, y) => { const b = JSON.stringify(x) === JSON.stringify(y); if (!b) mal++; console.log(b ? 'bien' : 'MAL ', n, b ? '' : JSON.stringify(x) + ' en vez de ' + JSON.stringify(y)); };
+const pide = (m, p, b, h = {}) => new Promise((r, x) => { const q = http.request({ host: '127.0.0.1', port: 8200, path: p, method: m, headers: { origin: O, 'user-agent': UA, 'cf-connecting-ip': '10.0.0.' + (pide.n = (pide.n || 0) + 1), ...h } }, s => { let t = ''; s.on('data', d => t += d).on('end', () => r({ s: s.statusCode, t, h: s.headers })); }); q.on('error', x); q.end(b); });
+const alta = (d, h) => pide('POST', '/api/lista', typeof d === 'string' ? d : JSON.stringify(d), h);
+const sql = q => JSON.parse(execFileSync('npx', ['wrangler', 'd1', 'execute', 'mtc-lista', '--local', '--json', '--command', q], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }))[0].results;
+sql('DELETE FROM lista');
+ve('alta', (await alta({ correo: ' Ana.Prueba+mt@Example.com ', idioma: 'en' })).t, '{"ok":true}');
+ve('repetido responde igual', (await alta({ correo: 'ana.prueba+mt@example.com', idioma: 'es' })).t, '{"ok":true}');
+ve('acentos en el dominio', (await alta({ correo: 'luis@diseño.com', idioma: 'fr' })).s, 200);
+for (const c of ['', 'ana', 'ana@studio', 'a b@c.co', 'ana@@x.co', 'ana@x..co', '<b>@x.co', 'a@x.co\nbcc:z@z.co', 'x'.repeat(65) + '@x.co']) ve('rechaza ' + JSON.stringify(c.slice(0, 24)), (await alta({ correo: c })).s, 422);
+ve('casilla invisible', (await alta({ correo: 'bot@x.co', no: 'hola' })).s, 400);
+ve('no es JSON', (await alta('correo=a@b.co')).s, 400);
+ve('demasiado largo', (await alta('x'.repeat(1001))).s, 413);
+ve('otro origen', (await alta({ correo: 'z@x.co' }, { origin: 'https://otro.com' })).s, 403);
+ve('programa', (await alta({ correo: 'z@x.co' }, { 'user-agent': 'curl/8' })).s, 403);
+ve('GET no apunta', (await pide('GET', '/api/lista')).s, 405);
+ve('otra ruta', (await pide('GET', '/api/listado')).s, 404);
+const f = sql('SELECT * FROM lista ORDER BY correo');
+ve('filas', f.map(x => [x.correo, x.idioma]), [['ana.prueba+mt@example.com', 'en'], ['luis@diseño.com', 'es']]);
+ve('solo cuatro datos', Object.keys(f[0]), ['correo', 'idioma', 'fecha', 'baja']);
+ve('fecha sin hora', /^\d{4}-\d\d-\d\d$/.test(f[0].fecha), true);
+const b = '/api/lista/baja?t=';
+let r = await pide('GET', b + f[0].baja); ve('abrir la baja, en inglés', [r.s, /<h1>Unsubscribe/.test(r.t), r.t.includes(f[0].baja), r.t.includes('ana.prueba')], [200, true, false, false]);
+ve('abrir no borra', sql('SELECT count(*) n FROM lista')[0].n, 2);
+r = await pide('POST', b + f[0].baja, '', { origin: O }); ve('confirmar borra', [/<h1>Done/.test(r.t), sql('SELECT count(*) n FROM lista')[0].n], [true, 1]);
+r = await pide('POST', b + f[1].baja, 'List-Unsubscribe=One-Click', { origin: 'null', 'user-agent': 'GmailBot' }); ve('un toque desde el correo', [r.s, sql('SELECT count(*) n FROM lista')[0].n], [200, 0]);
+r = await pide('GET', b + "1' OR '1'='1".replace(/ /g, '%20'), null, { 'accept-language': 'es' }); ve('clave falsa', /ya no está activo/.test(r.t), true);
+const q = []; for (let i = 0; i < 26; i++) q.push((await alta({ correo: 'mal' }, { 'cf-connecting-ip': '9.9.9.9' })).s); ve('freno a los 20', [q.slice(0, 20).every(x => x === 422), q.at(-1)], [true, 429]);
+console.log(mal ? mal + ' fallos' : 'Todo bien'); process.exit(mal ? 1 : 0);

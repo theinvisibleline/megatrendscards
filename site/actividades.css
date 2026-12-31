@@ -1,0 +1,60 @@
+/* Banner de Actividades · «La mesa» (31-12-2026). Vive en la pestaña de Actividades del menú (#m-h).
+   Colores en rgb(), como el resto del menú: el sitio reescribe los hexadecimales al cambiar de tema. */
+#menu .mpanel.mpanel.mpanel.mpanel,#m-h .mnu-t{transition:background-color .25s}
+#menu.mesa-on .mpanel.mpanel.mpanel.mpanel{background:rgb(255,255,255)!important}
+/* las cápsulas dejan de ser fijas: abajo si todo cabe, y en pantallas bajas nunca tapan el campo */
+#menu.mesa-on #m-h .mnu-t{background:rgb(255,255,255);position:static}
+#m-h .mesa{flex:1 0 auto;display:flex;flex-direction:column;width:100%;max-width:560px;padding:12px 0 6px;line-height:1.3;-webkit-font-smoothing:antialiased}
+#m-h .mesa *{box-sizing:border-box}
+#m-h .mesa h2{margin:0;font:500 27px/32px "MA Card",sans-serif;font-weight:500!important;letter-spacing:-.03em;color:rgb(10,10,10);text-wrap:balance}
+#m-h .mesa-s{margin:12px 0 0;font-size:15.5px;line-height:21px;color:rgb(95,97,103);text-wrap:pretty}
+#m-h .mesa form{margin:auto 0 0;padding-top:24px}
+#m-h .mesa-d{position:relative;aspect-ratio:1240/510}
+#m-h .mesa-d img{position:absolute;inset:0;width:100%;height:100%;display:block;max-width:none}
+#m-h .mesa-c{position:absolute;left:36.9%;top:66%;width:14.8%;aspect-ratio:1;border-radius:0;background:rgb(255,31,142);pointer-events:none;-webkit-mask:url(img/actividades/c1.webp) center/100% 100% no-repeat;mask:url(img/actividades/c1.webp) center/100% 100% no-repeat}
+#m-h .mesa-c.h{left:48.2%;top:87%;width:9%;z-index:2;mix-blend-mode:multiply;-webkit-mask-image:url(img/actividades/c2.webp);mask-image:url(img/actividades/c2.webp)}
+#m-h .mesa-f{position:relative;display:flex;height:58px;margin-top:-1px}
+#m-h .mesa-f::before{content:"";position:absolute;inset:0;border:1.4px solid rgb(100,102,108);border-radius:1px 1px 5px 5px;pointer-events:none}
+#m-h .mesa-f input{all:unset;box-sizing:border-box;flex:1;min-width:0;padding:0 12px 0 16px;font:400 17px/24px "MA Card",sans-serif;color:rgb(10,10,10);-webkit-text-fill-color:currentColor;text-align:left;cursor:text}
+#m-h .mesa-f input::placeholder{color:rgb(117,119,125);-webkit-text-fill-color:rgb(117,119,125);opacity:1}
+#m-h .mesa-f input:focus-visible{box-shadow:inset 0 0 0 2px rgb(10,10,10)}
+#m-h .mesa-go{position:relative;z-index:1;flex:none;display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:0 16px;border-radius:0 0 5px 0;background:rgb(10,10,10);color:rgb(255,255,255);font:500 15px/1 "MA Card",sans-serif;white-space:nowrap}
+#m-h .mesa-go:active{background:rgb(51,52,56)}
+#m-h .mesa-go:focus-visible{outline:2px solid rgb(31,107,255);outline-offset:3px}
+#m-h .mesa-go svg{display:block;flex:none}
+#m-h .mesa .ck,#m-h .mesa[data-e=ok] .ar,#m-h .mesa[data-e=va] .ar{display:none}
+#m-h .mesa[data-e=ok] .ck{display:block}
+#m-h .mesa[data-e=ok] .mesa-go,#m-h .mesa[data-e=va] .mesa-go{cursor:default}
+#m-h .mesa-n{margin:0;min-height:48px;padding-top:12px;font-size:13px;line-height:18px;color:rgb(95,97,103)}
+#m-h .mesa-n a{color:inherit;text-decoration:underline!important;text-decoration-color:rgb(191,193,198)!important;text-underline-offset:2px;padding:12px 0}
+#m-h .mesa[data-e=mal] .mesa-n,#m-h .mesa[data-e=fallo] .mesa-n{color:rgb(184,50,0)}
+#m-h .mesa[data-e=ok] .mesa-n{color:rgb(10,10,10)}
+#m-h .mnu-tabs button{white-space:nowrap}
+#m-h .mesa-no{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media (max-width:899px) and (max-height:720px){
+  #m-h .mesa{padding:6px 0 0}
+  #m-h .mesa h2{font-size:25px;line-height:29px}
+  #m-h .mesa-s{margin-top:8px}
+  #m-h .mesa form{padding-top:12px}
+  #m-h .mesa-n{min-height:38px}
+}
+@media (max-width:359px){#m-h .mnu-tabs{gap:11px}#m-h .mesa-f input{padding:0 8px 0 12px;font-size:16px}#m-h .mesa-go{padding:0 12px;font-size:14px}}
+@media (min-width:900px){
+  #m-h .mesa{grid-column:1/-1;display:grid;grid-template-columns:350px minmax(0,760px);justify-content:space-between;align-items:end;max-width:none;padding:40px 0 0}
+  #m-h .mesa-t{padding-bottom:36px}
+  #m-h .mesa h2{font-size:36px;line-height:42px}
+  #m-h .mesa-s{margin-top:18px;font-size:18px;line-height:25px}
+  #m-h .mesa form{padding:0}
+  #m-h .mesa-f{height:72px}#m-h .mesa-f::before{border-width:1.8px}
+  #m-h .mesa-f input{padding-left:26px;font-size:19px}
+  #m-h .mesa-go{padding:0 28px;font-size:17px}
+  #m-h .mesa-n{font-size:14px;line-height:20px}
+}
+@media (min-width:900px) and (max-width:1160px){#m-h .mesa{grid-template-columns:280px minmax(0,1fr);column-gap:48px}#m-h .mesa h2{font-size:30px;line-height:36px}}
+@media (min-width:900px) and (max-height:760px){#m-h .mesa{padding-top:0}#m-h .mesa form{width:min(100%,calc((100dvh - 390px)*2.43));min-width:460px;justify-self:end}}
+@media (prefers-reduced-motion:no-preference){
+  #m-h .mesa[data-e=va] .mesa-c{animation:mesaVa 1s ease-in-out infinite}
+  #m-h .mesa[data-e=va] .mesa-c.h{animation-delay:.16s}
+  @keyframes mesaVa{50%{transform:scale(1.18)}}
+}
+@media (prefers-reduced-motion:reduce){#menu .mpanel.mpanel.mpanel.mpanel,#m-h .mnu-t{transition:none}}
