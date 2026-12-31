@@ -13,9 +13,9 @@ FIJAS = {('en', 'MT14'): 'virtualization-and-ubiquity', ('es', 'MT20'): 'el-homb
 RUTA = {l: {x['id']: f"/{l}/{x['id'].lower()}-{FIJAS.get((l, x['id'])) or slug(x['d']['title'])}/" for x in D[l]} for l in D}
 TX = {
  'es': dict(open='Abrir la carta interactiva', pdf='Descargar en PDF', src='Fuentes', all='Las 30 megatendencias', otra='English', q='La pregunta', cl='Del mismo clúster', mt='Megatendencia', prev='Anterior', next='Siguiente',
-   roles=dict(data='Dato', measurement='Medición', debate='Debate', scenario='Escenario'), more='Ver todas las fuentes', priv='Privacidad', ix_t='Las 30 megatendencias, con datos abiertos', ix_d='Treinta megatendencias en seis clústeres: qué son, cuánto han cambiado y qué fuentes lo respaldan. En español y en inglés.', home='Ir a la baraja'),
+   roles=dict(data='Dato', measurement='Medición', debate='Debate', scenario='Escenario'), more='Ver todas las fuentes', priv='Privacidad', ix_t='Megatrends Cards: el mundo que viene, en 30 cartas', ix_d='30 megatendencias, del envejecimiento a la IA, con datos y fuentes. Y actividades para explorarlas en tu empresa, en la universidad o por tu cuenta.', home='Ir a la baraja'),
  'en': dict(open='Open the interactive card', pdf='Download the PDF', src='Sources', all='The 30 megatrends', otra='Español', q='The question', cl='From the same cluster', mt='Megatrend', prev='Previous', next='Next',
-   roles=dict(data='Data', measurement='Measurement', debate='Debate', scenario='Scenario'), more='See all sources', priv='Privacy', ix_t='The 30 megatrends, with open data', ix_d='Thirty megatrends in six clusters: what they are, how much they have changed and which sources back them. In English and Spanish.', home='Go to the deck')}
+   roles=dict(data='Data', measurement='Measurement', debate='Debate', scenario='Scenario'), more='See all sources', priv='Privacy', ix_t='Megatrends Cards: the world ahead, in 30 cards', ix_d='30 megatrends, from ageing to AI, with data and sources. Plus activities to explore them at your company, at university or on your own.', home='Go to the deck')}
 CSS = """@font-face{font-family:G;src:url(/fonts/Geist-Light.woff2) format("woff2");font-weight:300;font-display:swap}
 @font-face{font-family:G;src:url(/fonts/Geist-Regular.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:G;src:url(/fonts/Geist-Medium.woff2) format("woff2");font-weight:500;font-display:swap}
@@ -141,9 +141,9 @@ def main():
         cl = {}
         for x in L: cl.setdefault(x['cl'], []).append(x)
         lista = ''.join(f'<section><h2 class="k" style="--c:{v[0]["d"]["col"]}"><i></i>{e(v[0]["cln"])}</h2><div class="nx" style="margin-top:0;align-content:start">' + ''.join(f'<a href="{RUTA[l][y["id"]]}"><span class="px">{y["id"]}</span>{e(y["d"]["title"])}</a>' for y in v) + '</div></section>' for _, v in sorted(cl.items()))
-        c = f'<h1 style="margin-top:36px">{t["ix_t"]}</h1><p class="def">{t["ix_d"]}</p><div class="bt"><a href="/">{t["home"]}</a></div><div class="ix">{lista}</div>'
+        c = f'<h1 style="margin-top:36px">{t["ix_t"]}</h1><p class="def">{t["ix_d"]}</p><div class="bt" data-nosnippet><a href="/">{t["home"]}</a></div><div class="ix">{lista}</div>'
         ld = {'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': t['ix_t'], 'description': t['ix_d'], 'inLanguage': l, 'url': f'{B}/{l}/', 'mainEntity': {'@type': 'ItemList', 'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'name': x['d']['title'], 'url': B + RUTA[l][x['id']]} for i, x in enumerate(L)]}}
-        (S / l).mkdir(exist_ok=True); (S / l / 'index.html').write_text(marco(l, t['ix_t'] + ' | Megatrends Cards', t['ix_d'], f'/{l}/', {'es': '/es/', 'en': '/en/'}, '/icons/og-image' + ('-en' if l == 'en' else '') + '.jpg?v=2', c, ld, tipo='website'))
+        (S / l).mkdir(exist_ok=True); (S / l / 'index.html').write_text(marco(l, t['ix_t'], t['ix_d'], f'/{l}/', {'es': '/es/', 'en': '/en/'}, '/icons/og-image' + ('-en' if l == 'en' else '') + '.jpg?v=2', c, ld, tipo='website'))
     # mapa del sitio
     u = [('/', None, '/icons/og-image.jpg'), ('/fuentes/', None, None)] + [(f'/{l}/', {'es': '/es/', 'en': '/en/'}, None) for l in ('es', 'en')]
     u += [(RUTA[l][x['id']], {k: RUTA[k][x['id']] for k in RUTA}, f"/img/f/{x['id'].lower()}.jpg") for l in ('es', 'en') for x in D[l]]

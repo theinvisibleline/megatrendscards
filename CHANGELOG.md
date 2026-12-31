@@ -7,6 +7,11 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ---
 
+## 31-12-2026 (tarde) · el texto con que sale en Google y al compartir
+
+- `texto` Título y descripción nuevos para buscadores y enlaces compartidos, en español e inglés: «Megatrends Cards: el mundo que viene, en 30 cartas».
+- `texto` Las páginas /es/ y /en/ abren con ese mismo titular y su entradilla.
+
 ## 31-12-2026 (tarde) · una errata en las referencias en inglés
 
 - `hotfix` En la versión inglesa de Métodos, la referencia 20 conserva la «y» de su título en español.
