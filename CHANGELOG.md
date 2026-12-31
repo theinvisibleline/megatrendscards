@@ -7,6 +7,11 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ---
 
+## 31-12-2026 (tarde) · dos arreglos menores
+
+- `hotfix` En el teléfono, el botón de compartir de la ficha ya no se asoma sobre las cartas cuando «Ver todas» está abierta.
+- `diseño` En la página de error en inglés, el primer botón sale en negro, igual que en español.
+
 ## 31-12-2026 (tarde) · segunda tanda de la revisión web
 
 - `diseño` En las fichas, las cifras de la gráfica «Por país» van encima y ya no tapan la línea. Las pestañas llegan al título de su sección, y elegir otro país no recarga la ficha.
