@@ -62,7 +62,7 @@
   function cual() { var n = 0, i; for (i = 1; i <= 30; i++) if (app.oi[i] > .02 && app.oi[i] < .95) n = i; if (n) return n; for (i = 1; i <= 30; i++) if (app.oi[i] !== 1) return i; return 1; }
   /* desde: 'ficha' o 'menu'; seg: segundo exacto, o nada para seguir donde iba */
   MTC.entra = function (n, desde, seg, suena) {
-    var r = app.r, s = app.state, otra = !r.activo || s.mt !== n; if (s.paso) app.pasaYa(false); app.toco(); app.tocoV = false; r.activo = true; mandos();
+    var r = app.r, s = app.state, otra = !r.activo || s.mt !== n; if (s.paso) app.pasaYa(false); app.toco(); app.tocoV = false; app.bYa = false; app.bSola = false; app.bAbre = Date.now(); r.activo = true; mandos();
     var o = { pan: 'player', modo: 'portada', suena: suena !== false, comp: false, alt: false, limpia: false, rAb: false, desde: desde, carga: 0, soloM: otra ? false : s.soloM }; if (otra) { o.mt = n; o.t = seg != null ? seg : seg0(n); } else if (seg != null) o.t = seg;
     if (desde === 'ficha') { o.ent = true; o.sinA = true; }
     muestra(desde); app.setState(o, function () { r.suenaReal(o.suena); if (desde === 'ficha') { requestAnimationFrame(function () { requestAnimationFrame(function () { app.setState({ ent: false }); }); }); setTimeout(function () { app.setState({ sinA: false }); }, 60); } host.focus({ preventScroll: true }); });

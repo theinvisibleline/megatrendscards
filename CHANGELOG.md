@@ -7,6 +7,11 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ---
 
+## 31-12-2026 (tarde) · el player baja solo a los datos
+
+- `diseño` En el teléfono, cuando termina el jingle, el player pasa solo de la imagen a la pantalla de datos, en las 30 y en los dos idiomas. Cada episodio vuelve a empezar por su imagen, y si alguien regresa a ella después, no se le mueve otra vez. En computador no cambia nada.
+- `código` El nombre «Actividades» de la pestaña del menú queda fijo en `index.html`, ya no depende de `actividades.js`. `mp` pasa a `?v=9`.
+
 ## 31-12-2026 (tarde) · la barra de filtros ya no tapa el footer
 
 - `diseño` En Inicio, en las vistas Tablero y Todas, la barra de filtros tapaba «Las 30 megatendencias» al llegar al final de la página, y en el teléfono también el idioma y «Volver arriba». El footer deja ahora libre el alto de la barra. Pila y Fila no cambian, ni las pantallas de más de 1180 px.

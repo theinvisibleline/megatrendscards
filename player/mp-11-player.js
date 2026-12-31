@@ -36,7 +36,7 @@ class Component extends MPR.C {
     }, 250);
   }
   componentWillUnmount() { this.r.desmonta(); clearInterval(this.reloj); clearTimeout(this.tf); clearTimeout(this.ta); }
-  componentDidUpdate() { this.oyeAlt && this.oyeAlt(); this.apunta && this.apunta(); this.sigueTexto(); MTC.malla && MTC.malla.pon(); }
+  componentDidUpdate() { this.oyeAlt && this.oyeAlt(); this.apunta && this.apunta(); this.bajaDatos(); this.sigueTexto(); MTC.malla && MTC.malla.pon(); }
   sigueTexto() {
     const el = this.caja; if (!el) { this.ult = null; return; }
     const g = MTC.guion(this.state.mt); let i = 0; while (i < g.t.length - 1 && g.t[i + 1] <= this.state.t) i++;
@@ -50,7 +50,18 @@ class Component extends MPR.C {
     for (let n = F.n - 1; n >= 0 && out.length < tope; n--) { const q = MTC.r3.frase(s.mt, G.t[G.fr[n][1]] + .001); q.claves.slice().reverse().forEach((x, i) => { if (out.length < tope) out.unshift(Object.assign({ k: n * 5 + q.claves.length - 1 - i, v: 1 }, x, { dicho: true, ahora: false })); }); }
     return out;
   }
-  modo(m) { this.toco(); this.setState({ modo: m, rAb: false }); }
+  /* Al terminar el jingle, la portada baja sola a los datos; cada episodio vuelve a abrir con su portada (31-12-2026).
+     Quien elige una pantalla manda: si vuelve a la portada, no se le baja otra vez; si está en texto, palabras o datos, no se toca. */
+  bajaDatos() {
+    const s = this.state; if (!MTC.abierto || MTC.esc || s.pan !== 'player' || s.paso || s.ent) return;
+    const g = MTC.guion(s.mt); if (!g.jin || !MTC_DATO.hay(s.mt)) return;
+    if (this.bMt !== s.mt) { this.bMt = s.mt; this.bYa = false; }
+    if (this.bSola && s.modo === 'color' && s.t < g.jin[1] - .5) { this.bSola = false; this.bYa = false; this.setState({ modo: 'portada' }); return; }
+    if (s.modo !== 'portada' || this.bYa || !s.suena || s.t < g.jin[1] || Date.now() - (this.bAbre || 0) < 1600) return;
+    this.bYa = true; this.bSola = true;
+    this.setState({ modo: 'color' }, () => { const c = document.querySelector('#mp-marco canvas.lz'); if (c && c.animate && !matchMedia('(prefers-reduced-motion: reduce)').matches) c.animate([{ transform: 'translateY(72px)', opacity: 0 }, { transform: 'none', opacity: 1 }], { duration: 620, easing: 'cubic-bezier(.2,.7,.2,1)' }); });
+  }
+  modo(m) { this.bSola = false; if (m === 'portada' && this.state.t >= (MTC.guion(this.state.mt).jin || [0, 0])[1]) this.bYa = true; this.toco(); this.setState({ modo: m, rAb: false }); }
   avisa(x) { this.toco(); clearTimeout(this.ta); this.setState({ aviso: x }); this.ta = setTimeout(() => this.setState({ aviso: '' }), 3500); }
   renderVals() {
     const M = MTC, Q = M.r2, W = M.r3, v = this.r.vals(), toca0 = v.play, s = this.state, me = this, nP = s.paso ? s.pasoN : s.mt, pasa = !!s.paso && !M.esc, act = !!this.r.activo, st = () => me.state, alt = this.alt, g = true, m = pasa ? 'portada' : M.esc && s.modo === 'portada' ? 'color' : s.modo;
