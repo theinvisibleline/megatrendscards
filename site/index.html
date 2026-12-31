@@ -430,7 +430,7 @@ body.on-home .top .word{min-height:44px}
 .d3 .hud .vwb rect{fill:none;stroke:currentColor;stroke-width:1.3}
 /* la galería tapa también el botón de compartir de la ficha */
 body.fk-gal .fshr:not(.xcov){z-index:auto}
-#fk-grid .d3[data-mode=plano] .hud button:not(.c3s){background:rgba(10,10,10,.62)!important;color:#FFFFFF!important;border-color:transparent!important;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+#fk-grid .d3:is([data-mode=plano],[data-mode=tablero]) .hud button:not(.c3s){background:rgba(10,10,10,.62)!important;color:#FFFFFF!important;border-color:transparent!important;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
 .d3 .hud .vwb[aria-pressed=true] rect{fill:currentColor}
 /* vista plana: todas a la vista */
 .d3[data-mode=plano] .stg{position:relative;top:auto!important;bottom:auto!important;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;padding:76px 14px 96px}

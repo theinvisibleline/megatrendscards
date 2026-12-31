@@ -7,6 +7,10 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ---
 
+## 31-12-2026 (tarde) · botones de «Ver todas» en computador
+
+- `hotfix` En computador, los dos botones de abajo de «Ver todas» se ven también sobre las cartas blancas.
+
 ## 31-12-2026 (tarde) · dos arreglos menores
 
 - `hotfix` En el teléfono, el botón de compartir de la ficha ya no se asoma sobre las cartas cuando «Ver todas» está abierta.
