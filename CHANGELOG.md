@@ -7,6 +7,10 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ---
 
+## 31-12-2026 (tarde) · una errata en las referencias en inglés
+
+- `hotfix` En la versión inglesa de Métodos, la referencia 20 conserva la «y» de su título en español.
+
 ## 31-12-2026 (tarde) · de dónde viene el proyecto
 
 - `texto` Procedencia, en Métodos, empieza ahora en el Institute of Design: las metodologías que David Martán aprendió con Vijay Kumar y la caja «Mind the Future», que conoció con Kim Erwin.

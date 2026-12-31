@@ -8181,7 +8181,7 @@ function renderAbout(){const real=MTS.filter(m=>mom(m).real).length,NR=(typeof R
    ['Priday, G., Mansfield, T. y Ramos, J. (2014). The Open Futures Library: One Step Toward a Global Foresight Commons. <i>Journal of Futures Studies, 18</i>(4), 131–142.',''],
    ['Coldicutt, R., Williams, A. y Barron, D. (2021). <i>A Constellation of Possible Futures</i>. Careful Industries. CC BY-SA 4.0.',''],
    ['Duarte Tovar, L. y Martán, D. (2017–2019). <i>Future Observatory</i>. <a href="https://albusstudio.com/" target="_blank" rel="noopener">Albus Studio</a>.',''],
-   ['MetLab Latam (2024). <i>Las Cinco P: posible, plausible, probable, preferido y puntual</i>. FuturePanama · <a href="https://albusstudio.com/" target="_blank" rel="noopener">Albus Studio</a>.',''],
+   ['MetLab Latam (2024). <i data-nt>Las Cinco P: posible, plausible, probable, preferido y puntual</i>. FuturePanama · <a href="https://albusstudio.com/" target="_blank" rel="noopener">Albus Studio</a>.',''],
    ['AlbusForesight (s. f.). <i>MiniWorlds MegaTrends</i>. <a href="https://albusstudio.com/" target="_blank" rel="noopener">Albus Studio</a>.',''],
    ['Meadows, D. (1990). <i>State of the Village Report</i>. Donella Meadows Project. <a href="https://donellameadows.org/archives/state-of-the-village-report/" target="_blank" rel="noopener">donellameadows.org</a>',''],
    ['100 People Foundation (s. f.). <i>The history of the 100 People idea</i>. <a href="https://www.100people.org/?p=1656" target="_blank" rel="noopener">100people.org</a>',X('Carteles de Río (1992) y primera versión de 100 personas.','Rio posters (1992) and the first 100-person version.')],
@@ -8273,7 +8273,7 @@ function renderAbout(){const real=MTS.filter(m=>mom(m).real).length,NR=(typeof R
   </div></section>
 
   <section class="ab-sec" id="referencias"><h2>${X('Referencias','References')}</h2><div>
-   <ol class="ab-ref">${refs.map(([t,n])=>`<li><span>${en?t.replace(/ y /g,' & ').replace('7.ª ed.','7th ed.').replace('(s. f.)','(n.d.)'):t}${n?`<small>${n}</small>`:''}</span></li>`).join('')}</ol>
+   <ol class="ab-ref">${refs.map(([t,n])=>`<li><span>${en?t.replace(/\. y /g,'. & ').replace('7.ª ed.','7th ed.').replace('(s. f.)','(n.d.)'):t}${n?`<small>${n}</small>`:''}</span></li>`).join('')}</ol>
    <p class="ab-data" id="ab-data" style="margin-top:16px"></p>
   </div></section>
 
