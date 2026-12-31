@@ -7,6 +7,10 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ---
 
+## 31-12-2026 (tarde) · la guerra, en cuatro países más
+
+- `text` La conclusión de Pakistán, Nigeria, R. D. del Congo y Malí nombra la guerra de 2024, en español e inglés. Desde ahora se nombra siempre que cause 1.000 muertes o más; antes solo entraba si el país estaba en el cuarto más alto.
+
 ## 31-12-2026 (tarde) · la conclusión en la ficha de cada país
 
 - `text` `design` Cada país abre con una frase grande que dice en qué se distingue del resto del mundo y un párrafo con sus cifras y lo que más cambió desde 2000, en español e inglés.
