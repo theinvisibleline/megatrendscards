@@ -17,7 +17,7 @@
     "url": "https://megatrends.cards/#ficha-mt01/fuentes",
     "urlS": "megatrends.cards/#ficha-mt01/fuentes",
     "ed": "Versión Atlas 1 · megatrends.cards",
-    "date": "30-12-2026",
+    "date": "31-12-2026",
     "sumL": "En resumen",
     "scan": "Escanea para ver las fuentes",
     "scan2": "Referencias, datos y límites de esta megatendencia, en su ficha completa.",
@@ -76,7 +76,7 @@
      ]
     ],
     "src": "Fuente: NASA GISTEMP v4",
-    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 30-12-2026"
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 31-12-2026"
    }
   },
   {
@@ -96,7 +96,7 @@
     "url": "https://megatrends.cards/#ficha-mt02/fuentes",
     "urlS": "megatrends.cards/#ficha-mt02/fuentes",
     "ed": "Versión Atlas 1 · megatrends.cards",
-    "date": "30-12-2026",
+    "date": "31-12-2026",
     "sumL": "En resumen",
     "scan": "Escanea para ver las fuentes",
     "scan2": "Referencias, datos y límites de esta megatendencia, en su ficha completa.",
@@ -113,11 +113,11 @@
      ],
      [
       "Por qué importa",
-      "La demanda también crece: en 2025 la demanda mundial de electricidad aumentó 849 TWh y la generación solar sumó 636 TWh. Por primera vez desde 2020, las fuentes bajas en carbono cubrieron todo el aumento de la demanda y la generación fósil bajó ligeramente. La transición no es solo sumar renovables, es que desplacen a los fósiles en redes, transporte y calor."
+      "La demanda también crece: en 2025 la demanda mundial de electricidad aumentó 849 TWh y la generación solar sumó 636 TWh. Por primera vez desde 2020, las fuentes bajas en carbono cubrieron todo el aumento de la demanda y la generación fósil bajó ligeramente. La transición no es solo sumar renovables, sino lograr que desplacen a los fósiles en redes, transporte y calor."
      ],
      [
       "Qué mide",
-      "La participación de las renovables (hidro, solar, eólica, bioenergía y otras) en la electricidad que se genera en el mundo."
+      "La participación de las renovables (hidráulica, solar, eólica, bioenergía y otras) en la electricidad que se genera en el mundo."
      ],
      [
       "Cómo leerlo",
@@ -155,7 +155,7 @@
      ]
     ],
     "src": "Fuente: Ember y Energy Institute vía Our World in Data",
-    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 30-12-2026"
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 31-12-2026"
    }
   },
   {
@@ -175,7 +175,7 @@
     "url": "https://megatrends.cards/#ficha-mt03/fuentes",
     "urlS": "megatrends.cards/#ficha-mt03/fuentes",
     "ed": "Versión Atlas 1 · megatrends.cards",
-    "date": "30-12-2026",
+    "date": "31-12-2026",
     "sumL": "En resumen",
     "scan": "Escanea para ver las fuentes",
     "scan2": "Referencias, datos y límites de esta megatendencia, en su ficha completa.",
@@ -234,7 +234,7 @@
      ]
     ],
     "src": "Fuente: OMS/UNICEF JMP vía Banco Mundial (WDI)",
-    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 30-12-2026"
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 31-12-2026"
    }
   },
   {
@@ -254,7 +254,7 @@
     "url": "https://megatrends.cards/#ficha-mt04/fuentes",
     "urlS": "megatrends.cards/#ficha-mt04/fuentes",
     "ed": "Versión Atlas 1 · megatrends.cards",
-    "date": "30-12-2026",
+    "date": "31-12-2026",
     "sumL": "En resumen",
     "scan": "Escanea para ver las fuentes",
     "scan2": "Referencias, datos y límites de esta megatendencia, en su ficha completa.",
@@ -285,7 +285,7 @@
     "right": [
      [
       "Situación",
-      "Alrededor del 7,8 % de la humanidad, unos 645 millones de personas, pasó hambre en 2025 (FAO, SOFI 2026). Es el tercer año seguido de baja, pero el avance es lento y desigual: por primera vez, África tiene más personas con hambre que Asia: unos 309 millones frente a 292. Hay comida para todos: el problema son los precios, los conflictos y los choques climáticos que golpean a quienes menos tienen."
+      "Alrededor del 7,8 % de la humanidad, unos 645 millones de personas, pasó hambre en 2025 (FAO, SOFI 2026). Es el tercer año seguido de baja, pero el avance es lento y desigual: por primera vez, África tiene más personas con hambre que Asia (unos 309 millones frente a 292). Hay comida para todos: el problema son los precios, los conflictos y los choques climáticos que golpean a quienes menos tienen."
      ],
      [
       "Acelera la tendencia",
@@ -313,7 +313,7 @@
      ]
     ],
     "src": "Fuente: FAO, SOFI 2026",
-    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 30-12-2026"
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 31-12-2026"
    }
   },
   {
@@ -333,7 +333,7 @@
     "url": "https://megatrends.cards/#ficha-mt05/fuentes",
     "urlS": "megatrends.cards/#ficha-mt05/fuentes",
     "ed": "Versión Atlas 1 · megatrends.cards",
-    "date": "30-12-2026",
+    "date": "31-12-2026",
     "sumL": "En resumen",
     "scan": "Escanea para ver las fuentes",
     "scan2": "Referencias, datos y límites de esta megatendencia, en su ficha completa.",
@@ -377,7 +377,7 @@
      [
       "La frena",
       [
-       "Sustitución por renovables y nuclear",
+       "Renovables y nuclear en lugar de combustibles fósiles",
        "Captura de carbono (aún marginal)",
        "Bosques y océanos que absorben parte del CO₂",
        "Normas que reducen las emisiones de partículas y los residuos plásticos"
@@ -388,12 +388,12 @@
       [
        "¿Cuándo dejará de acelerarse la concentración?",
        "¿Funcionará la remoción de carbono a gran escala?",
-       "¿Cuánto mejorará el aire en las ciudades del Sur?"
+       "¿Cuánto mejorará el aire en las ciudades del Sur global?"
       ]
      ]
     ],
     "src": "Fuente: NOAA GML",
-    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 30-12-2026"
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 31-12-2026"
    }
   },
   {
@@ -405,7 +405,7 @@
     "still": 1,
     "alt": [
      "Bolsa de red de algodón «LESS IS MORE», llena de agujeros, que sostiene un solo huevo",
-     "Cotton string bag labeled \"LESS IS MORE\", full of holes, holding a single egg"
+     "Cotton string bag labelled \"LESS IS MORE\", full of holes, holding a single egg"
     ]
    },
    "d": {
@@ -413,7 +413,7 @@
     "url": "https://megatrends.cards/#ficha-mt06/fuentes",
     "urlS": "megatrends.cards/#ficha-mt06/fuentes",
     "ed": "Versión Atlas 1 · megatrends.cards",
-    "date": "30-12-2026",
+    "date": "31-12-2026",
     "sumL": "En resumen",
     "scan": "Escanea para ver las fuentes",
     "scan2": "Referencias, datos y límites de esta megatendencia, en su ficha completa.",
@@ -472,7 +472,7 @@
      ]
     ],
     "src": "Fuente: BirdLife International y UICN (ODS 15.5.1), base de datos de la ONU",
-    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 30-12-2026"
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 31-12-2026"
    }
   },
   {
@@ -484,7 +484,7 @@
     "still": 1,
     "alt": [
      "Un chupete y una dentadura grandes, apretados dentro de un vaso de agua",
-     "A large pacifier and dentures crammed together in a glass of water"
+     "A large dummy and dentures crammed together in a glass of water"
     ]
    },
    "d": {
@@ -492,7 +492,7 @@
     "url": "https://megatrends.cards/#ficha-mt07/fuentes",
     "urlS": "megatrends.cards/#ficha-mt07/fuentes",
     "ed": "Versión Atlas 1 · megatrends.cards",
-    "date": "30-12-2026",
+    "date": "31-12-2026",
     "sumL": "En resumen",
     "scan": "Escanea para ver las fuentes",
     "scan2": "Referencias, datos y límites de esta megatendencia, en su ficha completa.",
@@ -551,7 +551,7 @@
      ]
     ],
     "src": "Fuente: ONU WPP vía Banco Mundial (WDI)",
-    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 30-12-2026"
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 31-12-2026"
    }
   },
   {
@@ -571,7 +571,7 @@
     "url": "https://megatrends.cards/#ficha-mt08/fuentes",
     "urlS": "megatrends.cards/#ficha-mt08/fuentes",
     "ed": "Versión Atlas 1 · megatrends.cards",
-    "date": "30-12-2026",
+    "date": "31-12-2026",
     "sumL": "En resumen",
     "scan": "Escanea para ver las fuentes",
     "scan2": "Referencias, datos y límites de esta megatendencia, en su ficha completa.",
@@ -596,7 +596,7 @@
      ],
      [
       "Cómo leerlo",
-      "Escaños no es poder: no mide ministerios, liderazgo ni resultados de las políticas. Es la cara más visible del cambio."
+      "Tener escaños no es tener poder: no mide ministerios, liderazgo ni resultados de las políticas. Es la cara más visible del cambio."
      ]
     ],
     "right": [
@@ -634,7 +634,7 @@
      ]
     ],
     "src": "Fuente: Unión Interparlamentaria (UIP)",
-    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 30-12-2026"
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 31-12-2026"
    }
   },
   {
@@ -654,7 +654,7 @@
     "url": "https://megatrends.cards/#ficha-mt09/fuentes",
     "urlS": "megatrends.cards/#ficha-mt09/fuentes",
     "ed": "Versión Atlas 1 · megatrends.cards",
-    "date": "30-12-2026",
+    "date": "31-12-2026",
     "sumL": "En resumen",
     "scan": "Escanea para ver las fuentes",
     "scan2": "Referencias, datos y límites de esta megatendencia, en su ficha completa.",
@@ -679,7 +679,7 @@
      ],
      [
       "Cómo leerlo",
-      "Resume la mortalidad de hoy, no predice la vida de nadie, y no distingue años sanos de años con enfermedad."
+      "Resume la mortalidad de hoy, no predice la vida de nadie y, por sí sola, no distingue los años sanos de los años con enfermedad."
      ]
     ],
     "right": [
@@ -713,7 +713,7 @@
      ]
     ],
     "src": "Fuente: OMS, Global Health Estimates",
-    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 30-12-2026"
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 31-12-2026"
    }
   },
   {
@@ -733,7 +733,7 @@
     "url": "https://megatrends.cards/#ficha-mt10/fuentes",
     "urlS": "megatrends.cards/#ficha-mt10/fuentes",
     "ed": "Versión Atlas 1 · megatrends.cards",
-    "date": "30-12-2026",
+    "date": "31-12-2026",
     "sumL": "En resumen",
     "scan": "Escanea para ver las fuentes",
     "scan2": "Referencias, datos y límites de esta megatendencia, en su ficha completa.",
@@ -792,7 +792,7 @@
      ]
     ],
     "src": "Fuente: Banco Mundial (WDI)",
-    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 30-12-2026"
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 31-12-2026"
    }
   },
   {
@@ -812,7 +812,7 @@
     "url": "https://megatrends.cards/#ficha-mt11/fuentes",
     "urlS": "megatrends.cards/#ficha-mt11/fuentes",
     "ed": "Versión Atlas 1 · megatrends.cards",
-    "date": "30-12-2026",
+    "date": "31-12-2026",
     "sumL": "En resumen",
     "scan": "Escanea para ver las fuentes",
     "scan2": "Referencias, datos y límites de esta megatendencia, en su ficha completa.",
@@ -871,7 +871,7 @@
      ]
     ],
     "src": "Fuente: ONU DESA vía Banco Mundial (WDI)",
-    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 30-12-2026"
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 31-12-2026"
    }
   },
   {
@@ -891,7 +891,7 @@
     "url": "https://megatrends.cards/#ficha-mt12/fuentes",
     "urlS": "megatrends.cards/#ficha-mt12/fuentes",
     "ed": "Versión Atlas 1 · megatrends.cards",
-    "date": "30-12-2026",
+    "date": "31-12-2026",
     "sumL": "En resumen",
     "scan": "Escanea para ver las fuentes",
     "scan2": "Referencias, datos y límites de esta megatendencia, en su ficha completa.",
@@ -900,7 +900,7 @@
     "def": "Aprender deja de ser una etapa y se vuelve algo de toda la vida.",
     "val": "44 % bruto",
     "valSub": "▲ +7 pts en 10 años · Mundo 2025 · Matrícula en educación superior",
-    "q": "¿Qué merece la pena aprender?",
+    "q": "¿Qué vale la pena aprender?",
     "left": [
      [
       "Contexto",
@@ -950,7 +950,7 @@
      ]
     ],
     "src": "Fuente: UNESCO UIS vía Banco Mundial (WDI)",
-    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 30-12-2026"
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 31-12-2026"
    }
   },
   {
@@ -970,7 +970,7 @@
     "url": "https://megatrends.cards/#ficha-mt13/fuentes",
     "urlS": "megatrends.cards/#ficha-mt13/fuentes",
     "ed": "Versión Atlas 1 · megatrends.cards",
-    "date": "30-12-2026",
+    "date": "31-12-2026",
     "sumL": "En resumen",
     "scan": "Escanea para ver las fuentes",
     "scan2": "Referencias, datos y límites de esta megatendencia, en su ficha completa.",
@@ -1029,7 +1029,7 @@
      ]
     ],
     "src": "Fuente: OIT (estimación modelada) vía Banco Mundial (WDI)",
-    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 30-12-2026"
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 31-12-2026"
    }
   },
   {
@@ -1049,7 +1049,7 @@
     "url": "https://megatrends.cards/#ficha-mt14/fuentes",
     "urlS": "megatrends.cards/#ficha-mt14/fuentes",
     "ed": "Versión Atlas 1 · megatrends.cards",
-    "date": "30-12-2026",
+    "date": "31-12-2026",
     "sumL": "En resumen",
     "scan": "Escanea para ver las fuentes",
     "scan2": "Referencias, datos y límites de esta megatendencia, en su ficha completa.",
@@ -1108,7 +1108,7 @@
      ]
     ],
     "src": "Fuente: UIT",
-    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 30-12-2026"
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 31-12-2026"
    }
   },
   {
@@ -1128,7 +1128,7 @@
     "url": "https://megatrends.cards/#ficha-mt15/fuentes",
     "urlS": "megatrends.cards/#ficha-mt15/fuentes",
     "ed": "Versión Atlas 1 · megatrends.cards",
-    "date": "30-12-2026",
+    "date": "31-12-2026",
     "sumL": "En resumen",
     "scan": "Escanea para ver las fuentes",
     "scan2": "Referencias, datos y límites de esta megatendencia, en su ficha completa.",
@@ -1187,7 +1187,7 @@
      ]
     ],
     "src": "Fuente: PNUMA (ODS 12.2.1) vía Our World in Data",
-    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 30-12-2026"
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 31-12-2026"
    }
   },
   {
@@ -1207,7 +1207,7 @@
     "url": "https://megatrends.cards/#ficha-mt16/fuentes",
     "urlS": "megatrends.cards/#ficha-mt16/fuentes",
     "ed": "Versión Atlas 1 · megatrends.cards",
-    "date": "30-12-2026",
+    "date": "31-12-2026",
     "sumL": "En resumen",
     "scan": "Escanea para ver las fuentes",
     "scan2": "Referencias, datos y límites de esta megatendencia, en su ficha completa.",
@@ -1266,7 +1266,7 @@
      ]
     ],
     "src": "Fuente: OWID a partir de Eurostat, la ONU y otras fuentes",
-    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 30-12-2026"
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 31-12-2026"
    }
   },
   {
@@ -1286,7 +1286,7 @@
     "url": "https://megatrends.cards/#ficha-mt17/fuentes",
     "urlS": "megatrends.cards/#ficha-mt17/fuentes",
     "ed": "Versión Atlas 1 · megatrends.cards",
-    "date": "30-12-2026",
+    "date": "31-12-2026",
     "sumL": "En resumen",
     "scan": "Escanea para ver las fuentes",
     "scan2": "Referencias, datos y límites de esta megatendencia, en su ficha completa.",
@@ -1345,7 +1345,7 @@
      ]
     ],
     "src": "Fuente: Epoch AI vía Our World in Data",
-    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 30-12-2026"
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 31-12-2026"
    }
   },
   {
@@ -1365,7 +1365,7 @@
     "url": "https://megatrends.cards/#ficha-mt18/fuentes",
     "urlS": "megatrends.cards/#ficha-mt18/fuentes",
     "ed": "Versión Atlas 1 · megatrends.cards",
-    "date": "30-12-2026",
+    "date": "31-12-2026",
     "sumL": "En resumen",
     "scan": "Escanea para ver las fuentes",
     "scan2": "Referencias, datos y límites de esta megatendencia, en su ficha completa.",
@@ -1424,7 +1424,7 @@
      ]
     ],
     "src": "Fuente: UIT vía Banco Mundial (WDI)",
-    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 30-12-2026"
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 31-12-2026"
    }
   },
   {
@@ -1444,7 +1444,7 @@
     "url": "https://megatrends.cards/#ficha-mt19/fuentes",
     "urlS": "megatrends.cards/#ficha-mt19/fuentes",
     "ed": "Versión Atlas 1 · megatrends.cards",
-    "date": "30-12-2026",
+    "date": "31-12-2026",
     "sumL": "En resumen",
     "scan": "Escanea para ver las fuentes",
     "scan2": "Referencias, datos y límites de esta megatendencia, en su ficha completa.",
@@ -1461,7 +1461,7 @@
      ],
      [
       "Por qué importa",
-      "Terapias génicas, vacunas de ARN, cultivos más resistentes, microbios que fabrican: la biotecnología avanza, pero su acceso es desigual y sus riesgos exigen reglas nuevas."
+      "Terapias génicas, vacunas de ARN, cultivos más resistentes, microbios que producen materiales: la biotecnología avanza, pero su acceso es desigual y sus riesgos exigen reglas nuevas."
      ],
      [
       "Qué mide",
@@ -1503,7 +1503,7 @@
      ]
     ],
     "src": "Fuente: UNESCO UIS vía Banco Mundial (WDI)",
-    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 30-12-2026"
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 31-12-2026"
    }
   },
   {
@@ -1514,7 +1514,7 @@
     "f": "img/p20",
     "still": 1,
     "alt": [
-     "Dispensador de turnos «FIRST COME, FIRST SERVED» que entrega boletos «ORBIT SLOT No.»",
+     "Dispensador de turnos «FIRST COME, FIRST SERVED» que entrega tiquetes «ORBIT SLOT No.»",
      "A \"FIRST COME, FIRST SERVED\" ticket dispenser handing out \"ORBIT SLOT No.\" tickets"
     ]
    },
@@ -1523,7 +1523,7 @@
     "url": "https://megatrends.cards/#ficha-mt20/fuentes",
     "urlS": "megatrends.cards/#ficha-mt20/fuentes",
     "ed": "Versión Atlas 1 · megatrends.cards",
-    "date": "30-12-2026",
+    "date": "31-12-2026",
     "sumL": "En resumen",
     "scan": "Escanea para ver las fuentes",
     "scan2": "Referencias, datos y límites de esta megatendencia, en su ficha completa.",
@@ -1582,7 +1582,7 @@
      ]
     ],
     "src": "Fuente: UNOOSA vía Our World in Data",
-    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 30-12-2026"
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 31-12-2026"
    }
   },
   {
@@ -1602,7 +1602,7 @@
     "url": "https://megatrends.cards/#ficha-mt21/fuentes",
     "urlS": "megatrends.cards/#ficha-mt21/fuentes",
     "ed": "Versión Atlas 1 · megatrends.cards",
-    "date": "30-12-2026",
+    "date": "31-12-2026",
     "sumL": "En resumen",
     "scan": "Escanea para ver las fuentes",
     "scan2": "Referencias, datos y límites de esta megatendencia, en su ficha completa.",
@@ -1661,7 +1661,7 @@
      ]
     ],
     "src": "Fuente: FMI, World Economic Outlook (octubre de 2026)",
-    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 30-12-2026"
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 31-12-2026"
    }
   },
   {
@@ -1681,7 +1681,7 @@
     "url": "https://megatrends.cards/#ficha-mt22/fuentes",
     "urlS": "megatrends.cards/#ficha-mt22/fuentes",
     "ed": "Versión Atlas 1 · megatrends.cards",
-    "date": "30-12-2026",
+    "date": "31-12-2026",
     "sumL": "En resumen",
     "scan": "Escanea para ver las fuentes",
     "scan2": "Referencias, datos y límites de esta megatendencia, en su ficha completa.",
@@ -1740,7 +1740,7 @@
      ]
     ],
     "src": "Fuente: FMI, Global Debt Database (2025)",
-    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 30-12-2026"
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 31-12-2026"
    }
   },
   {
@@ -1760,7 +1760,7 @@
     "url": "https://megatrends.cards/#ficha-mt23/fuentes",
     "urlS": "megatrends.cards/#ficha-mt23/fuentes",
     "ed": "Versión Atlas 1 · megatrends.cards",
-    "date": "30-12-2026",
+    "date": "31-12-2026",
     "sumL": "En resumen",
     "scan": "Escanea para ver las fuentes",
     "scan2": "Referencias, datos y límites de esta megatendencia, en su ficha completa.",
@@ -1819,7 +1819,7 @@
      ]
     ],
     "src": "Fuente: World Inequality Lab, World Inequality Report 2026",
-    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 30-12-2026"
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 31-12-2026"
    }
   },
   {
@@ -1839,13 +1839,13 @@
     "url": "https://megatrends.cards/#ficha-mt24/fuentes",
     "urlS": "megatrends.cards/#ficha-mt24/fuentes",
     "ed": "Versión Atlas 1 · megatrends.cards",
-    "date": "30-12-2026",
+    "date": "31-12-2026",
     "sumL": "En resumen",
     "scan": "Escanea para ver las fuentes",
     "scan2": "Referencias, datos y límites de esta megatendencia, en su ficha completa.",
     "kick": "MT24 · ECONOMÍA",
     "title": "Pobreza y nuevos horizontes",
-    "def": "Cada vez menos personas viven en pobreza extrema, pero el avance se ha frenado.",
+    "def": "Durante décadas, cada vez menos personas vivieron en pobreza extrema; desde la pandemia, el avance está casi detenido.",
     "val": "10,1 %",
     "valSub": "▼ −4,4 pts en 10 años · Mundo 2024 · Pobreza extrema",
     "q": "¿Bastará lo que nos trajo hasta aquí?",
@@ -1870,7 +1870,7 @@
     "right": [
      [
       "Situación",
-      "Más de 824 millones de personas, una de cada diez, vivían con menos de 3 dólares al día en 2024 (Banco Mundial). La cifra apenas se ha movido desde la pandemia. En 1990 eran algo más de cuatro de cada diez; aun así, la pobreza se concentra cada vez más en África subsahariana y en países en conflicto."
+      "Más de 824 millones de personas, una de cada diez, vivían con menos de 3 dólares al día en 2024 (Banco Mundial). La cifra apenas se ha movido desde la pandemia. En 1990 eran algo más de cuatro de cada diez. Hoy la pobreza se concentra cada vez más en África subsahariana y en países en conflicto."
      ],
      [
       "Acelera la tendencia",
@@ -1898,7 +1898,7 @@
      ]
     ],
     "src": "Fuente: Banco Mundial PIP (WDI)",
-    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 30-12-2026"
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 31-12-2026"
    }
   },
   {
@@ -1918,7 +1918,7 @@
     "url": "https://megatrends.cards/#ficha-mt25/fuentes",
     "urlS": "megatrends.cards/#ficha-mt25/fuentes",
     "ed": "Versión Atlas 1 · megatrends.cards",
-    "date": "30-12-2026",
+    "date": "31-12-2026",
     "sumL": "En resumen",
     "scan": "Escanea para ver las fuentes",
     "scan2": "Referencias, datos y límites de esta megatendencia, en su ficha completa.",
@@ -1926,7 +1926,7 @@
     "title": "Comercio y fragmentación",
     "def": "El comercio mundial se reorganiza cada vez más en torno a alianzas geopolíticas.",
     "val": "57 % del PIB",
-    "valSub": "▼ −1 pts en 10 años · Mundo 2024 · Comercio",
+    "valSub": "▼ −1 pt en 10 años · Mundo 2024 · Comercio",
     "q": "¿Qué precio tiene comerciar solo entre aliados estratégicos?",
     "left": [
      [
@@ -1977,7 +1977,7 @@
      ]
     ],
     "src": "Fuente: Banco Mundial y OCDE (WDI)",
-    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 30-12-2026"
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 31-12-2026"
    }
   },
   {
@@ -1997,7 +1997,7 @@
     "url": "https://megatrends.cards/#ficha-mt26/fuentes",
     "urlS": "megatrends.cards/#ficha-mt26/fuentes",
     "ed": "Versión Atlas 1 · megatrends.cards",
-    "date": "30-12-2026",
+    "date": "31-12-2026",
     "sumL": "En resumen",
     "scan": "Escanea para ver las fuentes",
     "scan2": "Referencias, datos y límites de esta megatendencia, en su ficha completa.",
@@ -2056,7 +2056,7 @@
      ]
     ],
     "src": "Fuente: V-Dem (Regímenes del mundo) vía Our World in Data",
-    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 30-12-2026"
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 31-12-2026"
    }
   },
   {
@@ -2076,7 +2076,7 @@
     "url": "https://megatrends.cards/#ficha-mt27/fuentes",
     "urlS": "megatrends.cards/#ficha-mt27/fuentes",
     "ed": "Versión Atlas 1 · megatrends.cards",
-    "date": "30-12-2026",
+    "date": "31-12-2026",
     "sumL": "En resumen",
     "scan": "Escanea para ver las fuentes",
     "scan2": "Referencias, datos y límites de esta megatendencia, en su ficha completa.",
@@ -2089,7 +2089,7 @@
     "left": [
      [
       "Contexto",
-      "Los grandes problemas son globales —clima, pandemias, migración, finanzas—, pero ponerse de acuerdo es cada vez más difícil. Las instituciones creadas en 1945 cargan con un mundo muy distinto."
+      "Los grandes problemas son globales —clima, pandemias, migración, finanzas—, pero ponerse de acuerdo es cada vez más difícil. Las instituciones creadas en 1945 se pensaron para un mundo muy distinto."
      ],
      [
       "Por qué importa",
@@ -2107,7 +2107,7 @@
     "right": [
      [
       "Situación",
-      "En 2025 la ayuda de los donantes del CAD cayó un 20,5 %, hasta 180.100 millones de dólares, según los datos finales de la OCDE, muy por debajo del 0,7 % del ingreso nacional pactado en la ONU."
+      "En 2025 la ayuda de los donantes del Comité de Ayuda al Desarrollo (CAD) cayó un 20,5 %, hasta 180.100 millones de dólares, según los datos finales de la OCDE. Equivale al 0,27 % de su ingreso nacional bruto, muy por debajo del 0,7 % pactado en la ONU."
      ],
      [
       "Acelera la tendencia",
@@ -2135,7 +2135,7 @@
      ]
     ],
     "src": "Fuente: OCDE CAD vía Our World in Data; 2025: OCDE, datos finales",
-    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 30-12-2026"
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 31-12-2026"
    }
   },
   {
@@ -2155,7 +2155,7 @@
     "url": "https://megatrends.cards/#ficha-mt28/fuentes",
     "urlS": "megatrends.cards/#ficha-mt28/fuentes",
     "ed": "Versión Atlas 1 · megatrends.cards",
-    "date": "30-12-2026",
+    "date": "31-12-2026",
     "sumL": "En resumen",
     "scan": "Escanea para ver las fuentes",
     "scan2": "Referencias, datos y límites de esta megatendencia, en su ficha completa.",
@@ -2186,7 +2186,7 @@
     "right": [
      [
       "Situación",
-      "En 2025 se documentaron al menos 313 cortes de internet en 52 países, la cifra más alta desde que se lleva registro, en 2016 (Access Now / #KeepItOn). Por tercer año, el primer motivo fue el conflicto: 125 cortes, el 40 % del total. El reconocimiento facial y la vigilancia de teléfonos móviles permiten seguir a las personas incluso cuando internet sigue funcionando."
+      "En 2025 se documentaron al menos 313 cortes de internet en 52 países, la cifra más alta desde que se lleva registro, en 2016 (Access Now / #KeepItOn). Por tercer año, el primer motivo fue el conflicto: 125 cortes, el 40 % del total. El reconocimiento facial y la vigilancia de celulares permiten seguir a las personas incluso cuando internet sigue funcionando."
      ],
      [
       "Acelera la tendencia",
@@ -2214,7 +2214,7 @@
      ]
     ],
     "src": "Fuente: Access Now / #KeepItOn (informe 2025)",
-    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 30-12-2026"
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 31-12-2026"
    }
   },
   {
@@ -2234,7 +2234,7 @@
     "url": "https://megatrends.cards/#ficha-mt29/fuentes",
     "urlS": "megatrends.cards/#ficha-mt29/fuentes",
     "ed": "Versión Atlas 1 · megatrends.cards",
-    "date": "30-12-2026",
+    "date": "31-12-2026",
     "sumL": "En resumen",
     "scan": "Escanea para ver las fuentes",
     "scan2": "Referencias, datos y límites de esta megatendencia, en su ficha completa.",
@@ -2293,7 +2293,7 @@
      ]
     ],
     "src": "Fuente: UCDP vía Our World in Data",
-    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 30-12-2026"
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 31-12-2026"
    }
   },
   {
@@ -2313,7 +2313,7 @@
     "url": "https://megatrends.cards/#ficha-mt30/fuentes",
     "urlS": "megatrends.cards/#ficha-mt30/fuentes",
     "ed": "Versión Atlas 1 · megatrends.cards",
-    "date": "30-12-2026",
+    "date": "31-12-2026",
     "sumL": "En resumen",
     "scan": "Escanea para ver las fuentes",
     "scan2": "Referencias, datos y límites de esta megatendencia, en su ficha completa.",
@@ -2372,7 +2372,7 @@
      ]
     ],
     "src": "Fuente: OCDE, Encuesta de confianza 2025",
-    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 30-12-2026"
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 31-12-2026"
    }
   }
  ],
@@ -2394,7 +2394,7 @@
     "url": "https://megatrends.cards/#ficha-mt01/sources",
     "urlS": "megatrends.cards/#ficha-mt01/sources",
     "ed": "Atlas 1 edition · megatrends.cards",
-    "date": "30-12-2026",
+    "date": "31-12-2026",
     "sumL": "In short",
     "scan": "Scan to see the sources",
     "scan2": "References, data and limits for this megatrend, in its full card.",
@@ -2453,7 +2453,7 @@
      ]
     ],
     "src": "Source: NASA GISTEMP v4",
-    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 30-12-2026"
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 31-12-2026"
    }
   },
   {
@@ -2473,7 +2473,7 @@
     "url": "https://megatrends.cards/#ficha-mt02/sources",
     "urlS": "megatrends.cards/#ficha-mt02/sources",
     "ed": "Atlas 1 edition · megatrends.cards",
-    "date": "30-12-2026",
+    "date": "31-12-2026",
     "sumL": "In short",
     "scan": "Scan to see the sources",
     "scan2": "References, data and limits for this megatrend, in its full card.",
@@ -2532,7 +2532,7 @@
      ]
     ],
     "src": "Source: Ember and Energy Institute via Our World in Data",
-    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 30-12-2026"
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 31-12-2026"
    }
   },
   {
@@ -2552,7 +2552,7 @@
     "url": "https://megatrends.cards/#ficha-mt03/sources",
     "urlS": "megatrends.cards/#ficha-mt03/sources",
     "ed": "Atlas 1 edition · megatrends.cards",
-    "date": "30-12-2026",
+    "date": "31-12-2026",
     "sumL": "In short",
     "scan": "Scan to see the sources",
     "scan2": "References, data and limits for this megatrend, in its full card.",
@@ -2611,7 +2611,7 @@
      ]
     ],
     "src": "Source: WHO/UNICEF JMP via World Bank (WDI)",
-    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 30-12-2026"
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 31-12-2026"
    }
   },
   {
@@ -2631,7 +2631,7 @@
     "url": "https://megatrends.cards/#ficha-mt04/sources",
     "urlS": "megatrends.cards/#ficha-mt04/sources",
     "ed": "Atlas 1 edition · megatrends.cards",
-    "date": "30-12-2026",
+    "date": "31-12-2026",
     "sumL": "In short",
     "scan": "Scan to see the sources",
     "scan2": "References, data and limits for this megatrend, in its full card.",
@@ -2690,7 +2690,7 @@
      ]
     ],
     "src": "Source: FAO, SOFI 2026",
-    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 30-12-2026"
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 31-12-2026"
    }
   },
   {
@@ -2710,7 +2710,7 @@
     "url": "https://megatrends.cards/#ficha-mt05/sources",
     "urlS": "megatrends.cards/#ficha-mt05/sources",
     "ed": "Atlas 1 edition · megatrends.cards",
-    "date": "30-12-2026",
+    "date": "31-12-2026",
     "sumL": "In short",
     "scan": "Scan to see the sources",
     "scan2": "References, data and limits for this megatrend, in its full card.",
@@ -2754,7 +2754,7 @@
      [
       "Holds it back",
       [
-       "Replacement by renewables and nuclear",
+       "Renewables and nuclear replacing fossil fuels",
        "Carbon capture (still marginal)",
        "Forests and oceans that absorb some of the CO₂",
        "Rules that reduce particulate emissions and plastic waste"
@@ -2765,12 +2765,12 @@
       [
        "When will the build-up of CO₂ stop accelerating?",
        "Will carbon removal work at scale?",
-       "How much will the air improve in the cities of the South?"
+       "How much will the air improve in the cities of the Global South?"
       ]
      ]
     ],
     "src": "Source: NOAA GML",
-    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 30-12-2026"
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 31-12-2026"
    }
   },
   {
@@ -2782,7 +2782,7 @@
     "still": 1,
     "alt": [
      "Bolsa de red de algodón «LESS IS MORE», llena de agujeros, que sostiene un solo huevo",
-     "Cotton string bag labeled \"LESS IS MORE\", full of holes, holding a single egg"
+     "Cotton string bag labelled \"LESS IS MORE\", full of holes, holding a single egg"
     ]
    },
    "d": {
@@ -2790,7 +2790,7 @@
     "url": "https://megatrends.cards/#ficha-mt06/sources",
     "urlS": "megatrends.cards/#ficha-mt06/sources",
     "ed": "Atlas 1 edition · megatrends.cards",
-    "date": "30-12-2026",
+    "date": "31-12-2026",
     "sumL": "In short",
     "scan": "Scan to see the sources",
     "scan2": "References, data and limits for this megatrend, in its full card.",
@@ -2849,7 +2849,7 @@
      ]
     ],
     "src": "Source: BirdLife International and IUCN (SDG 15.5.1), UN SDG database",
-    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 30-12-2026"
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 31-12-2026"
    }
   },
   {
@@ -2861,7 +2861,7 @@
     "still": 1,
     "alt": [
      "Un chupete y una dentadura grandes, apretados dentro de un vaso de agua",
-     "A large pacifier and dentures crammed together in a glass of water"
+     "A large dummy and dentures crammed together in a glass of water"
     ]
    },
    "d": {
@@ -2869,7 +2869,7 @@
     "url": "https://megatrends.cards/#ficha-mt07/sources",
     "urlS": "megatrends.cards/#ficha-mt07/sources",
     "ed": "Atlas 1 edition · megatrends.cards",
-    "date": "30-12-2026",
+    "date": "31-12-2026",
     "sumL": "In short",
     "scan": "Scan to see the sources",
     "scan2": "References, data and limits for this megatrend, in its full card.",
@@ -2886,7 +2886,7 @@
      ],
      [
       "Why it matters",
-      "The change redraws pensions, health, housing and work. Japan, Europe and much of Latin America and East Asia are ageing fast; Africa remains young."
+      "The change is reshaping pensions, health, housing and work. Japan, Europe and much of Latin America and East Asia are ageing fast; Africa remains young."
      ],
      [
       "What it measures",
@@ -2928,7 +2928,7 @@
      ]
     ],
     "src": "Source: UN WPP via World Bank (WDI)",
-    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 30-12-2026"
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 31-12-2026"
    }
   },
   {
@@ -2948,7 +2948,7 @@
     "url": "https://megatrends.cards/#ficha-mt08/sources",
     "urlS": "megatrends.cards/#ficha-mt08/sources",
     "ed": "Atlas 1 edition · megatrends.cards",
-    "date": "30-12-2026",
+    "date": "31-12-2026",
     "sumL": "In short",
     "scan": "Scan to see the sources",
     "scan2": "References, data and limits for this megatrend, in its full card.",
@@ -2995,7 +2995,7 @@
       "Holds it back",
       [
        "Conservative backlash and legal rollbacks",
-       "Unshared care burden",
+       "Care work that isn't shared",
        "Political violence against women candidates",
        "Regressive laws and explicit bans",
        "Political use of gender identity as a wedge issue"
@@ -3011,7 +3011,7 @@
      ]
     ],
     "src": "Source: Inter-Parliamentary Union (IPU)",
-    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 30-12-2026"
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 31-12-2026"
    }
   },
   {
@@ -3031,7 +3031,7 @@
     "url": "https://megatrends.cards/#ficha-mt09/sources",
     "urlS": "megatrends.cards/#ficha-mt09/sources",
     "ed": "Atlas 1 edition · megatrends.cards",
-    "date": "30-12-2026",
+    "date": "31-12-2026",
     "sumL": "In short",
     "scan": "Scan to see the sources",
     "scan2": "References, data and limits for this megatrend, in its full card.",
@@ -3044,7 +3044,7 @@
     "left": [
      [
       "Context",
-      "In 1950 a person lived, on average, less than 50 years. Today they live more than 73. Vaccines, clean water, antibiotics and better nutrition changed human history."
+      "In 1950 a person lived, on average, less than 50 years. Today, more than 73. Vaccines, clean water, antibiotics and better nutrition changed human history."
      ],
      [
       "Why it matters",
@@ -3056,7 +3056,7 @@
      ],
      [
       "How to read it",
-      "It summarises today's mortality; it doesn't predict anyone's life, and it doesn't separate healthy years from years with illness."
+      "It summarises today's mortality; it doesn't predict anyone's life and, on its own, it doesn't separate healthy years from years with illness."
      ]
     ],
     "right": [
@@ -3090,7 +3090,7 @@
      ]
     ],
     "src": "Source: WHO, Global Health Estimates",
-    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 30-12-2026"
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 31-12-2026"
    }
   },
   {
@@ -3110,7 +3110,7 @@
     "url": "https://megatrends.cards/#ficha-mt10/sources",
     "urlS": "megatrends.cards/#ficha-mt10/sources",
     "ed": "Atlas 1 edition · megatrends.cards",
-    "date": "30-12-2026",
+    "date": "31-12-2026",
     "sumL": "In short",
     "scan": "Scan to see the sources",
     "scan2": "References, data and limits for this megatrend, in its full card.",
@@ -3169,7 +3169,7 @@
      ]
     ],
     "src": "Source: World Bank (WDI)",
-    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 30-12-2026"
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 31-12-2026"
    }
   },
   {
@@ -3189,7 +3189,7 @@
     "url": "https://megatrends.cards/#ficha-mt11/sources",
     "urlS": "megatrends.cards/#ficha-mt11/sources",
     "ed": "Atlas 1 edition · megatrends.cards",
-    "date": "30-12-2026",
+    "date": "31-12-2026",
     "sumL": "In short",
     "scan": "Scan to see the sources",
     "scan2": "References, data and limits for this megatrend, in its full card.",
@@ -3248,7 +3248,7 @@
      ]
     ],
     "src": "Source: UN DESA via World Bank (WDI)",
-    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 30-12-2026"
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 31-12-2026"
    }
   },
   {
@@ -3268,7 +3268,7 @@
     "url": "https://megatrends.cards/#ficha-mt12/sources",
     "urlS": "megatrends.cards/#ficha-mt12/sources",
     "ed": "Atlas 1 edition · megatrends.cards",
-    "date": "30-12-2026",
+    "date": "31-12-2026",
     "sumL": "In short",
     "scan": "Scan to see the sources",
     "scan2": "References, data and limits for this megatrend, in its full card.",
@@ -3322,12 +3322,12 @@
       [
        "Which skills will still be valuable with AI?",
        "Can education close the learning gap?",
-       "How is learning outside university to be accredited?"
+       "How can learning outside university be recognised?"
       ]
      ]
     ],
     "src": "Source: UNESCO UIS via World Bank (WDI)",
-    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 30-12-2026"
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 31-12-2026"
    }
   },
   {
@@ -3347,7 +3347,7 @@
     "url": "https://megatrends.cards/#ficha-mt13/sources",
     "urlS": "megatrends.cards/#ficha-mt13/sources",
     "ed": "Atlas 1 edition · megatrends.cards",
-    "date": "30-12-2026",
+    "date": "31-12-2026",
     "sumL": "In short",
     "scan": "Scan to see the sources",
     "scan2": "References, data and limits for this megatrend, in its full card.",
@@ -3406,7 +3406,7 @@
      ]
     ],
     "src": "Source: ILO (modelled estimate) via World Bank (WDI)",
-    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 30-12-2026"
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 31-12-2026"
    }
   },
   {
@@ -3426,7 +3426,7 @@
     "url": "https://megatrends.cards/#ficha-mt14/sources",
     "urlS": "megatrends.cards/#ficha-mt14/sources",
     "ed": "Atlas 1 edition · megatrends.cards",
-    "date": "30-12-2026",
+    "date": "31-12-2026",
     "sumL": "In short",
     "scan": "Scan to see the sources",
     "scan2": "References, data and limits for this megatrend, in its full card.",
@@ -3485,7 +3485,7 @@
      ]
     ],
     "src": "Source: ITU",
-    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 30-12-2026"
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 31-12-2026"
    }
   },
   {
@@ -3505,7 +3505,7 @@
     "url": "https://megatrends.cards/#ficha-mt15/sources",
     "urlS": "megatrends.cards/#ficha-mt15/sources",
     "ed": "Atlas 1 edition · megatrends.cards",
-    "date": "30-12-2026",
+    "date": "31-12-2026",
     "sumL": "In short",
     "scan": "Scan to see the sources",
     "scan2": "References, data and limits for this megatrend, in its full card.",
@@ -3564,7 +3564,7 @@
      ]
     ],
     "src": "Source: UNEP (SDG 12.2.1) via Our World in Data",
-    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 30-12-2026"
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 31-12-2026"
    }
   },
   {
@@ -3584,7 +3584,7 @@
     "url": "https://megatrends.cards/#ficha-mt16/sources",
     "urlS": "megatrends.cards/#ficha-mt16/sources",
     "ed": "Atlas 1 edition · megatrends.cards",
-    "date": "30-12-2026",
+    "date": "31-12-2026",
     "sumL": "In short",
     "scan": "Scan to see the sources",
     "scan2": "References, data and limits for this megatrend, in its full card.",
@@ -3601,7 +3601,7 @@
      ],
      [
       "Why it matters",
-      "Living alone is not being lonely, but both matter: according to the WHO, one in six people in the world feels lonely, and in low-income countries the share is more than twice that in high-income countries. In Switzerland, 37% of households were one-person households in 2023 (Federal Statistical Office); in Cambodia, the latest figure in the map's series is 3.4%, from 2014."
+      "Living alone is not the same as being lonely, but both matter: according to the WHO, one in six people in the world feels lonely, and in low-income countries the share is more than twice that in high-income countries. In Switzerland, 37% of households were one-person households in 2023 (Federal Statistical Office); in Cambodia, the latest figure in the map's series is 3.4%, from 2014."
      ],
      [
       "What it measures",
@@ -3643,7 +3643,7 @@
      ]
     ],
     "src": "Source: OWID, based on Eurostat, the UN and other sources",
-    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 30-12-2026"
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 31-12-2026"
    }
   },
   {
@@ -3663,7 +3663,7 @@
     "url": "https://megatrends.cards/#ficha-mt17/sources",
     "urlS": "megatrends.cards/#ficha-mt17/sources",
     "ed": "Atlas 1 edition · megatrends.cards",
-    "date": "30-12-2026",
+    "date": "31-12-2026",
     "sumL": "In short",
     "scan": "Scan to see the sources",
     "scan2": "References, data and limits for this megatrend, in its full card.",
@@ -3722,7 +3722,7 @@
      ]
     ],
     "src": "Source: Epoch AI via Our World in Data",
-    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 30-12-2026"
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 31-12-2026"
    }
   },
   {
@@ -3742,7 +3742,7 @@
     "url": "https://megatrends.cards/#ficha-mt18/sources",
     "urlS": "megatrends.cards/#ficha-mt18/sources",
     "ed": "Atlas 1 edition · megatrends.cards",
-    "date": "30-12-2026",
+    "date": "31-12-2026",
     "sumL": "In short",
     "scan": "Scan to see the sources",
     "scan2": "References, data and limits for this megatrend, in its full card.",
@@ -3801,7 +3801,7 @@
      ]
     ],
     "src": "Source: ITU via World Bank (WDI)",
-    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 30-12-2026"
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 31-12-2026"
    }
   },
   {
@@ -3821,7 +3821,7 @@
     "url": "https://megatrends.cards/#ficha-mt19/sources",
     "urlS": "megatrends.cards/#ficha-mt19/sources",
     "ed": "Atlas 1 edition · megatrends.cards",
-    "date": "30-12-2026",
+    "date": "31-12-2026",
     "sumL": "In short",
     "scan": "Scan to see the sources",
     "scan2": "References, data and limits for this megatrend, in its full card.",
@@ -3838,7 +3838,7 @@
      ],
      [
       "Why it matters",
-      "Gene therapies, RNA vaccines, hardier crops, microbes that manufacture: biotechnology is advancing, but access to it is unequal and its risks call for new rules."
+      "Gene therapies, RNA vaccines, hardier crops, microbes that produce materials: biotechnology is advancing, but access to it is unequal and its risks call for new rules."
      ],
      [
       "What it measures",
@@ -3880,7 +3880,7 @@
      ]
     ],
     "src": "Source: UNESCO UIS via World Bank (WDI)",
-    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 30-12-2026"
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 31-12-2026"
    }
   },
   {
@@ -3891,7 +3891,7 @@
     "f": "img/p20",
     "still": 1,
     "alt": [
-     "Dispensador de turnos «FIRST COME, FIRST SERVED» que entrega boletos «ORBIT SLOT No.»",
+     "Dispensador de turnos «FIRST COME, FIRST SERVED» que entrega tiquetes «ORBIT SLOT No.»",
      "A \"FIRST COME, FIRST SERVED\" ticket dispenser handing out \"ORBIT SLOT No.\" tickets"
     ]
    },
@@ -3900,7 +3900,7 @@
     "url": "https://megatrends.cards/#ficha-mt20/sources",
     "urlS": "megatrends.cards/#ficha-mt20/sources",
     "ed": "Atlas 1 edition · megatrends.cards",
-    "date": "30-12-2026",
+    "date": "31-12-2026",
     "sumL": "In short",
     "scan": "Scan to see the sources",
     "scan2": "References, data and limits for this megatrend, in its full card.",
@@ -3952,14 +3952,14 @@
      [
       "Open questions",
       [
-       "Who sets the rules in low orbit?",
+       "Who sets the rules in low Earth orbit?",
        "Is there a risk of a debris cascade (Kessler syndrome)?",
        "Will we return to the Moon to stay?"
       ]
      ]
     ],
     "src": "Source: UNOOSA via Our World in Data",
-    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 30-12-2026"
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 31-12-2026"
    }
   },
   {
@@ -3979,13 +3979,13 @@
     "url": "https://megatrends.cards/#ficha-mt21/sources",
     "urlS": "megatrends.cards/#ficha-mt21/sources",
     "ed": "Atlas 1 edition · megatrends.cards",
-    "date": "30-12-2026",
+    "date": "31-12-2026",
     "sumL": "In short",
     "scan": "Scan to see the sources",
     "scan2": "References, data and limits for this megatrend, in its full card.",
     "kick": "MT21 · ECONOMY",
     "title": "Shift of economic power",
-    "def": "The world economy's centre of gravity is moving toward Asia.",
+    "def": "The world economy's centre of gravity is moving towards Asia.",
     "val": "47.0%",
     "valSub": "▲ +5.1 pts in 10 years · World 2026 · Asia and Pacific share of world GDP (PPP)",
     "q": "How does the world order change when its economic centre shifts?",
@@ -4033,12 +4033,12 @@
       [
        "Will India be the next great engine?",
        "How does the international order change with this shift?",
-       "What place will Latin America and Africa have?"
+       "What role will Latin America and Africa play?"
       ]
      ]
     ],
     "src": "Source: IMF, World Economic Outlook (October 2026)",
-    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 30-12-2026"
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 31-12-2026"
    }
   },
   {
@@ -4058,7 +4058,7 @@
     "url": "https://megatrends.cards/#ficha-mt22/sources",
     "urlS": "megatrends.cards/#ficha-mt22/sources",
     "ed": "Atlas 1 edition · megatrends.cards",
-    "date": "30-12-2026",
+    "date": "31-12-2026",
     "sumL": "In short",
     "scan": "Scan to see the sources",
     "scan2": "References, data and limits for this megatrend, in its full card.",
@@ -4089,7 +4089,7 @@
     "right": [
      [
       "Situation",
-      "Global debt reached 258% of GDP in 2020 and fell to just over 235% in 2024. After falling through 2022, global public debt rose again, reaching almost 93% of world GDP in 2024 (IMF). Higher interest rates make debt more expensive to service: in 2023, about 3.7 billion people lived in developing countries whose governments spent more on net debt interest than on health or education (UNCTAD, A World of Debt 2026)."
+      "Global debt reached 258% of GDP in 2020 and fell to just over 235% in 2024. After falling until 2022, global public debt rose again, reaching almost 93% of world GDP in 2024 (IMF). Higher interest rates make debt more expensive to service: in 2023, about 3.7 billion people lived in developing countries whose governments spent more on net debt interest than on health or education (UNCTAD, A World of Debt 2026)."
      ],
      [
       "Drives the trend",
@@ -4117,7 +4117,7 @@
      ]
     ],
     "src": "Source: IMF, Global Debt Database (2025)",
-    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 30-12-2026"
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 31-12-2026"
    }
   },
   {
@@ -4137,7 +4137,7 @@
     "url": "https://megatrends.cards/#ficha-mt23/sources",
     "urlS": "megatrends.cards/#ficha-mt23/sources",
     "ed": "Atlas 1 edition · megatrends.cards",
-    "date": "30-12-2026",
+    "date": "31-12-2026",
     "sumL": "In short",
     "scan": "Scan to see the sources",
     "scan2": "References, data and limits for this megatrend, in its full card.",
@@ -4196,7 +4196,7 @@
      ]
     ],
     "src": "Source: World Inequality Lab, World Inequality Report 2026",
-    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 30-12-2026"
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 31-12-2026"
    }
   },
   {
@@ -4216,13 +4216,13 @@
     "url": "https://megatrends.cards/#ficha-mt24/sources",
     "urlS": "megatrends.cards/#ficha-mt24/sources",
     "ed": "Atlas 1 edition · megatrends.cards",
-    "date": "30-12-2026",
+    "date": "31-12-2026",
     "sumL": "In short",
     "scan": "Scan to see the sources",
     "scan2": "References, data and limits for this megatrend, in its full card.",
     "kick": "MT24 · ECONOMY",
     "title": "Poverty and new horizons",
-    "def": "Fewer and fewer people live in extreme poverty, but progress has slowed.",
+    "def": "For decades, fewer and fewer people lived in extreme poverty; since the pandemic, progress has almost stalled.",
     "val": "10.1%",
     "valSub": "▼ −4.4 pts in 10 years · World 2024 · Extreme poverty",
     "q": "Will what brought us this far be enough?",
@@ -4247,7 +4247,7 @@
     "right": [
      [
       "Situation",
-      "More than 824 million people, one in ten, lived on less than 3 dollars a day in 2024 (World Bank). The figure has barely moved since the pandemic. In 1990 it was just over four in ten; even so, poverty is increasingly concentrated in sub-Saharan Africa and in countries in conflict."
+      "More than 824 million people, one in ten, lived on less than 3 dollars a day in 2024 (World Bank). The figure has barely moved since the pandemic. In 1990 it was just over four in ten. Today, poverty is increasingly concentrated in sub-Saharan Africa and in countries in conflict."
      ],
      [
       "Drives the trend",
@@ -4275,7 +4275,7 @@
      ]
     ],
     "src": "Source: World Bank PIP (WDI)",
-    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 30-12-2026"
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 31-12-2026"
    }
   },
   {
@@ -4295,7 +4295,7 @@
     "url": "https://megatrends.cards/#ficha-mt25/sources",
     "urlS": "megatrends.cards/#ficha-mt25/sources",
     "ed": "Atlas 1 edition · megatrends.cards",
-    "date": "30-12-2026",
+    "date": "31-12-2026",
     "sumL": "In short",
     "scan": "Scan to see the sources",
     "scan2": "References, data and limits for this megatrend, in its full card.",
@@ -4303,8 +4303,8 @@
     "title": "Trade and fragmentation",
     "def": "Global trade is increasingly reorganising around geopolitical alliances.",
     "val": "57% of GDP",
-    "valSub": "▼ −1 pts in 10 years · World 2024 · Trade",
-    "q": "What is the price of trading only among strategic allies?",
+    "valSub": "▼ −1 pt in 10 years · World 2024 · Trade",
+    "q": "What is the price of trading only with strategic allies?",
     "left": [
      [
       "Context",
@@ -4347,14 +4347,14 @@
      [
       "Open questions",
       [
-       "Towards two economic blocs?",
-       "Who gains from relocation?",
+       "Are we heading for two economic blocs?",
+       "Who gains from reshoring?",
        "Will the WTO survive as referee?"
       ]
      ]
     ],
     "src": "Source: World Bank and OECD (WDI)",
-    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 30-12-2026"
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 31-12-2026"
    }
   },
   {
@@ -4374,7 +4374,7 @@
     "url": "https://megatrends.cards/#ficha-mt26/sources",
     "urlS": "megatrends.cards/#ficha-mt26/sources",
     "ed": "Atlas 1 edition · megatrends.cards",
-    "date": "30-12-2026",
+    "date": "31-12-2026",
     "sumL": "In short",
     "scan": "Scan to see the sources",
     "scan2": "References, data and limits for this megatrend, in its full card.",
@@ -4433,7 +4433,7 @@
      ]
     ],
     "src": "Source: V-Dem (Regimes of the World) via Our World in Data",
-    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 30-12-2026"
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 31-12-2026"
    }
   },
   {
@@ -4453,7 +4453,7 @@
     "url": "https://megatrends.cards/#ficha-mt27/sources",
     "urlS": "megatrends.cards/#ficha-mt27/sources",
     "ed": "Atlas 1 edition · megatrends.cards",
-    "date": "30-12-2026",
+    "date": "31-12-2026",
     "sumL": "In short",
     "scan": "Scan to see the sources",
     "scan2": "References, data and limits for this megatrend, in its full card.",
@@ -4462,11 +4462,11 @@
     "def": "Problems are global, but agreeing is getting harder.",
     "val": "0.27% of GNI",
     "valSub": "▼ −0.02 pts in 10 years · World 2025 · Official aid given by DAC donors",
-    "q": "How do we solve problems without borders with agreements that have them?",
+    "q": "How do we solve borderless problems with agreements that stop at borders?",
     "left": [
      [
       "Context",
-      "The big problems are global (climate, pandemics, migration, finance), but reaching agreement is getting harder. Institutions created in 1945 are carrying a very different world."
+      "The big problems are global (climate, pandemics, migration, finance), but reaching agreement is getting harder. Institutions created in 1945 were built for a very different world."
      ],
      [
       "Why it matters",
@@ -4484,13 +4484,13 @@
     "right": [
      [
       "Situation",
-      "In 2025, aid from DAC donors fell by 20.5%, to 180.1 billion dollars, according to final OECD data, far below the 0.7% of national income agreed at the UN."
+      "In 2025, aid from donors in the Development Assistance Committee (DAC) fell by 20.5%, to 180.1 billion dollars, according to final OECD data. That is 0.27% of their gross national income, far below the 0.7% agreed at the UN."
      ],
      [
       "Drives the trend",
       [
        "Cuts to aid budgets",
-       "Priority on defence spending",
+       "Priority given to defence spending",
        "Distrust of multilateralism"
       ]
      ],
@@ -4512,7 +4512,7 @@
      ]
     ],
     "src": "Source: OECD DAC via Our World in Data; 2025: OECD, final data",
-    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 30-12-2026"
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 31-12-2026"
    }
   },
   {
@@ -4532,7 +4532,7 @@
     "url": "https://megatrends.cards/#ficha-mt28/sources",
     "urlS": "megatrends.cards/#ficha-mt28/sources",
     "ed": "Atlas 1 edition · megatrends.cards",
-    "date": "30-12-2026",
+    "date": "31-12-2026",
     "sumL": "In short",
     "scan": "Scan to see the sources",
     "scan2": "References, data and limits for this megatrend, in its full card.",
@@ -4591,7 +4591,7 @@
      ]
     ],
     "src": "Source: Access Now / #KeepItOn (2025 report)",
-    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 30-12-2026"
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 31-12-2026"
    }
   },
   {
@@ -4611,7 +4611,7 @@
     "url": "https://megatrends.cards/#ficha-mt29/sources",
     "urlS": "megatrends.cards/#ficha-mt29/sources",
     "ed": "Atlas 1 edition · megatrends.cards",
-    "date": "30-12-2026",
+    "date": "31-12-2026",
     "sumL": "In short",
     "scan": "Scan to see the sources",
     "scan2": "References, data and limits for this megatrend, in its full card.",
@@ -4670,7 +4670,7 @@
      ]
     ],
     "src": "Source: UCDP via Our World in Data",
-    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 30-12-2026"
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 31-12-2026"
    }
   },
   {
@@ -4690,13 +4690,13 @@
     "url": "https://megatrends.cards/#ficha-mt30/sources",
     "urlS": "megatrends.cards/#ficha-mt30/sources",
     "ed": "Atlas 1 edition · megatrends.cards",
-    "date": "30-12-2026",
+    "date": "31-12-2026",
     "sumL": "In short",
     "scan": "Scan to see the sources",
     "scan2": "References, data and limits for this megatrend, in its full card.",
     "kick": "MT30 · POLITICS",
     "title": "Trust in institutions",
-    "def": "Trust in institutions moves differently by country and institution.",
+    "def": "Trust in institutions varies by country and institution.",
     "val": "40%",
     "valSub": "No comparable series · OECD 2025 · Trust in the national government",
     "q": "To what extent should we trust our institutions?",
@@ -4736,7 +4736,7 @@
       [
        "Corruption and scandals",
        "Disinformation and polarisation",
-       "Inequality and a sense of abandonment"
+       "Inequality and feeling left behind"
       ]
      ],
      [
@@ -4749,7 +4749,7 @@
      ]
     ],
     "src": "Source: OECD, Trust Survey 2025",
-    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 30-12-2026"
+    "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 31-12-2026"
    }
   }
  ]

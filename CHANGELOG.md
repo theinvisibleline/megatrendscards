@@ -7,6 +7,14 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ---
 
+## 31-12-2026 (tarde) · textos de la revisión web
+
+- `texto` Frases más claras y errores corregidos en las cartas, la bienvenida, Privacidad y Métodos, en español e inglés. En español, «impulsores» e «imponderables» en todo el sitio.
+- `dato` Cuando la tarjeta y «Por país» dan cifras distintas, la ficha dice el año y la fuente de cada una. Las cartas citan 111 referencias, y el conteo es el mismo en todas partes.
+- `texto` MTC Player: ocho datos en pantalla y cinco preguntas más precisos. El audio y su guion no cambian.
+- `código` MT Quiz: las preguntas del día son las mismas para todos los países.
+- `PDF` Las 60 páginas fijas y 27 PDF dicen lo mismo que las cartas.
+
 ## 31-12-2026 (tarde) · botones de «Ver todas» en computador
 
 - `hotfix` En computador, los dos botones de abajo de «Ver todas» se ven también sobre las cartas blancas.

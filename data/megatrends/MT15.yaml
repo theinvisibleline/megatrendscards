@@ -59,10 +59,10 @@ how_to_read:
     nacional, las importaciones pueden ocultar parte de la presión; la huella también cuenta las materias
     primas extraídas en el extranjero.
 limitation:
-  en: The global series is the material footprint (UNEP). The map still shows household consumption per
-    person, because the footprint by country is not available in the connected source.
-  es: La serie mundial es la huella material (PNUMA). El mapa aún muestra consumo de los hogares por persona,
-    porque la huella por país no está disponible en la fuente conectada.
+  en: 'The global series is the material footprint (UNEP). The map shows a different measure by country:
+    household consumption per person.'
+  es: 'La serie mundial es la huella material (PNUMA). El mapa muestra otra medida por país: el consumo
+    de los hogares por persona.'
 situation:
   en: According to UNEP, the global material footprint rose from 9 tonnes per person in 2000 to almost
     14 in 2022; it increased by two tonnes per person between 2012 and 2022 alone. Global material extraction

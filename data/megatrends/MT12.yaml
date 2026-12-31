@@ -8,7 +8,7 @@ name:
   es: Educación y conocimiento
 question:
   en: What is worth learning?
-  es: ¿Qué merece la pena aprender?
+  es: ¿Qué vale la pena aprender?
 image:
   en: A plain white calculator in which every key is the equals sign. Results appear on the screen, one
     after another, without anyone pressing anything and without an operation ever being shown. Answers
@@ -88,7 +88,7 @@ open_questions:
   en:
   - Which skills will still be valuable with AI?
   - Can education close the learning gap?
-  - How is learning outside university to be accredited?
+  - How can learning outside university be recognised?
   es:
   - ¿Qué habilidades seguirán valiendo con la IA?
   - ¿Puede la educación cerrar la brecha de aprendizajes?

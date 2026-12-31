@@ -48,12 +48,12 @@ why_it_matters:
     in grids, transport and heating.'
   es: 'La demanda también crece: en 2025 la demanda mundial de electricidad aumentó 849 TWh y la generación
     solar sumó 636 TWh. Por primera vez desde 2020, las fuentes bajas en carbono cubrieron todo el aumento
-    de la demanda y la generación fósil bajó ligeramente. La transición no es solo sumar renovables, es
-    que desplacen a los fósiles en redes, transporte y calor.'
+    de la demanda y la generación fósil bajó ligeramente. La transición no es solo sumar renovables, sino
+    lograr que desplacen a los fósiles en redes, transporte y calor.'
 what_it_measures:
   en: The share of renewables (hydro, solar, wind, bioenergy and others) in the electricity generated
     worldwide.
-  es: La participación de las renovables (hidro, solar, eólica, bioenergía y otras) en la electricidad
+  es: La participación de las renovables (hidráulica, solar, eólica, bioenergía y otras) en la electricidad
     que se genera en el mundo.
 how_to_read:
   en: 'A rising share doesn’t prove emissions are falling: it measures electricity, not all energy, and

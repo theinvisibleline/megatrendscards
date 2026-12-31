@@ -17,8 +17,10 @@ references:
   venue: Earth System Science Data
   doi: 10.5194/essd-18-3211-2026
   url: https://doi.org/10.5194/essd-18-3211-2026
-  finding_es: 'Concentración media mundial: 425,6 ppm en 2025, un 53 % por encima del nivel preindustrial.'
-  finding_en: 'Global mean concentration: 425.6 ppm in 2025, 53% above pre-industrial levels.'
+  finding_es: Según el Global Carbon Budget, concentración media mundial de 425,6 ppm en 2025, un 53 %
+    por encima del nivel preindustrial.
+  finding_en: According to the Global Carbon Budget, a global mean concentration of 425.6 ppm in 2025,
+    53% above pre-industrial levels.
   verified: true
 - role: data
   author: M. Hammer
@@ -56,6 +58,8 @@ references:
   title: WMO Greenhouse Gas Bulletin No. 22
   venue: World Meteorological Organization
   url: https://wmo.int/resources/publication-series/greenhouse-gas-bulletin/no-22
-  finding_es: 'Promedio mundial de CO₂ en 2025: 426,8 ppm, un 53 % por encima del nivel preindustrial.'
-  finding_en: 'Global average CO₂ in 2025: 426.8 ppm, 53% above the pre-industrial level.'
+  finding_es: Según la OMM, promedio mundial de 426,8 ppm de CO₂ en 2025, un 53 % por encima del nivel
+    preindustrial.
+  finding_en: According to the WMO, a global average of 426.8 ppm of CO₂ in 2025, 53% above the pre-industrial
+    level.
   verified: false

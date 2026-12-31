@@ -13,7 +13,7 @@ image:
   en: A computer key with the word “ASK” sits on a disproportionate stack of computing boards. When it
     is pressed, a faint light runs through all the boards from top to bottom and the key returns to its
     place. Asking is effortless; what it takes underneath to answer is enormous.
-  es: Una tecla de ordenador con la palabra «ASK» (pregunta) descansa sobre una pila desproporcionada
+  es: Una tecla de computador con la palabra «ASK» (pregunta) descansa sobre una pila desproporcionada
     de placas de cómputo. Al pulsarla, una luz tenue recorre todas las placas de arriba abajo y la tecla
     vuelve a su sitio. Preguntar es facilísimo; lo que hace falta debajo para responder es enorme.
 highlight:
@@ -60,7 +60,7 @@ limitation:
     increase. It does not measure the cost of answering a question, nor capability or adoption; there
     is no country map.
   es: La serie recoge el mayor cómputo de entrenamiento conocido hasta cada año. Cada punto equivale a
-    multiplicarlo por diez. No mide el coste de responder a una pregunta, ni capacidad ni adopción; no
+    multiplicarlo por diez. No mide el costo de responder a una pregunta, ni capacidad ni adopción; no
     hay mapa por país.
 situation:
   en: 'Epoch AI estimates that training one of the most advanced models of 2025 took about 500 septillion

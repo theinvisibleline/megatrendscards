@@ -20,8 +20,9 @@ references:
   title: World Inequality Report 2022
   doi: 10.2307/j.ctv3006zpt
   url: https://doi.org/10.2307/j.ctv3006zpt
-  finding_es: El 10 % más rico del mundo recibe el 52 % del ingreso; la mitad más pobre, el 8,5 %.
-  finding_en: The richest 10% of the world receive 52% of income; the poorest half, 8.5%.
+  finding_es: En 2021, el 10 % más rico del mundo recibió el 52 % del ingreso; la mitad más pobre, el
+    8,5 %.
+  finding_en: In 2021, the richest 10% of the world received 52% of income; the poorest half, 8.5%.
   verified: true
 - role: measurement
   author: Facundo Alvaredo

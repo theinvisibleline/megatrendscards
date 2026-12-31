@@ -29,8 +29,10 @@ highlight:
     el crecimiento por habitante no se acelera, el Banco Mundial prevé que en 2030 habrá más personas
     en pobreza extrema que en 2026. Lo que funcionó hasta aquí ya no alcanza.
 definition:
-  en: Fewer and fewer people live in extreme poverty, but progress has slowed.
-  es: Cada vez menos personas viven en pobreza extrema, pero el avance se ha frenado.
+  en: For decades, fewer and fewer people lived in extreme poverty; since the pandemic, progress has almost
+    stalled.
+  es: Durante décadas, cada vez menos personas vivieron en pobreza extrema; desde la pandemia, el avance
+    está casi detenido.
 indicator:
   en:
     name: Population in extreme poverty (%)
@@ -67,11 +69,11 @@ limitation:
     daba 847 millones.'
 situation:
   en: More than 824 million people, one in ten, lived on less than 3 dollars a day in 2024 (World Bank).
-    The figure has barely moved since the pandemic. In 1990 it was just over four in ten; even so, poverty
+    The figure has barely moved since the pandemic. In 1990 it was just over four in ten. Today, poverty
     is increasingly concentrated in sub-Saharan Africa and in countries in conflict.
   es: Más de 824 millones de personas, una de cada diez, vivían con menos de 3 dólares al día en 2024
     (Banco Mundial). La cifra apenas se ha movido desde la pandemia. En 1990 eran algo más de cuatro de
-    cada diez; aun así, la pobreza se concentra cada vez más en África subsahariana y en países en conflicto.
+    cada diez. Hoy la pobreza se concentra cada vez más en África subsahariana y en países en conflicto.
 accelerators:
   en:
   - Economic growth with jobs

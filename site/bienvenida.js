@@ -91,12 +91,12 @@
     en: { skip:'Skip', swipe:'Swipe', next:'Next card', step:'Card', of:'of', search:'Japan', world:'World', japan:'Japan',
       lenses:['Demographic','Economic','Social','Technological','Ecological','Political'],
       drivers:['Climate','Technology','Inequality','Values'], wild:'Wildcard',
-      h:[['30 cards to understand','where the world is heading.'],['Read through six lenses,','from demography to politics.'],['Open data since 2000,','for every country.'],['What pushes each trend,','and what could break it.']],
+      h:[['30 cards to understand','where the world is heading.'],['Read through six lenses,','from demography to politics.'],['Open data,','with country maps where they exist.'],['What pushes each trend,','and what could break it.']],
       k:'Before you start', ph:'We only remember what’s needed.', pt:'Your language and country, so everything stays as you left it. They stay on your device. No tracking, no ads.', ok:'Got it', more:'What we store →', label:'Welcome to Megatrends Cards' },
     es: { skip:'Saltar', swipe:'Desliza', next:'Carta siguiente', step:'Carta', of:'de', search:'Japón', world:'Mundo', japan:'Japón',
       lenses:['Demográfico','Económico','Social','Tecnológico','Ecológico','Político'],
-      drivers:['Clima','Tecnología','Desigualdad','Valores'], wild:'Wildcard',
-      h:[['30 cartas para entender','hacia dónde va el mundo.'],['Leídas con seis lentes,','de la demografía a la política.'],['Datos abiertos desde 2000,','para cada país.'],['Qué empuja cada tendencia,','y qué podría romperla.']],
+      drivers:['Clima','Tecnología','Desigualdad','Valores'], wild:'Imponderable',
+      h:[['30 cartas para entender','hacia dónde va el mundo.'],['Leídas con seis lentes,','de la demografía a la política.'],['Datos abiertos,','con mapa por país cuando existe.'],['Qué empuja cada tendencia,','y qué podría romperla.']],
       k:'Antes de empezar', ph:'Solo recordamos lo justo.', pt:'Tu idioma y tu país, para que todo siga como lo dejaste. Se quedan en tu dispositivo. Sin rastreo ni publicidad.', ok:'Entendido', more:'Qué guardamos →', label:'Bienvenida a Megatrends Cards' }
   };
   /* series de migración del sitio (UN DESA vía Banco Mundial), % de la población */

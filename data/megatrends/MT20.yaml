@@ -42,8 +42,8 @@ context:
   es: El espacio dejó de ser solo de los Estados. Empresas privadas lanzan constelaciones de miles de
     satélites para internet, observación de la Tierra y navegación.
 why_it_matters:
-  en: In 2025 more than 4,500 objects were launched into space, compared with 86 in 2001. Low Earth orbit is
-    filling up, and with it the risk of space debris and collisions.
+  en: In 2025 more than 4,500 objects were launched into space, compared with 86 in 2001. Low Earth orbit
+    is filling up, and with it the risk of space debris and collisions.
   es: En 2025 se lanzaron más de 4.500 objetos al espacio, frente a 86 en 2001. La órbita baja se llena,
     y con ella el riesgo de basura espacial y colisiones.
 what_it_measures:
@@ -92,7 +92,7 @@ brakes:
   - Costo e incidentes de lanzamiento
 open_questions:
   en:
-  - Who sets the rules in low orbit?
+  - Who sets the rules in low Earth orbit?
   - Is there a risk of a debris cascade (Kessler syndrome)?
   - Will we return to the Moon to stay?
   es:

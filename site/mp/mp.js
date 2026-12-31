@@ -987,7 +987,7 @@ var D = MTC_DATO, N = {
   { t: 44.1, s: '▲', w: 'Sube', v: '2 → 460', ic: 'botella', n: 0, l: 'millones de toneladas de plástico al año, de 1950 a 2019' },
   { t: 104, s: '▲', w: 'Sube', v: '427', ic: 'nube', n: 0, l: 'partes por millón de CO₂ en 2025, unas 26 más que en 2015' }] },
  7: { f: 'Naciones Unidas · Banco Mundial, datos de 2025', h: 1, x: [
-  { t: 33.9, s: '▼', w: 'Baja', v: '2019', ic: 'chupete', n: 0, l: 'desde ese año hay menos niños de menos de 5 que mayores de 65' },
+  { t: 33.9, s: '▼', w: 'Baja', v: '2019', ic: 'chupete', n: 0, l: 'desde ese año hay menos niños de menos de 5 que personas de 65 años o más' },
   { t: 80.7, s: '%', w: 'Hoy', v: '1 de 10', ic: 'mayor', n: 10, a: 1, l: 'personas en el mundo tiene 65 años o más' },
   { t: 85.6, s: '▲', w: 'Sube', v: '10,4 %', ic: 'mayor', n: 100, a: 10.4, l: 'de la población mundial tenía 65 años o más en 2025' }] },
  8: { f: 'UIP 2026 · Pew Research 2025 · ILGA World 2026', h: 0, x: [
@@ -1003,7 +1003,7 @@ var D = MTC_DATO, N = {
   { t: 53, s: '%', w: 'Hoy', v: '3,7 %', ic: 'persona', n: 100, a: 3.7, l: 'de la humanidad vive fuera de su país' },
   { t: 111.9, s: '%', w: 'Hoy', v: '118', ic: 'maleta', n: 0, l: 'millones viven desplazados por guerras, violencia y persecución' }] },
  12: { f: 'UNESCO · Banco Mundial, datos de 2025', h: 2, x: [
-  { t: 35.8, s: '▲', w: 'Sube', v: '5 → 8', q: 5, ic: 'libro', n: 8, a: 8, l: 'años de escuela: menos de 5 en 1970, más de 8 hoy' },
+  { t: 35.8, s: '▲', w: 'Sube', v: '5 → 8', q: 5, ic: 'libro', n: 8, a: 8, l: 'años de escuela: menos de 5 en 1970, más de 8 en 2015' },
   { t: 49.7, s: '%', w: 'Antes de la pandemia', v: 'Más del 50 %', ic: 'libro', n: 0, l: 'no leía bien a los 10 años en países de ingreso bajo y medio' },
   { t: 88.6, s: '▲', w: 'Sube', v: '44 %', k: 37, q: 37, ic: 'birrete', n: 100, a: 44, l: 'de matrícula en educación superior, siete puntos más en diez años' }] },
  13: { f: 'OCDE, 2020 · OIT, 2025', h: 1, x: [
@@ -1039,7 +1039,7 @@ var D = MTC_DATO, N = {
   { t: 109, s: '▲', w: 'Sube', v: '47 %', k: 42, q: 42, ic: 'moneda', n: 100, a: 47, l: 'del PIB mundial (PPA), de Asia y el Pacífico: cinco puntos más en diez años' },
   { t: 125, s: '%', w: 'Hoy', v: '2 países', ic: 'globo', n: 2, a: 2, l: 'China e India explican la mayor parte' }] },
  22: { f: 'Fondo Monetario Internacional, 2024 · UNCTAD, 2023', h: 1, x: [
-  { t: 105.9, s: '%', w: 'Hoy', v: '235 %', k: 258, ic: 'moneda', n: 0, l: 'del PIB mundial suma toda la deuda. En 2020, el 258 %' },
+  { t: 105.9, s: '%', w: 'Hoy', v: '235 %', k: 258, ic: 'moneda', n: 0, l: 'del PIB mundial: deuda de gobiernos, hogares y empresas no financieras. En 2020, el 258 %' },
   { t: 114, s: '▲', w: 'Sube', v: '93 %', ic: 'banco', n: 100, a: 93, l: 'del PIB mundial es deuda pública, otra vez al alza' },
   { t: 129, s: '%', w: 'Hoy', v: '3.700', ic: 'moneda', n: 0, l: 'millones, en países que gastan más en intereses que en salud o educación' }] },
  23: { f: 'World Inequality Lab, informe de 2026', h: 0, x: [
@@ -1049,7 +1049,7 @@ var D = MTC_DATO, N = {
  25: { f: 'Banco Mundial, datos de 2024', h: 2, x: [
   { t: 37.4, s: '▲', w: 'Subía', v: '1960–2007', ic: 'barco', n: 0, l: 'el comercio creció más rápido que la economía' },
   { t: 52.8, s: '▼', w: 'Se frena', v: '2008', ic: 'caja', n: 0, l: 'desde la crisis, el comercio perdió impulso' },
-  { t: 88.8, s: '▼', w: 'Baja', v: '57 %', k: 58, q: 58, ic: 'barco', n: 100, a: 57, l: 'del PIB mundial equivale al comercio. En 2014, el 58 %' }] },
+  { t: 88.8, s: '▼', w: 'Baja', v: '57 %', k: 58, q: 58, ic: 'barco', n: 100, a: 57, l: 'es el comercio, como parte del PIB mundial. En 2014, el 58 %' }] },
  27: { f: 'OCDE, datos finales de 2025', h: 2, x: [
   { t: 53, s: '▼', w: 'Va a bajar', v: '2026', ic: 'globo', n: 0, l: 'la OCDE prevé otra caída de la ayuda neta' },
   { t: 74.4, s: '%', w: 'La meta', v: '0,7 %', ic: 'globo', n: 0, l: 'del ingreso nacional para ayuda al desarrollo' },
@@ -1061,7 +1061,7 @@ var D = MTC_DATO, N = {
  29: { f: 'Programa de Datos de Conflictos de Uppsala, 2025', h: 0, x: [
   { t: 53.8, s: '▲', w: 'Sube', v: '65', ic: 'dron', n: 65, a: 65, l: 'conflictos con algún Estado en 2025, el máximo desde 1946' },
   { t: 65, s: '▲', w: 'Sube', v: '2 → 8', q: 2, ic: 'dron', n: 8, a: 8, l: 'conflictos entre Estados, de 2023 a 2025' },
-  { t: 105, s: '%', w: 'Hoy', v: '153.600', ic: 'persona', n: 0, l: 'muertes en combate en 2025, cerca del 62 % por Rusia y Ucrania' }] },
+  { t: 105, s: '%', w: 'Hoy', v: '153.600', ic: 'persona', n: 0, l: 'muertes en combate en 2025, cerca del 62 % en la guerra de Ucrania' }] },
  30: { f: 'OCDE, encuesta de confianza de 2025', h: 1, x: [
   { t: 66.6, s: '%', w: 'Hoy', v: '39 %', ic: 'banco', n: 100, a: 39, l: 'cree que participar en una consulta pública influye' },
   { t: 116.5, s: '%', w: 'Hoy', v: '40 %', ic: 'persona', n: 100, a: 40, l: 'confía mucho o bastante en su gobierno, en la OCDE' },

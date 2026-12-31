@@ -44,10 +44,10 @@ context:
     2007 y 525 dólares en mayo de 2022. Leer la vida se volvió barato y editarla, posible, y eso cambia
     la medicina, los alimentos y los materiales.
 why_it_matters:
-  en: 'Gene therapies, RNA vaccines, hardier crops, microbes that manufacture: biotechnology is advancing,
-    but access to it is unequal and its risks call for new rules.'
-  es: 'Terapias génicas, vacunas de ARN, cultivos más resistentes, microbios que fabrican: la biotecnología
-    avanza, pero su acceso es desigual y sus riesgos exigen reglas nuevas.'
+  en: 'Gene therapies, RNA vaccines, hardier crops, microbes that produce materials: biotechnology is
+    advancing, but access to it is unequal and its risks call for new rules.'
+  es: 'Terapias génicas, vacunas de ARN, cultivos más resistentes, microbios que producen materiales:
+    la biotecnología avanza, pero su acceso es desigual y sus riesgos exigen reglas nuevas.'
 what_it_measures:
   en: Research and development expenditure as a percentage of GDP, as an approximation of each country’s
     capacity to innovate in science.

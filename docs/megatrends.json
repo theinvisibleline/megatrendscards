@@ -432,7 +432,7 @@
      },
      "situation": {
       "en": "About 7.8% of humanity, some 645 million people, went hungry in 2025 (FAO, SOFI 2026). It is the third straight year of decline, but progress is slow and uneven: for the first time, Africa has more hungry people than Asia, about 309 million against 292 million. There is food for everyone: the problem is prices, conflict and climate shocks that hit those who have least.",
-      "es": "Alrededor del 7,8 % de la humanidad, unos 645 millones de personas, pasó hambre en 2025 (FAO, SOFI 2026). Es el tercer año seguido de baja, pero el avance es lento y desigual: por primera vez, África tiene más personas con hambre que Asia: unos 309 millones frente a 292. Hay comida para todos: el problema son los precios, los conflictos y los choques climáticos que golpean a quienes menos tienen."
+      "es": "Alrededor del 7,8 % de la humanidad, unos 645 millones de personas, pasó hambre en 2025 (FAO, SOFI 2026). Es el tercer año seguido de baja, pero el avance es lento y desigual: por primera vez, África tiene más personas con hambre que Asia (unos 309 millones frente a 292). Hay comida para todos: el problema son los precios, los conflictos y los choques climáticos que golpean a quienes menos tienen."
      },
      "accelerators": {
       "en": [
@@ -627,13 +627,13 @@
      },
      "brakes": {
       "en": [
-       "Replacement by renewables and nuclear",
+       "Renewables and nuclear replacing fossil fuels",
        "Carbon capture (still marginal)",
        "Forests and oceans that absorb some of the CO₂",
        "Rules that reduce particulate emissions and plastic waste"
       ],
       "es": [
-       "Sustitución por renovables y nuclear",
+       "Renovables y nuclear en lugar de combustibles fósiles",
        "Captura de carbono (aún marginal)",
        "Bosques y océanos que absorben parte del CO₂",
        "Normas que reducen las emisiones de partículas y los residuos plásticos"
@@ -643,12 +643,12 @@
       "en": [
        "When will the build-up of CO₂ stop accelerating?",
        "Will carbon removal work at scale?",
-       "How much will the air improve in the cities of the South?"
+       "How much will the air improve in the cities of the Global South?"
       ],
       "es": [
        "¿Cuándo dejará de acelerarse la concentración?",
        "¿Funcionará la remoción de carbono a gran escala?",
-       "¿Cuánto mejorará el aire en las ciudades del Sur?"
+       "¿Cuánto mejorará el aire en las ciudades del Sur global?"
       ]
      },
      "sources": {
@@ -671,8 +671,8 @@
         "venue": "Earth System Science Data",
         "doi": "10.5194/essd-18-3211-2026",
         "url": "https://doi.org/10.5194/essd-18-3211-2026",
-        "finding_es": "Concentración media mundial: 425,6 ppm en 2025, un 53 % por encima del nivel preindustrial.",
-        "finding_en": "Global mean concentration: 425.6 ppm in 2025, 53% above pre-industrial levels.",
+        "finding_es": "Según el Global Carbon Budget, concentración media mundial de 425,6 ppm en 2025, un 53 % por encima del nivel preindustrial.",
+        "finding_en": "According to the Global Carbon Budget, a global mean concentration of 425.6 ppm in 2025, 53% above pre-industrial levels.",
         "verified": true
        },
        {
@@ -718,8 +718,8 @@
         "title": "WMO Greenhouse Gas Bulletin No. 22",
         "venue": "World Meteorological Organization",
         "url": "https://wmo.int/resources/publication-series/greenhouse-gas-bulletin/no-22",
-        "finding_es": "Promedio mundial de CO₂ en 2025: 426,8 ppm, un 53 % por encima del nivel preindustrial.",
-        "finding_en": "Global average CO₂ in 2025: 426.8 ppm, 53% above the pre-industrial level.",
+        "finding_es": "Según la OMM, promedio mundial de 426,8 ppm de CO₂ en 2025, un 53 % por encima del nivel preindustrial.",
+        "finding_en": "According to the WMO, a global average of 426.8 ppm of CO₂ in 2025, 53% above the pre-industrial level.",
         "verified": false
        }
       ]
@@ -986,7 +986,7 @@
       "es": "¿Qué haremos con los años que ganamos?"
      },
      "image": {
-      "en": "A set of dentures rests in a glass of water, as it does every night, and between its teeth holds a pink pacifier. Both ends of life fit in the same glass: ever fewer pacifiers and ever more dentures.",
+      "en": "A set of dentures rests in a glass of water, as it does every night, and between its teeth holds a pink dummy. Both ends of life fit in the same glass: ever fewer dummies and ever more dentures.",
       "es": "Una dentadura postiza reposa en un vaso de agua, como cada noche, y entre los dientes sostiene un chupete rosado. Los dos extremos de la vida caben en el mismo vaso: cada vez menos chupetes y más dentaduras."
      },
      "highlight": {
@@ -1012,7 +1012,7 @@
       "es": "Nacen menos niños y vivimos más años. Desde 2019 hay en el mundo más personas de 65 años o más que niños menores de cinco, algo que nunca había pasado."
      },
      "why_it_matters": {
-      "en": "The change redraws pensions, health, housing and work. Japan, Europe and much of Latin America and East Asia are ageing fast; Africa remains young.",
+      "en": "The change is reshaping pensions, health, housing and work. Japan, Europe and much of Latin America and East Asia are ageing fast; Africa remains young.",
       "es": "El cambio redibuja pensiones, salud, vivienda y trabajo. Japón, Europa y buena parte de América Latina y Asia Oriental envejecen rápido; África sigue siendo joven."
      },
      "what_it_measures": {
@@ -1024,8 +1024,8 @@
       "es": "Una edad fija no dice nada de salud ni de dependencia: vivimos más años, pero los años ganados no siempre se viven con buena salud."
      },
      "limitation": {
-      "en": "Being 65 says nothing about health or dependency. Projections depend on their edition (vintage).",
-      "es": "Tener 65 años no dice nada de salud ni de dependencia. Las proyecciones dependen de su edición (vintage)."
+      "en": "Being 65 says nothing about health or dependency. Projections change with each edition.",
+      "es": "Tener 65 años no dice nada de salud ni de dependencia. Las proyecciones cambian con cada edición."
      },
      "situation": {
       "en": "One in ten people in the world is aged 65 or over (10.4% in 2025), and since 2019 this group has outnumbered children under five (UN, World Population Prospects 2024). Ageing is already extreme in Japan, Europe, Korea and China, and is reaching Latin America fast. It changes pensions, health, work and even the shape of cities.",
@@ -1169,8 +1169,8 @@
       "es": "¿Cuánto falta para que el poder se reparta por igual?"
      },
      "image": {
-      "en": "A parliamentary bench in wood and green leather is engraved “EQUAL SHARE”, with one plaque reading “WOMEN” and another “MEN”. In the animation, the brass divider slides from 13.1% to 27.5%, the share of seats held by women in 2000 and in January 2026, and stops well short of the centre. The promise is written in gold letters; the real share advances by centimetres.",
-      "es": "Un banco de parlamento, de madera y cuero verde, lleva grabado «EQUAL SHARE» (partes iguales), con una placa de «WOMEN» (mujeres) y otra de «MEN» (hombres). En la animación, el separador de latón pasa del 13,1 % al 27,5 %, la proporción de escaños ocupados por mujeres en 2000 y en enero de 2026, y se detiene lejos del centro. La promesa está escrita en letras doradas; el reparto real avanza a centímetros."
+      "en": "A parliamentary bench in wood and green leather is engraved “EQUAL SHARE”, with one plaque reading “WOMEN” and another “MEN”. In the animation, the brass divider slides from 13.1% to 27.5%, the share of seats held by women in 2000 and in January 2026, and stops well short of the centre. The promise is written in gold letters; the real share advances inch by inch.",
+      "es": "Un banco de parlamento, de madera y cuero verde, lleva grabado «EQUAL SHARE» (partes iguales), con una placa de «WOMEN» (mujeres) y otra de «MEN» (hombres). En la animación, el separador de latón pasa del 13,1 % al 27,5 %, la proporción de escaños ocupados por mujeres en 2000 y en enero de 2026, y se detiene lejos del centro. La promesa está escrita en letras doradas; el reparto real avanza centímetro a centímetro."
      },
      "highlight": {
       "en": "Equality is announced in large letters, but the sharing of power advances slowly. And change doesn’t run in one direction only: while some countries expand rights for women and for sexual and gender diversity, others cut them back.",
@@ -1204,11 +1204,11 @@
      },
      "how_to_read": {
       "en": "Seats are not power: the figure doesn’t measure ministries, leadership or policy outcomes. It is the most visible face of change.",
-      "es": "Escaños no es poder: no mide ministerios, liderazgo ni resultados de las políticas. Es la cara más visible del cambio."
+      "es": "Tener escaños no es tener poder: no mide ministerios, liderazgo ni resultados de las políticas. Es la cara más visible del cambio."
      },
      "limitation": {
       "en": "Seats are not power: the figure doesn’t measure influence, cabinet posts or policies. Labour-market participation is another dimension. Gallup asks whether one’s own area is a good place for gay and lesbian people to live, not whether the respondent accepts them. The figures on transgender people come from surveys in 23 countries, not from a global sample.",
-      "es": "Escaños no es poder: no mide influencia, gabinete ni políticas. La participación laboral es otra dimensión. Gallup pregunta si la propia zona es un buen lugar para vivir para gais y lesbianas, no si la persona los acepta. Las cifras sobre personas trans vienen de encuestas en 23 países, no de una muestra mundial."
+      "es": "Tener escaños no es tener poder: no mide influencia, gabinete ni políticas. La participación laboral es otra dimensión. Gallup pregunta si la propia zona es un buen lugar para vivir para gais y lesbianas, no si la persona los acepta. Las cifras sobre personas trans vienen de encuestas en 23 países, no de una muestra mundial."
      },
      "situation": {
       "en": "Women hold 27.5% of parliamentary seats worldwide (IPU, January 2026), five points more than in 2016, but in the past year the gain was just 0.3 points. In 2024, women outnumbered men in higher education worldwide, but the pay gap, unpaid care work and representation in power change slowly. In 2000, no jurisdiction allowed same-sex marriage; by June 2025, 39 did, according to Pew. Yet in May 2026, 65 UN member states criminalised consensual same-sex sexual acts, and in many countries changing the gender marker on official documents still requires a medical diagnosis or surgery. In 2025, across 120 countries, a median of 40% said their city or area was a good place for gay and lesbian people to live, and 44% said it was not; in 2007 the figure was 23% (Gallup). The gap between regions is huge: 84% in North America, 12% in sub-Saharan Africa and 5% in the former Soviet Union. On transgender people, across 23 countries surveyed by Ipsos in 2025, 71% supported protecting them from discrimination in employment, housing and access to businesses, but only 22% supported trans athletes competing based on their gender identity, ten points fewer than in 2021. And acceptance doesn’t follow the same order everywhere: a 23-country study found that most Western countries accept gay and lesbian people more than transgender people, while in most non-Western countries the reverse is true (Napier, 2025).",
@@ -1233,7 +1233,7 @@
      "brakes": {
       "en": [
        "Conservative backlash and legal rollbacks",
-       "Unshared care burden",
+       "Care work that isn't shared",
        "Political violence against women candidates",
        "Regressive laws and explicit bans",
        "Political use of gender identity as a wedge issue"
@@ -1314,6 +1314,18 @@
         "finding_es": "65 Estados miembros de la ONU aún penalizan los actos sexuales consentidos entre personas del mismo sexo.",
         "finding_en": "65 UN member states still criminalise consensual same-sex sexual acts.",
         "verified": false
+       },
+       {
+        "role": "debate",
+        "author": "Jaime L. Napier",
+        "year": 2025,
+        "title": "Greater Bias Toward Transgender People Compared to Gay Men and Lesbian Women Is WEIRD",
+        "venue": "Social Psychological and Personality Science",
+        "doi": "10.1177/19485506251352242",
+        "url": "https://doi.org/10.1177/19485506251352242",
+        "finding_es": "En la mayoría de los países occidentales se acepta más a gais y lesbianas que a personas trans; en la mayoría de los no occidentales, al revés.",
+        "finding_en": "Most Western countries accept gay and lesbian people more than transgender people; in most non-Western countries, the reverse is true.",
+        "verified": false
        }
       ]
      },
@@ -1380,7 +1392,7 @@
       }
      },
      "context": {
-      "en": "In 1950 a person lived, on average, less than 50 years. Today they live more than 73. Vaccines, clean water, antibiotics and better nutrition changed human history.",
+      "en": "In 1950 a person lived, on average, less than 50 years. Today, more than 73. Vaccines, clean water, antibiotics and better nutrition changed human history.",
       "es": "En 1950 una persona vivía, en promedio, menos de 50 años. Hoy vive más de 73. Vacunas, agua limpia, antibióticos y mejor alimentación cambiaron la historia humana."
      },
      "why_it_matters": {
@@ -1392,8 +1404,8 @@
       "es": "La esperanza de vida al nacer estima cuántos años viviría un recién nacido con las tasas de mortalidad actuales. La esperanza de vida saludable parte de ese promedio y descuenta el peso de las enfermedades y discapacidades."
      },
      "how_to_read": {
-      "en": "It summarises today’s mortality; it doesn’t predict anyone’s life, and it doesn’t separate healthy years from years with illness.",
-      "es": "Resume la mortalidad de hoy, no predice la vida de nadie, y no distingue años sanos de años con enfermedad."
+      "en": "It summarises today’s mortality; it doesn’t predict anyone’s life and, on its own, it doesn’t separate healthy years from years with illness.",
+      "es": "Resume la mortalidad de hoy, no predice la vida de nadie y, por sí sola, no distingue los años sanos de los años con enfermedad."
      },
      "limitation": {
       "en": "Life expectancy summarises current mortality; it is not a newborn’s actual life or the number of healthy years.",
@@ -1740,7 +1752,7 @@
      },
      "limitation": {
       "en": "It is a stock (who lives abroad), not a flow. It doesn’t measure climate migration.",
-      "es": "Es un stock (quién vive fuera), no un flujo. No mide la migración climática."
+      "es": "Es una foto de quién vive fuera, no de cuántos se mudan cada año. No mide la migración climática."
      },
      "situation": {
       "en": "304 million people, 3.7% of humanity, were living outside their country of birth in 2024 (UN DESA). In a count that partly overlaps with the first, UNHCR estimated that about 118 million people were forcibly displaced by war, violence and persecution, within or outside their country, at mid-2026. Migration has become a central political issue in Europe, the US and Latin America, while ageing countries need workers.",
@@ -1898,7 +1910,7 @@
      },
      "question": {
       "en": "What is worth learning?",
-      "es": "¿Qué merece la pena aprender?"
+      "es": "¿Qué vale la pena aprender?"
      },
      "image": {
       "en": "A plain white calculator in which every key is the equals sign. Results appear on the screen, one after another, without anyone pressing anything and without an operation ever being shown. Answers are plentiful. What is scarce is knowing what to ask.",
@@ -1974,7 +1986,7 @@
       "en": [
        "Which skills will still be valuable with AI?",
        "Can education close the learning gap?",
-       "How is learning outside university to be accredited?"
+       "How can learning outside university be recognised?"
       ],
       "es": [
        "¿Qué habilidades seguirán valiendo con la IA?",
@@ -2473,8 +2485,8 @@
       "es": "Las toneladas son una medida de presión sobre el planeta, no del daño. Si solo miramos la extracción nacional, las importaciones pueden ocultar parte de la presión; la huella también cuenta las materias primas extraídas en el extranjero."
      },
      "limitation": {
-      "en": "The global series is the material footprint (UNEP). The map still shows household consumption per person, because the footprint by country is not available in the connected source.",
-      "es": "La serie mundial es la huella material (PNUMA). El mapa aún muestra consumo de los hogares por persona, porque la huella por país no está disponible en la fuente conectada."
+      "en": "The global series is the material footprint (UNEP). The map shows a different measure by country: household consumption per person.",
+      "es": "La serie mundial es la huella material (PNUMA). El mapa muestra otra medida por país: el consumo de los hogares por persona."
      },
      "situation": {
       "en": "According to UNEP, the global material footprint rose from 9 tonnes per person in 2000 to almost 14 in 2022; it increased by two tonnes per person between 2012 and 2022 alone. Global material extraction has tripled since 1970. In 2022, the footprint per person was 23.3 tonnes in high-income countries, 23.8 in upper-middle-income countries and 3.1 in low-income countries, and the growing middle class in Asia and Africa rightly wants a better life.",
@@ -2640,7 +2652,7 @@
       "es": "Los hogares se achican en casi todo el mundo: menos hijos, parejas más tardías, vidas más largas. Más gente vive sola, y aparecen nuevas formas de familia y convivencia."
      },
      "why_it_matters": {
-      "en": "Living alone is not being lonely, but both matter: according to the WHO, one in six people in the world feels lonely, and in low-income countries the share is more than twice that in high-income countries. In Switzerland, 37% of households were one-person households in 2023 (Federal Statistical Office); in Cambodia, the latest figure in the map’s series is 3.4%, from 2014.",
+      "en": "Living alone is not the same as being lonely, but both matter: according to the WHO, one in six people in the world feels lonely, and in low-income countries the share is more than twice that in high-income countries. In Switzerland, 37% of households were one-person households in 2023 (Federal Statistical Office); in Cambodia, the latest figure in the map’s series is 3.4%, from 2014.",
       "es": "Vivir solo no es estar solo, pero ambas cosas importan: según la OMS, una de cada seis personas en el mundo se siente sola, y en los países de ingreso bajo la proporción es más del doble que en los de ingreso alto. En Suiza, el 37 % de los hogares eran unipersonales en 2023 (Oficina Federal de Estadística); en Camboya, el último dato de la serie del mapa es del 3,4 % en 2014."
      },
      "what_it_measures": {
@@ -2854,11 +2866,11 @@
      },
      "why_it_matters": {
       "en": "Demand is growing too: in 2025 global electricity demand rose by 849 TWh and solar generation increased by 636 TWh. For the first time since 2020, low-carbon sources met all demand growth and fossil generation fell slightly. The transition is not just about adding renewables; it’s about displacing fossil fuels in grids, transport and heating.",
-      "es": "La demanda también crece: en 2025 la demanda mundial de electricidad aumentó 849 TWh y la generación solar sumó 636 TWh. Por primera vez desde 2020, las fuentes bajas en carbono cubrieron todo el aumento de la demanda y la generación fósil bajó ligeramente. La transición no es solo sumar renovables, es que desplacen a los fósiles en redes, transporte y calor."
+      "es": "La demanda también crece: en 2025 la demanda mundial de electricidad aumentó 849 TWh y la generación solar sumó 636 TWh. Por primera vez desde 2020, las fuentes bajas en carbono cubrieron todo el aumento de la demanda y la generación fósil bajó ligeramente. La transición no es solo sumar renovables, sino lograr que desplacen a los fósiles en redes, transporte y calor."
      },
      "what_it_measures": {
       "en": "The share of renewables (hydro, solar, wind, bioenergy and others) in the electricity generated worldwide.",
-      "es": "La participación de las renovables (hidro, solar, eólica, bioenergía y otras) en la electricidad que se genera en el mundo."
+      "es": "La participación de las renovables (hidráulica, solar, eólica, bioenergía y otras) en la electricidad que se genera en el mundo."
      },
      "how_to_read": {
       "en": "A rising share doesn’t prove emissions are falling: it measures electricity, not all energy, and demand can grow faster than renewables.",
@@ -3000,7 +3012,7 @@
      },
      "image": {
       "en": "A computer key with the word “ASK” sits on a disproportionate stack of computing boards. When it is pressed, a faint light runs through all the boards from top to bottom and the key returns to its place. Asking is effortless; what it takes underneath to answer is enormous.",
-      "es": "Una tecla de ordenador con la palabra «ASK» (pregunta) descansa sobre una pila desproporcionada de placas de cómputo. Al pulsarla, una luz tenue recorre todas las placas de arriba abajo y la tecla vuelve a su sitio. Preguntar es facilísimo; lo que hace falta debajo para responder es enorme."
+      "es": "Una tecla de computador con la palabra «ASK» (pregunta) descansa sobre una pila desproporcionada de placas de cómputo. Al pulsarla, una luz tenue recorre todas las placas de arriba abajo y la tecla vuelve a su sitio. Preguntar es facilísimo; lo que hace falta debajo para responder es enorme."
      },
      "highlight": {
       "en": "Pressing a key is enough for a machine to write, translate or code. Behind it is a gigantic infrastructure of chips, energy, data and money in few hands. And we delegate more and more to it: what to write, what to look for, what to decide, almost always without thinking.",
@@ -3038,7 +3050,7 @@
      },
      "limitation": {
       "en": "The series shows the highest known training compute up to each year. Each step represents a tenfold increase. It does not measure the cost of answering a question, nor capability or adoption; there is no country map.",
-      "es": "La serie recoge el mayor cómputo de entrenamiento conocido hasta cada año. Cada punto equivale a multiplicarlo por diez. No mide el coste de responder a una pregunta, ni capacidad ni adopción; no hay mapa por país."
+      "es": "La serie recoge el mayor cómputo de entrenamiento conocido hasta cada año. Cada punto equivale a multiplicarlo por diez. No mide el costo de responder a una pregunta, ni capacidad ni adopción; no hay mapa por país."
      },
      "situation": {
       "en": "Epoch AI estimates that training one of the most advanced models of 2025 took about 500 septillion floating-point operations. It is a very uncertain estimate: Epoch labels it speculative, meaning it could be off by a factor of up to 30 in either direction. Within a few years, generative AI has come into mass use. What is uncertain is no longer whether it will change work and knowledge, but how fast and for whom.",
@@ -3379,8 +3391,8 @@
       "es": "El NHGRI estima que secuenciar un genoma humano costaba unos 9,4 millones de dólares en enero de 2007 y 525 dólares en mayo de 2022. Leer la vida se volvió barato y editarla, posible, y eso cambia la medicina, los alimentos y los materiales."
      },
      "why_it_matters": {
-      "en": "Gene therapies, RNA vaccines, hardier crops, microbes that manufacture: biotechnology is advancing, but access to it is unequal and its risks call for new rules.",
-      "es": "Terapias génicas, vacunas de ARN, cultivos más resistentes, microbios que fabrican: la biotecnología avanza, pero su acceso es desigual y sus riesgos exigen reglas nuevas."
+      "en": "Gene therapies, RNA vaccines, hardier crops, microbes that produce materials: biotechnology is advancing, but access to it is unequal and its risks call for new rules.",
+      "es": "Terapias génicas, vacunas de ARN, cultivos más resistentes, microbios que producen materiales: la biotecnología avanza, pero su acceso es desigual y sus riesgos exigen reglas nuevas."
      },
      "what_it_measures": {
       "en": "Research and development expenditure as a percentage of GDP, as an approximation of each country’s capacity to innovate in science.",
@@ -3607,7 +3619,7 @@
      },
      "open_questions": {
       "en": [
-       "Who sets the rules in low orbit?",
+       "Who sets the rules in low Earth orbit?",
        "Is there a risk of a debris cascade (Kessler syndrome)?",
        "Will we return to the Moon to stay?"
       ],
@@ -3668,7 +3680,7 @@
         "doi": "10.52912/jsta.2026.6.2.177",
         "url": "https://doi.org/10.52912/jsta.2026.6.2.177",
         "finding_es": "Las constelaciones anunciadas podrían triplicar o quintuplicar los satélites activos en órbita baja hacia 2035.",
-        "finding_en": "Announced constellations could triple to quintuple active satellites in low orbit by 2035.",
+        "finding_en": "Announced constellations could triple to quintuple active satellites in low Earth orbit by 2035.",
         "verified": true
        }
       ]
@@ -3741,7 +3753,7 @@
       "es": "La industrialización desplazó el centro de gravedad económico hacia Europa y Norteamérica; hoy se mueve hacia Asia. Una mudanza así no cambia solo dónde se produce: cambia quién pone las reglas del comercio, la tecnología y la diplomacia. China es la mayor parte de ese movimiento, pero no la única."
      },
      "definition": {
-      "en": "The world economy’s centre of gravity is moving toward Asia.",
+      "en": "The world economy’s centre of gravity is moving towards Asia.",
       "es": "El centro de gravedad de la economía mundial se mueve hacia Asia."
      },
      "indicator": {
@@ -3806,7 +3818,7 @@
       "en": [
        "Will India be the next great engine?",
        "How does the international order change with this shift?",
-       "What place will Latin America and Africa have?"
+       "What role will Latin America and Africa play?"
       ],
       "es": [
        "¿Será India el próximo gran motor?",
@@ -3946,7 +3958,7 @@
       "es": "El mapa muestra otra medida por país (deuda del gobierno central). La base del FMI no mide la interconexión, y un ratio alto no predice una crisis con fecha."
      },
      "situation": {
-      "en": "Global debt reached 258% of GDP in 2020 and fell to just over 235% in 2024. After falling through 2022, global public debt rose again, reaching almost 93% of world GDP in 2024 (IMF). Higher interest rates make debt more expensive to service: in 2023, about 3.7 billion people lived in developing countries whose governments spent more on net debt interest than on health or education (UNCTAD, A World of Debt 2026).",
+      "en": "Global debt reached 258% of GDP in 2020 and fell to just over 235% in 2024. After falling until 2022, global public debt rose again, reaching almost 93% of world GDP in 2024 (IMF). Higher interest rates make debt more expensive to service: in 2023, about 3.7 billion people lived in developing countries whose governments spent more on net debt interest than on health or education (UNCTAD, A World of Debt 2026).",
       "es": "La deuda mundial llegó al 258 % del PIB en 2020 y bajó a algo más del 235 % en 2024. Tras bajar hasta 2022, la deuda pública mundial volvió a subir y llegó a casi el 93 % del PIB en 2024 (FMI). Las tasas de interés más altas encarecen la deuda: en 2023, unos 3.700 millones de personas vivían en países en desarrollo cuyos gobiernos gastaron más en intereses netos de la deuda que en salud o en educación (UNCTAD, A World of Debt 2026)."
      },
      "accelerators": {
@@ -4186,8 +4198,8 @@
         "title": "World Inequality Report 2022",
         "doi": "10.2307/j.ctv3006zpt",
         "url": "https://doi.org/10.2307/j.ctv3006zpt",
-        "finding_es": "El 10 % más rico del mundo recibe el 52 % del ingreso; la mitad más pobre, el 8,5 %.",
-        "finding_en": "The richest 10% of the world receive 52% of income; the poorest half, 8.5%.",
+        "finding_es": "En 2021, el 10 % más rico del mundo recibió el 52 % del ingreso; la mitad más pobre, el 8,5 %.",
+        "finding_en": "In 2021, the richest 10% of the world received 52% of income; the poorest half, 8.5%.",
         "verified": true
        },
        {
@@ -4277,8 +4289,8 @@
       "es": "En 1990, algo más de cuatro de cada diez personas vivían en pobreza extrema; hoy es una de cada diez, uno de los mayores logros de la historia. Pero desde la pandemia el avance se estancó, y si el crecimiento por habitante no se acelera, el Banco Mundial prevé que en 2030 habrá más personas en pobreza extrema que en 2026. Lo que funcionó hasta aquí ya no alcanza."
      },
      "definition": {
-      "en": "Fewer and fewer people live in extreme poverty, but progress has slowed.",
-      "es": "Cada vez menos personas viven en pobreza extrema, pero el avance se ha frenado."
+      "en": "For decades, fewer and fewer people lived in extreme poverty; since the pandemic, progress has almost stalled.",
+      "es": "Durante décadas, cada vez menos personas vivieron en pobreza extrema; desde la pandemia, el avance está casi detenido."
      },
      "indicator": {
       "en": {
@@ -4311,8 +4323,8 @@
       "es": "La línea de pobreza cambió en 2025 (3 dólares al día, PPA 2021); no se deben unir series con líneas distintas. Además, la cifra se revisa con cada actualización: en marzo de 2026, el mismo año 2024 daba 847 millones."
      },
      "situation": {
-      "en": "More than 824 million people, one in ten, lived on less than 3 dollars a day in 2024 (World Bank). The figure has barely moved since the pandemic. In 1990 it was just over four in ten; even so, poverty is increasingly concentrated in sub-Saharan Africa and in countries in conflict.",
-      "es": "Más de 824 millones de personas, una de cada diez, vivían con menos de 3 dólares al día en 2024 (Banco Mundial). La cifra apenas se ha movido desde la pandemia. En 1990 eran algo más de cuatro de cada diez; aun así, la pobreza se concentra cada vez más en África subsahariana y en países en conflicto."
+      "en": "More than 824 million people, one in ten, lived on less than 3 dollars a day in 2024 (World Bank). The figure has barely moved since the pandemic. In 1990 it was just over four in ten. Today, poverty is increasingly concentrated in sub-Saharan Africa and in countries in conflict.",
+      "es": "Más de 824 millones de personas, una de cada diez, vivían con menos de 3 dólares al día en 2024 (Banco Mundial). La cifra apenas se ha movido desde la pandemia. En 1990 eran algo más de cuatro de cada diez. Hoy la pobreza se concentra cada vez más en África subsahariana y en países en conflicto."
      },
      "accelerators": {
       "en": [
@@ -4445,7 +4457,7 @@
       "es": "Comercio y fragmentación"
      },
      "question": {
-      "en": "What is the price of trading only among strategic allies?",
+      "en": "What is the price of trading only with strategic allies?",
       "es": "¿Qué precio tiene comerciar solo entre aliados estratégicos?"
      },
      "image": {
@@ -4488,7 +4500,7 @@
      },
      "limitation": {
       "en": "Trade as a share of GDP doesn’t measure blocs: it is affected by prices and the double counting of inputs. We use 2024 because the 2025 world figure (69.7%) is not yet reliable: data for the United States and Japan are missing, and it does not match the sum of exports and imports (58.2%).",
-      "es": "El comercio sobre PIB no mide bloques: le afectan los precios y la cuenta doble de insumos. Usamos 2024 porque la cifra mundial de 2025 (69,7 %) aún no es fiable: faltan los datos de Estados Unidos y Japón, y no cuadra con la suma de exportaciones e importaciones (58,2 %)."
+      "es": "El comercio como porcentaje del PIB no mide bloques: le afectan los precios y que los insumos se cuentan dos veces. Usamos 2024 porque la cifra mundial de 2025 (69,7 %) aún no es fiable: faltan los datos de Estados Unidos y Japón, y no cuadra con la suma de exportaciones e importaciones (58,2 %)."
      },
      "situation": {
       "en": "Trade was equivalent to 57% of world GDP in 2024, compared with 58% in 2014 (World Bank). Tariffs, technology controls and the search for “friendly” suppliers are rising: political alliances are playing a growing role in the choice of trading partners.",
@@ -4520,8 +4532,8 @@
      },
      "open_questions": {
       "en": [
-       "Towards two economic blocs?",
-       "Who gains from relocation?",
+       "Are we heading for two economic blocs?",
+       "Who gains from reshoring?",
        "Will the WTO survive as referee?"
       ],
       "es": [
@@ -4610,11 +4622,11 @@
      "figure": {
       "es": {
        "value": "57 % del PIB",
-       "detail": "▼ −1 pts en 10 años · Mundo 2024 · Comercio"
+       "detail": "▼ −1 pt en 10 años · Mundo 2024 · Comercio"
       },
       "en": {
        "value": "57% of GDP",
-       "detail": "▼ −1 pts in 10 years · World 2024 · Trade"
+       "detail": "▼ −1 pt in 10 years · World 2024 · Trade"
       }
      }
     }
@@ -4830,7 +4842,7 @@
       "es": "Cooperación internacional"
      },
      "question": {
-      "en": "How do we solve problems without borders with agreements that have them?",
+      "en": "How do we solve borderless problems with agreements that stop at borders?",
       "es": "¿Cómo resolvemos problemas sin fronteras con acuerdos que sí las tienen?"
      },
      "image": {
@@ -4856,8 +4868,8 @@
       }
      },
      "context": {
-      "en": "The big problems are global (climate, pandemics, migration, finance), but reaching agreement is getting harder. Institutions created in 1945 are carrying a very different world.",
-      "es": "Los grandes problemas son globales —clima, pandemias, migración, finanzas—, pero ponerse de acuerdo es cada vez más difícil. Las instituciones creadas en 1945 cargan con un mundo muy distinto."
+      "en": "The big problems are global (climate, pandemics, migration, finance), but reaching agreement is getting harder. Institutions created in 1945 were built for a very different world.",
+      "es": "Los grandes problemas son globales —clima, pandemias, migración, finanzas—, pero ponerse de acuerdo es cada vez más difícil. Las instituciones creadas en 1945 se pensaron para un mundo muy distinto."
      },
      "why_it_matters": {
       "en": "Development aid is one of the pillars of cooperation, and for 2026 the OECD also expects net official development assistance to fall. Informal alliances and agreements among a few, by contrast, are growing.",
@@ -4876,13 +4888,13 @@
       "es": "El mapa muestra la ayuda que da cada donante como % de su INB, solo para los donantes con datos comparables. Un país en blanco también puede ser donante."
      },
      "situation": {
-      "en": "In 2025, aid from DAC donors fell by 20.5%, to 180.1 billion dollars, according to final OECD data, far below the 0.7% of national income agreed at the UN.",
-      "es": "En 2025 la ayuda de los donantes del CAD cayó un 20,5 %, hasta 180.100 millones de dólares, según los datos finales de la OCDE, muy por debajo del 0,7 % del ingreso nacional pactado en la ONU."
+      "en": "In 2025, aid from donors in the Development Assistance Committee (DAC) fell by 20.5%, to 180.1 billion dollars, according to final OECD data. That is 0.27% of their gross national income, far below the 0.7% agreed at the UN.",
+      "es": "En 2025 la ayuda de los donantes del Comité de Ayuda al Desarrollo (CAD) cayó un 20,5 %, hasta 180.100 millones de dólares, según los datos finales de la OCDE. Equivale al 0,27 % de su ingreso nacional bruto, muy por debajo del 0,7 % pactado en la ONU."
      },
      "accelerators": {
       "en": [
        "Cuts to aid budgets",
-       "Priority on defence spending",
+       "Priority given to defence spending",
        "Distrust of multilateralism"
       ],
       "es": [
@@ -5066,7 +5078,7 @@
      },
      "situation": {
       "en": "In 2025 at least 313 internet shutdowns were documented in 52 countries, the highest figure since records began in 2016 (Access Now / #KeepItOn). For the third year, the leading cause was conflict: 125 shutdowns, 40% of the total. Facial recognition and mobile phone surveillance can be used to track people even when the internet stays online.",
-      "es": "En 2025 se documentaron al menos 313 cortes de internet en 52 países, la cifra más alta desde que se lleva registro, en 2016 (Access Now / #KeepItOn). Por tercer año, el primer motivo fue el conflicto: 125 cortes, el 40 % del total. El reconocimiento facial y la vigilancia de teléfonos móviles permiten seguir a las personas incluso cuando internet sigue funcionando."
+      "es": "En 2025 se documentaron al menos 313 cortes de internet en 52 países, la cifra más alta desde que se lleva registro, en 2016 (Access Now / #KeepItOn). Por tercer año, el primer motivo fue el conflicto: 125 cortes, el 40 % del total. El reconocimiento facial y la vigilancia de celulares permiten seguir a las personas incluso cuando internet sigue funcionando."
      },
      "accelerators": {
       "en": [
@@ -5301,7 +5313,7 @@
         "venue": "Journal of Peace Research",
         "doi": "10.1177/00223433251345636",
         "url": "https://doi.org/10.1177/00223433251345636",
-        "finding_es": "En 2024, 61 conflictos estatales y casi 160.000 muertes por violencia organizada.",
+        "finding_es": "En 2024, 61 conflictos con participación de algún Estado y casi 160.000 muertes por violencia organizada.",
         "finding_en": "In 2024, 61 state-based conflicts and almost 160,000 deaths from organised violence.",
         "verified": true
        },
@@ -5390,7 +5402,7 @@
       "es": "La confianza no se decreta: se gana con instituciones que funcionan y que muestran cómo deciden. Confiar a ciegas es tan riesgoso como no confiar en nada; la pregunta es cuánta confianza merecen nuestras instituciones y qué tendrían que mostrar para ganársela."
      },
      "definition": {
-      "en": "Trust in institutions moves differently by country and institution.",
+      "en": "Trust in institutions varies by country and institution.",
       "es": "La confianza en las instituciones se mueve distinto según el país y la institución."
      },
      "indicator": {
@@ -5443,7 +5455,7 @@
       "en": [
        "Corruption and scandals",
        "Disinformation and polarisation",
-       "Inequality and a sense of abandonment"
+       "Inequality and feeling left behind"
       ],
       "es": [
        "Corrupción y escándalos",
@@ -5507,7 +5519,7 @@
         "doi": "10.1177/20531680261432469",
         "url": "https://doi.org/10.1177/20531680261432469",
         "finding_es": "TrustGov: 115 países, 1973–2020, armonizando 189 encuestas.",
-        "finding_en": "TrustGov: 115 countries, 1973–2020, harmonizing 189 surveys.",
+        "finding_en": "TrustGov: 115 countries, 1973–2020, harmonising 189 surveys.",
         "verified": true
        },
        {

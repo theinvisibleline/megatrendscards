@@ -52,3 +52,15 @@ references:
     del mismo sexo.
   finding_en: 65 UN member states still criminalise consensual same-sex sexual acts.
   verified: false
+- role: debate
+  author: Jaime L. Napier
+  year: 2025
+  title: Greater Bias Toward Transgender People Compared to Gay Men and Lesbian Women Is WEIRD
+  venue: Social Psychological and Personality Science
+  doi: 10.1177/19485506251352242
+  url: https://doi.org/10.1177/19485506251352242
+  finding_es: En la mayoría de los países occidentales se acepta más a gais y lesbianas que a personas
+    trans; en la mayoría de los no occidentales, al revés.
+  finding_en: Most Western countries accept gay and lesbian people more than transgender people; in most
+    non-Western countries, the reverse is true.
+  verified: false

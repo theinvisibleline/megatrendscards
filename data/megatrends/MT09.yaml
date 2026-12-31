@@ -38,8 +38,8 @@ indicator:
     name: Esperanza de vida y esperanza de vida saludable al nacer
     source: OMS, Global Health Estimates
 context:
-  en: In 1950 a person lived, on average, less than 50 years. Today they live more than 73. Vaccines,
-    clean water, antibiotics and better nutrition changed human history.
+  en: In 1950 a person lived, on average, less than 50 years. Today, more than 73. Vaccines, clean water,
+    antibiotics and better nutrition changed human history.
   es: En 1950 una persona vivía, en promedio, menos de 50 años. Hoy vive más de 73. Vacunas, agua limpia,
     antibióticos y mejor alimentación cambiaron la historia humana.
 why_it_matters:
@@ -54,10 +54,10 @@ what_it_measures:
     actuales. La esperanza de vida saludable parte de ese promedio y descuenta el peso de las enfermedades
     y discapacidades.
 how_to_read:
-  en: It summarises today’s mortality; it doesn’t predict anyone’s life, and it doesn’t separate healthy
-    years from years with illness.
-  es: Resume la mortalidad de hoy, no predice la vida de nadie, y no distingue años sanos de años con
-    enfermedad.
+  en: It summarises today’s mortality; it doesn’t predict anyone’s life and, on its own, it doesn’t separate
+    healthy years from years with illness.
+  es: Resume la mortalidad de hoy, no predice la vida de nadie y, por sí sola, no distingue los años sanos
+    de los años con enfermedad.
 limitation:
   en: Life expectancy summarises current mortality; it is not a newborn’s actual life or the number of
     healthy years.

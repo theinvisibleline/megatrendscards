@@ -13,11 +13,12 @@ image:
   en: A parliamentary bench in wood and green leather is engraved “EQUAL SHARE”, with one plaque reading
     “WOMEN” and another “MEN”. In the animation, the brass divider slides from 13.1% to 27.5%, the share
     of seats held by women in 2000 and in January 2026, and stops well short of the centre. The promise
-    is written in gold letters; the real share advances by centimetres.
+    is written in gold letters; the real share advances inch by inch.
   es: Un banco de parlamento, de madera y cuero verde, lleva grabado «EQUAL SHARE» (partes iguales), con
     una placa de «WOMEN» (mujeres) y otra de «MEN» (hombres). En la animación, el separador de latón pasa
     del 13,1 % al 27,5 %, la proporción de escaños ocupados por mujeres en 2000 y en enero de 2026, y
-    se detiene lejos del centro. La promesa está escrita en letras doradas; el reparto real avanza a centímetros.
+    se detiene lejos del centro. La promesa está escrita en letras doradas; el reparto real avanza centímetro
+    a centímetro.
 highlight:
   en: 'Equality is announced in large letters, but the sharing of power advances slowly. And change doesn’t
     run in one direction only: while some countries expand rights for women and for sexual and gender
@@ -59,17 +60,17 @@ what_it_measures:
 how_to_read:
   en: 'Seats are not power: the figure doesn’t measure ministries, leadership or policy outcomes. It is
     the most visible face of change.'
-  es: 'Escaños no es poder: no mide ministerios, liderazgo ni resultados de las políticas. Es la cara
-    más visible del cambio.'
+  es: 'Tener escaños no es tener poder: no mide ministerios, liderazgo ni resultados de las políticas.
+    Es la cara más visible del cambio.'
 limitation:
   en: 'Seats are not power: the figure doesn’t measure influence, cabinet posts or policies. Labour-market
     participation is another dimension. Gallup asks whether one’s own area is a good place for gay and
     lesbian people to live, not whether the respondent accepts them. The figures on transgender people
     come from surveys in 23 countries, not from a global sample.'
-  es: 'Escaños no es poder: no mide influencia, gabinete ni políticas. La participación laboral es otra
-    dimensión. Gallup pregunta si la propia zona es un buen lugar para vivir para gais y lesbianas, no
-    si la persona los acepta. Las cifras sobre personas trans vienen de encuestas en 23 países, no de
-    una muestra mundial.'
+  es: 'Tener escaños no es tener poder: no mide influencia, gabinete ni políticas. La participación laboral
+    es otra dimensión. Gallup pregunta si la propia zona es un buen lugar para vivir para gais y lesbianas,
+    no si la persona los acepta. Las cifras sobre personas trans vienen de encuestas en 23 países, no
+    de una muestra mundial.'
 situation:
   en: 'Women hold 27.5% of parliamentary seats worldwide (IPU, January 2026), five points more than in
     2016, but in the past year the gain was just 0.3 points. In 2024, women outnumbered men in higher
@@ -117,7 +118,7 @@ accelerators:
 brakes:
   en:
   - Conservative backlash and legal rollbacks
-  - Unshared care burden
+  - Care work that isn't shared
   - Political violence against women candidates
   - Regressive laws and explicit bans
   - Political use of gender identity as a wedge issue

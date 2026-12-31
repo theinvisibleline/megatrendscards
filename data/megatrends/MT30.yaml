@@ -25,7 +25,7 @@ highlight:
     Confiar a ciegas es tan riesgoso como no confiar en nada; la pregunta es cuánta confianza merecen
     nuestras instituciones y qué tendrían que mostrar para ganársela.'
 definition:
-  en: Trust in institutions moves differently by country and institution.
+  en: Trust in institutions varies by country and institution.
   es: La confianza en las instituciones se mueve distinto según el país y la institución.
 indicator:
   en:
@@ -88,7 +88,7 @@ brakes:
   en:
   - Corruption and scandals
   - Disinformation and polarisation
-  - Inequality and a sense of abandonment
+  - Inequality and feeling left behind
   es:
   - Corrupción y escándalos
   - Desinformación y polarización

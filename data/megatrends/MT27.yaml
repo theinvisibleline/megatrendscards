@@ -7,7 +7,7 @@ name:
   en: International cooperation
   es: Cooperación internacional
 question:
-  en: How do we solve problems without borders with agreements that have them?
+  en: How do we solve borderless problems with agreements that stop at borders?
   es: ¿Cómo resolvemos problemas sin fronteras con acuerdos que sí las tienen?
 image:
   en: A transfusion bag labelled “AID” hangs almost empty, far below the red “PROMISED” mark. The blood
@@ -37,9 +37,9 @@ indicator:
     source: OCDE
 context:
   en: The big problems are global (climate, pandemics, migration, finance), but reaching agreement is
-    getting harder. Institutions created in 1945 are carrying a very different world.
+    getting harder. Institutions created in 1945 were built for a very different world.
   es: Los grandes problemas son globales —clima, pandemias, migración, finanzas—, pero ponerse de acuerdo
-    es cada vez más difícil. Las instituciones creadas en 1945 cargan con un mundo muy distinto.
+    es cada vez más difícil. Las instituciones creadas en 1945 se pensaron para un mundo muy distinto.
 why_it_matters:
   en: Development aid is one of the pillars of cooperation, and for 2026 the OECD also expects net official
     development assistance to fall. Informal alliances and agreements among a few, by contrast, are growing.
@@ -60,14 +60,16 @@ limitation:
   es: El mapa muestra la ayuda que da cada donante como % de su INB, solo para los donantes con datos
     comparables. Un país en blanco también puede ser donante.
 situation:
-  en: In 2025, aid from DAC donors fell by 20.5%, to 180.1 billion dollars, according to final OECD data,
-    far below the 0.7% of national income agreed at the UN.
-  es: En 2025 la ayuda de los donantes del CAD cayó un 20,5 %, hasta 180.100 millones de dólares, según
-    los datos finales de la OCDE, muy por debajo del 0,7 % del ingreso nacional pactado en la ONU.
+  en: In 2025, aid from donors in the Development Assistance Committee (DAC) fell by 20.5%, to 180.1 billion
+    dollars, according to final OECD data. That is 0.27% of their gross national income, far below the
+    0.7% agreed at the UN.
+  es: En 2025 la ayuda de los donantes del Comité de Ayuda al Desarrollo (CAD) cayó un 20,5 %, hasta 180.100
+    millones de dólares, según los datos finales de la OCDE. Equivale al 0,27 % de su ingreso nacional
+    bruto, muy por debajo del 0,7 % pactado en la ONU.
 accelerators:
   en:
   - Cuts to aid budgets
-  - Priority on defence spending
+  - Priority given to defence spending
   - Distrust of multilateralism
   es:
   - Recortes de presupuestos de ayuda

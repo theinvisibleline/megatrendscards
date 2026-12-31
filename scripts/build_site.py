@@ -173,7 +173,7 @@ def card_html(card, color):
 I18N = {
     "en": {"title": "Megatrends Cards · Sources", "lead": "Every figure on the cards, and where it comes from. 30 megatrends in 6 clusters, with their indicators, data series and the research behind them.",
            "indicator": "Indicator", "limitation": "Limitation", "data": "Data", "evidence": "Evidence", "updates": "Data updates",
-           "world": "World series", "country": "Country map", "secondary": "Secondary layer", "direct": "direct", "proxy": "approximation",
+           "world": "Global series", "country": "Country map", "secondary": "Secondary layer", "direct": "direct", "proxy": "approximation",
            "pending": "DOI not yet verified", "card_file": "Card text", "sources_file": "Sources file",
            "nrefs": "references", "back": "← Back to the cards", "data_role": "Data", "measurement_role": "Measurement", "debate_role": "Debate", "scenario_role": "Scenario",
            "roles": "Data quantifies the trend · Measurement defines or assesses the indicator · Debate questions its validity · Scenario is a conditional projection, not a forecast.",
