@@ -177,14 +177,14 @@ I18N = {
            "pending": "DOI not yet verified", "card_file": "Card text", "sources_file": "Sources file",
            "back": "← Back to the cards", "data_role": "Data", "measurement_role": "Measurement", "debate_role": "Debate", "scenario_role": "Scenario",
            "roles": "Data quantifies the trend · Measurement defines or assesses the indicator · Debate questions its validity · Scenario is a conditional projection, not a forecast.",
-           "verified": "✓ DOI checked against Crossref", "license": "Open data under CC BY 4.0. Credit: “Megatrends Cards · Albus Studio”.", "updated": "Updated", "all": "All"},
+           "verified": "✓ DOI checked against Crossref", "license": "Open data under CC BY 4.0. Credit: “Megatrends Cards · <a href='https://albusstudio.com/' target='_blank' rel='noopener'>Albus Studio</a>”.", "updated": "Updated", "all": "All"},
     "es": {"title": "Megatrends Cards · Fuentes", "lead": "Cada cifra de las cartas y de dónde sale. 30 megatendencias en 6 clústeres, con sus indicadores, series de datos y la investigación que las respalda.",
            "indicator": "Indicador", "limitation": "Limitación", "data": "Datos", "evidence": "Evidencia", "updates": "Actualizaciones de datos",
            "world": "Serie mundial", "country": "Mapa por país", "secondary": "Capa secundaria", "direct": "directa", "proxy": "aproximación",
            "pending": "DOI aún sin verificar", "card_file": "Texto de la carta", "sources_file": "Archivo de fuentes",
            "back": "← Volver a las cartas", "data_role": "Dato", "measurement_role": "Medición", "debate_role": "Debate", "scenario_role": "Escenario",
            "roles": "Dato cuantifica la tendencia · Medición define o evalúa el indicador · Debate discute su validez · Escenario es una proyección condicional, no un pronóstico.",
-           "verified": "✓ DOI comprobado en Crossref", "license": "Datos abiertos bajo CC BY 4.0. Crédito: «Megatrends Cards · Albus Studio».", "updated": "Actualizado", "all": "Todos"},
+           "verified": "✓ DOI comprobado en Crossref", "license": "Datos abiertos bajo CC BY 4.0. Crédito: «Megatrends Cards · <a href='https://albusstudio.com/' target='_blank' rel='noopener'>Albus Studio</a>».", "updated": "Actualizado", "all": "Todos"},
 }
 
 # misma cabecera que las páginas fijas (paginas/generar.py)
@@ -239,14 +239,14 @@ code{font:12px G,sans-serif;background:#f1f1f1;padding:0 4px;border-radius:3px}
 .ok{color:var(--ink);font-weight:700}.pend{color:#a0a0a0}
 .upd li{padding:4px 0;border-top:1px solid #eee;color:var(--mute)}time{font-weight:700;color:var(--ink);margin-right:4px}
 .links{font-size:12px;margin:12px 0 0}
-footer{margin-top:48px;font-size:12px;color:var(--mute);border-top:1px solid var(--line);padding-top:16px}
+footer{margin-top:36px;font-size:12px;color:var(--mute);border-top:1px solid var(--line);padding-top:14px;line-height:18px}footer p{margin:0 0 4px}footer p[data-i18n] a{color:var(--ink);text-decoration:none}
 body[data-lang=en] .es,body[data-lang=es] .en{display:none}
 """
 
 JS = """
 const T=%s;
 function setLang(l){document.body.dataset.lang=l;document.documentElement.lang=l;
- document.querySelectorAll('[data-i18n]').forEach(e=>{e.textContent=T[l][e.dataset.i18n]||''});
+ document.querySelectorAll('[data-i18n]').forEach(e=>{e.innerHTML=T[l][e.dataset.i18n]||''});
  document.querySelectorAll('[data-i18n-title]').forEach(e=>{e.title=T[l][e.dataset.i18nTitle]||''});
  document.querySelectorAll('.role').forEach(e=>{e.textContent=T[l][e.dataset.role+'_role']||e.dataset.role});
  {const b=document.querySelector('.lan'),o=l==='es'?'en':'es';b.dataset.l=o;b.lang=o;b.textContent=o==='es'?'Español':'English'}

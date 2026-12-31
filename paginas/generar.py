@@ -41,7 +41,7 @@ h1{font-weight:300;font-size:clamp(38px,6vw,64px);line-height:1.04;letter-spacin
 .rf{border-top:1px solid #dcdcd8;margin-top:48px}.rf ol{list-style:none;margin:0;padding:0}.rf li{padding:14px 0;border-bottom:1px solid #ececE8;font-size:15px;line-height:1.5}.rf li .px{display:block;margin-bottom:3px}.rf li em{font-style:normal;color:#5f646b;display:block}.rf .s{margin:0 0 10px;color:#5f646b;font-size:15px}
 .nx{display:grid;gap:0;margin-top:44px}.nx a,.ix a{display:flex;align-items:center;gap:14px;min-height:56px;border-bottom:1px solid #dcdcd8;text-decoration:none;font-size:18px}.nx a .px,.ix a .px{min-width:52px}.ix h2{margin:38px 0 4px}
 .pn{display:flex;justify-content:space-between;gap:20px;margin-top:26px;font-size:15px}.pn a{padding:12px 0}
-footer{margin-top:64px;border-top:1px solid #dcdcd8;padding:26px 0 44px;color:#5f646b;font-size:14px}footer .w{display:flex;flex-wrap:wrap;gap:8px 24px}footer a{padding:4px 0}
+footer{margin-top:48px;border-top:1px solid #dcdcd8;padding:18px 0 28px;color:#5f646b;font-size:14px;line-height:18px}footer .w{display:flex;flex-wrap:wrap;gap:0 24px}footer .w>*{padding:3px 0}footer span a{color:#0a0a0a;text-decoration:none}
 @media(min-width:820px){.top{grid-template-columns:1fr 1fr;gap:56px;align-items:center;padding-top:36px}.im{order:2}.g{grid-template-columns:1fr 1fr}.ix{display:grid;grid-template-columns:1fr 1fr;gap:0 56px}}"""
 LOGO = '<svg viewBox="0 0 100 140" aria-hidden="true"><g transform="translate(0 20)" font-family="RF" fill="currentColor" font-size="45"><text x="9.35" y="44">M</text><text x="53.75" y="44">T</text><text x="9.35" y="88.4">C</text></g></svg>'
 def marco(l, titulo, desc, ruta, alt, img, cuerpo, ld, color='#0a0a0a', tipo='article'):
@@ -70,7 +70,7 @@ def marco(l, titulo, desc, ruta, alt, img, cuerpo, ld, color='#0a0a0a', tipo='ar
 <meta name="theme-color" content="#FFFFFF">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="96x96" href="/icons/favicon-96.png">
-<link rel="stylesheet" href="/paginas.css">
+<link rel="stylesheet" href="/paginas.css?v=2">
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False).replace('</', '<\\/')}</script>
 </head>
 <body style="--c:{color}">
@@ -78,7 +78,7 @@ def marco(l, titulo, desc, ruta, alt, img, cuerpo, ld, color='#0a0a0a', tipo='ar
 <main class="w">
 {cuerpo}
 </main>
-<footer><div class="w"><span>Megatrends Cards · Albus Studio · CC BY 4.0</span><a href="/{l}/">{TX[l]['all']}</a><a href="/#privacidad">{TX[l]['priv']}</a></div></footer>
+<footer><div class="w"><span>Megatrends Cards · <a href="https://albusstudio.com/" target="_blank" rel="noopener">Albus Studio</a> · CC BY 4.0</span><a href="/{l}/">{TX[l]['all']}</a><a href="/#privacidad">{TX[l]['priv']}</a></div></footer>
 <script>(function(){{var h=/^#escucha(-\\d+)?$/.exec(location.hash),m=/\\/(mt\\d\\d)-/.exec(location.pathname);if(h&&m){{try{{localStorage.setItem('ma-lang','{l}')}}catch(x){{}}location.replace('/#escucha-'+m[1]+(h[1]||''))}}}})()</script>
 <script>document.addEventListener('click',function(e){{if(e.target.closest('a[href^="/#"],a.lg'))try{{localStorage.setItem('ma-lang','{l}')}}catch(x){{}}}})</script>
 <script src="/cuenta.js?v=2" defer></script>

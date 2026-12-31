@@ -7,6 +7,14 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ---
 
+## 31-12-2026 · footer más junto y enlaces a Albus Studio
+
+- `diseño` Los renglones del footer van más juntos en todo el sitio: en el teléfono pasan de 32 a 24 px. También en las páginas fijas y en `/fuentes/`.
+- `diseño` «Albus Studio» enlaza a albusstudio.com en el footer, el menú, Acerca, Métodos, las referencias, las 62 páginas fijas y `/fuentes/`. Sin subrayado, en un tono más oscuro (blanco sobre fondo negro).
+- `diseño` La cápsula de idioma queda separada del enlace de arriba.
+- `texto` El footer decía Albus Studio dos veces; ahora dice «© 2026 · Un proyecto de Albus Studio».
+- `código` `paginas.css` pasa a `?v=2`.
+
 ## 30-12-2026 (noche) · MT20, «La imagen», portadas centradas, pantalla bloqueada y player
 
 - `texto` MT20 pasa a llamarse «El ser humano y el espacio» en español, para decir lo mismo que en inglés. Cambia en el sitio, la página fija, el PDF, la imagen para compartir y los datos abiertos. La dirección de la página no cambia. El audio conserva el título anterior hasta que se vuelva a grabar.
