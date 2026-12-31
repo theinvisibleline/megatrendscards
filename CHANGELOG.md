@@ -7,6 +7,12 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ---
 
+## 31-12-2026 (tarde) · la conclusión en la ficha de cada país
+
+- `text` `design` Cada país abre con una frase grande que dice en qué se distingue del resto del mundo y un párrafo con sus cifras y lo que más cambió desde 2000, en español e inglés.
+- `code` El texto se calcula en el navegador con los mismos datos de las filas; no hay textos por país que mantener. Con menos de 6 datos (14 territorios), dice que son muy pocos para concluir.
+- `data` El dato de guerra lleva su año y dice que cuenta civiles y combatientes. En Israel aclara que incluye Gaza, y en Palestina, que la fuente cuenta esas muertes en la cifra de Israel. Los hogares de una persona no se usan si su último dato es anterior a 2016.
+
 ## 31-12-2026 (tarde) · el texto con que sale en Google y al compartir
 
 - `texto` Título y descripción nuevos para buscadores y enlaces compartidos, en español e inglés: «Megatrends Cards: el mundo que viene, en 30 cartas».
