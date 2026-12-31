@@ -143,7 +143,7 @@ def main():
         lista = ''.join(f'<section><h2 class="k" style="--c:{v[0]["d"]["col"]}"><i></i>{e(v[0]["cln"])}</h2><div class="nx" style="margin-top:0;align-content:start">' + ''.join(f'<a href="{RUTA[l][y["id"]]}"><span class="px">{y["id"]}</span>{e(y["d"]["title"])}</a>' for y in v) + '</div></section>' for _, v in sorted(cl.items()))
         c = f'<h1 style="margin-top:36px">{t["ix_t"]}</h1><p class="def">{t["ix_d"]}</p><div class="bt"><a href="/">{t["home"]}</a></div><div class="ix">{lista}</div>'
         ld = {'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': t['ix_t'], 'description': t['ix_d'], 'inLanguage': l, 'url': f'{B}/{l}/', 'mainEntity': {'@type': 'ItemList', 'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'name': x['d']['title'], 'url': B + RUTA[l][x['id']]} for i, x in enumerate(L)]}}
-        (S / l).mkdir(exist_ok=True); (S / l / 'index.html').write_text(marco(l, t['ix_t'] + ' | Megatrends Cards', t['ix_d'], f'/{l}/', {'es': '/es/', 'en': '/en/'}, '/icons/og-image.jpg', c, ld, tipo='website'))
+        (S / l).mkdir(exist_ok=True); (S / l / 'index.html').write_text(marco(l, t['ix_t'] + ' | Megatrends Cards', t['ix_d'], f'/{l}/', {'es': '/es/', 'en': '/en/'}, '/icons/og-image' + ('-en' if l == 'en' else '') + '.jpg?v=2', c, ld, tipo='website'))
     # mapa del sitio
     u = [('/', None, '/icons/og-image.jpg'), ('/fuentes/', None, None)] + [(f'/{l}/', {'es': '/es/', 'en': '/en/'}, None) for l in ('es', 'en')]
     u += [(RUTA[l][x['id']], {k: RUTA[k][x['id']] for k in RUTA}, f"/img/f/{x['id'].lower()}.jpg") for l in ('es', 'en') for x in D[l]]

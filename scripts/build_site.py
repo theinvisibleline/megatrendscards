@@ -284,7 +284,7 @@ def build_html(clusters, mts):
 <meta property="og:title" content="Megatrends Cards · Fuentes">
 <meta property="og:description" content="{DESC}">
 <meta property="og:url" content="https://megatrends.cards/fuentes/">
-<meta property="og:image" content="https://megatrends.cards/icons/og-image.jpg">
+<meta property="og:image" content="https://megatrends.cards/icons/og-image.jpg?v=2">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#ECECEC">
 <link rel="icon" href="/favicon.ico" sizes="any">

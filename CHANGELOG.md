@@ -7,6 +7,10 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ---
 
+## 30-12-2026 (noche) · imagen nueva al compartir la portada
+
+- `diseño` Al compartir megatrends.cards sale «El 30»: un 30 enorme con la carta MT07 delante, en lugar del sello sobre fondo negro. `/en/` tiene su versión en inglés. La imagen anterior queda en `archivo/og/`.
+
 ## 30-12-2026 (noche) · contador: origen en las lecturas
 
 - `código` El contador guarda ahora de qué enlace o sitio llega también cada lectura, no solo cada visita. Siguen siendo sumas por día, sin identificadores. Cambia `contador/worker.js`; el sitio no cambia.
