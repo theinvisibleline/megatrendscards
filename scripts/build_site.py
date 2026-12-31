@@ -175,14 +175,14 @@ I18N = {
            "indicator": "Indicator", "limitation": "Limitation", "data": "Data", "evidence": "Evidence", "updates": "Data updates",
            "world": "World series", "country": "Country map", "secondary": "Secondary layer", "direct": "direct", "proxy": "approximation",
            "pending": "DOI not yet verified", "card_file": "Card text", "sources_file": "Sources file",
-           "back": "← Back to the cards", "data_role": "Data", "measurement_role": "Measurement", "debate_role": "Debate", "scenario_role": "Scenario",
+           "nrefs": "references", "back": "← Back to the cards", "data_role": "Data", "measurement_role": "Measurement", "debate_role": "Debate", "scenario_role": "Scenario",
            "roles": "Data quantifies the trend · Measurement defines or assesses the indicator · Debate questions its validity · Scenario is a conditional projection, not a forecast.",
            "verified": "✓ DOI checked against Crossref", "license": "Open data under CC BY 4.0. Credit: “Megatrends Cards · <a href='https://albusstudio.com/' target='_blank' rel='noopener'>Albus Studio</a>”.", "updated": "Updated", "all": "All"},
     "es": {"title": "Megatrends Cards · Fuentes", "lead": "Cada cifra de las cartas y de dónde sale. 30 megatendencias en 6 clústeres, con sus indicadores, series de datos y la investigación que las respalda.",
            "indicator": "Indicador", "limitation": "Limitación", "data": "Datos", "evidence": "Evidencia", "updates": "Actualizaciones de datos",
            "world": "Serie mundial", "country": "Mapa por país", "secondary": "Capa secundaria", "direct": "directa", "proxy": "aproximación",
            "pending": "DOI aún sin verificar", "card_file": "Texto de la carta", "sources_file": "Archivo de fuentes",
-           "back": "← Volver a las cartas", "data_role": "Dato", "measurement_role": "Medición", "debate_role": "Debate", "scenario_role": "Escenario",
+           "nrefs": "referencias", "back": "← Volver a las cartas", "data_role": "Dato", "measurement_role": "Medición", "debate_role": "Debate", "scenario_role": "Escenario",
            "roles": "Dato cuantifica la tendencia · Medición define o evalúa el indicador · Debate discute su validez · Escenario es una proyección condicional, no un pronóstico.",
            "verified": "✓ DOI comprobado en Crossref", "license": "Datos abiertos bajo CC BY 4.0. Crédito: «Megatrends Cards · <a href='https://albusstudio.com/' target='_blank' rel='noopener'>Albus Studio</a>».", "updated": "Actualizado", "all": "Todos"},
 }
@@ -295,7 +295,7 @@ def build_html(clusters, mts):
 <div class="wrap"><a class="back" href="/" data-i18n="back"></a>
 <h1 data-i18n="title"></h1>
 <p class="lead" data-i18n="lead"></p>
-<p class="meta">30 · 6 · {nrefs} refs · <span data-i18n="verified"></span>: {nver}/{nrefs} · <span data-i18n="updated"></span> {today} · <a href="{REPO_URL}">GitHub</a> · <a href="megatrends.json">JSON</a></p>
+<p class="meta">{nrefs} <span data-i18n="nrefs"></span> · <span data-i18n="verified"></span>: {nver}/{nrefs} · <span data-i18n="updated"></span> {today} · <a href="{REPO_URL}">GitHub</a> · <a href="megatrends.json">JSON</a></p>
 <p class="meta" data-i18n="roles"></p>
 <nav class="cl">{nav}</nav>
 {"".join(secs)}

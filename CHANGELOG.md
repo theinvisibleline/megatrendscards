@@ -7,6 +7,16 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ---
 
+## 31-12-2026 (tarde) · segunda tanda de la revisión web
+
+- `diseño` En las fichas, las cifras de la gráfica «Por país» van encima y ya no tapan la línea. Las pestañas llegan al título de su sección, y elegir otro país no recarga la ficha.
+- `datos` El cuadro de Resumen dice los años reales del cambio (en Migración, 9) y «Sin datos suficientes» donde antes solo había una raya. La línea «Fuente» separa la de la cifra principal y la del mapa.
+- `diseño` La barra de Inicio nombra un clúster solo en Pila, y en «Ver todas» los botones se ven sobre las cartas blancas.
+- `código` Inteligencia artificial no muestra la pestaña «Por país», porque no tiene datos por país. La gráfica se redibuja al girar el teléfono, y su eje no baja de cero cuando el dato no puede.
+- `diseño` En Acerca, la imagen del video es un cuadro del propio video, y «Más allá del dato» llega a su pestaña.
+- `texto` En inglés, los puestos se escriben «#3» y el signo de porcentaje va pegado. La lista del player dice «En pausa» cuando está en pausa.
+- `hotfix` La página de error en español ya no muestra botones en inglés, el buscador no parte los nombres de las páginas, y en MT Mixer el periodo dice sus años reales. `mp` pasa a `?v=11`.
+
 ## 31-12-2026 (tarde) · primera tanda de la revisión web
 
 - `diseño` En Clústeres, el menú y el logo pasan a blanco mientras están sobre el panel negro. Antes no se veían.
