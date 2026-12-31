@@ -7,6 +7,10 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ---
 
+## 31-12-2026 (tarde) · la barra de filtros ya no tapa el footer
+
+- `diseño` En Inicio, en las vistas Tablero y Todas, la barra de filtros tapaba «Las 30 megatendencias» al llegar al final de la página, y en el teléfono también el idioma y «Volver arriba». El footer deja ahora libre el alto de la barra. Pila y Fila no cambian, ni las pantallas de más de 1180 px.
+
 ## 31-12-2026 (mediodía) · Actividades, con lista de correos
 
 - `diseño` La pestaña «Juega» del menú pasa a «Actividades» y anuncia que se publicarán a lo largo de 2027, con un campo para suscribirse. MT Mixer, Una vida en 2035 y MT Quiz siguen en el footer y en el buscador.
