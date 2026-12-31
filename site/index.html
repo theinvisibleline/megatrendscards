@@ -23,7 +23,7 @@ html[data-theme=dia]{color-scheme:light}html[data-theme=noche]{color-scheme:dark
 
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" id="mtc-tc" content="#0A0A0A">
-<link rel="preload" href="data.json?v=7" as="fetch" crossorigin="anonymous">
+<link rel="preload" href="data.json?v=8" as="fetch" crossorigin="anonymous">
 <title>Megatrends Cards: el mundo que viene, en 30 cartas</title>
 <meta name="description" content="30 megatendencias, del envejecimiento a la IA, con datos y fuentes. Y actividades para explorarlas en tu empresa, en la universidad o por tu cuenta.">
 <link rel="canonical" href="https://megatrends.cards/">
@@ -5331,7 +5331,7 @@ let fid='MT01',frange=25,fcmp='CHN',ford=1;
 let mix=['MT01','MT11','MT24'],mixHz=2035,scn=null,scnKey='',busy=false,sampleNS;
 let game={place:PLACES[0],who:WHOS[0],hz:2035,cards:[],w:null,story:''};
 
-const loadD=n=>fetch('data.json?v=7'+(n?'&r=1':'')).then(r=>{if(!r.ok)throw new Error('data.json');return r.json()}).catch(e=>{if(n)throw e;return new Promise(z=>setTimeout(z,600)).then(()=>loadD(1))});
+const loadD=n=>fetch('data.json?v=8'+(n?'&r=1':'')).then(r=>{if(!r.ok)throw new Error('data.json');return r.json()}).catch(e=>{if(n)throw e;return new Promise(z=>setTimeout(z,600)).then(()=>loadD(1))});
 loadD(0).then(d=>{D=d;init()},()=>window.__mtcFail());
 
 function init(){
@@ -5424,15 +5424,17 @@ function sparkPath(s,w,h,pad=3){const pts=s.map((v,k)=>[k,v]).filter(p=>p[1]!=nu
 const OWNW=new Set(['solo','debt','top10','trust']),noW=l=>OWNW.has(l.id);
 /* Capas cuya cifra mundial es la suma de los países: se dice «total mundial», sin raya ni conteo por encima o por debajo (31-12-2026) */
 const SUMW=new Set(['btl','launch']);
-/* un dato mayor que cero que al redondear sale «0,0» se escribe «menos de 0,1»; un cero real sigue siendo cero (31-12-2026) */
-const isLt=(l,v)=>v>0&&l.dec>0&&v<.5*10**-l.dec,fmtV=(l,v)=>isLt(l,v)?`${L2('menos de','less than')} ${fmt(10**-l.dec,l.dec)}`:fmt(v,l.dec),fmtH=(l,v)=>isLt(l,v)?`<small class="lt">${L2('menos de','less than')}</small>${fmt(10**-l.dec,l.dec)}`:fmt(v,l.dec);
+/* un dato mayor que cero que al redondear sale «0,0» se escribe «menos de 0,1», y «0 %», «menos de 1 %»; uno negativo que sale «−0,0», «casi 0»; un cero real sigue siendo cero (31-12-2026) */
+const isLt=(l,v)=>v>0&&(l.dec>0||PCT(l))&&v<.5*10**-l.dec,isNz=(l,v)=>(v<0||Object.is(v,-0))&&v>-.5*10**-l.dec,fmtV=(l,v)=>isLt(l,v)?`${L2('menos de','less than')} ${fmt(10**-l.dec,l.dec)}`:isNz(l,v)?L2('casi 0','almost 0'):fmt(v,l.dec),fmtH=(l,v)=>isLt(l,v)?`<small class="lt">${L2('menos de','less than')}</small>${fmt(10**-l.dec,l.dec)}`:fmtV(l,v);
 /* nombre del dato en un país: la fuente suma Gaza en la cifra de Israel */
 const lnC=(l,i)=>l.id==='btl'&&i==='ISR'?`${l.n}; ${L2('incluye la guerra en Gaza','includes the war in Gaza')}`:l.n;
 /* el total, del mismo año que el dato de los países; si la capa aún no lo trae, el de la carta */
 const twOf=l=>{const k=l.yr-2000,v=l.s[k]??((WSX[l.mt.id]||{}).v||[])[k];return v!=null?{v,y:l.yr}:worldNow(l)};
 const mwS=(l,c)=>c.w?`${L2('Mundo','World')} ${fmt(c.w.v,l.dec)}`:c.tw?`${L2('Total mundial','World total')} ${fmt(c.tw.v,l.dec)}`:'';
 const mwTx=(l,c)=>c.w||c.tw?`${mwS(l,c)} · ${(c.w||c.tw).y}`:L2('Sin cifra mundial','No world figure'),mwTk=c=>c.w?`<em style="left:${(c.wp*100).toFixed(1)}%"></em>`:'';
-function worldNow(l,back=10){const s=l.s;let k=s.length-1;while(s[k]==null)k--;let j=Math.max(0,k-back);while(j<k&&s[j]==null)j++;if(j===k)j=k-back;return{v:s[k],y:2000+k,d:s[j]!=null?s[k]-s[j]:null,pct:s[j]?(s[k]/s[j]-1)*100:null,y0:2000+j}}
+/* serie mundial: la de objetos lanzados llega a 2025, como sus países */
+const sOf=l=>l.id==='launch'&&WSX.MT20?WSX.MT20.v:l.s;
+function worldNow(l,back=10){const s=sOf(l);let k=s.length-1;while(s[k]==null)k--;let j=Math.max(0,k-back);while(j<k&&s[j]==null)j++;if(j===k)j=k-back;return{v:s[k],y:2000+k,d:s[j]!=null?s[k]-s[j]:null,pct:s[j]?(s[k]/s[j]-1)*100:null,y0:2000+j}}
 const deltaHTML=(l,w)=>w.d==null?'':`<span class="${w.d>=0?'up':'dn'}">${w.d>=0?'▲':'▼'} ${fmt(Math.abs(w.d),l.dec)}${PCT(l)?(fmt(Math.abs(w.d),l.dec)==='1'?' pt':' pts'):''}${w.pct!=null&&l.id!=='pop'&&!PCT(l)?` (${w.pct>=0?'+':''}${fmt(w.pct,1)}${LANG==='en'?'%':' %'})`:''}</span> <span class="lbl">desde ${w.y0}</span>`;
 
 const TZC=window.__MAC.TZC;
@@ -5454,7 +5456,7 @@ function cRow(l,i,wide){const m=l.mt,c=cStat(l,i),fw=w=>`${fmt(w,l.dec)}${PCT(l)
   const head=`<span class="nm">${mtn(m.id,26)}${icon(m.id,22)}<span><b>${esc(m.n)}</b><small>${esc(lnC(l,i))}</small></span></span>`;
   if(!c)return `<a class="crow" href="#ficha-${m.id.toLowerCase()}">${head}<span class="val"><span class="w">sin dato</span></span></a>`;
   const up=c.w&&c.v>c.w.v,same=c.w&&Math.abs(c.v-c.w.v)<=Math.abs(c.w.v)*.03;
-  return `<a class="crow" href="#ficha-${m.id.toLowerCase()}" data-cmp="${i}" style="--c:${l.c}">${head}<span class="val"><span class="big">${isLt(l,c.v)?fmtV(l,c.v):bigNum(c.v,l.dec)}</span><span class="u">${esc(unitOf(l))}</span><span class="w">${mwTx(l,c)}</span></span>
+  return `<a class="crow" href="#ficha-${m.id.toLowerCase()}" data-cmp="${i}" style="--c:${l.c}">${head}<span class="val"><span class="big">${isLt(l,c.v)||isNz(l,c.v)?fmtV(l,c.v):bigNum(c.v,l.dec)}</span><span class="u">${esc(unitOf(l))}</span><span class="w">${mwTx(l,c)}</span></span>
     <span class="pos"><span class="tr">${mwTk(c)}<i style="left:${(c.p*100).toFixed(1)}%"></i></span><span><b>${c.rk}.º</b> de ${c.n}</span></span>
     <span class="cread">${!c.w?'':(same?'Casi igual que el promedio mundial':up?'Por encima del promedio mundial':'Por debajo del promedio mundial')+' · '}${c.t} de los países</span>${wide?cSpark(l,c):''}</a>`}
 function renderPais(){if(!D)return;const el=$('pais-home')||document.createElement('div');
@@ -5543,7 +5545,7 @@ let carHome=null,carPage=null,sphere=null,mtView='list',mtCl='',mtQ='';
 const normQ=t=>t.toLowerCase().normalize('NFD').replace(/\p{M}/gu,'');
 
 function barsOf(l,n){if(!l||noW(l))return Array.from({length:n},(_,k)=>.35+.25*Math.sin(k*1.3)**2);const s=l.s,out=[];for(let k=0;k<n;k++){const j=Math.round(k*(s.length-1)/(n-1));let v=s[j];let jj=j;while(v==null&&jj>0)v=s[--jj];out.push(v)}const mn=Math.min(...out),mx=Math.max(...out);return out.map(v=>.14+.86*(v-mn)/(mx-mn||1))}
-function worldLast(l){const s=l.s;let j=s.length-1;while(s[j]==null)j--;let i=0;while(s[i]==null)i++;return{v:s[j],y:2000+j,d:s[j]-s[i],y0:2000+i}}
+function worldLast(l){const s=sOf(l);let j=s.length-1;while(s[j]==null)j--;let i=0;while(s[i]==null)i++;return{v:s[j],y:2000+j,d:s[j]-s[i],y0:2000+i}}
 function mtCard(m){const l=m.layer&&byId&&byId[m.layer],bs=barsOf(l,12);let f;
   if(l&&!noW(l)){const w=worldLast(l);f=`<span><small>Mundo ${w.y}</small><b>${fmt(w.v,l.dec)}<span>${esc(unitOf(l))}</span></b></span><span class="d">${w.d>=0?'+':'−'}${fmt(Math.abs(w.d),l.dec)} <br><span style="opacity:.6;font-weight:400">desde ${w.y0}</span></span>`}
   else f=`<span style="min-width:0"><small>Indicador · por conectar</small><span class="t">${esc(m.ind)}</span></span>`;
@@ -5664,7 +5666,7 @@ function renderFicha(solo){
   $('f-datawrap').hidden=!l;$('f-nodata').hidden=!!l||mom(m).real;$('f-crossbox').hidden=!l;
   $('f-drv').innerHTML=relRows(driversOf(m.id),'d');$('f-wc').innerHTML=relRows(wcsOf(m.id),'w');renderSources(m);try{renderEvLine(m)}catch(e){}renderCover(m);{setTimeout(()=>{mpPinta()},0);setTimeout(()=>mpCarga().catch(()=>{}),1200);document.querySelectorAll('.fshr-row').forEach(x=>x.remove());const fc=$('f-cover'),dk=$('v-ficha').classList.contains('v-deck');if(fc&&dk)fc.insertAdjacentHTML('afterend',`<div class="wrap fshr-row">${mpRow(m)}<button type="button" class="fshr" data-share="${m.id}" aria-label="${L2('Compartir','Share')} ${esc(m.n)}">${shrIco()}<span>${L2('Compartir','Share')}</span></button></div>`);else if(fc&&!fc.querySelector('.fshr'))fc.insertAdjacentHTML('beforeend',`<button type="button" class="fshr" data-share="${m.id}" aria-label="${L2('Compartir','Share')} ${esc(m.n)}">${shrIco()}<span>${L2('Compartir','Share')}</span></button>`)}renderDeep(m);$('f-sty').innerHTML=(STORY_IMG[m.id]?`<button type="button" class="sty-btn" data-story="${m.id}"><i>▶</i>${L2('Ver en historia','Watch as a story')}</button>`:'');
   if(!l){$('f-nodata').innerHTML=`<div class="lbl">${L2('Indicador','Indicator')}</div><b>${esc(T(m.ind))}</b><div class="lbl">${L2('Fuente','Source')}: ${esc(T(m.src))}</div>`;$('f-src').textContent='';return}}
-  const own=noW(l),fc0=own?fOwn(l):null,w=own?(fc0?worldNow({s:D.ts[l.id][fc0]},frange===10?10:24):null):worldNow(l,frange===10?10:24);
+  const own=noW(l),fc0=own?fOwn(l):null,w=own?(fc0?worldNow({s:D.ts[l.id][fc0]},frange===10?10:24):null):worldNow(l,frange===10?10:sOf(l).length-1);
   $('f-ind').textContent=own?`${l.n}${fc0?` · ${N[fc0]} ${w.y}`:''}`:`${l.n} · ${l.id==='btl'?L2('total mundial','world total'):l.id==='oda'?L2('total de los donantes del CAD','total of DAC donors'):m.id==='MT20'?L2('total mundial','world total'):L2('promedio mundial','world average')} ${w.y}`;
   $('f-val').innerHTML=w?`${bigNum(w.v,l.dec)}<span class="u">${esc(unitOf(l))}</span>`:'';$('f-delta').innerHTML=w?deltaHTML(l,w):'';{const cl=document.querySelector('#f-datawrap .cmp>.lbl');if(cl)cl.textContent=own?L2('País','Country'):L2('Comparar con','Compare with')}
   $('f-approx').textContent=[own?L2('No mostramos una cifra mundial: la fuente no da una comparable y no calculamos promedios propios.','We show no world figure: the source gives no comparable one and we do not compute averages of our own.'):'',covNote(l),l.direct||['MT12','MT18','MT19'].includes(m.id)?'':L2(`El mapa muestra otra medida: ${l.n}.`,`The map shows a different measure: ${l.n}.`),dosCif(m,l,w)].filter(Boolean).join(' ');
@@ -5684,9 +5686,9 @@ function renderFicha(solo){
 function fOwn(l){const ts=D.ts[l.id]||{},ok=i=>i&&ts[i]&&ts[i].some(v=>v!=null);return [fcmp,myc,...QUICK,...Object.keys(ts)].find(ok)||''}
 function drawChart(){
   const l=byId[MT[fid].layer],svg=$('f-svg'),W=svg.clientWidth||320,H=240,pt=16,pb=24;
-  const y0=frange===10?14:0,yrs=[...Array(25-y0)].map((_,k)=>2000+y0+k);
+  const xt=l.id==='launch'?sOf(l).length-25:0,cs=i=>xt?[...D.ts[l.id][i],l.v[i]??null]:D.ts[l.id][i],y0=frange===10?14+xt:0,yrs=[...Array(25+xt-y0)].map((_,k)=>2000+y0+k);
   const own=noW(l),fc0=own?fOwn(l):'';if(own&&(!fc0||!D.ts[l.id][fc0].slice(y0).some(v=>v!=null))){svg.innerHTML='';svg.onpointermove=svg.onpointerdown=svg.onpointerleave=null;$('f-tip').style.opacity=0;return}
-  const S=own?[{v:D.ts[l.id][fc0].slice(y0),c:l.c,n:N[fc0]}]:[{v:l.s.slice(y0),c:l.c,n:'Mundo'}];if(!own&&fcmp&&D.ts[l.id][fcmp])S.push({v:D.ts[l.id][fcmp].slice(y0),c:(__TC("#9AA1AB")),n:N[fcmp]});
+  const S=own?[{v:D.ts[l.id][fc0].slice(y0),c:l.c,n:N[fc0]}]:[{v:sOf(l).slice(y0),c:l.c,n:'Mundo'}];if(!own&&fcmp&&D.ts[l.id][fcmp])S.push({v:cs(fcmp).slice(y0),c:(__TC("#9AA1AB")),n:N[fcmp]});
   const all=S.flatMap(s=>s.v).filter(v=>v!=null),mn=Math.min(...all),mx=Math.max(...all),pad=(mx-mn)*.12||1;
   const lo=mn>=0?Math.max(0,mn-pad):mn-pad,X=k=>8+k/(yrs.length-1)*(W-16),Y=v=>pt+(1-(v-lo)/((mx+pad)-lo))*(H-pt-pb);
   let g='';for(let k=0;k<4;k++){const yy=pt+k*(H-pt-pb)/3;g+=`<line x1="0" x2="${W}" y1="${yy}" y2="${yy}" stroke="${__TC("#16191F")}" stroke-dasharray="2 4"/>`}
@@ -5907,16 +5909,19 @@ async function shDrawC(m,f){const[,W,H]=f,cv=document.createElement('canvas');cv
     for(const[k,c]of Object.entries(WORLD.c)){const p=new Path2D(c.d);x.fillStyle=k===i?'black':'#'+'DCDCD8';x.fill(p);x.strokeStyle='white';x.stroke(p)}x.restore()}
   x.restore();
   const s1=tall?1:sq?.78:.62,tx=tall?cx+56:cx+mw+(sq?44:40),tw=tall?cw-112:cw-mw-(sq?88:80);let ty=tall?cy+mh+84:cy+(sq?72:56);
-  x.font=`400 ${Math.round(26*s1)}px "MA Geist Pixel","MA Geist Mono",monospace`;x.fillStyle='dimgray';x.fillText(l?`MT${l.mt.id.slice(2)} · ${l.mt.n}`.toUpperCase():L2('FICHA DE PAÍS','COUNTRY CARD'),tx,ty);
+  /* nada pasa de tw: primero se parte la línea; si no basta, baja la letra */
+  const wrp=(a,w=tw)=>{const o=[];for(const s of a){let ln='';for(const p of s.split(' ')){const q=ln?ln+' '+p:p;if(ln&&x.measureText(q).width>w){o.push(ln);ln=p}else ln=q}o.push(ln)}return o},shk=(s,z,f,w=tw)=>{for(;z>12;z--){x.font=f(z);if(x.measureText(s).width<=w)break}};
+  {const kt=l?`MT${l.mt.id.slice(2)} · ${l.mt.n}`.toUpperCase():L2('FICHA DE PAÍS','COUNTRY CARD');shk(kt,Math.round(26*s1),z=>`400 ${z}px "MA Geist Pixel","MA Geist Mono",monospace`)}x.fillStyle='dimgray';x.fillText(l?`MT${l.mt.id.slice(2)} · ${l.mt.n}`.toUpperCase():L2('FICHA DE PAÍS','COUNTRY CARD'),tx,ty);
   ty+=Math.round(96*s1);let fz=Math.round(96*s1);for(;;){x.font=`500 ${fz}px "MA Card","MA Geist",sans-serif`;if(x.measureText(N[i]).width<=tw-(fl?fz*1.5:0)||fz<26)break;fz-=2}
-  let nx=tx;if(fl){const fh=Math.round(fz*.7),fw=fh*4/3;x.drawImage(fl,tx,ty-fh*.92,fw,fh);x.strokeStyle='#'+'DDDDDD';x.lineWidth=1;x.strokeRect(tx,ty-fh*.92,fw,fh);nx=tx+fw+Math.round(fz*.28)}x.fillStyle='black';x.fillText(N[i],nx,ty);
-  if(l){const c=cStat(l,i);ty+=Math.round(150*s1);x.font=`500 ${Math.round(140*s1)}px "MA Card","MA Geist",sans-serif`;const lt=isLt(l,c.v),vs=lt?fmt(10**-l.dec,l.dec):fmt(c.v,l.dec);if(lt){const bf=x.font;x.font=`400 ${Math.round(34*s1)}px "MA Geist",sans-serif`;x.fillStyle='dimgray';x.fillText(L2('menos de','less than'),tx,ty-Math.round(84*s1));x.font=bf;x.fillStyle='black';ty+=Math.round(36*s1)}x.fillText(vs,tx,ty);const vw=x.measureText(vs).width;x.font=`400 ${Math.round(34*s1)}px "MA Geist",sans-serif`;x.fillStyle='dimgray';x.fillText(unitOf(l)||'',tx+vw+12,ty);
-    ty+=Math.round(56*s1);if(c.tw){const un=`${lnC(l,i)} · ${mwS(l,c)}`,ls=[];if(x.measureText(un).width<=tw)ls.push(un);else for(const s of[lnC(l,i),mwS(l,c)]){let ln='';s.split(' ').forEach(p=>{const q=ln?ln+' '+p:p;if(ln&&x.measureText(q).width>tw){ls.push(ln);ln=p}else ln=q});ls.push(ln)}ls.forEach((s,k)=>{if(k)ty+=Math.round(44*s1);x.fillText(s,tx,ty)})}else x.fillText(c.w?`${l.n} · ${mwS(l,c)}`:l.n,tx,ty);
+  let nl=[N[i]];if(x.measureText(N[i]).width>tw-(fl?fz*1.5:0))for(fz=Math.round(60*s1);fz>20;fz-=2){x.font=`500 ${fz}px "MA Card","MA Geist",sans-serif`;nl=wrp([N[i]],tw-(fl?fz*1.5:0));if(nl.length<3&&nl.every(q=>x.measureText(q).width<=tw-(fl?fz*1.5:0)))break}
+  let nx=tx;if(fl){const fh=Math.round(fz*.7),fw=fh*4/3;x.drawImage(fl,tx,ty-fh*.92,fw,fh);x.strokeStyle='#'+'DDDDDD';x.lineWidth=1;x.strokeRect(tx,ty-fh*.92,fw,fh);nx=tx+fw+Math.round(fz*.28)}x.fillStyle='black';nl.forEach((q,k)=>{if(k)ty+=Math.round(fz*1.15);x.fillText(q,nx,ty)});
+  if(l){const c=cStat(l,i);ty+=Math.round(150*s1);const lt=isLt(l,c.v),vs=lt?fmt(10**-l.dec,l.dec):fmtV(l,c.v);x.font=`400 ${Math.round(34*s1)}px "MA Geist",sans-serif`;const uw=x.measureText(unitOf(l)||'').width+12;shk(vs,Math.round(140*s1),z=>`500 ${z}px "MA Card","MA Geist",sans-serif`,tw-uw);if(lt){const bf=x.font;x.font=`400 ${Math.round(34*s1)}px "MA Geist",sans-serif`;x.fillStyle='dimgray';x.fillText(L2('menos de','less than'),tx,ty-Math.round(84*s1));x.font=bf;x.fillStyle='black';ty+=Math.round(36*s1)}x.fillText(vs,tx,ty);const vw=x.measureText(vs).width;x.font=`400 ${Math.round(34*s1)}px "MA Geist",sans-serif`;x.fillStyle='dimgray';x.fillText(unitOf(l)||'',tx+vw+12,ty);
+    ty+=Math.round(56*s1);{const mw=mwS(l,c),un=mw?`${lnC(l,i)} · ${mw}`:lnC(l,i);(x.measureText(un).width<=tw?[un]:wrp([lnC(l,i),mw].filter(Boolean))).forEach((s,k)=>{if(k)ty+=Math.round(44*s1);x.fillText(s,tx,ty)})}
     ty+=Math.round(70*s1);const bh=Math.round(12*s1);rr(x,tx,ty,tw,bh,bh/2);x.fillStyle='#'+'E6E6E3';x.fill();if(c.w){x.fillStyle='dimgray';x.fillRect(tx+tw*c.wp-2,ty-8,4,bh+16)}x.fillStyle=cc;x.beginPath();x.arc(tx+tw*c.p,ty+bh/2,Math.round(16*s1),0,7);x.fill();
     ty+=Math.round(64*s1);x.fillStyle='black';x.font=`500 ${Math.round(30*s1)}px "MA Geist",sans-serif`;x.fillText(`${ORD(c.rk)} ${L2('de','of')} ${c.n} ${L2('países','countries')}`,tx,ty)}
   else{const t=pvTraits(i);ty+=Math.round(40*s1);x.font=`400 ${Math.round(26*s1)}px "MA Geist Pixel","MA Geist Mono",monospace`;x.fillStyle='dimgray';ty+=Math.round(34*s1);x.fillText(L2('LO QUE MÁS LO DISTINGUE','WHAT SETS IT APART'),tx,ty);
     t.forEach(o=>{ty+=Math.round((tall?132:84)*s1);x.fillStyle=o.l.c;x.beginPath();x.arc(tx+Math.round(10*s1),ty-Math.round(14*s1),Math.round(10*s1),0,7);x.fill();x.fillStyle='black';x.font=`500 ${Math.round(38*s1)}px "MA Card","MA Geist",sans-serif`;const vw2=x.measureText(fmtV(o.l,o.c.v)).width,room=tw-Math.round(34*s1)-vw2-Math.round(24*s1);let pz=Math.round((tall?42:38)*s1);for(;;){x.font=`500 ${pz}px "MA Geist",sans-serif`;if(x.measureText(o.ph).width<=room||pz<12)break;pz--}x.fillText(o.ph,tx+Math.round(34*s1),ty);
-      x.textAlign='right';x.font=`500 ${Math.round(38*s1)}px "MA Card","MA Geist",sans-serif`;x.fillText(fmtV(o.l,o.c.v),tx+tw,ty);x.textAlign='left';x.fillStyle='dimgray';x.font=`400 ${Math.round(24*s1)}px "MA Geist",sans-serif`;const sb=`${o.l.mt.n} · ${unitOf(o.l)||''}`,sw=o.c.w||o.c.tw?`${sb} · ${tvLc(mwS(o.l,o.c))}`:sb;x.fillText(o.c.tw&&x.measureText(sw).width>tw-Math.round(34*s1)?sb:sw,tx+Math.round(34*s1),ty+Math.round(36*s1))})}
+      x.textAlign='right';x.font=`500 ${Math.round(38*s1)}px "MA Card","MA Geist",sans-serif`;x.fillText(fmtV(o.l,o.c.v),tx+tw,ty);x.textAlign='left';x.fillStyle='dimgray';x.font=`400 ${Math.round(24*s1)}px "MA Geist",sans-serif`;const sb=`${o.l.mt.n} · ${unitOf(o.l)||''}`,sw=o.c.w||o.c.tw?`${sb} · ${tvLc(mwS(o.l,o.c))}`:sb;const sm=tw-Math.round(34*s1),sx=tx+Math.round(34*s1),no=x.measureText(sw).width>sm,wd=o.c.w||o.c.tw?tvLc(mwS(o.l,o.c)):'';if(no)shk(sb,Math.round(24*s1),z=>`400 ${z}px "MA Geist",sans-serif`,sm);x.fillText(no?sb:sw,sx,ty+Math.round(36*s1));if(no&&sq&&wd){ty+=Math.round(30*s1);x.fillText(ctCap(wd),sx,ty+Math.round(36*s1))}})}
   const fy=tall||sq?H-pad-foot/2+10:H-26,fx=tall||sq?pad+8:tx;const z=tall?64:sq?52:0;x.fillStyle='black';
   if(z){x.lineWidth=2.4;x.strokeStyle='black';rr(x,fx,fy-z*.72,z*.72,z,10);x.stroke();x.font=`500 ${Math.round(z*.3)}px "MA Geist",sans-serif`;x.fillText('MT',fx+z*.12,fy-z*.72+z*.42);x.fillText('C.',fx+z*.12,fy-z*.72+z*.82);
     x.font=`500 ${tall?34:28}px "MA Geist",sans-serif`;x.fillText('Megatrends Cards',fx+z*.72+24,fy-z*.72+z*.42);x.fillStyle='dimgray';x.font=`400 ${tall?26:22}px "MA Geist Pixel","MA Geist Mono",monospace`;x.fillText('megatrends.cards',fx+z*.72+24,fy-z*.72+z*.86)}
@@ -6017,7 +6022,7 @@ function ctText(i){const g=LANG==='en'?'en':'es',ls=MTS.map(m=>m.layer&&byId[m.l
   const s2=cc.map(c=>{const t=CT[c.l.id],o=c.o,pl=t.es[4],u=t.p?'':Array.isArray(t.u)?t.u[LANG==='en'?1:0]:(t.u||''),up=o.d>0;
     return LANG==='en'?`${t.en[3]} ${up?'rose':'fell'} from ${ctV(c.l,o.a)} to ${ctV(c.l,o.b)}${u}`:`${t.es[3]} ${pl?(up?'subieron':'bajaron'):(up?'subió':'bajó')} ${t.p?'del':'de'} ${ctV(c.l,o.a)} ${t.p?'al':'a'} ${ctV(c.l,o.b)}${u}`});
   const p=[s1.length?ctCap(ctAnd(s1))+'.':'',s2.length?L2(`Desde ${cc[0].o.y}, `,`Since ${cc[0].o.y}, `)+ctAnd(s2)+'.':''].filter(Boolean).join(' ');
-  return{n:ls.length,h,p}}
+  return{n:ls.length,h,p:LANG==='en'?p:p.replace(/\b(de|a)l menos de (?=\d)/g,'$1 menos de ').replace(/\bel menos de (?=\d)/g,'menos de ').replace(/(^|\. )El menos de (?=\d)/g,'$1Menos de ')}}
 const ctHTML=i=>{const t=ctText(i);return `<div class="pgt">${t.h?`<p class="pgt-h">${esc(t.h)}</p>`:''}<p>${esc(t.p)}</p></div>`};
 function pgSum(i){let n=0,up=0,dn=0;MTS.forEach(m=>{const l=m.layer&&byId[m.layer],c=l&&cStat(l,i);if(c){n++;if(c.w){if(c.v>c.w.v)up++;else dn++}}});return{n,up,dn}}
 function pgBody(i){const s=pgSum(i),cls=CLS.map(c=>c[0]);

@@ -7,6 +7,13 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ---
 
+## 31-12-2026 (noche) · cuatro detalles en los datos y las tarjetas
+
+- `data` Donde salía «0 %» y el dato es mayor que cero, dice «menos de 1 %»: electricidad renovable en seis países y los resúmenes de quince. Un cero real sigue en «0 %».
+- `text` El crecimiento de la población que salía «−0,0» (Rusia, Palaos y San Marino) dice «casi 0».
+- `design` En la tarjeta de compartir, ningún texto pasa del borde: las líneas largas se parten y, si no basta, baja un poco la letra. Se midieron las tarjetas de los 221 países y territorios, en los dos idiomas.
+- `data` En la carta de espacio, «Por país» llega a 2025: 4.510 objetos en total, el mismo año que las cifras de los países.
+
 ## 31-12-2026 (noche) · tres errores en los datos de los países
 
 - `text` «Muertes en combate» pasa a «Muertes por guerra, entre civiles y combatientes», porque la cifra por país cuenta a los dos. En Israel aclara que incluye la guerra en Gaza. En inglés, "War deaths, civilians and fighters combined".
