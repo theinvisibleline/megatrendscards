@@ -7,6 +7,10 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ---
 
+## 31-12-2026 (tarde) · las dos cifras de Cooperación internacional
+
+- `dato` «Por país» de Cooperación internacional dice el año y la fuente de sus dos cifras, 0,27 % y 0,34 %, como las demás cartas con dos cifras.
+
 ## 31-12-2026 (tarde) · textos de la revisión web
 
 - `texto` Frases más claras y errores corregidos en las cartas, la bienvenida, Privacidad y Métodos, en español e inglés. En español, «impulsores» e «imponderables» en todo el sitio.

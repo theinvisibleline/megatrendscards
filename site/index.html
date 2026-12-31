@@ -5640,7 +5640,7 @@ addEventListener('resize',()=>{if(!D)return;if(!$('v-capas').hidden)funnel($('fu
 /* ================= FICHA ================= */
 function relRows(list,kind){return list.map(x=>`<div class="rel"><em class="mono">${x.id}</em><span>${esc(x.n)}${x.f==='p'?'<span class="tag">propuesta</span>':''}</span>${kind==='d'?`<small>${esc(x.d)}</small>`:''}</div>`).join('')||'<div class="lbl">Ninguno en el marco.</div>'}
 /* cuando la tarjeta y «Por país» dan cifras distintas, se dice de dónde sale cada una */
-function dosCif(m,l,w){const o=mom(m);if(!o.real||!w||noW(l)||PCT(l)!==String(o.u||'').startsWith('%'))return '';const a=fmt(o.v,o.dec),b=fmt(w.v,l.dec);if(a===b||!(l.direct||['MT12','MT18','MT19'].includes(m.id)))return '';const u=PCT(l)?SPU('%')+'%':'';return L2(`La tarjeta dice ${a}${u} (${o.y}; ${T(o.src)}). Aquí, ${b}${u} (${w.y}; ${l.src}).`,`The card says ${a}${u} (${o.y}; ${T(o.src)}). Here, ${b}${u} (${w.y}; ${l.src}).`)}
+function dosCif(m,l,w){const o=mom(m),pc=x=>String(x||'').startsWith('%');if(!o.real||!w||noW(l)||pc(l.u)!==pc(o.u))return '';const a=fmt(o.v,o.dec),b=fmt(w.v,l.dec);if(a===b||!(l.direct||['MT12','MT18','MT19'].includes(m.id)))return '';const u=pc(l.u)?SPU('%')+'%':'',fu=T(o.src).split(`; ${o.y}: `).pop();return L2(`La tarjeta dice ${a}${u} (${o.y}; ${fu}). Aquí, ${b}${u} (${w.y}; ${l.src}).`,`The card says ${a}${u} (${o.y}; ${fu}). Here, ${b}${u} (${w.y}; ${l.src}).`)}
 function renderFicha(solo){
   const m=MT[fid],l=byId[m.layer];
   if(!solo){
