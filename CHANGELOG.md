@@ -7,6 +7,10 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ---
 
+## 30-12-2026 (noche) · contador: origen en las lecturas
+
+- `código` El contador guarda ahora de qué enlace o sitio llega también cada lectura, no solo cada visita. Siguen siendo sumas por día, sin identificadores. Cambia `contador/worker.js`; el sitio no cambia.
+
 ## 2026-12-30 (tarde) · Revisión completa del sitio
 
 - **Correcciones graves:** la portada recupera la baraja al volver; el aviso de bienvenida se cierra al primer toque; el panel de país y clúster ya no se sale de la pantalla; la página de fuentes muestra la cifra vigente de cada ficha; MT20 se rotula «total mundial».

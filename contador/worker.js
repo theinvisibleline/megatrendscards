@@ -45,7 +45,7 @@ export default {
         const ev = String(x[0]), det = String(x[1] ?? '');
         if (!Object.hasOwn(EV, ev) || !EV[ev].test(det) || vistos.has(ev + det)) continue;
         vistos.add(ev + det);
-        lote.push(q.bind(dia, ev, det, idioma, pais, disp, ev === 'visita' ? origen : ''));
+        lote.push(q.bind(dia, ev, det, idioma, pais, disp, ev === 'visita' || ev === 'lectura' ? origen : ''));
       }
       if (lote.length) await env.DB.batch(lote);
       // Conservación: 25 meses. Se limpia al azar en 1 de cada 50 envíos.
