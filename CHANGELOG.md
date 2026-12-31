@@ -7,6 +7,16 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ---
 
+## 30-12-2026 (noche) · MT20, «La imagen», portadas centradas, pantalla bloqueada y player
+
+- `texto` MT20 pasa a llamarse «El ser humano y el espacio» en español, para decir lo mismo que en inglés. Cambia en el sitio, la página fija, el PDF, la imagen para compartir y los datos abiertos. La dirección de la página no cambia. El audio conserva el título anterior hasta que se vuelva a grabar.
+- `texto` «La imagen», en 25 cartas en español: el rótulo sale en inglés, como está en el objeto, con la traducción entre paréntesis.
+- `diseño` Portadas de MT02, MT03, MT08, MT14, MT16 y MT24 centradas: la sombra o la etiqueta de la derecha corría el objeto hacia la izquierda. Las fotos y su tamaño no cambian.
+- `diseño` Al escuchar, la pantalla bloqueada del teléfono muestra el número de la carta sobre el degradado de su clúster (`site/mp/bloqueo/`). Solo ahí.
+- `código` `megatrends.cards/#mtc-player/30` abre siempre en pausa.
+- `texto` Player en español: MT09 y MT22 dicen «Hoy», y MT27 «ayuda de los donantes del CAD en 2025», como ya decía el inglés.
+- `audio` MT24 en español: el final suena al mismo volumen que el resto.
+
 ## 30-12-2026 (noche) · enlace directo a la lista del player
 
 - `código` `megatrends.cards/#mtc-player/30` abre el MTC Player en la lista de las 30 megatendencias. En una primera visita, la bienvenida sale al cerrar el player, no antes. `#mtc-player` y `#escucha-mtNN` no cambian.

@@ -7,7 +7,7 @@ atlas_data_es:
 not_measured_es: Contar objetos lanzados no mide valor económico ni riesgo de colisión.
 updates:
 - date: '2026-12-18'
-  text_es: 'MT20 El hombre y el espacio: capa por país y serie mundial = objetos lanzados al espacio por
+  text_es: 'MT20 El ser humano y el espacio: capa por país y serie mundial = objetos lanzados al espacio por
     año (UNOOSA vía Our World in Data); 2024: 2.849; 2025: 4.510.'
   text_en: 'MT20 Humans and space: country layer and world series = objects launched into space per year
     (UNOOSA via Our World in Data); 2024: 2,849; 2025: 4,510.'

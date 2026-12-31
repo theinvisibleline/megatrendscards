@@ -26,11 +26,12 @@
   var raiz = $('plantilla').content.firstElementChild, marco = $('marco'), host = document.getElementById('mtc-mp'), app, S = window.MTC_SITIO;
   class App extends MTC.opcionB { componentDidUpdate() { super.componentDidUpdate(); pinta(); } render() { if (!MTC.abierto) return null; this.vv = this.renderVals(); return nodo(raiz, this.vv, 0); } }
   MTC.abierto = false;
-  /* carátula, título y botones de la pantalla de bloqueo y de la lista de altavoces: una sola mediaSession en todo el sitio */
+  /* carátula, título y botones de la pantalla de bloqueo y de la lista de altavoces: una sola mediaSession en todo el sitio.
+     mp/bloqueo/ solo se usa aquí; el player y la tarjeta para compartir siguen con MTC.D.img (30-12-2026) */
   var ms = '', msP = 0, SS = navigator.mediaSession;
   function caratula() {
     if (!SS || !app.r.activo) return; var s = app.state, n = s.mt, ya = Date.now();
-    if (ms !== n && window.MediaMetadata) { ms = n; try { SS.metadata = new MediaMetadata({ title: MTC.D.es[n - 1], artist: 'Megatrends Cards', album: 'MT' + ('0' + n).slice(-2), artwork: [{ src: new URL(MTC.D.img[n - 1], document.baseURI).href, sizes: '512x512', type: 'image/jpeg' }] }); } catch (e) { } }
+    if (ms !== n && window.MediaMetadata) { ms = n; try { SS.metadata = new MediaMetadata({ title: MTC.D.es[n - 1], artist: 'Megatrends Cards', album: 'MT' + ('0' + n).slice(-2), artwork: [{ src: new URL('mp/bloqueo/mt' + ('0' + n).slice(-2) + '.png', document.baseURI).href, sizes: '512x512', type: 'image/png' }] }); } catch (e) { } }
     try { SS.playbackState = s.suena || s.paso ? 'playing' : 'paused'; } catch (e) { }
     if (SS.setPositionState && ya - msP > 1000) { msP = ya; try { SS.setPositionState({ duration: app.r.dur(), playbackRate: s.vel, position: Math.max(0, Math.min(app.r.dur(), s.t)) }); } catch (e) { } }
   }
@@ -71,7 +72,8 @@
   MTC.escucha = function (n, desde) { if (MTC.activo(n) && app.state.suena) { app.r.alterna(); return; } MTC.entra(n, desde); };
   /* línea de tiempo: vuelve al player sin cambiar nada */
   MTC.linea = function (n, desde) { if (MTC.activo(n)) { app.toco(); app.setState({ pan: 'player', desde: desde, comp: false, alt: false }); muestra(desde); return; } MTC.entra(n, desde); };
-  MTC.menu = function () { if (app.r.activo) MTC.linea(app.state.mt, 'menu'); else MTC.entra(cual(), 'menu'); };
+  /* pausa: abre sin sonar (enlace a la lista de las 30) */
+  MTC.menu = function (pausa) { if (app.r.activo) { if (pausa) MTC.pausa(); MTC.linea(app.state.mt, 'menu'); } else MTC.entra(cual(), 'menu', null, !pausa); };
   /* botón de la tarjeta del menú: suena sin abrir el player */
   MTC.menuPausa = function () { var r = app.r, n; if (r.activo) { if (app.state.carga === 2) app.reintenta(); else r.alterna(); return; } n = cual(); app.toco(); r.activo = true; mandos(); app.setState({ mt: n, t: seg0(n), suena: true, carga: 0, soloM: false }, function () { r.suenaReal(true); }); };
   MTC.pausa = function () { if (app.state.suena) app.r.alterna(); };

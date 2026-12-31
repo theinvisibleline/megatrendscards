@@ -5,7 +5,7 @@ status: approved
 approved: '2026-12-19'
 name:
   en: Humans and space
-  es: El hombre y el espacio
+  es: El ser humano y el espacio
 question:
   en: Who owns the sky?
   es: ¿De quién es el cielo?
@@ -14,11 +14,11 @@ image:
     SERVED”. Above it, a screen shows “NOW SERVING 4510”. And out of the slot comes a strip of tickets
     that read “ORBIT SLOT”. One ticket after another is torn off, faster and faster, and the counter climbs.
     The space around the Earth is shared out like a queue: first served is whoever can pay for the rocket.'
-  es: 'Un dispensador de turnos rojo, como los de una fila de atención, tiene un letrero que dice «Por
-    orden de llegada». Encima, una pantalla marca «Atendiendo al número 4510». Y de la ranura sale una
-    tira de tiquetes que dicen «Turno en órbita». Se arranca un tiquete tras otro, cada vez más rápido,
-    y el contador sube. El espacio alrededor de la Tierra se reparte como una fila: llega primero quien
-    puede pagar el cohete.'
+  es: 'Un dispensador de turnos rojo, como los de una fila de atención, tiene un letrero que dice «FIRST
+    COME, FIRST SERVED» (por orden de llegada). Encima, una pantalla marca «NOW SERVING 4510» (atendiendo
+    al número 4510). Y de la ranura sale una tira de tiquetes que dicen «ORBIT SLOT» (turno en órbita).
+    Se arranca un tiquete tras otro, cada vez más rápido, y el contador sube. El espacio alrededor de
+    la Tierra se reparte como una fila: llega primero quien puede pagar el cohete.'
 highlight:
   en: The sky above us is filling up fast. International rules are already in place, but those who can
     launch thousands of satellites have a head start. What is at stake is not only business, but a space

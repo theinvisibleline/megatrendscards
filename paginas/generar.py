@@ -9,7 +9,7 @@ D = json.load(open(R / 'paginas/datos.json')); HOY = datetime.date.today().isofo
 e = lambda t: html.escape(str(t), quote=True)
 def slug(t): return re.sub(r'[^a-z0-9]+', '-', unicodedata.normalize('NFD', t).encode('ascii', 'ignore').decode().lower()).strip('-')
 # las direcciones no cambian aunque cambie el título (ya están en Google y en enlaces compartidos)
-FIJAS = {('en', 'MT14'): 'virtualization-and-ubiquity'}
+FIJAS = {('en', 'MT14'): 'virtualization-and-ubiquity', ('es', 'MT20'): 'el-hombre-y-el-espacio'}
 RUTA = {l: {x['id']: f"/{l}/{x['id'].lower()}-{FIJAS.get((l, x['id'])) or slug(x['d']['title'])}/" for x in D[l]} for l in D}
 TX = {
  'es': dict(open='Abrir la carta interactiva', pdf='Descargar en PDF', src='Fuentes', all='Las 30 megatendencias', otra='English', q='La pregunta', cl='Del mismo clúster', mt='Megatendencia', prev='Anterior', next='Siguiente',
