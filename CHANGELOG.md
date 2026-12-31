@@ -7,6 +7,16 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ---
 
+## 31-12-2026 (tarde) · primera tanda de la revisión web
+
+- `diseño` En Clústeres, el menú y el logo pasan a blanco mientras están sobre el panel negro. Antes no se veían.
+- `código` En Cruces, Atrás cierra la hoja de elegir carta y deja a la persona en la página.
+- `datos` Las cartas sin serie comparable (MT16, MT23 y MT30) dicen «Sin serie comparable» en MT Mixer, la lista, Pulso y «Siguiente».
+- `datos` La gráfica «Por país» une los años que tienen dato y marca cada uno con un punto cuando hay huecos.
+- `texto` La página «Juega» se llama «Actividades», igual que en el menú, con una frase nueva.
+- `código` «Abrir el buscador» abre el buscador, la página de error respeta el idioma elegido, y MT Quiz ya no dice «en por 100 hab.».
+- `texto` En inglés, «Crisis financiera» y «Vida extraterrestre» ya salen traducidas. `content.js` pasa a `?v=9`.
+
 ## 31-12-2026 (tarde) · el menú del sitio, también desde el player
 
 - `diseño` En el teléfono, las dos rayas de la derecha abren el menú general desde el player y desde la lista de episodios, como en el resto del sitio. Antes, unas rayas casi iguales abrían la lista. El audio sigue y su tarjeta queda abajo para volver.
