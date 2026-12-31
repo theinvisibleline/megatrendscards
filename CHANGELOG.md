@@ -7,6 +7,13 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ---
 
+## 31-12-2026 (noche) · tres errores en los datos de los países
+
+- `text` «Muertes en combate» pasa a «Muertes por guerra, entre civiles y combatientes», porque la cifra por país cuenta a los dos. En Israel aclara que incluye la guerra en Gaza. En inglés, "War deaths, civilians and fighters combined".
+- `data` En guerra y en objetos lanzados al espacio, la ficha de cada país dice «total mundial» y ya no se compara con el mundo: un país no puede estar «por encima» de la suma de todos. Esos dos datos salen del conteo de «por encima / por debajo del mundo». El total de objetos lanzados es el de 2025 (4.510), el mismo año que los datos de los países.
+- `data` Donde salía «0,0» y el dato es mayor que cero, dice «menos de 0,1» (CO₂ por persona en R. D. del Congo; banda ancha fija en ocho países hoy y, en la conclusión, en cuatro como valor inicial). Un cero real sigue siendo cero.
+- `design` Lo mismo vale en la tarjeta de compartir, los mapas, la tabla, los cruces y el quiz.
+
 ## 31-12-2026 (tarde) · la guerra, en cuatro países más
 
 - `text` La conclusión de Pakistán, Nigeria, R. D. del Congo y Malí nombra la guerra de 2024, en español e inglés. Desde ahora se nombra siempre que cause 1.000 muertes o más; antes solo entraba si el país estaba en el cuarto más alto.

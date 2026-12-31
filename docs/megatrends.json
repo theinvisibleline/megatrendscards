@@ -5300,7 +5300,7 @@
       "undermind_search": "https://app.undermind.ai/projects/b753659b-2940-45c4-8f04-2975f6b68bba?path=/Megatrends+Atlas/C06+Politica+megatrends+evidence+and+indicators",
       "framework_indicator_2026_12_18": "Muertes en conflictos armados (UCDP)",
       "atlas_data_es": [
-       "Capa por país (directa): Muertes en combate (personas), 2024 — UCDP vía Banco Mundial (WDI) · código WDI VC.BTL.DETH · 41 países"
+       "Capa por país (directa): Muertes por guerra, entre civiles y combatientes (personas), 2024 — UCDP vía Banco Mundial (WDI) · código WDI VC.BTL.DETH · 41 países"
       ],
       "not_measured_es": "Las muertes en combate no miden drones ni ciberataques, y suelen estar subestimadas.",
       "updates": [],
