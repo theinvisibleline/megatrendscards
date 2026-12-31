@@ -7,6 +7,12 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ---
 
+## 31-12-2026 (noche) · el informe en PDF dice lo mismo que la web
+
+- `PDF` `data` El informe de MT Mixer escribe los datos del país con las mismas reglas que su ficha: «menos de 0,1», «menos de 1 %» y «casi 0» donde el dato no es cero. En espacio usa el total mundial de 2025 (4.510).
+- `PDF` `text` En guerra dice qué cuenta la cifra («Muertes por guerra, entre civiles y combatientes») y, en Israel, que incluye la guerra en Gaza. En guerra y espacio, la cifra mundial se llama «total mundial». En inglés, esas líneas ya salen en inglés.
+- `PDF` `design` Ningún texto se sale ni se monta: los nombres largos de país van en dos líneas, las cifras de la portada bajan de tamaño si no caben y un gráfico que llegaría al pie pasa a la página siguiente.
+
 ## 31-12-2026 (noche) · cuatro detalles en los datos y las tarjetas
 
 - `data` Donde salía «0 %» y el dato es mayor que cero, dice «menos de 1 %»: electricidad renovable en seis países y los resúmenes de quince. Un cero real sigue en «0 %».

@@ -5425,7 +5425,7 @@ const OWNW=new Set(['solo','debt','top10','trust']),noW=l=>OWNW.has(l.id);
 /* Capas cuya cifra mundial es la suma de los países: se dice «total mundial», sin raya ni conteo por encima o por debajo (31-12-2026) */
 const SUMW=new Set(['btl','launch']);
 /* un dato mayor que cero que al redondear sale «0,0» se escribe «menos de 0,1», y «0 %», «menos de 1 %»; uno negativo que sale «−0,0», «casi 0»; un cero real sigue siendo cero (31-12-2026) */
-const isLt=(l,v)=>v>0&&(l.dec>0||PCT(l))&&v<.5*10**-l.dec,isNz=(l,v)=>(v<0||Object.is(v,-0))&&v>-.5*10**-l.dec,fmtV=(l,v)=>isLt(l,v)?`${L2('menos de','less than')} ${fmt(10**-l.dec,l.dec)}`:isNz(l,v)?L2('casi 0','almost 0'):fmt(v,l.dec),fmtH=(l,v)=>isLt(l,v)?`<small class="lt">${L2('menos de','less than')}</small>${fmt(10**-l.dec,l.dec)}`:fmtV(l,v);
+const isLt=(l,v)=>v>0&&(l.dec>0||PCT(l))&&v<.5*10**-l.dec,isNz=(l,v)=>(v<0||Object.is(v,-0))&&v>-.5*10**-l.dec,fmtV=(l,v)=>isLt(l,v)?`${L2('menos de','less than')} ${fmt(10**-l.dec,l.dec)}`:isNz(l,v)?L2('casi 0','almost 0'):fmt(v,l.dec),fmtP=(l,v)=>isLt(l,v)?[L2('menos de','less than'),fmt(10**-l.dec,l.dec)]:['',fmtV(l,v)],fmtH=(l,v)=>{const[a,b]=fmtP(l,v);return a?`<small class="lt">${a}</small>${b}`:b};
 /* nombre del dato en un país: la fuente suma Gaza en la cifra de Israel */
 const lnC=(l,i)=>l.id==='btl'&&i==='ISR'?`${l.n}; ${L2('incluye la guerra en Gaza','includes the war in Gaza')}`:l.n;
 /* el total, del mismo año que el dato de los países; si la capa aún no lo trae, el de la carta */
@@ -8441,9 +8441,9 @@ async function reportCtx(){
   const x=scn&&scnKey===keyOf()?scn:fallbackScn();
   const{ds,ws}=links();
   const mixd=await Promise.all(mix.map(async id=>{const m=MT[id],c=COL[m.cl];let data=null;
-    if(m.layer&&byId[m.layer]&&!noW(byId[m.layer])){const l=byId[m.layer],s=l.s;let k=s.length-1;while(s[k]==null)k--;let j=0;while(s[j]==null)j++;const d=s[k]-s[j];
-      const cv=myc&&l.v[myc]!=null?{name:N[myc],v:fmt(l.v[myc],l.dec),rk:L2(`Puesto ${l.order.length-l.order.indexOf(myc)} de ${l.order.length} países`,`Rank ${l.order.length-l.order.indexOf(myc)} of ${l.order.length} countries`),s:(D.ts[l.id]||{})[myc]||[]}:null;
-      data={n:l.n,u:unitOf(l),dec:l.dec,yr:2000+k,wv:fmt(s[k],l.dec),approx:!l.direct,delta:`${d>=0?'+':'−'}${new Intl.NumberFormat(LANG,{minimumFractionDigits:l.dec,maximumFractionDigits:l.dec,useGrouping:'always'}).format(Math.abs(d))}${PCT(l)?' pts':''} ${L2('desde','since')} ${2000+j}`,up:d>=0,world:s,c:cv}}
+    if(m.layer&&byId[m.layer]&&!noW(byId[m.layer])){/* mismas reglas que la ficha: fmtP, sOf y SUMW (31-12-2026) */const l=byId[m.layer],s=sOf(l),sm=SUMW.has(l.id),btl=l.id==='btl';let k=s.length-1;while(s[k]==null)k--;let j=0;while(s[j]==null)j++;const d=s[k]-s[j],ts=(D.ts[l.id]||{})[myc]||[],[cp,cn]=myc&&l.v[myc]!=null?fmtP(l,l.v[myc]):[];
+      const cv=myc&&l.v[myc]!=null?{name:N[myc],pre:cp,v:cn,rk:L2(`Puesto ${l.order.length-l.order.indexOf(myc)} de ${l.order.length} países`,`Rank ${l.order.length-l.order.indexOf(myc)} of ${l.order.length} countries`),s:ts.length&&ts.length<s.length?[...ts,l.v[myc]]:ts}:null;
+      data={n:l.n,u:unitOf(l),dec:l.dec,yr:2000+k,wv:fmtV(l,s[k]),wl:sm?L2('total mundial','world total'):L2('mundo','world'),nt:!l.direct?L2(`Aquí se muestra «${l.n}» como aproximación.`,`Shown here as an approximation: “${l.n}”.`):btl?L2(`Aquí se muestra «${l.n}».`,`Shown here: “${l.n}”.`)+(cv&&myc==='ISR'?L2(' La cifra de Israel incluye la guerra en Gaza.',' Israel’s figure includes the war in Gaza.'):''):'',approx:!l.direct,delta:`${d>=0?'+':'−'}${new Intl.NumberFormat(LANG,{minimumFractionDigits:l.dec,maximumFractionDigits:l.dec,useGrouping:'always'}).format(Math.abs(d))}${PCT(l)?' pts':''} ${L2('desde','since')} ${2000+j}`,up:d>=0,world:s,c:cv}}
     return{id,n:m.n,color:c,clName:CLN[m.cl],def:m.def,ind:m.ind,src:m.src,png:await icoPng(id,darkC(c)),data}}));
   const toF=arr=>arr.map(([id,a],k)=>({id,a}));
   const drivers=ds.map(([id,a])=>({s:DR[id].s,shared:a.length>1,links:a.map(r=>({mt:r.mt,p:r.f==='p'}))}));
@@ -8456,7 +8456,7 @@ async function reportCtx(){
     sources:L.map(l=>`${l.n} (${l.yr}): ${l.src}`).join(' · ')+L2('. Relaciones: Marco v02 de Megatrends Cards.','. Relationships: Megatrends Cards Framework v02.')}
 }
 async function downloadReport(){const b=$('scn-pdf'),msg=$('scn-msg');if(b.disabled)return;b.disabled=true;const t0=b.textContent;b.textContent='Preparando el informe…';msg.textContent='';
-  try{await loadJS('pdf/jspdf.umd.min.js');await loadJS('pdf/report.js');const blob=await window.makeAtlasReport(await reportCtx(),'pdf/');
+  try{await loadJS('pdf/jspdf.umd.min.js');await loadJS('pdf/report.js?v=2');const blob=await window.makeAtlasReport(await reportCtx(),'pdf/');
     const name=`Megatrends Cards Report ${mix.join('-')} ${mixHz}.pdf`;
     const dl=await (window.claude?.use?.('downloads')??Promise.resolve(null)).catch(()=>null);
     if(dl){try{await dl.save({filename:name,data:blob});msg.textContent='Informe guardado.'}catch(e){msg.textContent=e&&e.code==='declined'?'Descarga cancelada.':e&&e.code==='host_unavailable'?'Esta app no puede guardar archivos: abre Megatrends Cards en un navegador.':'No se pudo guardar el informe.'}}
