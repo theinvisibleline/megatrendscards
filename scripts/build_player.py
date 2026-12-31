@@ -22,7 +22,7 @@ js = [PUENTE]
 for f in ORDEN:
     js.append(lee(f + '.js'))
     if f == 'mp-01-animaciones':
-        js.append('(function (S) { MTC.au = S.au; MTC.archivo = S.archivo; MTC.suena6 = S.suena; MTC.cuenta = S.cuenta; MTC.enlace = S.enlace; MTC.fuentes = S.fuentes; var a = document.createElement("audio"), si = !!(a.webkitShowPlaybackTargetPicker || (a.remote && a.remote.prompt)); MTC.hayAlt = function () { return si; }; })(window.MTC_SITIO);\n')
+        js.append('(function (S) { MTC.au = S.au; MTC.archivo = S.archivo; MTC.suena6 = S.suena; MTC.cuenta = S.cuenta; MTC.enlace = S.enlace; MTC.fuentes = S.fuentes; MTC.alMenu = S.menu; var a = document.createElement("audio"), si = !!(a.webkitShowPlaybackTargetPicker || (a.remote && a.remote.prompt)); MTC.hayAlt = function () { return si; }; })(window.MTC_SITIO);\n')
 open(S + 'mp.js', 'w', encoding='utf8').write('\n'.join(js))
 open(S + 'mp.css', 'w', encoding='utf8').write(lee('mp-player.css'))
 for l in ('es', 'en'):

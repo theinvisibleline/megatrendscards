@@ -7,6 +7,12 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ---
 
+## 31-12-2026 (tarde) · el menú del sitio, también desde el player
+
+- `diseño` En el teléfono, las dos rayas de la derecha abren el menú general desde el player y desde la lista de episodios, como en el resto del sitio. Antes, unas rayas casi iguales abrían la lista. El audio sigue y su tarjeta queda abajo para volver.
+- `diseño` La lista se abre ahora con el botón «Las 30», y en ella «Ahora suena» vuelve al player. En computador no cambia nada.
+- `código` `mp` pasa a `?v=10`.
+
 ## 31-12-2026 (tarde) · el player baja solo a los datos
 
 - `diseño` En el teléfono, cuando termina el jingle, el player pasa solo de la imagen a la pantalla de datos, en las 30 y en los dos idiomas. Cada episodio vuelve a empezar por su imagen, y si alguien regresa a ella después, no se le mueve otra vez. En computador no cambia nada.
