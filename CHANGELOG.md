@@ -7,6 +7,13 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ---
 
+## 31-12-2026 (tarde) · de dónde viene el proyecto
+
+- `texto` Procedencia, en Métodos, empieza ahora en el Institute of Design: las metodologías que David Martán aprendió con Vijay Kumar y la caja «Mind the Future», que conoció con Kim Erwin.
+- `texto` Un párrafo nuevo nombra las cuatro cajas de tarjetas que inspiraron el proyecto, de Arup, W.I.R.E., Doblin e IDEO.org, con enlaces. Las referencias de Métodos pasan de 26 a 30.
+- `hotfix` Dos enlaces de Arup que ya no abrían llevan a páginas que funcionan.
+- `diseño` La línea de tiempo de Procedencia va en siete columnas en pantallas anchas y en vertical en las demás.
+
 ## 31-12-2026 (tarde) · las dos cifras de Cooperación internacional
 
 - `dato` «Por país» de Cooperación internacional dice el año y la fuente de sus dos cifras, 0,27 % y 0,34 %, como las demás cartas con dos cifras.
