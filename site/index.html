@@ -5015,7 +5015,7 @@ body.pg-dk .top:not(.xcov)::before{content:"";position:absolute;left:0;right:0;t
       onDone:function(){try{localStorage.setItem('ma-ck','1')}catch(e){}on=window.__ck00On=false;document.body.classList.remove('locked')},
       onMore:function(){location.hash='privacidad';w.close()}});
     return w}
-  window.mtcPrimera=function(){return home()&&!seen()};
+  window.mtcPrimera=function(){return home()&&!seen()&&!window.__mpLista};
   window.mtcBienvenida={load:load,open:open};
   window.ck00Auto=function(){if(on||!mtcPrimera())return;var I=document.getElementById('intro');if(I&&!I.classList.contains('done'))return;load().then(function(ok){if(ok&&mtcPrimera())open(0)})};
   /* «Preferencias de cookies»: abre directamente la hoja de privacidad */
@@ -7004,7 +7004,7 @@ window.MTC_SITIO={au:mpAu,archivo:mpFile,suena:()=>!MPL.mudo,
   enlace:(n,seg)=>{const u=SHARE_BASE+FIJA['MT'+String(n).padStart(2,'0')][LANG==='en'?1:0].slice(1);return seg==null?u:u+'#escucha'+(seg?'-'+seg:'')},
   fuentes:n=>{MTC.cierra();try{openMenu(false)}catch(e){}const h='#ficha-mt'+String(n).padStart(2,'0')+'/fuentes';if(location.hash.toLowerCase()===h)srcDeep(0);else location.hash=h},
   abre:()=>{CAPA.abre();MPL.open=true;MPL.lk=document.body.classList.contains('locked');document.body.classList.add('locked')},
-  cierra:()=>{MPL.open=false;if(!MPL.lk)document.body.classList.remove('locked');tcLast='';[60,450].forEach(d=>setTimeout(()=>{try{tcSet()}catch(e){}},d))},
+  cierra:()=>{MPL.open=false;if(!MPL.lk)document.body.classList.remove('locked');mpListaFin();tcLast='';[60,450].forEach(d=>setTimeout(()=>{try{tcSet()}catch(e){}},d))},
   tono:c=>{const t=document.getElementById('mtc-tc');if(t)t.setAttribute('content',c);document.documentElement.style.backgroundColor=c},
   pinta:e=>{MPL.e=e;mpPinta()}};
 /* AUD_V: al reemplazar un MP3, sumarle uno aquí para que nadie oiga el anterior guardado */
@@ -7029,8 +7029,9 @@ document.addEventListener('click',e=>{const pp=e.target.closest('.mnu-pp');if(pp
   const mp=e.target.closest('[data-mtcp]');if(mp){e.preventDefault();e.stopPropagation();mpVe(()=>MTC.menu());return}
   const b=e.target.closest('[data-lsn]');if(!b)return;e.preventDefault();const r=b.closest('.lsn'),n=r&&mpN(r.dataset.id);if(!n)return;
   if(b.dataset.lsn==='pp')mpVe(()=>MTC.escucha(n,'ficha'),n);else mpVe(()=>MTC.linea(n,'ficha'),n)});
-/* enlaces: #mtc-player abre donde iba; #escucha-mt06 y #escucha-mt06-80 abren esa megatendencia, listos para tocar */
-function mpRuta(h){const x=/^escucha-mt(\d\d)(?:-(\d+))?$/.exec(h);if(h!=='mtc-player'&&!x)return;const n=x?+x[1]:0;history.replaceState(null,'',n>=1&&n<=30?'#ficha-mt'+x[1]:'#inicio');route();mpVe(()=>{if(n>=1&&n<=30)MTC.entra(n,'enlace',x[2]?+x[2]:null,false);else MTC.menu()})}
+/* enlaces: #mtc-player abre donde iba; #mtc-player/30 abre la lista de las 30 (la bienvenida espera a que se cierre el player: __mpLista); #escucha-mt06 y #escucha-mt06-80 abren esa megatendencia, listos para tocar */
+function mpRuta(h,sub){const x=/^escucha-mt(\d\d)(?:-(\d+))?$/.exec(h);if(h!=='mtc-player'&&!x)return;const n=x?+x[1]:0,lis=!x&&sub==='30';if(lis)window.__mpLista=true;history.replaceState(null,'',n>=1&&n<=30?'#ficha-mt'+x[1]:'#inicio');route();mpVe(()=>{if(n>=1&&n<=30)MTC.entra(n,'enlace',x[2]?+x[2]:null,false);else{MTC.menu();if(lis)MTC.app.setState({pan:'lista',alt:false,comp:false})}});if(lis)mpCarga().catch(mpListaFin)}
+function mpListaFin(){if(!window.__mpLista)return;window.__mpLista=false;setTimeout(()=>{try{ck00Auto()}catch(e){}},300)}
 
 /* ===== Final de la ficha: evaluadores + siguiente (3 opciones) ===== */
 function subjBg(st,fill){const v=SUBJ_T[st.f],u=`background-image:url(${st.f}.jpg)`;if(!v)return u;const Hf=fill/v[3],c=v[1]+v[3]/2,p=Math.abs(1-Hf)<.01?.5:(.5-c*Hf)/(1-Hf);return `${u};background-size:auto ${(Hf*100).toFixed(0)}%;background-position:50% ${(p*100).toFixed(1)}%`}
@@ -8550,7 +8551,7 @@ function route(){const hf=location.hash.slice(1).toLowerCase(),h=hf.split('/')[0
   if(v==='clusters')renderClusters();else if(CX.t)CX.stop();
   if(sub)requestAnimationFrame(()=>{const t=document.getElementById(sub);if(t)t.scrollIntoView({block:'start'})});
   mTitle(v,here);
-  if(h==='mtc-player'||h.startsWith('escucha-'))setTimeout(()=>mpRuta(h),0);
+  if(h==='mtc-player'||h.startsWith('escucha-'))setTimeout(()=>mpRuta(h,sub),0);
   save()}
 addEventListener('hashchange',route);
 

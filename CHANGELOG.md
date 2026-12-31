@@ -7,6 +7,10 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ---
 
+## 30-12-2026 (noche) · enlace directo a la lista del player
+
+- `código` `megatrends.cards/#mtc-player/30` abre el MTC Player en la lista de las 30 megatendencias. En una primera visita, la bienvenida sale al cerrar el player, no antes. `#mtc-player` y `#escucha-mtNN` no cambian.
+
 ## 30-12-2026 (noche) · imagen nueva al compartir la portada
 
 - `diseño` Al compartir megatrends.cards sale «El 30»: un 30 enorme con la carta MT07 delante, en lugar del sello sobre fondo negro. `/en/` tiene su versión en inglés. La imagen anterior queda en `archivo/og/`.
