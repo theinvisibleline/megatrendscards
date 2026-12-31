@@ -81,7 +81,7 @@ def marco(l, titulo, desc, ruta, alt, img, cuerpo, ld, color='#0a0a0a', tipo='ar
 <footer><div class="w"><span>Megatrends Cards · Albus Studio · CC BY 4.0</span><a href="/{l}/">{TX[l]['all']}</a><a href="/#privacidad">{TX[l]['priv']}</a></div></footer>
 <script>(function(){{var h=/^#escucha(-\\d+)?$/.exec(location.hash),m=/\\/(mt\\d\\d)-/.exec(location.pathname);if(h&&m){{try{{localStorage.setItem('ma-lang','{l}')}}catch(x){{}}location.replace('/#escucha-'+m[1]+(h[1]||''))}}}})()</script>
 <script>document.addEventListener('click',function(e){{if(e.target.closest('a[href^="/#"],a.lg'))try{{localStorage.setItem('ma-lang','{l}')}}catch(x){{}}}})</script>
-<script src="/cuenta.js" defer></script>
+<script src="/cuenta.js?v=2" defer></script>
 </body>
 </html>
 '''

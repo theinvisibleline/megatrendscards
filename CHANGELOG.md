@@ -13,7 +13,8 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ## 30-12-2026 (noche) · contador: origen en las lecturas
 
-- `código` El contador guarda ahora de qué enlace o sitio llega también cada lectura, no solo cada visita. Siguen siendo sumas por día, sin identificadores. Cambia `contador/worker.js`; el sitio no cambia.
+- `código` El contador guarda ahora de qué enlace o sitio llega también cada lectura, no solo cada visita. Siguen siendo sumas por día, sin identificadores. Cambia `contador/worker.js`.
+- `código` `texto` El origen ya no se pierde al pasar de una página fija a la app: `cuenta.js` lo recuerda hasta que se cierra la pestaña. La página de Privacidad lo dice, con fecha del 30 de diciembre de 2026.
 
 ## 2026-12-30 (tarde) · Revisión completa del sitio
 
