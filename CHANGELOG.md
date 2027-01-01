@@ -7,6 +7,11 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ---
 
+## 01-01-2027 (noche) · el player aprovecha la pantalla del iPad y del computador
+
+- `design` La imagen de la carta queda siempre a la vista. Con el iPad vertical va arriba, y los datos, el texto, las palabras o la lista de las 30 van abajo. En horizontal y en computador, la imagen va a la izquierda y el resto a la derecha.
+- `code` Las zonas se calculan antes de dibujar: al girar el iPad o cambiar la ventana no quedan restos del tamaño anterior. Las zonas de toque miden al menos 44 px. En el celular todo sigue igual.
+
 ## 01-01-2027 (noche) · la web se acomoda al iPad y al computador
 
 - `design` La ficha estrena portada en pantallas de 1000 px o más: todo en la misma caja, con el logo y el menú 20 px hacia adentro. En pantallas muy anchas la foto es menor.

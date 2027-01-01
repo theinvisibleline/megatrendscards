@@ -24,7 +24,7 @@
     for (;;) { var n = 1, x = 0; an.forEach(function (w) { if (x && x + 8 + w > ancho) { n++; x = w; } else x += (x ? 8 : 0) + w; }); if (n <= filas || L.length < 2) return L; do { L.shift(); an.shift(); } while (L.length && L[0].cls === 'pp em'); }
   };
   var raiz = $('plantilla').content.firstElementChild, marco = $('marco'), host = document.getElementById('mtc-mp'), app, S = window.MTC_SITIO;
-  class App extends MTC.opcionB { componentDidUpdate() { super.componentDidUpdate(); pinta(); } render() { if (!MTC.abierto) return null; this.vv = this.renderVals(); return nodo(raiz, this.vv, 0); } }
+  class App extends MTC.opcionB { componentDidUpdate() { super.componentDidUpdate(); pinta(); } render() { if (!MTC.abierto) return null; MTC.plan(); this.vv = this.renderVals(); return nodo(raiz, this.vv, 0); } }
   MTC.abierto = false;
   /* carátula, título y botones de la pantalla de bloqueo y de la lista de altavoces: una sola mediaSession en todo el sitio.
      mp/bloqueo/ solo se usa aquí; el player y la tarjeta para compartir siguen con MTC.D.img (30-12-2026) */
@@ -79,13 +79,13 @@
   MTC.pausa = function () { if (app.state.suena) app.r.alterna(); };
   function estado() { var s = app.state; return { mt: s.mt, activo: !!app.r.activo, suena: !!s.suena || !!s.paso, carga: s.carga, ya: MTC.mmss(s.t), total: MTC.mmss(app.r.dur()), nombre: MTC.D.es[s.mt - 1] }; }
   var tono = ''; function pinta() {
-    caratula(); if (MTC.abierto) { MTC.escena(app); var f = app.vv && app.vv.fondo, l = app.state.pan === 'lista'; f = l ? '#F2F2F2' : app.state.pan === 'player' && app.state.modo === 'texto' ? MTC_LUZ.plano(app.state.mt) : f || '#FFFFFF'; var pf = f; if (MTC.esc) f = '#FFFFFF'; if (f !== tono) { tono = f; S.tono(f); if (innerWidth < 600 && !MTC.esc) host.style.background = f; else host.style.background = MTC.esc ? pf : ''; } if (MTC.esc && host.__pf !== pf) { host.__pf = pf; host.style.background = pf; } } else tono = '';
+    caratula(); if (MTC.abierto) { MTC.escena(app); var f = app.vv && app.vv.fondo, l = app.state.pan === 'lista'; f = l ? '#F2F2F2' : app.state.pan === 'player' && app.state.modo === 'texto' ? MTC_LUZ.plano(app.state.mt) : f || '#FFFFFF'; var pf = f; if (MTC.esc) f = '#FFFFFF'; if (f !== tono) { tono = f; S.tono(f); if ((innerWidth < 600 || innerHeight >= 480) && !MTC.esc) host.style.background = f; else host.style.background = MTC.esc ? pf : ''; } if (MTC.esc && host.__pf !== pf) { host.__pf = pf; host.style.background = pf; } } else tono = '';
     S.pinta(estado());
   }
   function mide() {
-    if (!MTC.abierto) return; if (innerWidth >= 1000 && innerHeight >= 600) { app.forceUpdate(); return; } document.body.classList.remove('mp-esc');
-    var H = host.clientHeight || innerHeight, V = innerWidth, movil = V < 600, e = movil ? Math.min(H / 755, V / 390) : Math.min(1, (H - 24) / 755), w = movil ? Math.min(520, V / e) : 390, aire = Math.max(0, Math.floor((H - 755 * e) / 2));
-    MTC.ancho = Math.round(w); marco.style.width = w + 'px'; marco.style.transform = 'scale(' + e + ')'; marco.style.borderRadius = movil ? 0 : '28px'; marco.style.marginTop = (movil ? aire : 12) + 'px'; app.forceUpdate();
+    if (!MTC.abierto) return; var era = MTC.esc, si = MTC.plan().esc; if (era !== si) { tono = ''; host.__pf = ''; } if (era || si) setTimeout(function () { var l = app.li; if (l && l.isConnected && l.clientHeight) { app.li = null; app.rIndice(l); } }, 80); if (si) { app.forceUpdate(); return; } document.body.classList.remove('mp-esc');
+    var H = host.clientHeight || innerHeight, V = innerWidth, movil = V < 600 || H >= 480, e = movil ? Math.min(H / 755, V / 390) : Math.min(1, (H - 24) / 755), w = movil ? Math.min(V < 600 ? 520 : V / e, V / e) : 390, aire = Math.max(0, Math.floor((H - 755 * e) / 2));
+    MTC.ancho = Math.round(w); MTC.eM = e; marco.style.width = w + 'px'; marco.style.transform = 'scale(' + e + ')'; marco.style.borderRadius = movil ? 0 : '28px'; marco.style.marginTop = (movil ? aire : 12) + 'px'; app.forceUpdate();
   }
   document.addEventListener('keydown', function (e) {
     if (!MTC.abierto) return; if (e.key === 'Escape') { e.preventDefault(); e.stopImmediatePropagation(); if (!$('hoja').hidden) cierraHoja(); else if (app.state.comp || app.state.alt) app.setState({ comp: false, alt: false }); else if (app.state.pan === 'lista') app.setState({ pan: 'player' }); else MTC.cierra(); return; }

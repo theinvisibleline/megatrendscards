@@ -5,7 +5,7 @@ var D = window.MTC_DATO, h = D.h, io = h.io, sal = h.sal, L = h.L, c1 = h.cl01, 
 /* x: segundo en que la voz dice cada dato (mismo orden que MT[n].x) · q: segundo de la pregunta */
 var TI = { 6: { x: [113.5, 98.6, 131.2], q: 188.5 }, 9: { x: [118.2, 131, 140.4], q: 209.4 }, 16: { x: [108.3, 37.5, 51.8], q: 209.7 }, 2: { x: [111.8, 119.4, 138.4], q: 209.9 }, 24: { x: [47.8, 105.7, 150.2], q: 177 }, 26: { x: [55.5, 98, 120.5], q: 182.3 } };
 function orden(n) { return [0, 1, 2].sort(function (a, b) { return TI[n].x[a] - TI[n].x[b]; }); }
-var MED = { A: { y: 64, r: 112 }, B: { y: 64, hh: 104 }, C: { y: 64, r: 110 } };
+var MED = { A: { y: 64, r: 112 }, B: { y: 64, hh: 104 }, C: { y: 64, r: 110 }, D: { y: 64, hh: 108, r: 152, q: 362 } };
 var Tg = { r: 17, n: 88, l: 19, lh: 26, g1: 20, g2: 18 }, Tl = { r: 13, n: 36, l: 14, lh: 18, g1: 11, g2: 10 }, Tc = { r: 13, n: 32, l: 14, lh: 18, g1: 10, g2: 10 }, Tp = { r: 13, n: 58, l: 16, lh: 21, g1: 13, g2: 13 }, Ts = { r: 13, n: 32, l: 14, lh: 18, g1: 11, g2: 11, nw: 128 };
 function mm(s) { return Math.floor(s / 60) + ':' + ('0' + Math.floor(s % 60)).slice(-2); }
 function linea(x, X, y, w, a) { x.globalAlpha = 1; x.fillStyle = LI; x.fillRect(X, y, w * a, 1); }
@@ -64,6 +64,25 @@ function vB(x, S, t) {
   S.zonas = [1, 2].map(function (p) { var i = hoy[p]; return { y: yS - 8, al: 112, X: p === 1 ? 0 : Xs[2] - 11, w: S.w / 2, t: T.x[i], n: M.x[i].w + ': ' + M.x[i].v + ' ' + M.x[i].l }; });
 }
 
+/* D · panel más ancho que alto (iPad vertical): el dato que se oye a la izquierda; los otros dos, uno sobre otro, a la derecha */
+var Us = { r: 15, n: 38, l: 16, lh: 21, g1: 12, g2: 12, nw: 150 }, Up = { r: 15, n: 66, l: 18, lh: 23, g1: 14, g2: 14 };
+function vD(x, S, t) {
+  var o = S.o, T = S.T, W = S.W, M = S.M, a0 = t - S.j1, y = MED.D.y, hh = MED.D.hh, W2 = S.w - 40;
+  if (a0 <= 0) return;
+  var pasos = [[S.j1 - 9, [o[0], o[1], o[2]]], [T.x[o[1]], [o[1], o[0], o[2]]], [T.x[o[2]], [o[2], o[0], o[1]]]], ot = o.filter(function (i) { return i !== M.h; }); pasos.push([S.cie - .6, [M.h, ot[0], ot[1]]]);
+  var k = 0; pasos.forEach(function (p, i) { if (t >= p[0]) k = i; }); var hoy = pasos[k][1], an = pasos[Math.max(0, k - 1)][1], m = k ? io((t - pasos[k][0]) / .8) : 1, mt = k ? c1((t - pasos[k][0] - .4) / .35) : 1, ms = k ? 1 - c1((t - pasos[k][0]) / .25) : 0;
+  var cw = (W2 - 40) / 2, Xs = [0, 60 + cw, 60 + cw], Ys = [0, y, y + MED.D.r]; W = cw - 10;
+  o.forEach(function (i) {
+    var d = M.x[i], n = d.n, F = n && n <= 14 ? h.rej(n, 20, y, W, hh, h.colsA(n), .84) : n ? h.rej(n, 20, y, W, hh, 20, .78) : h.rej(0, 20, y, hh, hh), p1 = hoy.indexOf(i), p0 = an.indexOf(i), en = function (p) { return p ? [Xs[p] + cw - 15, Ys[p] + 38] : null; }, N = F.length;
+    var f = function (q) { var e = sal((a0 - q / N * .5 - (p1 ? .35 + p1 * .15 : 0)) / .65), P = function (p) { var s = en(p); return s ? [s[0], s[1], q ? 0 : 26] : F[q]; }, A = P(p0), B = P(p1); return [L(A[0], B[0], m), L(A[1], B[1], m) + (1 - e) * 18, L(A[2], B[2], m) * e]; };
+    iconos(x, S, d, p1 ? 99 : k ? t - pasos[k][0] : a0, N, f, p1 ? { uno: 1 } : null); if (p1 && N > 0) { /* un solo icono, siempre en color */ var z = f(0); if (z[2] > 8 && m > .5) { x.fillStyle = S.c; x.beginPath(); h.icono(x, d.ic, z[0], z[1], z[2]); x.fill(); h.vena(x, d.ic, z[0], z[1], z[2]); } }
+    (p0 === p1 ? [[p1, 1]] : [[p1, mt], [p0, ms]]).forEach(function (z) { var p = z[0], a = z[1] * c1((a0 - .4 - p * .15) / .4); if (a <= 0) return; if (p) h.bloque(x, d, Xs[p], Ys[p], cw, a, Us, 9); else h.bloque(x, d, 20, y + hh + 18, cw - 10, a, Up, k ? (t - pasos[k][0] - .3) / 1 : (a0 - .6) / 1); });
+  });
+  linea(x, Xs[1], Ys[2] - 17, cw, io((a0 - .3) / .6)); var fq = 1 - c1((t - S.cie + .5) / .4), yq = MED.D.q; if (t >= T.q && fq > 0) linea(x, 20, yq, W2, io((t - T.q) / .6) * fq);
+  if (t >= T.q && fq > 0) preg(x, S, t - T.q, 20, yq + 17, W2 - 50, 20, 25, 2, 70, fq);
+  S.zonas = [1, 2].map(function (p) { var i = hoy[p]; return { y: Ys[p] - 8, al: MED.D.r - 4, X: Xs[p] - 11, w: S.w / 2, t: T.x[i], n: M.x[i].w + ': ' + M.x[i].v + ' ' + M.x[i].l }; });
+}
+
 /* C · Lista y voz: arriba los tres datos, que se encienden al oírse; abajo, lo que dice la voz */
 function vC(x, S, t) {
   var o = S.o, T = S.T, W = S.W, M = S.M, a0 = t - S.j1, y0 = MED.C.y, r = MED.C.r; if (a0 <= 0) return;
@@ -86,7 +105,7 @@ D.yCierre = { A: 64 + 112 * 3 + 22, B: 64 + 104 + 166 + 118 + 16, C: 64 + 110 * 
 D.vista = function (x, V, n, w, t, g, voz) {
   var M = D.MT[n]; x.textAlign = 'left'; x.textBaseline = 'alphabetic'; x.globalAlpha = 1; if (!M || !TI[n]) return { zonas: [] };
   var S = { M: M, T: TI[n], o: orden(n), c: D.CL[M.c][1], cl: D.CL[M.c][0], w: w, W: w - 76, j0: g.jin[0], j1: g.jin[1], cie: g.cie[0], zonas: [] };
-  inicio(x, S, t, 1 - c1((t - S.j0 + .3) / .4), voz || 0); if (t > S.j1) (V === 'A' ? vA : V === 'B' ? vB : vC)(x, S, t); x.globalAlpha = 1; return S;
+  inicio(x, S, t, 1 - c1((t - S.j0 + .3) / .4), voz || 0); if (t > S.j1) (V === 'A' ? vA : V === 'D' ? vD : V === 'B' ? vB : vC)(x, S, t); x.globalAlpha = 1; return S;
 };
 /* imagen para compartir: 1080 × 1920 */
 D.tarjeta = function (V, n) { var c = document.createElement('canvas'); c.width = 1080; c.height = 1920; var y = c.getContext('2d'); y.scale(1080 / 390, 1080 / 390); D.pinta(y, D.escena(V === 'B' ? 'B' : 'A', n, 390 * 16 / 9), 99); return c; };
