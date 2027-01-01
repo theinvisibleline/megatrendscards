@@ -13,9 +13,9 @@ FIJAS = {('en', 'MT14'): 'virtualization-and-ubiquity', ('es', 'MT20'): 'el-homb
 RUTA = {l: {x['id']: f"/{l}/{x['id'].lower()}-{FIJAS.get((l, x['id'])) or slug(x['d']['title'])}/" for x in D[l]} for l in D}
 TX = {
  'es': dict(open='Abrir la carta interactiva', pdf='Descargar en PDF', src='Fuentes', all='Las 30 megatendencias', otra='English', q='La pregunta', cl='Del mismo clúster', mt='Megatendencia', prev='Anterior', next='Siguiente',
-   roles=dict(data='Dato', measurement='Medición', debate='Debate', scenario='Escenario'), more='Ver todas las fuentes', priv='Privacidad', ix_t='Megatrends Cards: el mundo que viene, en 30 cartas', ix_d='30 megatendencias, del envejecimiento a la IA, con datos y fuentes. Y actividades para explorarlas en tu empresa, en la universidad o por tu cuenta.', home='Ir a la baraja'),
+   roles=dict(data='Dato', measurement='Medición', debate='Debate', scenario='Escenario'), more='Ver todas las fuentes', priv='Privacidad', ix_t='Megatrends Cards: el mundo que viene, en 30 cartas', ix_d='30 megatendencias, del envejecimiento a la IA, con datos y fuentes. Y actividades para explorarlas en tu empresa, en la universidad o por tu cuenta.', ls_d='Lista de las 30 megatendencias, en seis clústeres: planeta, demografía, sociedad, tecnología, economía y política. Cada una con su definición, su pregunta y sus fuentes.', home='Ir a la baraja'),
  'en': dict(open='Open the interactive card', pdf='Download the PDF', src='Sources', all='The 30 megatrends', otra='Español', q='The question', cl='From the same cluster', mt='Megatrend', prev='Previous', next='Next',
-   roles=dict(data='Data', measurement='Measurement', debate='Debate', scenario='Scenario'), more='See all sources', priv='Privacy', ix_t='Megatrends Cards: the world ahead, in 30 cards', ix_d='30 megatrends, from ageing to AI, with data and sources. Plus activities to explore them at your company, at university or on your own.', home='Go to the deck')}
+   roles=dict(data='Data', measurement='Measurement', debate='Debate', scenario='Scenario'), more='See all sources', priv='Privacy', ix_t='Megatrends Cards: the world ahead, in 30 cards', ix_d='30 megatrends, from ageing to AI, with data and sources. Plus activities to explore them at your company, at university or on your own.', ls_d='A list of the 30 megatrends, in six clusters: planet, demography, society, technology, economy and politics. Each with its definition, its question and its sources.', home='Go to the deck')}
 CSS = """@font-face{font-family:G;src:url(/fonts/Geist-Light.woff2) format("woff2");font-weight:300;font-display:swap}
 @font-face{font-family:G;src:url(/fonts/Geist-Regular.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:G;src:url(/fonts/Geist-Medium.woff2) format("woff2");font-weight:500;font-display:swap}
@@ -44,7 +44,8 @@ h1{font-weight:300;font-size:clamp(38px,6vw,64px);line-height:1.04;letter-spacin
 footer{margin-top:48px;border-top:1px solid #dcdcd8;padding:18px 0 28px;color:#5f646b;font-size:14px;line-height:18px}footer .w{display:flex;flex-wrap:wrap;gap:0 24px}footer .w>*{padding:3px 0}footer span a{color:#0a0a0a;text-decoration:none}
 @media(min-width:820px){.top{grid-template-columns:1fr 1fr;gap:56px;align-items:center;padding-top:36px}.im{order:2}.g{grid-template-columns:1fr 1fr}.ix{display:grid;grid-template-columns:1fr 1fr;gap:0 56px}}"""
 LOGO = '<svg viewBox="0 0 100 140" aria-hidden="true"><g transform="translate(0 20)" font-family="RF" fill="currentColor" font-size="45"><text x="9.35" y="44">M</text><text x="53.75" y="44">T</text><text x="9.35" y="88.4">C</text></g></svg>'
-def marco(l, titulo, desc, ruta, alt, img, cuerpo, ld, color='#0a0a0a', tipo='article'):
+def marco(l, titulo, desc, ruta, alt, img, cuerpo, ld, color='#0a0a0a', tipo='article', og=None):
+    ot, od = og or (titulo, desc)   # og: texto al compartir, si es distinto del de Google
     o = 'en' if l == 'es' else 'es'; en = alt['en']; es = alt['es']
     return f'''<!doctype html>
 <html lang="{l}">
@@ -60,8 +61,8 @@ def marco(l, titulo, desc, ruta, alt, img, cuerpo, ld, color='#0a0a0a', tipo='ar
 <meta property="og:type" content="{tipo}">
 <meta property="og:site_name" content="Megatrends Cards">
 <meta property="og:locale" content="{'es_ES' if l=='es' else 'en_US'}">
-<meta property="og:title" content="{e(titulo)}">
-<meta property="og:description" content="{e(desc)}">
+<meta property="og:title" content="{e(ot)}">
+<meta property="og:description" content="{e(od)}">
 <meta property="og:url" content="{B}{ruta}">
 <meta property="og:image" content="{B}{img}">
 <meta property="og:image:width" content="1200">
@@ -141,9 +142,9 @@ def main():
         cl = {}
         for x in L: cl.setdefault(x['cl'], []).append(x)
         lista = ''.join(f'<section><h2 class="k" style="--c:{v[0]["d"]["col"]}"><i></i>{e(v[0]["cln"])}</h2><div class="nx" style="margin-top:0;align-content:start">' + ''.join(f'<a href="{RUTA[l][y["id"]]}"><span class="px">{y["id"]}</span>{e(y["d"]["title"])}</a>' for y in v) + '</div></section>' for _, v in sorted(cl.items()))
-        c = f'<h1 style="margin-top:36px">{t["ix_t"]}</h1><p class="def">{t["ix_d"]}</p><div class="bt" data-nosnippet><a href="/">{t["home"]}</a></div><div class="ix">{lista}</div>'
-        ld = {'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': t['ix_t'], 'description': t['ix_d'], 'inLanguage': l, 'url': f'{B}/{l}/', 'mainEntity': {'@type': 'ItemList', 'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'name': x['d']['title'], 'url': B + RUTA[l][x['id']]} for i, x in enumerate(L)]}}
-        (S / l).mkdir(exist_ok=True); (S / l / 'index.html').write_text(marco(l, t['ix_t'], t['ix_d'], f'/{l}/', {'es': '/es/', 'en': '/en/'}, '/icons/og-image' + ('-en' if l == 'en' else '') + '.jpg?v=2', c, ld, tipo='website'))
+        c = f'<h1 style="margin-top:36px">{t["all"]}</h1><p class="def">{t["ls_d"]}</p><div class="bt" data-nosnippet><a href="/">{t["home"]}</a></div><div class="ix">{lista}</div>'
+        ld = {'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': t['all'], 'description': t['ls_d'], 'inLanguage': l, 'url': f'{B}/{l}/', 'mainEntity': {'@type': 'ItemList', 'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'name': x['d']['title'], 'url': B + RUTA[l][x['id']]} for i, x in enumerate(L)]}}
+        (S / l).mkdir(exist_ok=True); (S / l / 'index.html').write_text(marco(l, f"{t['all']} | Megatrends Cards", t['ls_d'], f'/{l}/', {'es': '/es/', 'en': '/en/'}, '/icons/og-image' + ('-en' if l == 'en' else '') + '.jpg?v=2', c, ld, tipo='website', og=(t['ix_t'], t['ix_d'])))
     # mapa del sitio
     u = [('/', None, '/icons/og-image.jpg'), ('/fuentes/', None, None)] + [(f'/{l}/', {'es': '/es/', 'en': '/en/'}, None) for l in ('es', 'en')]
     u += [(RUTA[l][x['id']], {k: RUTA[k][x['id']] for k in RUTA}, f"/img/f/{x['id'].lower()}.jpg") for l in ('es', 'en') for x in D[l]]

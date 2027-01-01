@@ -7,6 +7,11 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ---
 
+## 01-01-2027 (noche) · la lista de las 30 tiene su propio título en Google
+
+- `text` Las páginas /es/ y /en/ se titulan «Las 30 megatendencias» y «The 30 megatrends», con una descripción propia. Antes repetían el título y la descripción de la portada. Al compartirlas sale el mismo texto y la misma imagen de antes.
+- `text` La descripción interna de la web dice «actividad» donde decía «juego».
+
 ## 01-01-2027 (tarde) · una frase distinta cada día en la entrada, y el idioma según el país
 
 - `text` `data` Al abrir la portada sale una frase con un dato de una megatendencia y una pregunta, en dos líneas como máximo. Si hay dato reciente y el nombre cabe, habla de tu país; si no, del mundo. Cambia cada día, y en algunas cartas también con la hora. En 22 fechas señaladas, la frase es la de ese día. Sale desde la segunda visita, como antes.
