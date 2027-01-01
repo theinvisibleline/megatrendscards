@@ -7,6 +7,10 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ---
 
+## 01-01-2027 (mañana) · la síntesis de MT Mixer ya no se contradice
+
+- `text` `PDF` Cuando la mezcla no tiene un imponderable común, la síntesis dice a qué megatendencia golpearía el que nombra: «Si llega una crisis financiera global, golpearía a la desigualdad». Antes decía «varias se moverían de golpe», y más abajo, que ninguno las golpeaba a la vez. Con un imponderable común, la frase es la misma. En la web y en el PDF, en español y en inglés.
+
 ## 01-01-2027 (mañana) · tres errores más del informe en PDF
 
 - `PDF` `text` En el informe de MT Mixer en español, el recuadro «Fuerza común» nombra las megatendencias que empuja. Antes escribía «Empuja a la vez y undefined».
