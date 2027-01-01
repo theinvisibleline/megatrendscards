@@ -7,6 +7,12 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ---
 
+## 01-01-2027 (noche) · iconos de espera propios
+
+- `design` Cuando algo tarda, la web lo dice con la carta del logo en movimiento: al preparar un PDF, si la web no carga y si el audio del MTC Player tarda. Dentro de Claude, también mientras MT Mixer piensa o escribe el escenario. Con «reducir movimiento», el dibujo queda fijo.
+- `design` El símbolo de la entrada queda centrado en su carta.
+- `code` Las piezas viven en index.html y en `site/mtc-carga-web.js`, que se descarga solo cuando hace falta.
+
 ## 01-01-2027 (noche) · el player aprovecha la pantalla del iPad y del computador
 
 - `design` La imagen de la carta queda siempre a la vista. Con el iPad vertical va arriba, y los datos, el texto, las palabras o la lista de las 30 van abajo. En horizontal y en computador, la imagen va a la izquierda y el resto a la derecha.

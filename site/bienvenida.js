@@ -107,7 +107,7 @@
   var NS = 'http://www.w3.org/2000/svg';
   function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
   var GRAD = '<defs><linearGradient id="wl-lg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity=".22"/></linearGradient><filter id="wl-gl" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.4"/></filter></defs>';
-  var SEAL = '<svg width="16" height="22" viewBox="0 0 16 22" aria-hidden="true"><rect x=".5" y=".5" width="15" height="21" rx="3.4" fill="none" stroke="#fff" stroke-width=".9"/><text x="2.4" y="9.7" font-family="MA RF" font-size="6.6" fill="#fff">M</text><text x="9.1" y="9.7" font-family="MA RF" font-size="6.6" fill="#fff">T</text><text x="2.4" y="17.2" font-family="MA RF" font-size="6.6" fill="#fff">C</text><path d="M9.3 12.4 L13.9 12.4 L11.6 17 Z" fill="#fff"/></svg>';
+  var SEAL = '<svg width="16" height="22" viewBox="0 0 16 22" aria-hidden="true"><rect x=".5" y=".5" width="15" height="21" rx="3.4" fill="none" stroke="#fff" stroke-width=".9"/><text x="1.944" y="9.626" font-family="MA RF" font-size="6.6" fill="#fff">M</text><text x="8.644" y="9.626" font-family="MA RF" font-size="6.6" fill="#fff">T</text><text x="1.944" y="17.126" font-family="MA RF" font-size="6.6" fill="#fff">C</text><path d="M9.2 12.55H13.5L11.35 16.95Z" fill="#fff"/></svg>';
   var CC = ['var(--wl-c01)','var(--wl-c02)','var(--wl-c03)','var(--wl-c04)','var(--wl-c05)','var(--wl-c06)'];
 
   function v1(){var s='<svg width="254" height="232" viewBox="0 0 254 232" aria-hidden="true">'+GRAD,w=20,h=36,gx=5.5,gy=30;

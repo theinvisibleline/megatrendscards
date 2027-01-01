@@ -2699,19 +2699,19 @@ function draw(t,still){var K=34/16,dpr=Math.max(1,Math.min(3,window.devicePixelR
  var fin=still?1:1-.75*e(4,4.5);c.globalAlpha=fin;var sw=.8,r=3.4,x0=sw/2,y0=sw/2,w=W-sw,hh=H-sw,pr=still?1:ea(e(0,.9));
  var tin=I.classList.contains('claro')?'black':'white';c.lineWidth=sw;c.strokeStyle=tin;c.lineCap='round';var per=2*(w+hh)-8*r+2*Math.PI*r;c.setLineDash([per*pr,per]);
  c.beginPath();c.moveTo(x0+r,y0);c.lineTo(x0+w-r,y0);c.arcTo(x0+w,y0,x0+w,y0+r,r);c.lineTo(x0+w,y0+hh-r);c.arcTo(x0+w,y0+hh,x0+w-r,y0+hh,r);c.lineTo(x0+r,y0+hh);c.arcTo(x0,y0+hh,x0,y0+hh-r,r);c.lineTo(x0,y0+r);c.arcTo(x0,y0,x0+r,y0,r);c.stroke();c.setLineDash([]);
- c.font='6.6px "MA RF"';c.fillStyle=tin;[['M',2.4,9.7,.5],['T',9.1,9.7,.72],['C',2.4,17.2,.94]].forEach(function(g){c.globalAlpha=fin*(still?1:ea(e(g[3],g[3]+.35)));c.fillText(g[0],g[1],g[2])});
+ c.font='6.6px "MA RF"';c.fillStyle=tin;[['M',1.944,9.626,.5],['T',8.644,9.626,.72],['C',1.944,17.126,.94]].forEach(function(g){c.globalAlpha=fin*(still?1:ea(e(g[3],g[3]+.35)));c.fillText(g[0],g[1],g[2])});
  var k=0,al=1,dy=0;if(!still){var u=(t-1.3)/.54;if(u<0)al=0;else{k=Math.min(SY.length-1,Math.floor(u));var q=u-Math.floor(u);if(u<SY.length){al=Math.min(1,q/.25);dy=(1-ea(Math.min(1,q/.25)))*2}}}
- c.globalAlpha=fin*al;var s=SY[k];if(s==='up'||s==='dn'){var bx=9.3,bw=4.6,by=12.4+dy,bh=4.6;c.beginPath();if(s==='up'){c.moveTo(bx,by+bh);c.lineTo(bx+bw,by+bh);c.lineTo(bx+bw/2,by)}else{c.moveTo(bx,by);c.lineTo(bx+bw,by);c.lineTo(bx+bw/2,by+bh)}c.closePath();c.fill()}else c.fillText(s,9.1,17.2+dy);c.globalAlpha=1}
+ c.globalAlpha=fin*al;var s=SY[k];if(s==='up'||s==='dn'){var bx=9.2,bw=4.3,by=12.55+dy,bh=4.4;c.beginPath();if(s==='up'){c.moveTo(bx,by+bh);c.lineTo(bx+bw,by+bh);c.lineTo(bx+bw/2,by)}else{c.moveTo(bx,by);c.lineTo(bx+bw,by);c.lineTo(bx+bw/2,by+bh)}c.closePath();c.fill()}else c.fillText(s,s==='.'?10.228:9.106,(s==='='?16.994:17.126)+dy);c.globalAlpha=1}
 function loop(n){draw(((n-t0)/1000)%CY,false);raf=requestAnimationFrame(loop)}
 window.__inSym={start:function(){cancelAnimationFrame(raf);t0=performance.now();if(rm)draw(0,true);else raf=requestAnimationFrame(loop)},stop:function(){cancelAnimationFrame(raf)}};
 (document.fonts&&document.fonts.load?document.fonts.load('7px "MA RF"'):Promise.resolve()).then(window.__inSym.start,window.__inSym.start);
 
 /* carga con frase (1-1-2027): las escribe mtcFrase, en entrada.js, con la fecha, la hora y la zona horaria del aparato */
-var HL=document.getElementById('in-hl'),hiCard='<svg viewBox="0 0 16 22" aria-hidden="true"><rect x=".45" y=".45" width="15.1" height="21.1" rx="3.4" fill="none" stroke="currentColor" stroke-width=".8"/><g fill="currentColor"><text x="2.4" y="9.7">M</text><text x="9.1" y="9.7">T</text><text x="2.4" y="17.2">C</text><text class="sy" x="9.1" y="17.2">.</text><path class="tr" d=""/></g></svg>';
+var HL=document.getElementById('in-hl'),hiCard='<svg viewBox="0 0 16 22" aria-hidden="true"><rect x=".45" y=".45" width="15.1" height="21.1" rx="3.4" fill="none" stroke="currentColor" stroke-width=".8"/><g fill="currentColor"><text x="1.944" y="9.626">M</text><text x="8.644" y="9.626">T</text><text x="1.944" y="17.126">C</text><text class="sy" x="10.228" y="17.126">.</text><path class="tr" d=""/></g></svg>';
 if(HL){HL.innerHTML='<div class="hl b">'+hiCard+'<span class="ph"></span></div><div class="hl t" aria-hidden="true">'+hiCard+'<span class="ph"></span></div>'}
 var HSY=['.','=','%','up','dn','?','×'],hk=0,hiv=0;
-function hiSym(){var s=HSY[hk%HSY.length],tri=s==='up'?'M9.3 17L13.9 17L11.6 12.4Z':s==='dn'?'M9.3 12.4L13.9 12.4L11.6 17Z':'';if(!HL)return;
- HL.querySelectorAll('.sy').forEach(function(e){e.textContent=tri?'':s});HL.querySelectorAll('.tr').forEach(function(e){e.setAttribute('d',tri)})}
+function hiSym(){var s=HSY[hk%HSY.length],tri=s==='up'?'M9.2 16.95H13.5L11.35 12.55Z':s==='dn'?'M9.2 12.55H13.5L11.35 16.95Z':'';if(!HL)return;
+ HL.querySelectorAll('.sy').forEach(function(e){e.textContent=tri?'':s;e.setAttribute('x',s==='.'?10.228:s==='×'?9.7:9.106);e.setAttribute('y',s==='='?16.994:s==='×'?16.862:17.126)});HL.querySelectorAll('.tr').forEach(function(e){e.setAttribute('d',tri)})}
 hiSym();
 (function(){var st=window.__inSym.stop;window.__inSym.stop=function(){clearInterval(hiv);st()}})();
 window.__inT0=Date.now();window.__inRM=rm;
@@ -3004,6 +3004,521 @@ body.locked{overflow:hidden}
 .selbtn::after{content:"";width:7px;height:7px;border-right:1.5px solid var(--mut);border-bottom:1.5px solid var(--mut);transform:rotate(45deg) translateY(-2px)}
 </style>
 <div class="pk" id="pk" role="dialog" aria-modal="true" aria-labelledby="pk-title"><div class="sheet"><div class="hd"><b id="pk-title"></b><button id="pk-x" aria-label="Cerrar">×</button></div><input id="pk-q" type="text" placeholder="Buscar país" aria-label="Buscar"><div class="ls" id="pk-list" role="listbox"></div></div></div>
+<style>
+/* Megatrends Cards · iconos de espera. Usa fuentes que la web ya carga: "MA Card" (Geist) y "MA Pixel Sq" (GeistPixel Square) */
+.mc-e {
+  position: relative;
+  max-width: 100%;
+}
+.mc-ic {
+  position: absolute;
+  inset: 0;
+  overflow: visible;
+  color: #0a0a0a;
+}
+.mc-ig {
+  color: #9a9da3;
+}
+.mc-il {
+  color: #c4c6ca;
+}
+.mc-ig .mc-it {
+  color: #74777d;
+}
+.mc-il .mc-it {
+  color: #c4c6ca;
+}
+.mc-ic > .mc-it {
+  color: #74777d;
+}
+.mc-os {
+  --cf: #0a0b0d;
+}
+.mc-os .mc-ic,
+.mc-os .mc-ig .mc-it {
+  color: #9a9da3;
+}
+
+/* línea del MTC Player mientras el audio tarda: <div class="mc-linea"></div> en el sitio de la línea de avance */
+.mc-linea {
+  position: relative;
+  height: 3px;
+  border-radius: 1.5px;
+  overflow: hidden;
+  background: #e4e4e6;
+}
+.mc-linea::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(154, 157, 163, 0), #9a9da3, rgba(154, 157, 163, 0)) 50% 0/190px 100% no-repeat;
+  animation: mc-pasa 2.4s cubic-bezier(0.37, 0, 0.63, 1) infinite;
+}
+@keyframes mc-pasa {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(100%);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .mc-linea::after {
+    display: none;
+  }
+}
+/* ajustes al montarlo en la web (1-1-2027) */
+/* MTC Player en modo Texto (fondo del color del clúster) y MT Mixer sobre su degradado gris: el texto, en blanco para que se lea */
+.mp-claro .mc-ig .mc-it,.dj-es .mc-ig .mc-it{color:rgba(255,255,255,.78)}.mp-claro .mc-il .mc-it,.dj-es .mc-il .mc-it{color:#fff}#mtc-mp .mc-linea{position:absolute;inset:0;background:transparent}#mtc-mp .mp-claro .mc-linea::after{background-image:linear-gradient(90deg,rgba(255,255,255,0),#fff,rgba(255,255,255,0))}
+#mtc-fail .mc-caja{display:flex;justify-content:center;margin:0 0 20px}#mtc-fail .mc-e text{font-family:"MA Card","Helvetica Neue",Arial,sans-serif}
+.pp-tx .mc-caja{display:block;margin:1px 0 0 1px}.prt .pp-tx.cg>b,.prt .pp-tx.cg>small{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.prt[data-busy].cg{opacity:1}
+.tp-load .mc-caja{padding-left:12px}.dj-es{display:flex;align-items:center;min-height:68px;padding-left:12px}.dj-es:empty,.ct-es:empty{display:none}
+.scn .wait-es{display:flex;justify-content:center;margin:18px -19px 0;color:var(--mut);font-size:14px}.scn .wait-es.es-p{padding:34px 0 22px}.scn .wait-es .mc-e{max-width:none;flex:none}
+.ct-es{display:flex;align-items:center}
+</style>
+<div id="cg-voz" class="solo-lector" role="status"></div>
+<script>
+/* Megatrends Cards · iconos de espera, aviso y error · lo común (mtc-iconos, 1-1-2027)
+   MTCCarga.pon(elemento, pieza, opciones) pone una pieza y la mueve. Devuelve { texto(nuevo), llega(datos), quita() }.
+   opciones: texto · datos · oscuro: true sobre fondo oscuro · fondo: color de detrás si no es blanco ni #0A0B0D · solo: true, la carta sin texto · quieta: true o false (si no se dice, sigue a «reducir movimiento») · alTerminar: función
+   Cada pieza es una función del tiempo, en píxeles reales; no usa más que SVG y un requestAnimationFrame, que se para cuando la pieza no se ve. */
+window.MTCCarga = (() => {
+  'use strict';
+  const PIEZAS = {},
+    pieza = (k, o) => {
+      PIEZAS[k] = o;
+    };
+  const RE = 2.4,
+    GR = '#9A9DA3',
+    LU = '#C4C6CA',
+    SU = '#F3F3F2',
+    TL = 13.5,
+    HU = 18,
+    CW = 32,
+    CH = 44,
+    GL = 1.6,
+    PX = 'MA Pixel Sq';
+  const cl = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x)),
+    e = (t, a, b) => cl((t - a) / (b - a)),
+    sal = (x) => 1 - (1 - x) ** 3,
+    ies = (x) => (x < 0.5 ? 4 * x ** 3 : 1 - (-2 * x + 2) ** 3 / 2),
+    ent = (x) => x * x,
+    sen = (x) => 0.5 - 0.5 * Math.cos(Math.PI * x),
+    n = (x) => +x.toFixed(2),
+    mix = (a, b, k) => a + (b - a) * k,
+    reb = (x) => {
+      const c = 1.4;
+      return 1 + (c + 1) * (x - 1) ** 3 + c * (x - 1) ** 2;
+    };
+  /* signos de la entrada. La equis queda solo para el error */
+  const SG = ['.', '=', '%', 'up', 'dn'],
+    G = {
+      '.': ['M1.58-.92V0H.66V-.92Z', 1.12, -0.46],
+      '=': ['M3.7-1.85V-1.19H.79V-1.85ZM.79-2.64V-3.3H3.7V-2.64Z', 2.245, -2.245],
+      '%': [
+        'M.66 0V-.14L3.23-4.75H3.83V-4.61L1.26 0ZM3.83-.33 3.5 0H2.84L2.51-.33V-.99L2.84-1.32H3.5L3.83-.99ZM1.98-4.42V-3.76L1.65-3.43H.99L.66-3.76V-4.42L.99-4.75H1.65Z',
+        2.245,
+        -2.375,
+      ],
+      '×': ['M3.2-3.4 3.83-2.77 2.87-1.82 3.83-.86 3.2-.23 2.25-1.19 1.29-.23.66-.86 1.62-1.82.66-2.77 1.29-3.4 2.25-2.45Z', 2.245, -1.82],
+      up: ['M.2 0h4.3L2.35-4.4Z', 2.35, -2.2],
+      dn: ['M.2-4.4h4.3L2.35 0Z', 2.35, -2.2],
+    };
+  /* geometría del símbolo, una sola para todos: la carta de 16 × 22 de la web. Tinta medida, no cajas: M y T dejan 2,6 a cada lado, 4,87 arriba y 4,87 abajo; cada signo va en el centro de su casilla (11,35) y el punto se apoya en la línea de la C.
+   Para escribirlos con la fuente a 6,6: origen de cada letra y de cada signo. tri = los triángulos */
+  const GEO = {
+    M: [1.944, 9.626],
+    T: [8.644, 9.626],
+    C: [1.944, 17.126],
+    x: 11.35,
+    y: 14.75,
+    base: 17.126,
+    sg: { '.': [10.228, 17.126], '=': [9.106, 16.994], '%': [9.106, 17.126], '?': [9.106, 17.126], '×': [9.7, 16.862] },
+    tri: { up: 'M9.2 16.95H13.5L11.35 12.55Z', dn: 'M9.2 12.55H13.5L11.35 16.95Z' },
+  };
+  const LE = [
+      '<path d="M6.544 4.876H7.354V9.626H6.694V5.696L5.164 7.716H4.794L3.264 5.696V9.626H2.604V4.876H3.414L4.984 6.936Z"/>',
+      '<path d="M13.394 5.536H11.684V9.626H11.024V5.536H9.304V4.876H13.394Z"/>',
+      '<path d="M5.244 12.376 6.694 13.826H5.764L4.974 13.036H4.324L3.264 14.096V15.406L4.324 16.466H4.974L5.764 15.676H6.694L5.244 17.126H4.054L2.604 15.676V13.826L4.054 12.376Z"/>',
+    ],
+    CE = [
+      [4.98, 7.25],
+      [11.35, 7.25],
+      [4.65, 14.75],
+    ];
+  const vez = (i, d = 0) => SG[(((i + d) % 5) + 5) % 5];
+  /* un signo con su centro en x, y; en su casilla si no se dice otra cosa */
+  const casa = (s) => [GEO.x * 2, (s === '.' ? GEO.base - 0.462 : GEO.y) * 2];
+  const signo = (s, o = {}) => {
+    const h = casa(s),
+      x = o.x ?? h[0],
+      y = o.y ?? h[1],
+      k = (o.k ?? 1) * 2;
+    return k <= 0.02 || o.o === 0
+      ? ''
+      : `<path transform="translate(${n(x)} ${n(y + (o.dy || 0))})${o.r ? ` rotate(${n(o.r)})` : ''} scale(${n(k * (o.kx ?? 1))} ${n(k)}) translate(${-G[s][1]} ${-G[s][2]})" d="${G[s][0]}" fill="currentColor"${o.o != null && o.o < 1 ? ` opacity="${n(o.o)}"` : ''}/>`;
+  };
+  const letras = (o = 1, f) =>
+    o <= 0 ? '' : `<g fill="currentColor" opacity="${n(o)}" transform="scale(2)">${LE.map((x, i) => (f ? f(x, i) : x)).join('')}</g>`;
+  /* la línea de la carta. d: atributos para abrirle un hueco */
+  const linea = (x = 0, y = 0, w = CW, h = CH, r = 6.8, d = '') =>
+    `<rect x="${n(x + GL / 2)}" y="${n(y + GL / 2)}" width="${n(Math.max(0.01, w - GL))}" height="${n(h - GL)}" rx="${n(Math.min(r, Math.max(0, (w - GL) / 2)))}" fill="none" stroke="currentColor" stroke-width="${GL}" ${d}/>`;
+  const fondo = (x = 0, y = 0, w = CW, h = CH, r = 6.8, c = 'var(--cf,#fff)') =>
+    `<rect x="${n(x + GL / 2)}" y="${n(y + GL / 2)}" width="${n(Math.max(0.01, w - GL))}" height="${n(h - GL)}" rx="${n(Math.min(r, Math.max(0, (w - GL) / 2)))}" fill="${c}"/>`;
+  /* textos */
+  const cx = document.createElement('canvas').getContext('2d'),
+    anc = (s, z = TL, p = 400, ls = 0) => {
+      cx.font = `${p} ${z}px "MA Card"`;
+      return cx.measureText(s).width + s.length * ls * z;
+    };
+  const parte = (s, z, w, p, ls) => {
+    const R = [''];
+    s.split(' ').forEach((x) => {
+      const u = R[R.length - 1],
+        v = u ? u + ' ' + x : x;
+      if (u && anc(v, z, p, ls) > w) R.push(x);
+      else R[R.length - 1] = v;
+    });
+    return R;
+  };
+  const esc = (s) => String(s).replace(/[&<>"]/g, (c) => '&#' + c.charCodeAt(0) + ';');
+  const tx = (s, x, y, z = TL, o = {}) =>
+    o.o === 0
+      ? ''
+      : `<text x="${n(x)}" y="${n(y)}" font-family="${o.f || 'MA Card'}" font-size="${z}" font-weight="${o.p || 400}"${o.ls ? ` letter-spacing="${n(o.ls * z)}"` : ''} text-anchor="${o.a || 'start'}" fill="${o.c || 'currentColor'}"${o.o != null && o.o < 1 ? ` opacity="${n(o.o)}"` : ''}>${esc(s)}</text>`;
+  /* el texto junto a la carta: siempre 13,5, un punto más oscuro que la línea cuando el fondo es blanco, para que se lea */
+  const junto = (s, x = CW + HU, o = {}) => `<g class="mc-it">${tx(s, x, CH / 2 + 4.8, TL, o)}</g>`;
+  /* la luz de la entrada: el mismo dibujo dos veces, y el segundo solo se ve donde pasa la luz */
+  let id = 0;
+  const uid = () => 'mc' + (++id % 99999);
+  const paso = (t, W, d = RE) => mix(-0.5 * W, 1.5 * W, sen((t % d) / d));
+  const luz = (dib, x, W, on = 1, h = 0.24) => {
+    if (!on) return `<g class="mc-ig">${dib}</g>`;
+    const k = uid(),
+      a = Math.max(26, W * h);
+    return `<g class="mc-ig">${dib}</g><linearGradient id="${k}g" gradientUnits="userSpaceOnUse" x1="${n(x - a)}" x2="${n(x + a)}" y1="0" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><mask id="${k}" maskUnits="userSpaceOnUse" x="-60" y="-60" width="600" height="600"><rect x="-60" y="-60" width="600" height="600" fill="url(#${k}g)"/></mask><g class="mc-il" mask="url(#${k})">${dib}</g>`;
+  };
+  /* la misma luz como sombra, muy tenue, dentro de una carta */
+  const dentro = (x, a, cx0, cy0, w, h, r, m = 0.13) => {
+    const k = uid();
+    return `<linearGradient id="${k}" gradientUnits="userSpaceOnUse" x1="${n(x - a)}" x2="${n(x + a)}" y1="0" y2="0"><stop offset="0" stop-color="${GR}" stop-opacity="0"/><stop offset=".5" stop-color="${GR}" stop-opacity="${m}"/><stop offset="1" stop-color="${GR}" stop-opacity="0"/></linearGradient>${fondo(cx0, cy0, w, h, r, `url(#${k})`)}`;
+  };
+  /* una fila: carta a la izquierda, texto a la derecha */
+  const fila = (c, t, ink, s, o = {}) => {
+    if (c.solo) o = { sin: 1 };
+    const W = c.solo ? CW : CW + HU + anc(s),
+      x = paso(t, W);
+    return fondo() + (c.luz ? dentro(x, Math.max(26, W * 0.24), 0, 0, CW, CH, 6.8) : '') + luz(ink + (o.sin ? '' : junto(s)), x, W, c.luz);
+  };
+  /* recorrido del punto 6: sale de la casilla por el borde derecho, da la vuelta a la carta y vuelve a entrar. d en píxeles */
+  const SX = GEO.x * 2,
+    SY = GEO.y * 2,
+    OF = 9,
+    RC = (() => {
+      const x = -OF,
+        y = -OF,
+        w = CW + 2 * OF,
+        h = CH + 2 * OF,
+        r = 14,
+        X = x + w,
+        Y = y + h,
+        a = (Math.PI * r) / 2,
+        P = [
+          ['l', SX, SY, X, SY],
+          ['l', X, SY, X, Y - r],
+          ['a', X - r, Y - r, 0],
+          ['l', X - r, Y, x + r, Y],
+          ['a', x + r, Y - r, 1],
+          ['l', x, Y - r, x, y + r],
+          ['a', x + r, y + r, 2],
+          ['l', x + r, y, X - r, y],
+          ['a', X - r, y + r, 3],
+          ['l', X, y + r, X, SY],
+          ['l', X, SY, SX, SY],
+        ].map((p) => [...p, p[0] === 'a' ? a : Math.hypot(p[3] - p[1], p[4] - p[2])]);
+      const L = P.reduce((s, p) => s + p[p.length - 1], 0);
+      return {
+        L,
+        en: (d) => {
+          d = cl(d, 0, L);
+          for (const p of P) {
+            const l = p[p.length - 1];
+            if (d <= l) {
+              if (p[0] === 'l') return [mix(p[1], p[3], l ? d / l : 0), mix(p[2], p[4], l ? d / l : 0)];
+              const g = (p[3] * Math.PI) / 2 + d / r;
+              return [p[1] + r * Math.cos(g), p[2] + r * Math.sin(g)];
+            }
+            d -= l;
+          }
+          return [SX, SY];
+        },
+        sal: X - SX,
+      };
+    })();
+  /* la línea con un hueco por donde pasa el signo: a = cuánto se abre, en px */
+  const lineaHueco = (a) => {
+    if (a <= 0.05) return linea();
+    const w = CW - GL,
+      h = CH - GL,
+      r = 6.8,
+      q = (Math.PI * r) / 2,
+      L = 2 * (w + h - 4 * r) + 4 * q,
+      s = w - 2 * r + q + (SY - GL / 2 - r);
+    return linea(0, 0, CW, CH, r, `stroke-dasharray="${n(L - a)} ${n(a)}" stroke-dashoffset="${n(-(s + a / 2))}"`);
+  };
+  /* cara de una carta real, 9:16: número y nombre */
+  const cara = (w, h, m) =>
+    fondo(0, 0, w, h, w * 0.1) +
+    `<g class="mc-ig">${linea(0, 0, w, h, w * 0.1)}</g>` +
+    tx(m[0], 11, 31, 21, { f: PX, c: '#3A3C41' }) +
+    parte(m[1], TL, w - 20)
+      .map((r, j, a) => tx(r, 11, h - 13 - (a.length - 1 - j) * 16.5, TL, { c: '#5f6167' }))
+      .join('');
+  const filaW = (s) => CW + HU + Math.ceil(anc(s)) + 1;
+
+  /* error: el signo se vuelve equis una sola vez y se queda quieto */
+  pieza('error', {
+    texto: 'La respuesta no llegó',
+    h: CH,
+    q: 4,
+    fin: 4.7,
+    f(t, c) {
+      const T = RE * 2,
+        i = Math.floor(t / T),
+        u = t % T,
+        a = e(u, 0.7, 1.2),
+        x = Math.sin(a * Math.PI * 4) * 1.8 * (1 - a),
+        q = sal(e(u, 0.7, 1)),
+        W = filaW(c.tx),
+        p = mix(-40, W + 50, sen(e(u, 1.1, 3.1))),
+        on = c.luz && u > 1.1 && u < 3.1;
+      return (
+        `<g transform="translate(${n(x)} 0)">${fondo()}</g>` +
+        luz(
+          `<g transform="translate(${n(x)} 0)">${linea()}${letras(mix(1, 0.45, q))}${q < 0.5 ? signo(vez(i), { k: 1 - q * 1.2 }) : signo('×', { k: mix(0.5, 1.12, q) })}</g>` +
+            junto(c.tx, CW + HU, { o: sal(e(u, 0.9, 1.4)) }),
+          p,
+          W,
+          on,
+        )
+      );
+    },
+  });
+
+  /* pensando: salen tres bolitas, dan la vuelta a la carta y vuelven convertidas en otro signo */
+  pieza('pensando', {
+    texto: 'Mirando sus dibujos',
+    h: CH,
+    q: 2.25,
+    f(t, c) {
+      const T = RE * 2,
+        i = Math.floor(t / T),
+        u = t % T,
+        SE = 12.5,
+        d = sen(e(u, 0.55, 4.25)) * (RC.L + 2 * SE);
+      let b = '';
+      [2.7, 2.2, 1.75].forEach((r, k) => {
+        const q = d - k * SE;
+        if (q <= 0 || q >= RC.L) return;
+        const [x, y] = RC.en(q),
+          z = Math.min(e(q, 0, 5), e(RC.L - q, 0, 5));
+        b += `<circle cx="${n(x)}" cy="${n(y)}" r="${n(r * z)}" fill="currentColor" opacity="${[1, 0.78, 0.58][k]}"/>`;
+      });
+      const s1 = 1 - e(d, 0, 2 * SE),
+        s2 = e(d, RC.L, RC.L + 2 * SE),
+        hu = Math.max(
+          ies(e(d, 2, 6)) * (1 - ies(e(d, 2 * SE + 18, 2 * SE + 25))),
+          ies(e(d, RC.L - 25, RC.L - 18)) * (1 - ies(e(d, RC.L + 2 * SE - 6, RC.L + 2 * SE - 1))),
+        ),
+        ba = d > 0 && d < 2 * SE ? ent(s1) : 0;
+      return fila(
+        c,
+        t,
+        lineaHueco(hu * 8.5) +
+          letras() +
+          (d <= 0
+            ? signo(vez(i, 2))
+            : d < 5
+              ? signo(vez(i, 2), { k: 1 - d / 5 })
+              : s2 > 0
+                ? signo(vez(i + 1, 2), { k: sal(e(d, RC.L + 2 * SE - 5, RC.L + 2 * SE)) })
+                : '') +
+          b,
+        c.tx,
+      );
+    },
+  });
+
+  /* texto: solo el aviso, con la misma luz. Para «Cargando el audio» y avisos sin carta */
+  pieza('texto', {
+    texto: 'Cargando',
+    h: 20,
+    q: 0,
+    w: (c) => Math.ceil(anc(c.tx)) + 1,
+    f(t, c) {
+      const W = anc(c.tx);
+      return luz(`<g class="mc-it">${tx(c.tx, 0, 15)}</g>`, paso(t, W), W, c.luz);
+    },
+  });
+
+  /* poner una pieza */
+  const RM = matchMedia('(prefers-reduced-motion: reduce)');
+  const pon = (el, k, op = {}) => {
+    const o = PIEZAS[k];
+    if (!o) throw new Error('MTCCarga: no existe la pieza ' + k);
+    const c = { luz: 1, tx: op.texto ?? o.texto ?? '', solo: !!op.solo, datos: op.datos ?? null, llego: null };
+    let viva = true,
+      ve = true,
+      t0 = performance.now(),
+      raf = 0,
+      acabo = false,
+      pinta;
+    const quieta = () => op.quieta ?? RM.matches,
+      caja = document.createElement('div');
+    caja.className = 'mc-e' + (op.oscuro ? ' mc-os' : '');
+    if (op.fondo) caja.style.setProperty('--cf', op.fondo);
+    caja.setAttribute('role', 'status');
+    el.append(caja);
+    const mide = () => {
+      const w = c.solo ? CW : o.w ? o.w(c) : filaW(c.tx),
+        h = typeof o.h === 'function' ? o.h(c) : o.h;
+      caja.style.width = w + 'px';
+      caja.style.height = h + 'px';
+      caja.setAttribute('aria-label', o.dice ? o.dice(c) : c.tx);
+      const g = caja.querySelector('.mc-ic');
+      if (g) {
+        g.setAttribute('viewBox', `0 0 ${w} ${h}`);
+        g.setAttribute('width', w);
+        g.setAttribute('height', h);
+      }
+    };
+    const monta = () => {
+      caja.innerHTML = o.m ? '' : '<svg class="mc-ic" aria-hidden="true"></svg>';
+      mide();
+      const g = caja.firstChild;
+      pinta = o.m
+        ? o.m(caja, c)
+        : (t) => {
+            g.innerHTML = o.f(t, c);
+          };
+    };
+    const cuadro = (ahora) => {
+      raf = 0;
+      if (!viva) return;
+      const q = quieta(),
+        t = (ahora - t0) / 1000;
+      c.luz = q ? 0 : 1;
+      const fin = q ? (o.finQuieta ? o.finQuieta(c) : 0) : o.acaba ? o.acaba(c) : (o.fin ?? Infinity),
+        ya = t >= fin && fin !== Infinity;
+      pinta(q ? (o.tQuieta ? o.tQuieta(t, c) : o.q) : o.t ? o.t(Math.min(t, fin), c) : Math.min(t, fin));
+      if (ya && !acabo && (o.fin || o.acaba || o.finQuieta) && (!o.espera || c.llego != null)) {
+        acabo = true;
+        op.alTerminar && op.alTerminar();
+      }
+      if (!ya && ve) raf = requestAnimationFrame(cuadro);
+    };
+    const sigue = () => {
+      if (viva && !raf) raf = requestAnimationFrame(cuadro);
+    };
+    const ob = new IntersectionObserver((E) => {
+      ve = E[E.length - 1].isIntersecting;
+      if (ve) sigue();
+    });
+    const cambio = () => {
+      acabo = false;
+      sigue();
+    };
+    monta();
+    ob.observe(caja);
+    RM.addEventListener('change', cambio);
+    sigue();
+    document.fonts.load(`${TL}px "MA Card"`).then(
+      () => {
+        if (viva) {
+          mide();
+          sigue();
+        }
+      },
+      () => {},
+    );
+    return {
+      el: caja,
+      texto(s) {
+        c.tx = s;
+        mide();
+        sigue();
+      },
+      llega(d) {
+        c.datos = d;
+        c.llego = (performance.now() - t0) / 1000;
+        acabo = false;
+        mide();
+        sigue();
+      },
+      quita() {
+        viva = false;
+        cancelAnimationFrame(raf);
+        ob.disconnect();
+        RM.removeEventListener('change', cambio);
+        caja.remove();
+      },
+    };
+  };
+  return {
+    pon,
+    pieza,
+    piezas: () => Object.keys(PIEZAS),
+    de: (k) => PIEZAS[k],
+    geo: GEO,
+    u: {
+      RE,
+      GR,
+      LU,
+      SU,
+      TL,
+      HU,
+      CW,
+      CH,
+      GL,
+      PX,
+      cl,
+      e,
+      sal,
+      ies,
+      ent,
+      sen,
+      n,
+      mix,
+      reb,
+      SG,
+      G,
+      GEO,
+      LE,
+      CE,
+      vez,
+      casa,
+      signo,
+      letras,
+      linea,
+      fondo,
+      cx,
+      anc,
+      parte,
+      esc,
+      tx,
+      junto,
+      uid,
+      paso,
+      luz,
+      dentro,
+      fila,
+      cara,
+      filaW,
+    },
+  };
+})();
+</script>
 <p id="loading" class="wrap lbl" style="padding-top:40px">Loading data…</p>
 <script>/* si content.js o data.json no cargan: aviso con botón, nunca la carga infinita (24-12-2026) */
 (function(){var es=window.__LG==='es';
@@ -3011,7 +3526,10 @@ if(es)document.getElementById('loading').textContent='Cargando datos…';
 window.__mtcFail=function(){if(document.getElementById('mtc-fail'))return;try{window.__inSym.stop()}catch(e){}var I=document.getElementById('intro');if(I)I.remove();
 var d=document.createElement('div');d.id='mtc-fail';d.setAttribute('role','alert');d.innerHTML='<div><b></b><p></p><button type="button"></button></div>';
 d.querySelector('b').textContent=es?'No se pudo cargar Megatrends Cards':'Megatrends Cards could not load';d.querySelector('p').textContent=es?'Revisa tu conexión y vuelve a intentarlo.':'Check your connection and try again.';
-var b=d.querySelector('button');b.textContent=es?'Volver a intentar':'Try again';b.onclick=function(){location.reload()};document.body.appendChild(d);b.focus()}})()</script>
+var b=d.querySelector('button');b.textContent=es?'Volver a intentar':'Try again';b.onclick=function(){location.reload()};document.body.appendChild(d);
+/* la equis de mtc-iconos; el aviso lo da el título, que queda para lectores de pantalla */
+if(window.MTCCarga)try{var x=document.createElement('div');x.className='mc-caja';d.firstChild.insertBefore(x,d.firstChild.firstChild);var p=MTCCarga.pon(x,'error',{texto:es?'No se pudo cargar':'Could not load',oscuro:window.__TH==='noche',fondo:'var(--bg)'});p.el.removeAttribute('role');p.el.setAttribute('aria-hidden','true');d.querySelector('b').className='solo-lector'}catch(e){}
+b.focus()}})()</script>
 
 <!-- ================= INICIO ================= -->
 <main id="v-inicio" hidden><h1 class="solo-lector">Megatrends Cards</h1>
@@ -3872,7 +4390,6 @@ tbody tr{cursor:pointer}tbody tr:hover td{background:var(--k111419)}
 .scn .cols p{margin:6px 0 0;font-size:14px;color:var(--kC9CDD3)}
 .scn .q{margin-top:18px;padding:14px 16px;border-radius:14px;background:var(--k0E1014);border:1px solid var(--line);font-size:15px}
 .scn .note{font-size:12px;color:var(--mut);margin-top:14px}
-.scn .wait{margin-top:18px;height:120px;border-radius:14px;background:linear-gradient(90deg,var(--k111419) 0%,var(--k1A1E25) 50%,var(--k111419) 100%);background-size:200% 100%;animation:sh 1.4s infinite linear}
 @keyframes sh{from{background-position:200% 0}to{background-position:-200% 0}}
 .mxmode{display:inline-flex;gap:2px;padding:3px;border:1px solid var(--k23262B);border-radius:999px;margin:6px 0 18px;background:var(--k0C0E11)}
 .mxmode button{font-size:13px;padding:7px 14px;border-radius:999px;color:var(--k9AA0A8)}
@@ -3939,7 +4456,6 @@ tbody tr{cursor:pointer}tbody tr:hover td{background:var(--k111419)}
 .dj-qrow input{flex:1 1 260px;min-width:0;font:inherit;font-size:16px;color:var(--ink);background:var(--k0E1014);border:1px solid var(--k2A2E35);border-radius:14px;padding:12px 14px}
 .dj-qrow input:focus{outline:none;border-color:var(--k5A616C)}
 .dj-auto{font:inherit;font-size:13px;color:var(--ink);background:transparent;border:1px solid var(--k2A2E35);border-radius:999px;padding:10px 14px;cursor:pointer}
-.dj-auto.busy{opacity:.5}
 .dj-ex{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin-top:10px;padding-bottom:2px}.dj-ex::-webkit-scrollbar{display:none}@media(min-width:820px){.dj-ex{flex-wrap:wrap;overflow-x:visible}}
 .dj-ex button{flex:none;font:inherit;font-size:12.5px;color:var(--kC9CDD3);background:var(--k111318);border:1px solid var(--line);border-radius:999px;padding:7px 12px;cursor:pointer}
 .dj-ex button:hover{border-color:var(--k3A414B)}
@@ -3948,8 +4464,7 @@ tbody tr{cursor:pointer}tbody tr:hover td{background:var(--k111419)}
 .tp-h{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
 .tp-chip{font-size:12.5px;padding:6px 11px;border-radius:999px;border:1px solid color-mix(in srgb,var(--c,var(--kECEDEF)) 60%,transparent);color:var(--ink);background:color-mix(in srgb,var(--c,var(--kECEDEF)) 12%,var(--k0B0D10))}
 .tp-chip.t{--c:var(--kF3EEE2);font-weight:500}.tp-x{color:var(--mut);font-size:13px}
-.tp-load{display:flex;align-items:center;gap:6px;margin:26px 0 8px;color:var(--mut);font-size:14px}
-.tp-load i{width:7px;height:7px;border-radius:50%;background:var(--ink);animation:pulse 1s infinite}.tp-load i:nth-child(2){animation-delay:.2s}.tp-load i:nth-child(3){animation-delay:.4s}.tp-load span{margin-left:8px}
+.tp-load{min-height:44px;margin:30px 0 12px;color:var(--mut);font-size:14px}
 .tp-err{color:var(--kC9CDD3);margin:18px 0 4px}
 .tp-t{font-size:clamp(24px,3.6vw,34px);font-weight:500;line-height:1.12;margin:20px 0 10px;max-width:26ch}
 .tp-s{font-size:17px;line-height:1.55;color:var(--kD7DADF);max-width:66ch;margin:0}
@@ -4018,7 +4533,6 @@ tbody tr{cursor:pointer}tbody tr:hover td{background:var(--k111419)}
 #v-mezclar .scn .syn:not(.xcov){color:rgba(255,255,255,.84);font-size:16px}
 #v-mezclar .scn ul:not(.xcov),#v-mezclar .scn .cols p:not(.xcov){color:rgba(255,255,255,.78)}
 #v-mezclar .scn .q:not(.xcov){background:#0A0B0D;border:1px solid rgba(255,255,255,.1)}
-#v-mezclar .scn .wait:not(.xcov){background:linear-gradient(90deg,#17191D 0%,#24272D 50%,#17191D 100%);background-size:200% 100%}
 #v-mezclar .cta:not(.xcov){background:#FFFFFF;color:#0A0B0D;border:0;border-radius:999px;padding:13px 20px;font-weight:600;text-decoration:none}
 #v-mezclar .cta.ghost:not(.xcov){background:transparent;color:#FFFFFF;box-shadow:inset 0 0 0 1px rgba(255,255,255,.22)}
 #v-mezclar .sech h2{font-family:"MA Card",var(--ft),sans-serif;font-size:clamp(26px,7vw,40px);font-weight:500;letter-spacing:-.025em;line-height:1}
@@ -4117,7 +4631,7 @@ tbody tr{cursor:pointer}tbody tr:hover td{background:var(--k111419)}
     <div class="row"><div><div class="lbl">Resultado</div><div style="font-size:15px;font-weight:500">El escenario de tu mezcla</div></div>
       <div class="hz2" role="group" aria-label="Horizonte del escenario"><button class="pill" data-sh="2035">2035</button><button class="pill" data-sh="2100">2100</button></div></div>
     <div id="scn-body"></div>
-    <div class="ctas" style="margin-top:16px"><button class="cta" id="scn-go">Escribir el escenario</button><button class="cta ghost" id="scn-copy" hidden>Copiar</button><button class="cta ghost" id="scn-pdf" hidden>Descargar informe PDF</button><span class="lbl" id="scn-msg" style="align-self:center"></span></div>
+    <div class="ctas" style="margin-top:16px"><button class="cta" id="scn-go">Escribir el escenario</button><button class="cta ghost" id="scn-copy" hidden>Copiar</button><button class="cta ghost" id="scn-pdf" hidden>Descargar informe PDF</button><div class="ct-es" id="scn-es"></div><span class="lbl" id="scn-msg" style="align-self:center"></span></div>
   </div>
   <div class="sech" style="margin:30px 0 0"><h2>Por qué: las fuerzas detrás</h2></div>
   <div class="card net"><div class="sech" style="margin:0 4px 8px"><h2 style="font-size:15px;font-weight:500">Mapa de fuerzas</h2><span class="lbl" id="n-count"></span></div><div id="net"></div>
@@ -5052,7 +5566,7 @@ body.pg-dk .top:not(.xcov)::before{content:"";position:absolute;left:0;right:0;t
   function seen(){try{return !!localStorage.getItem('ma-ck')}catch(e){return true}}
   function home(){return (location.hash.slice(1).toLowerCase()||'inicio').split('/')[0]==='inicio'}
   function load(){if(window.mtcWelcome)return Promise.resolve(true);
-    return pend||(pend=new Promise(function(ok){var s=document.createElement('script');s.src='bienvenida.js?v=3';s.onload=function(){ok(!!window.mtcWelcome)};s.onerror=function(){pend=null;ok(false)};document.head.appendChild(s)}))}
+    return pend||(pend=new Promise(function(ok){var s=document.createElement('script');s.src='bienvenida.js?v=4';s.onload=function(){ok(!!window.mtcWelcome)};s.onerror=function(){pend=null;ok(false)};document.head.appendChild(s)}))}
   /* la baraja de la portada, con las mismas cuentas de d3Lay: carta del frente y las tres de atrás */
   function geo(){var h=document.getElementById('hv-A'),st=h&&h.querySelector('.stg');if(!st||h.offsetParent===null||h.dataset.mode!=='pila')return null;
     var r=st.getBoundingClientRect(),v=function(n){return parseFloat(h.style.getPropertyValue(n))},w=v('--cw'),c=v('--ch'),t=v('--top');if(!(w>0&&c>0))return null;
@@ -5336,7 +5850,7 @@ const SKIP=new Set(['SCRIPT','STYLE','TEXTAREA','NOSCRIPT']);
 function trText(n){if(n.__t===n.nodeValue)return;const p=n.parentNode;if(!p||SKIP.has(p.nodeName)||(p.closest&&p.closest('[data-nt]')))return;const v=T(n.nodeValue);if(v!==n.nodeValue)n.nodeValue=v;n.__t=n.nodeValue}
 function trEl(el){['aria-label','placeholder','title'].forEach(a=>{const v=el.getAttribute&&el.getAttribute(a);if(v){const t=T(v);if(t!==v)el.setAttribute(a,t)}})}
 function trTree(root){if(root.nodeType===3)return trText(root);if(root.nodeType!==1||SKIP.has(root.nodeName))return;trEl(root);const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT|NodeFilter.SHOW_ELEMENT);let n;while(n=w.nextNode()){if(n.nodeType===3)trText(n);else trEl(n)}}
-function i18nDom(){if(LANG!=='en')return;trTree(document.body);new MutationObserver(ms=>{for(const m of ms){if(m.type==='characterData')trText(m.target);else if(m.type==='attributes')trEl(m.target);else m.addedNodes.forEach(trTree)}}).observe(document.body,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:['aria-label','placeholder','title']})}
+function i18nDom(){if(LANG!=='en')return;trTree(document.body);new MutationObserver(ms=>{for(const m of ms){if(m.target.closest&&m.target.closest('.mc-e'))continue;if(m.type==='characterData')trText(m.target);else if(m.type==='attributes')trEl(m.target);else m.addedNodes.forEach(trTree)}}).observe(document.body,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:['aria-label','placeholder','title']})}
 function setLang(l){try{localStorage.setItem('ma-lang',l)}catch{}location.reload()}
 
 const $=id=>document.getElementById(id);
@@ -6428,7 +6942,7 @@ function mxBlend(){const st=$('dj-stage');let el=$('mxbl');if(MXV!=='c'){if(el)e
   const ca=COL[MT[mix[0]].cl],cb=COL[MT[mix[1]].cl];
   el.innerHTML=`<div class="hd"><span><b>${L2('Tu mezcla','Your mix')}</b> · A ${100-djW}% · B ${djW}%</span><span>${2000+y0}–${2000+y1}</span></div><svg viewBox="0 0 300 86" preserveAspectRatio="none"><path d="${mxPath(na,300,86,4)}" fill="none" stroke="${ca}" stroke-opacity=".45" stroke-width="1.3" vector-effect="non-scaling-stroke"/><path d="${mxPath(nb,300,86,4)}" fill="none" stroke="${cb}" stroke-opacity=".45" stroke-width="1.3" vector-effect="non-scaling-stroke"/><path d="${mxPath(nm,300,86,4)}" fill="none" stroke="currentColor" stroke-width="2.6" vector-effect="non-scaling-stroke"/></svg><p style="margin:6px 0 0;font-size:11.5px;color:var(--mut)">${L2('Cada curva, normalizada de su mínimo a su máximo. La blanca pesa según el crossfader.','Each curve normalised from its min to its max. The white one follows the crossfader.')}</p>`}
 function tpInit(){const el=$('dj-topic');if(!el||TP.lang===LANG)return;TP.lang=LANG;const v=$('dj-q')?.value||'';
-  el.innerHTML=`<label for="dj-q" class="dj-tl">${L2('Tu tema','Your topic')} <em>${L2('opcional · cruza tu proyecto o decisión con las dos fuerzas','optional · cross your project or decision with both forces')}</em></label><div class="dj-qrow"><input id="dj-q" type="text" maxlength="160" autocomplete="off" placeholder="${L2('Ej.: diseñar una mesa, comprar un apartamento…','E.g.: designing a table, buying a flat…')}"><button type="button" class="dj-auto" id="dj-auto">✦ ${L2('Elegir fuerzas por mi tema','Pick forces for my topic')}</button></div><div class="dj-ex" id="dj-ex"></div>`;
+  el.innerHTML=`<label for="dj-q" class="dj-tl">${L2('Tu tema','Your topic')} <em>${L2('opcional · cruza tu proyecto o decisión con las dos fuerzas','optional · cross your project or decision with both forces')}</em></label><div class="dj-qrow"><input id="dj-q" type="text" maxlength="160" autocomplete="off" placeholder="${L2('Ej.: diseñar una mesa, comprar un apartamento…','E.g.: designing a table, buying a flat…')}"><button type="button" class="dj-auto" id="dj-auto">✦ ${L2('Elegir fuerzas por mi tema','Pick forces for my topic')}</button><div class="dj-es" id="dj-es"></div></div><div class="dj-ex" id="dj-ex"></div>`;
   $('dj-q').value=v;tpRenderEx();$('dj-q').addEventListener('input',()=>{const t=$('dj-q').value.trim();$('dj-go').innerHTML=t?`${L2('Cruzar con mi tema','Cross with my topic')} <span aria-hidden="true">→</span>`:`${L2('Mezclar','Mix')} <span aria-hidden="true">→</span>`})}
 function djRender(){if(mxMode!=='dj')return;tpInit();mix=mix.slice(0,2);{const d=$('dj');d.classList.remove('mxa','mxb','mxc');d.classList.add('mx'+MXV);document.querySelectorAll('#mxsw [data-mxv]').forEach(b=>b.classList.toggle('on',b.dataset.mxv===MXV))}djDeck(0);djDeck(1);mxBlend();
   const sa=.82+.36*(1-djW/100),sb=.82+.36*(djW/100),dj=$('dj');dj.style.setProperty('--sa',sa.toFixed(3));dj.style.setProperty('--sb',sb.toFixed(3));
@@ -6451,6 +6965,16 @@ $('dj-f').addEventListener('input',e=>{djW=+e.target.value;djRender();scn=null;r
 
 $('mix-play').addEventListener('click',()=>{deal(mix);save()});
 $('mix-cross').addEventListener('click',()=>{const lay=mix.map(x=>MT[x].layer).filter(Boolean);rules=Object.fromEntries(lay.map(id=>[id,1]));screen=-1;save()});
+
+/* ================= ESPERAS: las piezas de mtc-iconos (1-1-2027) ================= */
+/* espera(caja,pieza,texto,opciones) pone la pieza en la caja y devuelve quita(). Lo que haya en la caja se ve hasta que la pieza está lista. «cargar» y «escenario» viven en un archivo aparte, que se pide la primera vez; si no llega, se queda lo que había. corto: el texto si el largo no cabe. an: el ancho que hay; si tampoco cabe el corto, va la carta sola. voz: el texto para lectores de pantalla va en la caja, que ya está en una región viva; si no, en #cg-voz */
+let CGW=null;
+function cgWeb(){return CGW||(CGW=new Promise((ok,no)=>{const s=document.createElement('script');s.src='mtc-carga-web.js?v=1';s.onload=ok;s.onerror=()=>{s.remove();CGW=null;no(new Error('carga'))};document.head.appendChild(s)}))}
+function espera(caja,k,texto,o={}){const C=window.MTCCarga;let p=null,viva=true;const G=$('cg-voz');if(!o.voz&&G)G.textContent=texto;
+  const pon=()=>{if(!viva||p||!caja.isConnected)return;const d=document.createElement('div');d.className='mc-caja';caja.textContent='';if(o.voz){const v=document.createElement('span');v.className='solo-lector';v.textContent=texto;caja.append(v)}caja.append(d);
+    const an=o.an||d.clientWidth-(parseFloat(getComputedStyle(d).paddingLeft)||0),no=t=>an&&C.u.filaW(t)>an,t=o.corto&&no(texto)?o.corto:texto;p=C.pon(d,k,{texto:t,solo:!!o.an&&no(t),oscuro:!!o.oscuro,fondo:o.fondo,datos:o.datos});p.el.removeAttribute('role');p.el.setAttribute('aria-hidden','true');if(o.al)o.al()};
+  if(C){if(C.de(k))pon();else cgWeb().then(pon).catch(()=>{})}
+  return()=>{if(!viva)return;viva=false;if(p){p.quita();caja.textContent=''}if(!o.voz&&G&&G.textContent===texto)G.textContent=''}}
 
 /* ================= MT MIXER · TU TEMA ================= */
 const TP={busy:false,last:null};
@@ -6478,13 +7002,14 @@ ${en?'Rules':'Reglas'}:
 
 ${en?'Reply ONLY with JSON in this exact shape':'Responde SOLO con JSON con esta forma exacta'}:
 {"titulo":"≤12 ${en?'words':'palabras'}","resumen":"2–3 ${en?'sentences':'frases'}","efectos_a":[{"titulo":"≤8","texto":"≤40"},{"titulo":"","texto":""}],"efectos_b":[{"titulo":"","texto":""},{"titulo":"","texto":""}],"cruce":{"titulo":"≤10","texto":"≤60"},"oportunidades":["≤18","",""],"riesgos":["≤18","",""],"preguntas":["${en?'questions to ask before deciding':'preguntas para hacerse antes de decidir'}","",""],"senales":["${en?'signals or data to watch':'señales o datos a vigilar'}","",""],"horizonte":"≤45 ${en?'words: how it changes from 2030 to 2040':'palabras: cómo cambia de 2030 a 2040'}"}`}
-function tpSet(html){const el=$('tp');el.hidden=false;el.innerHTML=html}
+function tpSet(html){const el=$('tp');if(TP.es){TP.es();TP.es=null}el.hidden=false;el.innerHTML=html}
 async function tpRun(){if(TP.busy)return;const topic=($('dj-q').value||'').trim();if(!topic||mix.length<2)return;
   const a=mix[0],b=mix[1],wa=100-djW,wb=djW;const head=`<div class="tp-h"><span class="tp-chip t">${esc(topic)}</span><span class="tp-x">×</span><span class="tp-chip" style="--c:${COL[MT[a].cl]}">${esc(MT[a].n)} · ${wa}%</span><span class="tp-x">×</span><span class="tp-chip" style="--c:${COL[MT[b].cl]}">${esc(MT[b].n)} · ${wb}%</span></div>`;
-  $('dj').classList.add('mixed');tpSet(head+`<div class="tp-load"><i></i><i></i><i></i><span>${L2('Cruzando tu tema con las dos fuerzas…','Crossing your topic with both forces…')}</span></div>`);
+  $('dj').classList.add('mixed');tpSet(head+`<div class="tp-load">${L2('Cruzando tu tema con las dos fuerzas…','Crossing your topic with both forces…')}</div>`);
+  TP.es=espera(document.querySelector('#tp .tp-load'),'pensando',L2('Cruzando tu tema con las dos fuerzas','Crossing your topic with both forces'),{corto:L2('Cruzando tu tema','Crossing your topic'),oscuro:true,fondo:'#141619',voz:true});
   setTimeout(()=>$('tp').scrollIntoView({behavior:'smooth',block:'start'}),400);
   const S=await tpSample();if(!S){tpSet(head+`<p class="tp-err">${L2('Para cruzar un tema propio, abre Megatrends Cards dentro de Claude: allí Claude puede escribir la lectura.','To cross your own topic, open Megatrends Cards inside Claude: there Claude can write the reading.')}</p>`);return}
-  TP.busy=true;$('dj-go').disabled=true;
+  if(TP.busy)return;TP.busy=true;$('dj-go').disabled=true;
   try{const r=await S.json(tpPrompt(topic,tpMtData(a,wa),tpMtData(b,wb)),{modelTier:'default'});TP.last={topic,a,b,r};tpShow(head,r,a,b)}
   catch(e){const c=e&&e.code;tpSet(head+`<p class="tp-err">${c==='not_granted'?L2('No se dio permiso para usar Claude en esta página.','Permission to use Claude on this page was not given.'):c==='rate_limited'?L2('Demasiadas consultas seguidas. Espera un momento y vuelve a mezclar.','Too many requests in a row. Wait a moment and mix again.'):L2('No se pudo escribir la lectura. Prueba otra vez.','The reading could not be written. Try again.')}</p>`)}
   finally{TP.busy=false;$('dj-go').disabled=mix.length<2}}
@@ -6500,12 +7025,12 @@ function tpShow(head,r,a,b){const S=v=>esc(String(v||'')),L=a=>Array.isArray(a)?
    <div class="tp-act"><button type="button" class="dj-btn ghost" id="tp-again">${L2('Otra lectura','Another reading')}</button><button type="button" class="dj-btn ghost" id="tp-copy">${L2('Copiar texto','Copy text')}</button></div>`)}
 async function tpPick(){const topic=($('dj-q').value||'').trim();if(!topic){$('dj-q').focus();return}const S=await tpSample();const btn=$('dj-auto');
   if(!S){$('dj-hint').dataset.msg=1;$('dj-hint').textContent=L2('Esta función necesita abrir Megatrends Cards dentro de Claude.','This needs Megatrends Cards opened inside Claude.');return}
-  btn.disabled=true;btn.classList.add('busy');
+  if(btn.disabled)return;const fo=document.activeElement===btn;btn.disabled=true;btn.hidden=true;const fin=espera($('dj-es'),'pensando',L2('Eligiendo dos fuerzas','Picking two forces'),{oscuro:true,fondo:'transparent'});
   try{const list=MTS.map(m=>`${m.id}: ${m.n} — ${m.def}`).join('\n');
     const r=await S.json(`${L2('Elige las DOS megatendencias de esta lista que más afectarán a este tema en los próximos 10–15 años. Que sean de clústeres distintos si es posible.','Pick the TWO megatrends from this list that will most affect this topic over the next 10–15 years. From different clusters if possible.')}\nTEMA: """${topic}"""\n\n${list}\n\n${L2('Responde SOLO JSON','Reply ONLY JSON')}: {"a":"MTxx","b":"MTxx","por_que":"≤25 ${L2('palabras','words')}"}`,{modelTier:'quick'});
     if(r&&MT[r.a]&&MT[r.b]&&r.a!==r.b){mix=[r.a,r.b];djW=50;$('dj-f').value=50;$('dj').classList.remove('mixed');djRender();renderNet();renderScn();save();$('dj-hint').textContent=String(r.por_que||'')}}
   catch(e){$('dj-hint').dataset.msg=1;$('dj-hint').textContent=L2('No se pudo elegir ahora. Elige tú o usa Aleatorio.','Could not pick now. Choose yourself or use Random.')}
-  finally{btn.disabled=false;btn.classList.remove('busy')}}
+  finally{fin();btn.disabled=btn.hidden=false;if(fo&&document.activeElement===document.body)btn.focus({preventScroll:true})}}
 document.addEventListener('click',e=>{const x=e.target.closest('[data-tpex]');if(x){$('dj-q').value=x.dataset.tpex;$('dj-q').dispatchEvent(new Event('input'));return}
   if(e.target.closest('#dj-auto')){tpPick();return}if(e.target.closest('#tp-again')){tpRun();return}
   if(e.target.closest('#tp-copy')&&TP.last){const r=TP.last.r,L=a=>Array.isArray(a)?a.filter(Boolean):[];const txt=[`${TP.last.topic} × ${MT[TP.last.a].n} × ${MT[TP.last.b].n}`,'',r.titulo,r.resumen,'',...L(r.efectos_a).map(x=>`· ${x.titulo}: ${x.texto}`),...L(r.efectos_b).map(x=>`· ${x.titulo}: ${x.texto}`),'',r.cruce?`${r.cruce.titulo}: ${r.cruce.texto}`:'','',L2('Oportunidades','Opportunities')+': '+L(r.oportunidades).join(' / '),L2('Riesgos','Risks')+': '+L(r.riesgos).join(' / '),L2('Preguntas','Questions')+': '+L(r.preguntas).join(' / '),L2('Señales','Signals')+': '+L(r.senales).join(' / '),'',r.horizonte||''].join('\n');
@@ -6781,7 +7306,7 @@ function hdCov(){const c=document.getElementById('f-cover'),v=document.getElemen
   document.body.classList.toggle('hd-cov',on);
   {const q=document.getElementById('cxa'),r=q&&q.offsetParent!==null&&q.getBoundingClientRect();document.body.classList.toggle('hd-osc',!!r&&r.top<40&&r.bottom>40)}tcSoon()}
 addEventListener('scroll',hdCov,{passive:true});addEventListener('hashchange',()=>{for(const d of [80,400,1000])setTimeout(hdCov,d)});
-new MutationObserver(rs=>{if(!rs.some(r=>!(r.target.closest&&r.target.closest('.anv'))))return;if(document.querySelector('.anv:not([data-on])'))anMount();hdCov()}).observe(document.body,{childList:true,subtree:true});
+new MutationObserver(rs=>{if(!rs.some(r=>!(r.target.closest&&r.target.closest('.anv,.mc-e'))))return;if(document.querySelector('.anv:not([data-on])'))anMount();hdCov()}).observe(document.body,{childList:true,subtree:true});
 
 let stillObs=null;
 function stillPlay(el){if(stillObs){stillObs.disconnect();stillObs=null}const v=el.querySelector('.stage video');if(!v)return;
@@ -7148,8 +7673,8 @@ window.MTC_SITIO={au:mpAu,archivo:mpFile,suena:()=>!MPL.mudo,
 /* AUD_V: al reemplazar un MP3, sumarle uno aquí para que nadie oiga el anterior guardado */
 /* carga el player una sola vez */
 function mpCarga(){if(MPL.p)return MPL.p;const js=u=>new Promise((ok,no)=>{const s=document.createElement('script');s.src=u;s.async=false;s.onload=ok;s.onerror=()=>{s.remove();no(u)};document.head.appendChild(s)});
-  const cs=new Promise((ok,no)=>{const l=document.createElement('link');l.rel='stylesheet';l.href='mp/mp.css?v=13';l.onload=ok;l.onerror=()=>{l.remove();no('css')};document.head.appendChild(l)});
-  MPL.p=Promise.all([cs,js('mp/mp-'+mpL()+'.js?v=13').then(()=>js('mp/mp.js?v=13'))]).then(()=>{MPL.ok=true;const F=[['400','20px Geist'],['500','20px Geist'],['600','20px Geist'],['400','12px GeistPixel'],['400','12px RF']];F.forEach(x=>{try{document.fonts.load(x[0]+' '+x[1])}catch(e){}});mpPinta()}).catch(e=>{MPL.p=null;throw e});return MPL.p}
+  const cs=new Promise((ok,no)=>{const l=document.createElement('link');l.rel='stylesheet';l.href='mp/mp.css?v=14';l.onload=ok;l.onerror=()=>{l.remove();no('css')};document.head.appendChild(l)});
+  MPL.p=Promise.all([cs,js('mp/mp-'+mpL()+'.js?v=14').then(()=>js('mp/mp.js?v=14'))]).then(()=>{MPL.ok=true;const F=[['400','20px Geist'],['500','20px Geist'],['600','20px Geist'],['400','12px GeistPixel'],['400','12px RF']];F.forEach(x=>{try{document.fonts.load(x[0]+' '+x[1])}catch(e){}});mpPinta()}).catch(e=>{MPL.p=null;throw e});return MPL.p}
 /* si el player aún no ha llegado, el audio arranca ya con el toque (el iPhone lo exige) y la pantalla lo alcanza */
 function mpVe(f,n){if(MPL.ok){f();return}if(n&&!MPL.mudo){const a=mpAu();a.__f=mpFile(n);a.src=a.__f;const p=a.play();if(p)p.catch(()=>{})}
   mpCarga().then(f,()=>{if(MPL.au)MPL.au.pause();const d=document.querySelector('.lsn-t');if(d)d.textContent=L2('Sin conexión','No connection')})}
@@ -7286,14 +7811,14 @@ function prHTML(){const o='A',t=L2('Imprimir esta megatendencia','Print this meg
   else b=prSheet(t);
   return `<div class="prt-w">${b}</div>`}
 async function mtcPrint(btn){if(PDF_SOON){mtcSoon('pdf');return}const m=typeof fid!=='undefined'&&MT[fid];if(!m||btn.dataset.busy)return;const lab=btn.querySelector('.l'),orig=lab?lab.textContent:'';const say=s=>{if(lab)lab.textContent=s};
-  btn.dataset.busy=1;say(L2('Preparando…','Preparing…'));
+  btn.dataset.busy=1;say(L2('Preparando…','Preparing…'));const tx=btn.querySelector('.pp-tx'),cj=tx&&tx.appendChild(document.createElement('span')),pz=cj?espera(cj,'cargar',L2('Preparando tu PDF','Preparing your PDF'),{corto:L2('Preparando','Preparing'),an:btn.clientWidth-26,al:()=>{tx.classList.add('cg');btn.classList.add('cg')}}):()=>{},fin=()=>{pz();if(cj){cj.remove();tx.classList.remove('cg');btn.classList.remove('cg')}};
   try{const name=`${m.id} ${LANG==='en'?T(m.n):m.n}.pdf`;let buf=null;
     try{const r=await fetch(`pdf/${LANG==='en'?'en':'es'}/${m.id}.pdf`);if(r.ok){const x=await r.arrayBuffer();if(new Uint8Array(x,0,1)[0]===37)buf=x}}catch{}
     if(!buf){const [lib,F]=await Promise.all([prLib(),prFonts(),prQR()]);buf=mtcPdfBuild(lib.jsPDF,F,prData(m)).output('arraybuffer')}
     let dl=null;try{dl=await window.claude?.use?.('downloads')}catch{}
-    if(dl){await dl.save({filename:name,data:buf});say(L2('Listo','Done'))}
-    else{const u=URL.createObjectURL(new Blob([buf],{type:'application/pdf'})),a=document.createElement('a');a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),4000);say(L2('Listo','Done'))}}
-  catch(e){say(e&&e.code==='declined'?orig:L2('No se pudo generar','Could not create it'))}
+    if(dl){await dl.save({filename:name,data:buf});fin();say(L2('Listo','Done'))}
+    else{const u=URL.createObjectURL(new Blob([buf],{type:'application/pdf'})),a=document.createElement('a');a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),4000);fin();say(L2('Listo','Done'))}}
+  catch(e){fin();say(e&&e.code==='declined'?orig:L2('No se pudo generar','Could not create it'))}
   setTimeout(()=>{say(orig);delete btn.dataset.busy},2600)}
 document.addEventListener('click',e=>{const p=e.target.closest('[data-prt]');if(p){e.preventDefault();mtcPrint(p);return}
   const o=e.target.closest('[data-pro]');if(o){e.preventDefault();try{localStorage.setItem('mtc-pro',o.dataset.pro)}catch{}const w=o.closest('.prt-w');if(w)w.outerHTML=prHTML()}},true);
@@ -7762,7 +8287,7 @@ function fkPlace(){const fk=document.querySelector('#f-cover .fk'),st=fk&&typeof
 function c3Place(force){document.querySelectorAll('.d3 .c3:not(.c3z)[style*="--img"]').forEach(c=>{if(!force&&c.dataset.sp)return;const mm=c.querySelector('.c3m'),k=c.querySelector('.c3k'),bb=c.querySelector('.c3b'),f=(c.getAttribute('style').match(/--img:\s*url\(["']?([^)"']+)\.jpg/)||[])[1];if(!mm||!k||!bb||!f)return;
   subjBox(f).then(b=>{const T=k.offsetTop+k.offsetHeight+14,B=bb.offsetTop+(bb.querySelector('.c3h')||bb).offsetTop-10;
     if(subjFit(mm,b,T,B,Object.assign(mm.querySelector('.anv')?{py:.5,fill:.92,maxW:.8}:{cover:1,py:.4,fill:.92,maxW:.8},DKFIT[f]||{})))c.dataset.sp=1})})}
-let fitT=0;new MutationObserver(()=>{if(fitT)return;fitT=setTimeout(()=>{fitT=0;c3Place()},250)}).observe(document.body,{childList:true,subtree:true});
+let fitT=0;new MutationObserver(rs=>{if(fitT||rs.every(r=>r.target.closest&&r.target.closest('.mc-e')))return;fitT=setTimeout(()=>{fitT=0;c3Place()},250)}).observe(document.body,{childList:true,subtree:true});
 window.addEventListener('resize',()=>{clearTimeout(window.__fitR);window.__fitR=setTimeout(()=>{fkPlace();c3Place(1)},200)});
 if(document.fonts)document.fonts.ready.then(()=>{fkPlace();c3Place(1)});
 const NARR={t:null,on:false};
@@ -8428,14 +8953,22 @@ function fallbackScn(){
   if(LANG==='en')return{titulo:`${mixHz}: ${MT[mix[0]].n} at the centre`,sintesis:`In ${mixHz}, ${lst} move forward together.${d?` They are pushed above all by ${DR[d[0]].n.toLowerCase()}, so they are likely to reinforce each other.`:' No common force moves them: each follows its own pace.'}`,senales:mix.map(id=>MT[id].def),tension:'What solves one can worsen another.',quiebre:w?w[1].length>1?`If this wildcard hits, several would shift at once: ${lcf(WC[w[0]].n)}.`:`If this wildcard arrives, it would hit ${MT[w[1][0].mt].n.toLowerCase()}: ${lcf(WC[w[0]].n)}.`:'',pregunta:'What would you change today to arrive better at that year?',auto:true};
   return{titulo:`${mixHz}: ${MT[mix[0]].n} en el centro`,sintesis:`En ${mixHz}, ${lst} avanzan a la vez.${d?` Las empuja sobre todo ${({D01:'la ',D02:'la ',D03:'el ',D04:'la ',D05:'el ',D06:'la ',D07:'la ',D08:'el '})[d[0]]}${lcf(DR[d[0]].n)}, así que es probable que se refuercen entre sí.`:' Ninguna fuerza común las mueve: cada una sigue su ritmo.'}`,senales:mix.map(id=>MT[id].def),tension:'Lo que resuelve una puede agravar otra.',quiebre:w?`Si llega ${WCAR[w[0]]||lcf(WC[w[0]].n)}, ${w[1].length>1?'varias se moverían de golpe':'golpearía '+('a '+MTAR[w[1][0].mt]).replace(/^a el /,'al ')}.`:'',pregunta:'¿Qué cambiarías hoy para llegar mejor a ese año?',auto:true};
 }
+/* la espera del escenario: una sola vez aunque la vista se repinte. La pieza mide 330 px; donde no cabe va «pensando» */
+const SCE={fin:null,foco:false};
+function scnFin(){if(SCE.fin){SCE.fin();SCE.fin=null;SCE.foco=SCE.foco&&document.activeElement===document.body}}
+/* cada nombre va en una línea de 156 px como mucho, y entre los dos quedan 8: si no caben, van los iconos sin nombre */
+function scnEspera(body,go){if(SCE.fin&&body.querySelector('.wait-es'))return;scnFin();SCE.foco=document.activeElement===go;body.innerHTML=`<div class="wait-es">${L2('Escribiendo el escenario…','Writing the scenario…')}</div>`;const el=body.firstChild,C=window.MTCCarga,
+    F=mix.slice(0,2).map(id=>({nombre:MT[id].n,flota:id==='MT03',icono:(ICO[id]||'').replace(/__C__/g,'es'+(++icN))}));if(C){const w=F.map(f=>C.u.anc(f.nombre));if(Math.max(...w)>156||(w[0]+w[1])/2>150)F.forEach(f=>{f.nombre=''})}
+  const esc=el.clientWidth>=330;if(!esc)el.classList.add('es-p');SCE.fin=espera(el,esc?'escenario':'pensando',L2('Escribiendo el escenario','Writing the scenario'),{oscuro:true,fondo:'#141619',datos:esc?F:null})}
 function renderScn(){
   document.querySelectorAll('[data-sh]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.sh===mixHz));
   const body=$('scn-body'),go=$('scn-go'),cp=$('scn-copy'),msg=$('scn-msg');
   const fresh=scn&&scnKey===keyOf();
+  if(!busy||mix.length<2)scnFin();
   if(mix.length<2){body.innerHTML='<p class="lbl" style="margin-top:14px">Elige al menos dos megatendencias.</p>';go.hidden=true;cp.hidden=true;$('scn-pdf').hidden=true;return}
-  go.hidden=false;
-  if(busy){body.innerHTML='<div class="wait" aria-label="Escribiendo el escenario"></div>';go.disabled=true;go.textContent='Escribiendo…';return}
-  go.disabled=false;
+  go.hidden=go.disabled=busy;
+  if(busy){scnEspera(body,go);return}
+  if(SCE.foco){SCE.foco=false;setTimeout(()=>{if(!go.hidden&&document.activeElement===document.body)go.focus({preventScroll:true})},0)}
   if(!fresh){body.innerHTML=`<p class="lbl" style="margin-top:14px">${scn?L2('Cambiaste la mezcla. ','You changed the mix. '):''}${L2(`Toca el botón para que Megatrends Cards escriba cómo sería ${mixHz} con ${mix.length} megatendencias combinadas.`,`Tap the button and Megatrends Cards will write what ${mixHz} would look like with ${mix.length} megatrends combined.`)}</p>`;go.textContent=sampleNS===null?L2('Ver síntesis','See the summary'):L2('Escribir el escenario','Write the scenario');cp.hidden=true;$('scn-pdf').hidden=true;return}
   const x=scn;
   body.innerHTML=`<h3></h3><p class="syn"></p><div class="cols"><div><div class="lbl">Lo que notarías</div><ul></ul></div><div><div class="lbl">La tensión</div><p class="t"></p></div><div><div class="lbl">Si llega el imponderable</div><p class="k"></p></div></div><div class="q"><span class="lbl">Para conversar · </span><span class="qq"></span></div><p class="note">${x.auto?L2('Síntesis automática hecha con las relaciones del marco. No es un pronóstico.','Automatic summary built from the framework’s relationships. It is not a forecast.'):L2('Escenario imaginado por IA a partir del marco y de los datos. No es un pronóstico.','Scenario imagined by AI from the framework and the data. It is not a forecast.')}</p>`;
@@ -8487,14 +9020,14 @@ async function reportCtx(){
   return{lang:LANG,date:new Intl.DateTimeFormat(LANG,{day:'numeric',month:'long',year:'numeric'}).format(new Date()),hz:mixHz,scn:x,mix:mixd,drivers,wcs,reads,
     sources:L.map(l=>`${l.n} (${l.yr}): ${l.src}`).join(' · ')+L2('. Relaciones: Marco v02 de Megatrends Cards.','. Relationships: Megatrends Cards Framework v02.')}
 }
-async function downloadReport(){const b=$('scn-pdf'),msg=$('scn-msg');if(b.disabled)return;b.disabled=true;const t0=b.textContent;b.textContent='Preparando el informe…';msg.textContent='';
+async function downloadReport(){const b=$('scn-pdf'),msg=$('scn-msg');if(b.disabled)return;b.disabled=true;msg.textContent='';const fin=espera($('scn-es'),'cargar',L2('Preparando el informe','Preparing the report'),{oscuro:true,fondo:'#141619'});
   try{await loadJS('pdf/jspdf.umd.min.js');await loadJS('pdf/report.js?v=4');const blob=await window.makeAtlasReport(await reportCtx(),'pdf/');
     const name=`Megatrends Cards Report ${mix.join('-')} ${mixHz}.pdf`;
-    const dl=await (window.claude?.use?.('downloads')??Promise.resolve(null)).catch(()=>null);
+    const dl=await (window.claude?.use?.('downloads')??Promise.resolve(null)).catch(()=>null);fin();
     if(dl){try{await dl.save({filename:name,data:blob});msg.textContent='Informe guardado.'}catch(e){msg.textContent=e&&e.code==='declined'?'Descarga cancelada.':e&&e.code==='host_unavailable'?'Esta app no puede guardar archivos: abre Megatrends Cards en un navegador.':'No se pudo guardar el informe.'}}
     else{const u=URL.createObjectURL(blob),a=document.createElement('a');a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),60000);msg.textContent=L2('Informe descargado.','Report downloaded.')}
-  }catch(e){msg.textContent='No se pudo preparar el informe.';console.error(e)}
-  b.disabled=false;b.textContent=t0}
+  }catch(e){fin();msg.textContent='No se pudo preparar el informe.';console.error(e)}
+  b.disabled=false}
 $('scn-pdf').addEventListener('click',downloadReport);
 $('scn-copy').addEventListener('click',async()=>{if(!scn)return;const t=`${scn.titulo}\n\n${scn.sintesis}\n\nLo que notarías:\n${(scn.senales||[]).map(x=>'· '+x).join('\n')}\n\nLa tensión: ${scn.tension}\nSi llega el imponderable: ${scn.quiebre}\n\nPara conversar: ${scn.pregunta}\n\n(${mix.map(id=>MT[id].n).join(' + ')} · ${mixHz} · Megatrends Cards)`;
   try{await navigator.clipboard.writeText(t);$('scn-msg').textContent='Copiado.'}catch{$('scn-msg').textContent='No se pudo copiar.'}});
@@ -8656,13 +9189,13 @@ function vdCtx(){const Q=vdQ(),strip=s=>s.replace(/<[^>]+>/g,'').replace(/&amp;/
     p:Object.assign(vdClone(game.p),{age:vdAge(),actL:vdActL(game.p.act)}),longev:vdLong()&&game.longev?1:0,place:game.place,sum:vdSum(),cards:game.cards.map(card),w:{id:w.id,n:w.n,hit:(RW[w.id]||[]).map(r=>MT[r.mt].n).slice(0,3).join(', ')},
     ext:VEXT().filter(([f])=>(game.p.ext||{})[f]).map(([f,l])=>({l,v:game.p.ext[f]})),
     moments:Q.map((q,i)=>({h:q.h,n:q.n,q:strip(q.q),a:(game.ans[i]||'').trim(),card:q.k==='w'?{id:w.id,n:w.n,w:1}:q.k===-1?null:{id:game.cards[q.k],n:MT[game.cards[q.k]].n,color:COL[MT[game.cards[q.k]].cl]}}))}}
-async function vdPdf(fz,ft){const msg=$('vd-cp'),b=document.querySelector('[data-vdpdf]');if(b)b.disabled=true;msg.textContent=L2('Preparando la ficha…','Preparing the sheet…');
+async function vdPdf(fz,ft){const msg=$('vd-cp'),b=document.querySelector('[data-vdpdf]');if(b)b.disabled=true;msg.textContent=L2('Preparando la ficha…','Preparing the sheet…');const fin=espera(msg,'cargar',L2('Preparando la ficha','Preparing the sheet'),{fondo:'#F3EEE2'});
   try{await loadJS('pdf/jspdf.umd.min.js');await loadJS('pdf/day.js');const blob=await window.makeDayReport(fz||vdCtx(),'pdf/');
     const name=`Megatrends Cards ${L2('Una vida en','A life in')} ${(fz||{}).hz||game.hz} ${((fz||{}).p||game.p).name}${ft?' '+new Date(ft).toISOString().slice(0,16).replace(/[T:]/g,'-'):''}.pdf`;
-    const dl=await (window.claude?.use?.('downloads')??Promise.resolve(null)).catch(()=>null);
+    const dl=await (window.claude?.use?.('downloads')??Promise.resolve(null)).catch(()=>null);fin();
     if(dl){try{await dl.save({filename:name,data:blob});msg.textContent=L2('Ficha guardada.','Sheet saved.')}catch(e){msg.textContent=e&&e.code==='declined'?L2('Descarga cancelada.','Download cancelled.'):L2('No se pudo guardar la ficha.','Could not save the sheet.')}}
     else{const u=URL.createObjectURL(blob),a=document.createElement('a');a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),60000);msg.textContent=L2('Ficha descargada.','Sheet downloaded.')}}
-  catch(e){console.error(e);msg.textContent=L2('No se pudo preparar la ficha.','Could not prepare the sheet.')}if(b)b.disabled=false}
+  catch(e){fin();console.error(e);msg.textContent=L2('No se pudo preparar la ficha.','Could not prepare the sheet.')}if(b)b.disabled=false}
 
 /* ================= rutas ================= */
 /* título y descripción en el idioma activo, uno por página (24-12-2026) */
