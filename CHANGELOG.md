@@ -7,6 +7,13 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ---
 
+## 01-01-2027 (tarde) · una frase distinta cada día en la entrada, y el idioma según el país
+
+- `text` `data` Al abrir la portada sale una frase con un dato de una megatendencia y una pregunta, en dos líneas como máximo. Si hay dato reciente y el nombre cabe, habla de tu país; si no, del mundo. Cambia cada día, y en algunas cartas también con la hora. En 22 fechas señaladas, la frase es la de ese día. Sale desde la segunda visita, como antes.
+- `design` La frase se queda según su largo, unos 8 segundos, también con «reducir movimiento». Un toque entra antes.
+- `code` La web se abre en español en los países de habla hispana y en inglés en los demás, según la zona horaria del dispositivo. Si eliges idioma en el menú, manda tu elección. La página de error sigue la misma regla.
+- `text` Privacidad explica para qué se usa el país deducido.
+
 ## 01-01-2027 (tarde) · la web abre en iPhone con iOS anterior a 16.4
 
 - `code` Dos líneas de index.html usaban una forma de buscar texto que Safari no entiende antes de iOS 16.4, y el navegador descartaba el bloque entero. Ahora parten las frases igual, sin ella. Los textos no cambian.

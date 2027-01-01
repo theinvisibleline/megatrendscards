@@ -25,6 +25,7 @@ docs/                     the sources page, published at /fuentes/
 site/                     the Megatrends Cards site, published at megatrends.cards
 paginas/                  builds one static page per megatrend and language (site/es, site/en)
 contador/                 the site's own usage counter (daily totals, no cookies or identifiers)
+entrada/                     the opening line of the home page: texts, generator and tests (writes site/entrada.js)
 CHANGELOG.md              every delivery to the public site
 ```
 
