@@ -7,6 +7,11 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ---
 
+## 01-01-2027 · el informe en PDF, con cuatro datos más y todo en inglés
+
+- `PDF` `data` En el informe de MT Mixer, Soledad y nuevos hogares, Fragilidad económica, Desigualdad y Confianza en las instituciones ya muestran el dato del país, con su año, su puesto, su fuente y su gráfica. Antes decía que no había datos. Como en la web, no lleva cifra mundial y dice por qué; si el país no tiene dato, lo dice.
+- `PDF` `text` El informe en inglés ya no deja palabras en español: "The scenario", "To discuss", "Wildcards". El aviso de descarga dice "Report downloaded."
+
 ## 31-12-2026 (noche) · el informe en PDF dice lo mismo que la web
 
 - `PDF` `data` El informe de MT Mixer escribe los datos del país con las mismas reglas que su ficha: «menos de 0,1», «menos de 1 %» y «casi 0» donde el dato no es cero. En espacio usa el total mundial de 2025 (4.510).

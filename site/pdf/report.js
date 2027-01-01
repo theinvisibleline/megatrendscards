@@ -1,6 +1,6 @@
 /* Megatrends Cards Report · genera un PDF A4 con jsPDF (vectorial, Fira Sans incrustada) */
 (function(){
-let LANGR='es';const TRD={" «Alto» y «bajo» se refieren a los tercios de los países con dato.": " “High” and “low” refer to the thirds of countries with data.", "Cómo se hizo": "How this was made", "El texto del escenario lo redactó una IA a partir del marco y de los datos; revísalo antes de usarlo.": "The scenario text was drafted by an AI from the framework and the data; review it before using it.", "En cifras · mundo, último año": "In figures · world, latest year", "Escenario exploratorio": "Exploratory scenario", "Escenario exploratorio, no un pronóstico: sirve para conversar y decidir mejor hoy.": "An exploratory scenario, not a forecast: it helps people talk and decide better today.", "Escenario · horizonte ": "Scenario · horizon ", "Fuentes: ": "Sources: ", "La síntesis se escribió automáticamente con esas relaciones.": "The synthesis was written automatically from those relationships.", "Indicador del marco: ": "Framework indicator: ", "La tensión": "The tension", "Las fuerzas detrás": "The forces behind it", "Las megatendencias": "The megatrends", "Lo que notarías": "What you would notice", "Línea continua: relación del marco · punteada: propuesta por validar · en negrita: compartido": "Solid line: framework relationship · dotted: proposal to validate · bold: shared", "Megatrends Cards organiza 30 megatendencias en 6 clústeres. Las relaciones con impulsores (fuerzas de fondo) e imponderables (sucesos raros de gran impacto) salen del Marco v02; las marcadas como propuesta están por validar. ": "Megatrends Cards organises 30 megatrends into 6 clusters. Relationships with drivers (underlying forces) and wildcards (rare, high-impact events) come from Framework v02; those marked as proposals are still to be validated. ", "Serie por conectar: Megatrends Cards aún no tiene datos de este indicador.": "Series to be connected: Megatrends Cards does not yet have data for this indicator.", "Si llega el imponderable": "If the wildcard arrives", "Síntesis": "Synthesis"};const tr=x=>LANGR==='en'&&TRD[x]!=null?TRD[x]:x;
+let LANGR='es';const TRD={" «Alto» y «bajo» se refieren a los tercios de los países con dato.": " “High” and “low” refer to the thirds of countries with data.", "Cómo se hizo": "How this was made", "El texto del escenario lo redactó una IA a partir del marco y de los datos; revísalo antes de usarlo.": "The scenario text was drafted by an AI from the framework and the data; review it before using it.", "En cifras · mundo, último año": "In figures · world, latest year", "Escenario exploratorio": "Exploratory scenario", "Escenario exploratorio, no un pronóstico: sirve para conversar y decidir mejor hoy.": "An exploratory scenario, not a forecast: it helps people talk and decide better today.", "Escenario · horizonte ": "Scenario · horizon ", "Fuentes: ": "Sources: ", "La síntesis se escribió automáticamente con esas relaciones.": "The synthesis was written automatically from those relationships.", "Indicador del marco: ": "Framework indicator: ", "La tensión": "The tension", "Las fuerzas detrás": "The forces behind it", "Las megatendencias": "The megatrends", "Lo que notarías": "What you would notice", "Línea continua: relación del marco · punteada: propuesta por validar · en negrita: compartido": "Solid line: framework relationship · dotted: proposal to validate · bold: shared", "Megatrends Cards organiza 30 megatendencias en 6 clústeres. Las relaciones con impulsores (fuerzas de fondo) e imponderables (sucesos raros de gran impacto) salen del Marco v02; las marcadas como propuesta están por validar. ": "Megatrends Cards organises 30 megatrends into 6 clusters. Relationships with drivers (underlying forces) and wildcards (rare, high-impact events) come from Framework v02; those marked as proposals are still to be validated. ", "Serie por conectar: Megatrends Cards aún no tiene datos de este indicador.": "Series to be connected: Megatrends Cards does not yet have data for this indicator.", "El escenario": "The scenario", "Para conversar": "To discuss", "imponderables": "wildcards", "Imponderables": "Wildcards", "Si llega el imponderable": "If the wildcard arrives", "Síntesis": "Synthesis"};const tr=x=>LANGR==='en'&&TRD[x]!=null?TRD[x]:x;
 const MM=1,PW=210,PH=297,M=18,CW=PW-2*M;
 const INK='#14161A',MUT='#6B717B',LINE='#D9DCE1',SOFT='#F3F4F6',IVORY='#F3EEE2';
 const hex=h=>{h=h.replace('#','');return[parseInt(h.slice(0,2),16),parseInt(h.slice(2,4),16),parseInt(h.slice(4,6),16)]};
@@ -52,7 +52,7 @@ window.makeAtlasReport=async function(ctx,base='pdf/'){
   ctx.mix.forEach((m,k)=>{if(k){doc.setDrawColor(LINE);doc.setLineWidth(.25);doc.line(M+k*cw-4,y,M+k*cw-4,maxB)}});
   y=maxB+12;label(tr('Síntesis'),M,y);set('FS','light',14,INK);y=para(ctx.scn.sintesis,M,y+7,CW,14,1.35);
   y+=8;rule(y);y+=7;
-  const withData=ctx.mix.filter(m=>m.data);
+  const withData=ctx.mix.filter(m=>m.data&&!m.data.own);
   if(withData.length){label(tr('En cifras · mundo, último año'),M,y);y+=8;const kw=CW/Math.max(withData.length,2);set('FS','normal',8.5,MUT);const dy=Math.max(21,14+lh(8.5,1.15)*Math.max(...withData.map(m=>wrap(m.data.n+' · '+m.data.yr,kw-6).length)));
     /* si una cifra con su unidad no cabe en su columna, todas bajan de tamaño a la vez */
     let nz=24;const nw=d=>{doc.setFont('FC','normal');doc.setFontSize(nz);const a=doc.getTextWidth(d.wv);doc.setFont('FS','normal');doc.setFontSize(8.5);return a+1.5+doc.getTextWidth(d.u)};while(nz>14&&withData.some(m=>nw(m.data)>kw-2))nz-=.5;
@@ -72,8 +72,8 @@ window.makeAtlasReport=async function(ctx,base='pdf/'){
   set('FS','bold',7.6,INK);doc.text(tr('Escenario exploratorio, no un pronóstico: sirve para conversar y decidir mejor hoy.'),M,yy2,{baseline:'top'});
 
   /* ===== El escenario ===== */
-  y=newPage('El escenario');
-  set('FS','light',22,INK);doc.text('El escenario',M,y,{baseline:'top'});y+=14;
+  y=newPage(tr('El escenario'));
+  set('FS','light',22,INK);doc.text(tr('El escenario'),M,y,{baseline:'top'});y+=14;
   label(tr('Lo que notarías'),M,y);y+=8;
   (ctx.scn.senales||[]).slice(0,3).forEach((t,k)=>{set('FC','bold',16,MUT);doc.text(String(k+1).padStart(2,'0'),M,y,{baseline:'top'});set('FS','normal',11,INK);const ny=para(t,M+14,y+.8,CW-14,11,1.38);y=Math.max(ny,y+9)+5});
   y+=3;rule(y);y+=7;
@@ -82,12 +82,12 @@ window.makeAtlasReport=async function(ctx,base='pdf/'){
   set('FS','normal',10.5,INK);const ya=para(ctx.scn.tension,M,y+7,half,10.5,1.4);const yb=para(ctx.scn.quiebre||'—',M+half+10,y+7,half,10.5,1.4);
   y=Math.max(ya,yb)+8;
   set('FS','light',15,INK);const ql=wrap(ctx.scn.pregunta,CW-16);const qh=ql.length*lh(15,1.3)+16;
-  doc.setDrawColor(LINE);doc.setLineWidth(.3);doc.roundedRect(M,y,CW,qh,2.5,2.5,'S');label('Para conversar',M+8,y+6,'#7A6F57');set('FS','light',15,INK);doc.text(ql,M+8,y+12,{baseline:'top',lineHeightFactor:1.3});
+  doc.setDrawColor(LINE);doc.setLineWidth(.3);doc.roundedRect(M,y,CW,qh,2.5,2.5,'S');label(tr('Para conversar'),M+8,y+6,'#7A6F57');set('FS','light',15,INK);doc.text(ql,M+8,y+12,{baseline:'top',lineHeightFactor:1.3});
   y+=qh+12;
 
   /* mapa de fuerzas */
-  const D=ctx.drivers,W=ctx.wcs;const rows=Math.max(D.length,W.length,ctx.mix.length*2,4);const room=PH-22-y-9-18-52;let rh=Math.min(6.2,92/rows,room/rows);if(rh<4){y=newPage('El escenario');rh=Math.min(6.2,92/rows)}const H=rows*rh;
-  label(tr('Las fuerzas detrás'),M,y);set('FS','normal',8,MUT);doc.text(`${D.length} drivers · ${W.length} imponderables`,PW-M,y,{align:'right',baseline:'top'});y+=9;
+  const D=ctx.drivers,W=ctx.wcs;const rows=Math.max(D.length,W.length,ctx.mix.length*2,4);const room=PH-22-y-9-18-52;let rh=Math.min(6.2,92/rows,room/rows);if(rh<4){y=newPage(tr('El escenario'));rh=Math.min(6.2,92/rows)}const H=rows*rh;
+  label(tr('Las fuerzas detrás'),M,y);set('FS','normal',8,MUT);doc.text(`${D.length} drivers · ${W.length} ${tr('imponderables')}`,PW-M,y,{align:'right',baseline:'top'});y+=9;
   const lx=M+42,rx=M+CW-42,cx0=M+57,cx1=M+CW-57,top=y;
   const yD=i=>top+(i+.5)*(H/Math.max(D.length,1)),yW=i=>top+(i+.5)*(H/Math.max(W.length,1)),yM=i=>top+(i+.5)*(H/ctx.mix.length);
   const mi=Object.fromEntries(ctx.mix.map((m,i)=>[m.id,i]));
@@ -100,11 +100,11 @@ window.makeAtlasReport=async function(ctx,base='pdf/'){
   const mh=Math.min(13,H/ctx.mix.length-3);
   ctx.mix.forEach((m,i)=>{const yy=yM(i);const[r,g,b]=hex(m.color);doc.setFillColor(Math.round(255-(255-r)*.16),Math.round(255-(255-g)*.16),Math.round(255-(255-b)*.16));doc.setDrawColor(m.color);doc.setLineWidth(.35);doc.roundedRect(cx0,yy-mh/2,cx1-cx0,mh,2,2,'FD');
     const one=mh<11;set('FS','bold',one?7.6:8.2,INK);const ls=one?[doc.splitTextToSize(m.id+' · '+m.n,cx1-cx0-5)[0]]:wrap(m.id+' · '+m.n,cx1-cx0-6).slice(0,2);doc.text(ls,(cx0+cx1)/2,yy-(ls.length-1)*1.6+1,{align:'center',lineHeightFactor:1.15})});
-  y=top+H+4;label('Drivers',lx-20,y,'#9AA0A8');label('Imponderables',rx,y,'#9AA0A8');
+  y=top+H+4;label('Drivers',lx-20,y,'#9AA0A8');label(tr('Imponderables'),rx,y,'#9AA0A8');
   set('FS','normal',7,MUT);doc.text(tr('Línea continua: relación del marco · punteada: propuesta por validar · en negrita: compartido'),M+CW/2,y+7,{align:'center'});
   y+=13;
   /* tres lecturas */
-  y=ensure(y,48,'El escenario');
+  y=ensure(y,48,tr('El escenario'));
   const tw=(CW-12)/3;
   ctx.reads.forEach((r,k)=>{const x=M+k*(tw+6);if(k===2){doc.setFillColor(IVORY);doc.roundedRect(x,y,tw,46,2,2,'F')}else{doc.setDrawColor(LINE);doc.setLineWidth(.25);doc.roundedRect(x,y,tw,46,2,2,'S')}
     label(r.k,x+5,y+5,k===2?'#7A6F57':MUT);set('FS','bold',9.5,INK);const t=wrap(r.t,tw-10).slice(0,2);doc.text(t,x+5,y+11,{baseline:'top',lineHeightFactor:1.2});set('FS','normal',8.2,'#3A3F46');doc.text(wrap(r.p,tw-10).slice(0,6),x+5,y+12+t.length*4.2,{baseline:'top',lineHeightFactor:1.3})});
@@ -114,7 +114,7 @@ window.makeAtlasReport=async function(ctx,base='pdf/'){
   set('FS','light',22,INK);doc.text(tr('Las megatendencias'),M,y,{baseline:'top'});y+=14;
   for(const m of ctx.mix){
     /* alto real, para que el gráfico no llegue al pie */set('FS','normal',10.5);const hd=wrap(m.def,CW-38).length*lh(10.5,1.38);set('FS','normal',8.5);const hi=wrap(tr('Indicador del marco: ')+m.ind+' · '+m.src+(m.data&&m.data.nt?'. '+m.data.nt:''),CW-38).length*lh(8.5,1.35);
-    const need=m.data?Math.max(70,53.5+hd+hi):30;y=ensure(y,need,tr('Las megatendencias'));
+    const own=m.data&&m.data.own,gr=own&&m.data.c&&m.data.c.s.filter(v=>v!=null).length>1,need=m.data?own&&!gr?30+hd+hi:Math.max(70,53.5+hd+hi):30;y=ensure(y,need,tr('Las megatendencias'));
     rule(y,INK,.35);y+=6;
     set('FC','bold',8,dark(m.color));doc.text('MT',M,y+3.5);set('FC','bold',28,dark(m.color));doc.text(m.id.slice(2),M+4.4,y+9);
     if(m.png)doc.addImage(m.png,'PNG',M+22,y,10,10);
@@ -123,7 +123,15 @@ window.makeAtlasReport=async function(ctx,base='pdf/'){
     set('FS','bold',14,INK);doc.text(m.n,x,y,{baseline:'top'});
     set('FS','normal',10.5,'#2A2E34');let yy=para(m.def,x,y+7.5,w,10.5,1.38);
     set('FS','normal',8.5,MUT);yy=para(tr('Indicador del marco: ')+m.ind+' · '+m.src+(m.data&&m.data.nt?'. '+m.data.nt:''),x,yy+2,w,8.5,1.35);
-    if(m.data){const d=m.data;d.wl=d.wl||'mundo';yy+=5;
+    if(own){/* sin cifra mundial: solo el país, con su año; gráfica si hay al menos dos años */
+      const d=m.data,c=d.c;if(!c){set('FS','bold',8.5,MUT);yy=para(d.no,x,yy+3,w,8.5)}
+      else{yy+=5;fig(c.pre,c.v,d.u,c.name+(c.yr?' '+c.yr:''),x,yy+7,x+w);set('FC','normal',9,MUT);doc.text(c.rk,x,yy+12);
+        if(gr){const gx=x,gy=yy+16,gw=w,gh=19,vs=c.s.filter(v=>v!=null),mn=Math.min(...vs),mx=Math.max(...vs),col=dark(m.color),pt=c.s.map((v,k)=>v==null?null:[gx+k/(c.s.length-1)*gw,gy+gh-(mx===mn?.5:(v-mn)/(mx-mn))*gh]).filter(Boolean);
+          doc.setDrawColor('#E6E8EB');doc.setLineWidth(.2);[0,.5,1].forEach(f=>doc.line(gx,gy+gh*f,gx+gw,gy+gh*f));
+          doc.setDrawColor(col);doc.setLineWidth(.7);doc.lines(pt.slice(1).map((p,k)=>[p[0]-pt[k][0],p[1]-pt[k][1]]),pt[0][0],pt[0][1]);doc.setFillColor(col);pt.forEach(p=>doc.circle(p[0],p[1],.75,'F'));
+          set('FC','normal',7.5,MUT);doc.text('2000',gx,gy+gh+4);doc.text(String(1999+c.s.length),gx+gw,gy+gh+4,{align:'right'});doc.text('— '+c.name,gx+gw/2,gy+gh+4,{align:'center'});yy=gy+gh+8}
+        else yy+=15}}
+    else if(m.data){const d=m.data;d.wl=d.wl||'mundo';yy+=5;
       /* cifras */
       set('FC','normal',22,INK);const xc=Math.max(x+w/2,fig('',d.wv,d.u,d.wl+' '+d.yr,x,yy+7,x+w)+5);
       if(d.delta){set('FC','normal',9,'#3A3F46');doc.text(d.delta,x,yy+12)}
@@ -139,7 +147,7 @@ window.makeAtlasReport=async function(ctx,base='pdf/'){
       doc.text('— '+d.wl[0].toUpperCase()+d.wl.slice(1)+(d.c?'   ··· '+d.c.name:''),gx+gw/2,gy+gh+4,{align:'center'});
       yy=gy+gh+8}
     else{set('FS','normal',8.5,MUT);yy=para(tr('Serie por conectar: Megatrends Cards aún no tiene datos de este indicador.'),x,yy+3,w,8.5)}
-    y=Math.max(yy,y+(m.data?31:24))+5;
+    y=Math.max(yy,y+(m.data&&!own?31:24))+5;
   }
   footer();
   const n=doc.getNumberOfPages();for(let i=1;i<=n;i++){doc.setPage(i);set('FS','normal',7.5,MUT);doc.text(`${i} / ${n}`,PW-M,PH-10,{align:'right'})}
