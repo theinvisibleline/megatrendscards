@@ -7398,7 +7398,7 @@ const HOY={
 const hyIc=k=>`<svg class="hy-ic" viewBox="0 0 24 24" aria-hidden="true">${HYI[k]||''}</svg>`;
 const hyPct=v=>LANG==='en'?`${v}%`:`${String(v).replace('.',',')}\u202F%`;
 const hyT=s=>esc(s).replace(/ %/g,'\u202F%');
-const hySplit=t=>String(t).split(/(?<=\.)(?<!EE\.)\s+(?=[A-ZÁÉÍÓÚÑ«¿0-9])/);
+const hySplit=t=>String(t).replace(/(EE)?\.\s+(?=[A-ZÁÉÍÓÚÑ«¿0-9])/g,(m,e)=>e?m:'.\u0001').split('\u0001');
 function hoyEnh(m){const H=HOY[m&&m.id],box=$('f-deep')&&$('f-deep').querySelector('.dp-now');if(!H||!box||box.querySelector('.hyw'))return;
   const p=box.querySelector(':scope>p');if(!p)return;const S=hySplit(p.textContent),N=S.length,two=n=>String(n).padStart(2,'0'),SS=s=>esc(s).replace(/ %/g,'\u202F%');
   const w=document.createElement('div');w.className='hyw';
@@ -7455,7 +7455,7 @@ addEventListener('hashchange',()=>srcDeep(700));setTimeout(()=>srcDeep(0),1600);
 function ftO(){return 'A'}
 function ftEnhance(){document.documentElement.dataset.ft=ftO();document.querySelectorAll('.foot .ft').forEach(f=>{if(f.dataset.fe)return;f.dataset.fe=1;
   const n=f.querySelector('.ft-note'),p=n&&n.querySelector('p');if(!p)return;p.classList.add('ft-at');
-  const b=p.querySelector('b'),k=b?b.textContent.replace(/\.\s*$/,''):'',tx=p.textContent.replace(b?b.textContent:'','').trim(),ss=tx.split(/(?<=\.)\s+(?=[A-ZÁÉÍÓÚÑ«])/);
+  const b=p.querySelector('b'),k=b?b.textContent.replace(/\.\s*$/,''):'',tx=p.textContent.replace(b?b.textContent:'','').trim(),ss=tx.replace(/\.\s+(?=[A-ZÁÉÍÓÚÑ«])/g,'.\u0001').split('\u0001');
   n.insertAdjacentHTML('afterbegin',`<button type="button" class="ft-more" data-ftm aria-expanded="false"><span class="la">${L2('Qué es la ','What is the ')}${esc(k)}</span><span class="lc">${L2('Leer más','Read more')}</span><i aria-hidden="true">↓</i></button><ol class="ft-facts">${ss.map((s,i)=>`<li><span>${i===0?`<span class="k">${esc(k)}</span>`:''}${esc(s)}</span></li>`).join('')}</ol>`);
   const m=n.querySelector('.ft-more');n.insertBefore(p,m.nextSibling);
   const p2=[...n.querySelectorAll(':scope>p')].find(x=>x!==p);if(p2){p2.classList.add('ft-sr');p2.insertAdjacentHTML('beforebegin',`<button type="button" class="ft-srt" data-ftm2 aria-expanded="false">${L2('Fuentes originales y licencias','Original sources and licences')}<i aria-hidden="true">↓</i></button>`)}})}

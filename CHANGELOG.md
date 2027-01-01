@@ -7,6 +7,10 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ---
 
+## 01-01-2027 (tarde) · la web abre en iPhone con iOS anterior a 16.4
+
+- `code` Dos líneas de index.html usaban una forma de buscar texto que Safari no entiende antes de iOS 16.4, y el navegador descartaba el bloque entero. Ahora parten las frases igual, sin ella. Los textos no cambian.
+
 ## 01-01-2027 (mañana) · la síntesis de MT Mixer ya no se contradice
 
 - `text` `PDF` Cuando la mezcla no tiene un imponderable común, la síntesis dice a qué megatendencia golpearía el que nombra: «Si llega una crisis financiera global, golpearía a la desigualdad». Antes decía «varias se moverían de golpe», y más abajo, que ninguno las golpeaba a la vez. Con un imponderable común, la frase es la misma. En la web y en el PDF, en español y en inglés.
