@@ -7,6 +7,13 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ---
 
+## 01-01-2027 (noche) · la web se acomoda al iPad y al computador
+
+- `design` La ficha estrena portada en pantallas de 1000 px o más: todo en la misma caja, con el logo y el menú 20 px hacia adentro. En pantallas muy anchas la foto es menor.
+- `design` Las pestañas acompañan toda la ficha y marcan la sección que se lee, también en el celular. «Compartir» queda debajo del menú.
+- `design` Megatendencias sale en dos columnas en el iPad. Las actividades, las cartas del MT Quiz y las líneas de Cruces usan bien el ancho, y Países ya no deja cajas vacías.
+- `design` El texto más pequeño sube a 11 px, y las líneas del menú llevan fondo al bajar por la página.
+
 ## 01-01-2027 (noche) · la lista de las 30 tiene su propio título en Google
 
 - `text` Las páginas /es/ y /en/ se titulan «Las 30 megatendencias» y «The 30 megatrends», con una descripción propia. Antes repetían el título y la descripción de la portada. Al compartirlas sale el mismo texto y la misma imagen de antes.

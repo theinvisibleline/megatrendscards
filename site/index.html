@@ -306,7 +306,7 @@ body.fk-gal .top:not(.xcov) .burger span{background:#FFFFFF}
 .xcov .fk-ls .nx a span::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--nc)}
 /* ficha bajo la tarjeta: mismo lenguaje minimalista */
 .v-deck{--ft:"MA Card",sans-serif;--fm:"MA Card",sans-serif;--fn:"MA Card",sans-serif}
-.v-deck #f-deep,.v-deck .fpage,.v-deck #f-datawrap,.v-deck #f-forces,.v-deck #f-sources{font-family:"MA Card",sans-serif}
+.v-deck #f-deep,.v-deck #f-tabs,.v-deck .fpage,.v-deck #f-datawrap,.v-deck #f-forces,.v-deck #f-sources{font-family:"MA Card",sans-serif}
 .v-deck .card{background:transparent!important;border:0!important;border-top:1px solid var(--line)!important;border-radius:0!important;box-shadow:none!important;padding-left:0!important;padding-right:0!important}
 .v-deck .dp-tabs{background:var(--bg)!important;gap:22px;padding:12px 0;border-bottom:1px solid var(--line)}
 .v-deck .dp-tabs button{background:none!important;border:0!important;border-radius:0!important;padding:6px 0!important;color:var(--mut)!important;border-bottom:2px solid transparent!important;font-size:14px}
@@ -610,6 +610,9 @@ body.on-home .top .burger{pointer-events:auto}
 body.sym-off .top .word{opacity:0;transform:translateY(-10px);pointer-events:none}
 body.sym-off .top:not(.xcov){background:transparent!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;border-bottom-color:transparent!important}
 body.sym-off .top{pointer-events:none}body.sym-off .top .burger{pointer-events:auto}
+/* al bajar, las dos rayas llevan un fondo del color de la página, para que no crucen el texto */
+body.sym-off:not(.on-home):not(.fk-gal):not(.pg-dk):not(.hd-osc) .top .burger:not(.xcov){background:color-mix(in srgb,var(--bg) 90%,transparent);border-radius:12px;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+body.sym-off.pg-dk .top .burger:not(.xcov),body.sym-off.hd-osc:not(.on-home) .top .burger:not(.xcov){background:rgba(24,25,28,.9);border-radius:12px;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
 
 /* ===== v0.58 ===== */
 .top .burger span:nth-child(3){display:none}
@@ -1179,7 +1182,7 @@ html body .mta.mta:not(.xcov) .sl text,html body .mta.mta:not(.xcov) .sl polygon
 .xcov .fk-all:hover svg rect:last-child{fill:var(--c)}
 /* ficha: compartir en una fila propia bajo la portada, discreto */
 .fshr-row{display:flex;justify-content:space-between;align-items:center;margin-top:14px;font-family:var(--fm),monospace;font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut)}
-.fshr-row .fshr:not(.xcov){position:static;height:auto;padding:4px 0;background:none!important;box-shadow:none!important;-webkit-backdrop-filter:none;backdrop-filter:none;color:var(--mut);font:400 13px/1 var(--ft),sans-serif;letter-spacing:0;text-transform:none;gap:6px}
+.fshr-row .fshr:not(.xcov){position:static;z-index:auto;height:auto;padding:4px 0;background:none!important;box-shadow:none!important;-webkit-backdrop-filter:none;backdrop-filter:none;color:var(--mut);font:400 13px/1 var(--ft),sans-serif;letter-spacing:0;text-transform:none;gap:6px}
 .fshr-row .fshr svg{width:14px;height:14px}
 @media(hover:hover){.fshr-row .fshr:hover{color:var(--ink)}}
 .v-deck #f-cover .fshr{display:none}
@@ -1237,6 +1240,10 @@ body:has(#v-ficha.v-deck:not([hidden])):not(.fk-top):not(.fk-gal) .top:not(.xcov
 .fnx-C .fr b{font-size:28px!important}
 /* pestañas pegadas a la cabecera real, sin rendija */
 .v-deck .dp-tabs{top:calc(var(--hdr,64px) - 1px)!important}
+/* las pestañas acompañan toda la ficha: al bajar se retira el símbolo y ellas suben a la línea del menú; al subir, vuelven debajo de la cabecera */
+.v-deck .f-tabs{margin:34px 0 14px;transition:top .35s ease}.v-deck .f-tabs+.f-deep{margin-top:0}
+body.sym-off .v-deck .f-tabs{top:0!important;z-index:21;margin-right:52px}
+@media(prefers-reduced-motion:reduce){.v-deck .f-tabs{transition:none}}
 /* imprimir: 3 opciones */
 .prt-w{margin:34px 0 0}
 .prt-sw{display:flex;gap:4px;justify-content:flex-end;margin:0 0 10px}
@@ -1473,7 +1480,7 @@ html body #v-ficha .dp-kpi.dp-kpi{border-top:0!important}
 .crg li{margin-bottom:6px}
 .crsel{margin-top:30px}
 .crc{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:0 -20px;padding:2px 20px 6px}
-.crc::-webkit-scrollbar{display:none}
+.crc::-webkit-scrollbar{display:none}@media(min-width:820px){.crc{flex-wrap:wrap;overflow-x:visible}}
 .crc button{all:unset;cursor:pointer;flex:none;font-size:13.5px;padding:8px 13px;border-radius:999px;color:var(--ink);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--ink) 14%,transparent);white-space:nowrap}
 .crc button[aria-pressed=true]{background:var(--ink);color:var(--bg);box-shadow:none}
 .crc.small{flex-wrap:wrap;overflow:visible;margin:18px 0 0;padding:0}
@@ -2113,6 +2120,8 @@ html body #v-ficha .dp-kpi.dp-kpi{border-top:0!important}
 .tvq-hint{margin:14px 0 0;font-size:14px;color:var(--mut)}
 #v-duelo .tvq{padding:22px 18px}
 #v-duelo .tva-cards{margin-top:16px}
+/* en iPad y computador, las dos cartas caben en la pantalla y su contenido va al centro */
+@media(min-width:820px){.tva-c{aspect-ratio:auto;height:clamp(190px,calc(100vh - 430px),340px)}.tva-c .fr{align-items:center;justify-content:center;gap:12px;text-align:center}.tva-c .n{font-size:24px}.tva-c em,.tva-c .v{margin-top:8px}.tva-c em{font-size:11px}}
 
 /* ===== Dos cartas · portada y resultado ===== */
 .tvx{position:relative;margin:0 -20px;padding:22px 20px 30px;overflow:hidden;border-radius:0 0 28px 28px}
@@ -3040,7 +3049,7 @@ var b=d.querySelector('button');b.textContent=es?'Volver a intentar':'Try again'
 .think svg{display:block;width:100%;height:110px}
 .think .go{font-size:13px}
 .idx{display:grid;gap:12px}
-@media(min-width:820px){.idx{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(min-width:820px){.idx{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(min-width:1000px){.idx{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .cl{padding:16px 16px 8px}
 .clh{display:flex;align-items:center;gap:8px;margin-bottom:8px;font-size:14px;font-weight:500}
 .clh i{width:8px;height:8px;border-radius:50%}
@@ -3277,6 +3286,16 @@ html body #m-light#m-light#m-light{display:none!important}
 
 /* Ficha en escritorio: imagen grande e icono de cartas al centro derecho (21-12-2026) */
 @media(min-width:1000px){#f-cover .fk .fk-all{top:50%!important;right:28px!important;transform:translateY(-50%)!important;z-index:6;background:var(--bg);border-radius:50%;box-shadow:0 0 0 1px var(--line),0 4px 14px rgba(0,0,0,.08)}}
+/* ficha en iPad horizontal y computador: la portada usa la misma caja que el resto de la página, el texto va a su alto y la foto acompaña */
+@media(min-width:1000px){
+.top .wrap{max-width:1140px;padding-inline:20px}
+#f-cover.xcov .fk,#f-cover.xcov .fk[data-v]{max-width:1180px;margin:0 auto;padding:0 20px;box-sizing:border-box;height:auto;min-height:0;grid-template-columns:minmax(0,46fr) minmax(0,54fr);column-gap:32px;align-items:start}
+#f-cover.xcov .fk .fk-col{position:relative;z-index:1;height:auto;overflow:visible;-webkit-mask-image:none;mask-image:none}
+#f-cover.xcov .fk .fk-hd,#f-cover.xcov .fk[data-v] .fk-hd{padding:118px 0 0}
+#f-cover.xcov .fk .fk-ss{padding:0 0 96px}
+#f-cover.xcov .fk .fk-m,#f-cover.xcov .fk[data-v] .fk-m{position:sticky;top:0;height:100vh;height:100svh}
+#f-cover.xcov .fk .fk-all{position:sticky!important;top:50vh!important;right:auto!important;grid-column:2;grid-row:1;justify-self:end;margin-top:50vh}
+}
 
 /* Video en Acerca (21-12-2026) */
 .ab-vid{margin:8px 0 0;display:grid;gap:10px}
@@ -3494,6 +3513,12 @@ body.tour-on .hvpop,body.tour-on .hsheet{z-index:2147483001!important}
 
 /* MT27 en la portada de la ficha: el gancho y el tubo se desvanecen para no cruzar el título ni el texto */
 #f-cover .anv[data-an="MT27"]{-webkit-mask-image:linear-gradient(to bottom,transparent 9%,black 15%,black 63%,transparent 73%);mask-image:linear-gradient(to bottom,transparent 9%,black 15%,black 63%,transparent 73%)}
+/* lo mismo en las tarjetas de Inicio; y en MT06 la etiqueta lleva fondo, para que la correa pase por detrás */
+@media(min-width:600px){
+.d3 .c3m .anv[data-an="MT27"]{-webkit-mask-image:linear-gradient(to bottom,transparent 9%,black 15%,black 58%,transparent 66%);mask-image:linear-gradient(to bottom,transparent 9%,black 15%,black 58%,transparent 66%)}
+.d3 .c3:has([data-an="MT27"]) .c3f::before,.d3 .c3:has([data-an="MT27"]) .c3f::after,.d3 .c3:has([data-an="MT27"]) .c3g::before{display:none!important}
+.d3 .c3:has([data-an="MT06"]) .c3k .pl{background:#FFFFFF!important}
+}
 
 /* cierre de la ficha: dos banners, imprimir y siguiente; sin relacionadas (20-12-2026) */
 .fnx-rel{display:none!important}
@@ -3717,6 +3742,7 @@ html[data-ft=C] .foot .ft-more{order:2;display:inline-block;border:0;background:
 <section class="xcov" id="f-cover" hidden></section>
 <div class="wrap">
   <section class="xed" id="f-ed"></section>
+  <nav class="dp-tabs f-tabs" id="f-tabs" hidden></nav>
   <section class="f-deep" id="f-deep"></section>
   <div class="page-h fpage"><a class="back" href="#megatendencias">← Megatendencias</a><div class="fcard" id="f-hero"></div><div class="fside"><div id="f-sty" style="margin-bottom:12px"></div><p id="f-def" class="fdef" hidden></p><div class="fnav" id="f-nav"></div></div></div>
   <div id="f-datawrap">
@@ -3914,7 +3940,7 @@ tbody tr{cursor:pointer}tbody tr:hover td{background:var(--k111419)}
 .dj-qrow input:focus{outline:none;border-color:var(--k5A616C)}
 .dj-auto{font:inherit;font-size:13px;color:var(--ink);background:transparent;border:1px solid var(--k2A2E35);border-radius:999px;padding:10px 14px;cursor:pointer}
 .dj-auto.busy{opacity:.5}
-.dj-ex{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin-top:10px;padding-bottom:2px}.dj-ex::-webkit-scrollbar{display:none}
+.dj-ex{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin-top:10px;padding-bottom:2px}.dj-ex::-webkit-scrollbar{display:none}@media(min-width:820px){.dj-ex{flex-wrap:wrap;overflow-x:visible}}
 .dj-ex button{flex:none;font:inherit;font-size:12.5px;color:var(--kC9CDD3);background:var(--k111318);border:1px solid var(--line);border-radius:999px;padding:7px 12px;cursor:pointer}
 .dj-ex button:hover{border-color:var(--k3A414B)}
 /* informe de tema */
@@ -4164,6 +4190,8 @@ textarea{width:100%;min-height:180px;margin-top:14px;line-height:1.5;resize:vert
 .vd-vn:not(.xcov){margin:6px 0 4px;font-size:11.5px;line-height:1.45;color:rgba(10,11,13,.6)}
 .vd-va{display:flex;gap:12px;flex:none}
 
+/* en iPad y computador, ninguna letra por debajo de 11 px */
+@media(min-width:820px){html body .beta.beta,html body .mcol .beta.beta,html body .ft .beta.beta,html body .cmc2-k .beta.beta,.ml-h span,.ml-r .id,#v-megatendencias b sup,#v-megatendencias b small,.crbar .crbar-l,.cpx-h,.cpx-h span,#v-ficha .lb .rf,#v-ficha .st,.fnx-o .k,.fnx-o .nx,.ab-next small,.abf-st span{font-size:11px!important}#v-como a>.s{font-size:11px!important}}
 /* Un día · 3 pasos y cabecera serena */
 body.pg-dk .top:not(.xcov)::before{content:"";position:absolute;left:0;right:0;top:0;bottom:-18px;background:linear-gradient(180deg,#0A0B0D 62%,rgba(10,11,13,0));z-index:-1;pointer-events:none}
 #v-jugar .vd-yr span{animation:none}
@@ -5459,6 +5487,7 @@ function renderPais(){if(!D)return;const el=$('pais-home')||document.createEleme
     <div class="cleg"><span>${flag(myc,11)} ${esc(N[myc])}</span><span><i class="w"></i>Mundo</span><span>Barra: de menos a más</span></div>
     <div>${L.map(l=>cRow(l,myc,false)).join('')}</div><div style="margin-top:12px"><a class="cta ghost" href="#pais">Ver las 30 megatendencias en ${esc(N[myc])} →</a></div>`}
   if($('v-pais').hidden)return;
+  ['p-rows','p-todo'].forEach(k=>{const x=$(k).closest('.sec');if(x)x.hidden=!myc});/* sin país elegido no hay cajas vacías */
   if(!myc){$('p-head').innerHTML=`<h1>Tu país</h1><p>Elige un país para ver sus datos.</p><button class="cta" type="button" data-pickc>Elegir país</button>`;$('p-rows').innerHTML='';$('p-todo').innerHTML='';return}
   const r=REG[D.reg[myc]]||'',pop=POP[myc];
   pvHead();
@@ -6851,7 +6880,7 @@ function fkGrid(open){let g=$('fk-grid');if(!open){if(g&&!g.hidden){g.hidden=tru
 document.addEventListener('click',e=>{if(e.target.closest('[data-fkgrid]')){const g=$('fk-grid');fkGrid(!(g&&!g.hidden));return}if(e.target.closest('[data-fkclose]')||e.target.closest('#fk-grid a')){fkGrid(false);return}
   const o=e.target.closest('[data-fkv]');if(o){const v=o.dataset.fkv;try{localStorage.setItem('ma-fkv',v)}catch{}const fk=document.querySelector('#f-cover .fk');if(fk){fk.dataset.v=v;fkGo(fk,+fk.dataset.s)}o.parentElement.querySelectorAll('button').forEach(b=>b.classList.toggle('on',b===o));fkFit()}});
 document.addEventListener('keydown',e=>{if(e.key==='Escape')fkGrid(false)});
-function jumpTo(t){const tb=t.id!=='f-deep'&&t.closest('#v-ficha')&&document.querySelector('#v-ficha .dp-tabs'),off=tb?64+tb.offsetHeight+10:58;if(tb)t=t.closest('.acc')||t;const y=t.getBoundingClientRect().top+(window.scrollY||document.documentElement.scrollTop)-off;try{window.scrollTo({top:y,behavior:'smooth'})}catch{window.scrollTo(0,y)}const aj=()=>{if(Math.abs(t.getBoundingClientRect().top-off)>12)window.scrollTo(0,t.getBoundingClientRect().top+window.scrollY-off)};setTimeout(aj,750);setTimeout(aj,1200)}
+function jumpTo(t){const tb=t.closest('#v-ficha')&&document.querySelector('#v-ficha .dp-tabs'),off=tb?(t.getBoundingClientRect().top>160?14:64)+tb.offsetHeight+10:58;if(tb&&t.id!=='f-deep')t=t.closest('.acc')||t;const y=t.getBoundingClientRect().top+(window.scrollY||document.documentElement.scrollTop)-off;try{window.scrollTo({top:y,behavior:'smooth'})}catch{window.scrollTo(0,y)}const aj=()=>{if(Math.abs(t.getBoundingClientRect().top-off)>12)window.scrollTo(0,t.getBoundingClientRect().top+window.scrollY-off)};setTimeout(aj,750);setTimeout(aj,1200)}
 function fkGo(fk,i){const ss=fk.querySelectorAll('.fk-s'),n=ss.length;if(i>=n){const t=$('f-datawrap');if(t)jumpTo(t);return}i=Math.max(0,i);fk.dataset.s=i;ss.forEach((s,j)=>{s.classList.toggle('on',j===i);s.setAttribute('aria-hidden',j!==i)});fk.querySelectorAll('.fk-bars button').forEach((b,j)=>{b.classList.toggle('on',j===i);b.classList.toggle('seen',j<i);b.setAttribute('aria-selected',j===i)});try{fkPlace()}catch(e){}}
 document.addEventListener('click',e=>{const fk=e.target.closest('.fk');if(!fk)return;const cur=+fk.dataset.s;
   if(e.target.closest('.fk-tap.n'))fkGo(fk,cur+1);else if(e.target.closest('.fk-tap.p'))fkGo(fk,cur-1);else{const b=e.target.closest('[data-fk]');if(b)fkGo(fk,+b.dataset.fk)}});
@@ -7003,15 +7032,19 @@ function bindChart(m){const box=$('dp-chart');if(!box)return;const o=mom(m);cons
   box.querySelectorAll('[data-bcr]').forEach(b=>b.addEventListener('click',()=>{DEEPC.r=b.dataset.bcr;box.innerHTML=bigChart(m);bindChart(m)}))}
 function renderDeep(m){const el=$('f-deep');if(!el)return;const o=mom(m),d=DP(m.id),rel=(DEEP[m.id]&&DEEP[m.id].rel)||[];const pc=pace(o);
   const tabs=[['f-deep',L2('Resumen','Overview')],['dp-now',L2('Hoy','Today')],...(m.layer&&byId[m.layer]?[['f-datawrap',L2('Por país','By country')]]:[]),['f-forces',L2('Fuerzas','Forces')],['f-sources',L2('Evidencia','Evidence')]];
-  el.innerHTML=`<nav class="dp-tabs" aria-label="${L2('Secciones de la ficha','Profile sections')}">${tabs.map(([id,t],i)=>`<button type="button" data-jump="${id}"${i===0?' class="on"':''}>${t}</button>`).join('')}</nav>
-  ${o.real?`<div class="dp-kpi">${o.nd?'':`<div><small>${L2('Dirección','Direction')}</small><b class="${DCL(o.dir)}">${ARW(o.dir)} ${dirW(o.dir)}</b></div>`}<div><small>${o.nd||o.y-o.y0===10?L2('Cambio en 10 años','10-year change'):L2(`Cambio en ${o.y-o.y0} años`,`${o.y-o.y0}-year change`)}</small><b>${fmtD(o)}</b>${o.nd?'':`<span>${o.y0}–${o.y}</span>`}</div><div><small>${L2('Último dato','Latest value')}</small><b>${fmt(o.v,o.dec)} <span>${esc(String(o.u).length>12?'':o.u)}</span></b><span>${String(o.u||'').length>12?esc(T(o.u))+' · ':''}${o.geo?GEOL(o)+' ':''}${o.y}</span></div>${o.nd?'':`<div><small>${L2('Ritmo','Pace')}</small><b>${pc?pc[0]:'—'}</b><span>${pc?pc[1]:L2('Sin datos suficientes','Not enough data')}</span></div>`}</div>
+  const nv=$('f-tabs');nv.hidden=false;nv.setAttribute('aria-label',L2('Secciones de la ficha','Profile sections'));nv.innerHTML=tabs.map(([id,t],i)=>`<button type="button" data-jump="${id}"${i===0?' class="on"':''}>${t}</button>`).join('');
+  el.innerHTML=`<span hidden></span>${o.real?`<div class="dp-kpi">${o.nd?'':`<div><small>${L2('Dirección','Direction')}</small><b class="${DCL(o.dir)}">${ARW(o.dir)} ${dirW(o.dir)}</b></div>`}<div><small>${o.nd||o.y-o.y0===10?L2('Cambio en 10 años','10-year change'):L2(`Cambio en ${o.y-o.y0} años`,`${o.y-o.y0}-year change`)}</small><b>${fmtD(o)}</b>${o.nd?'':`<span>${o.y0}–${o.y}</span>`}</div><div><small>${L2('Último dato','Latest value')}</small><b>${fmt(o.v,o.dec)} <span>${esc(String(o.u).length>12?'':o.u)}</span></b><span>${String(o.u||'').length>12?esc(T(o.u))+' · ':''}${o.geo?GEOL(o)+' ':''}${o.y}</span></div>${o.nd?'':`<div><small>${L2('Ritmo','Pace')}</small><b>${pc?pc[0]:'—'}</b><span>${pc?pc[1]:L2('Sin datos suficientes','Not enough data')}</span></div>`}</div>
   <div class="card dp-chart" id="dp-chart">${bigChart(m)}</div>`:''}
   ${d?`<div class="dp-mv"><div class="card"><h3 class="up">${fwL(m)[0]}</h3><ul>${d.up.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div><div class="card"><h3 class="dn">${fwL(m)[1]}</h3><ul>${d.dn.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div></div>
   <section class="dp-now" id="dp-now"><div class="hk">${L2('La situación según los últimos datos','Where things stand, per the latest data')}</div><p>${esc(d.sit)}</p></section>
   <section class="dp-q"><div class="hk">${L2('Preguntas abiertas','Open questions')}</div><ol>${d.q.map(x=>`<li>${esc(x)}</li>`).join('')}</ol></section>`:''}
   ${rel.length?`<section class="dp-rel"><div class="hk">${L2('Megatendencias relacionadas','Related megatrends')}</div><div class="wl-box">${rel.map(id=>MT[id]).filter(Boolean).map(r=>wlRow(r)).join('')}</div></section>`:''}`;
   bindChart(m)}
-document.addEventListener('click',e=>{const t=e.target.closest('.dp-tabs [data-jump]');if(!t)return;t.parentElement.querySelectorAll('button').forEach(b=>b.classList.toggle('on',b===t))});
+document.addEventListener('click',e=>{const t=e.target.closest('.dp-tabs [data-jump]');if(!t)return;fTabs.t=Date.now();fTabs(t)});
+/* la pestaña marcada es la de la sección que se está leyendo; tras un toque espera a que la página llegue */
+function fTabs(b){const n=$('f-tabs');if(!n||n.hidden||!n.offsetParent)return;if(!b){if(Date.now()-(fTabs.t||0)<1300)return;const y=n.offsetHeight+90;n.querySelectorAll('button').forEach(x=>{const t=document.getElementById(x.dataset.jump),z=t&&(x.dataset.jump==='f-deep'?t:t.closest('.acc')||t);if(z&&z.offsetParent&&(!b||z.getBoundingClientRect().top<=y))b=x})}
+  if(!b||b.classList.contains('on'))return;n.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));if(n.scrollWidth>n.clientWidth)n.scrollTo({left:b.offsetLeft-n.offsetLeft-20,behavior:'smooth'})}
+addEventListener('scroll',()=>{if(!fTabs.r)fTabs.r=requestAnimationFrame(()=>{fTabs.r=0;fTabs()})},{passive:true});
 
 /* ================= HOME: escenas generativas por estado ================= */
 const HS={s:-1,t0:0,raf:0,on:false,W:0,H:0,mob:false};
@@ -7718,7 +7751,7 @@ const FKFIT={'img/p23':{maxW:1},'img/p12':{k:.84},'img/p05':{k:.88},'img/x07':{k
 function fkPlace(){const fk=document.querySelector('#f-cover .fk'),st=fk&&typeof fid!=='undefined'&&STILL[fid];if(!st)return;
   subjBox(st.f).then(b=>{const m=fk.querySelector('.fk-m'),hd=fk.querySelector('.fk-hd'),ss=[...fk.querySelectorAll('.fk-s')];if(!m||!hd||!ss.length||!fk.isConnected)return;
     const r=fk.getBoundingClientRect(),FO=Object.assign({py:.62,fill:.9,maxW:.8},FKFIT[st.f]||{});
-    if(matchMedia('(min-width:1000px)').matches){Object.assign(FO,{py:.5,fill:.92,maxW:.8});subjFit(m,b,r.height*.06,r.height*.94,FO);return}
+    if(matchMedia('(min-width:1000px)').matches){Object.assign(FO,{py:.5,fill:.92,maxW:.92});subjFit(m,b,m.clientHeight*.06,m.clientHeight*.94,FO);return}
     /* primera y última lámina: la imagen llena el espacio entre el título y el texto. En las demás se queda sobre el texto de «La imagen» */
     /* pantallas bajas: el texto que no cabe bajo el título se reduce, no lo pisa */
     const h0=hd.getBoundingClientRect().bottom;ss.forEach((e,j)=>{if(!j)return;e.style.zoom='';const c=[...e.children].filter(x=>x.offsetParent);if(!c.length)return;const y=c[0].getBoundingClientRect().top-(e.classList.contains('on')?0:-8),z=c[c.length-1].getBoundingClientRect().bottom+(e.classList.contains('on')?0:8),h=z-y,L=z-h0-12;if(h>L&&L>60)e.style.zoom=Math.max(.72,L/h).toFixed(3)});
@@ -8777,7 +8810,7 @@ document.addEventListener('click',e=>{
 </script>
 <div class="shs" id="shs" hidden role="dialog" aria-modal="true" aria-label="Compartir"></div>
 <script>document.addEventListener('click',function(e){var s=e.target.closest('[data-thmset]');if(s){e.preventDefault();window.__setTheme(s.dataset.thmset==='auto'?null:s.dataset.thmset);return}if(e.target.closest('[data-thm]')){e.preventDefault();window.__setTheme(window.__TH==='dia'?'noche':'dia')}});(function(){var m=document.getElementById('m-light');if(!m)return;var en=document.documentElement.lang==='en',cur=window.__THAUTO?'auto':window.__TH;var o=[['auto',en?'Auto':'Auto'],['dia',en?'Day':'Día'],['noche',en?'Night':'Noche']];m.innerHTML='<span class="t">'+(en?'Lighting':'Iluminación')+'</span>'+o.map(function(x){return '<button type="button" data-thmset="'+x[0]+'" aria-pressed="'+(x[0]===cur)+'">'+x[1]+'</button>'}).join('')})();(function(){var b=document.getElementById('thm');if(b){var en=document.documentElement.lang==='en';var l=window.__TH==='dia'?(en?'Switch to night mode':'Cambiar a modo noche'):(en?'Switch to day mode':'Cambiar a modo día');b.setAttribute('aria-label',l);b.title=l}})();</script><noscript><nav aria-label="Megatrends"><p><a href="https://megatrends.cards/es/">Las 30 megatendencias</a> · <a href="https://megatrends.cards/en/">The 30 megatrends</a></p><ul><li><a href="https://megatrends.cards/es/mt01-cambio-climatico/">Cambio climático</a> · <a href="https://megatrends.cards/en/mt01-climate-change/">Climate change</a></li><li><a href="https://megatrends.cards/es/mt02-transicion-energetica/">Transición energética</a> · <a href="https://megatrends.cards/en/mt02-energy-transition/">Energy transition</a></li><li><a href="https://megatrends.cards/es/mt03-agua/">Agua</a> · <a href="https://megatrends.cards/en/mt03-water/">Water</a></li><li><a href="https://megatrends.cards/es/mt04-alimento/">Alimento</a> · <a href="https://megatrends.cards/en/mt04-food/">Food</a></li><li><a href="https://megatrends.cards/es/mt05-contaminacion/">Contaminación</a> · <a href="https://megatrends.cards/en/mt05-pollution/">Pollution</a></li><li><a href="https://megatrends.cards/es/mt06-biodiversidad/">Biodiversidad</a> · <a href="https://megatrends.cards/en/mt06-biodiversity/">Biodiversity</a></li><li><a href="https://megatrends.cards/es/mt07-envejecimiento/">Envejecimiento</a> · <a href="https://megatrends.cards/en/mt07-ageing/">Ageing</a></li><li><a href="https://megatrends.cards/es/mt08-roles-de-genero-y-diversidad/">Roles de género y diversidad</a> · <a href="https://megatrends.cards/en/mt08-gender-roles-and-diversity/">Gender roles and diversity</a></li><li><a href="https://megatrends.cards/es/mt09-salud-publica/">Salud pública</a> · <a href="https://megatrends.cards/en/mt09-public-health/">Public health</a></li><li><a href="https://megatrends.cards/es/mt10-desarrollo-urbano/">Desarrollo urbano</a> · <a href="https://megatrends.cards/en/mt10-urban-development/">Urban development</a></li><li><a href="https://megatrends.cards/es/mt11-migracion/">Migración</a> · <a href="https://megatrends.cards/en/mt11-migration/">Migration</a></li><li><a href="https://megatrends.cards/es/mt12-educacion-y-conocimiento/">Educación y conocimiento</a> · <a href="https://megatrends.cards/en/mt12-education-and-knowledge/">Education and knowledge</a></li><li><a href="https://megatrends.cards/es/mt13-trabajo/">Trabajo</a> · <a href="https://megatrends.cards/en/mt13-work/">Work</a></li><li><a href="https://megatrends.cards/es/mt14-virtualizacion-y-ubicuidad/">Virtualización y ubicuidad</a> · <a href="https://megatrends.cards/en/mt14-virtualization-and-ubiquity/">Virtualisation and ubiquity</a></li><li><a href="https://megatrends.cards/es/mt15-consumo/">Consumo</a> · <a href="https://megatrends.cards/en/mt15-consumption/">Consumption</a></li><li><a href="https://megatrends.cards/es/mt16-soledad-y-nuevos-hogares/">Soledad y nuevos hogares</a> · <a href="https://megatrends.cards/en/mt16-loneliness-and-new-households/">Loneliness and new households</a></li><li><a href="https://megatrends.cards/es/mt17-inteligencia-artificial/">Inteligencia artificial</a> · <a href="https://megatrends.cards/en/mt17-artificial-intelligence/">Artificial intelligence</a></li><li><a href="https://megatrends.cards/es/mt18-revolucion-de-los-datos/">Revolución de los datos</a> · <a href="https://megatrends.cards/en/mt18-data-revolution/">Data revolution</a></li><li><a href="https://megatrends.cards/es/mt19-biotecnologia/">Biotecnología</a> · <a href="https://megatrends.cards/en/mt19-biotechnology/">Biotechnology</a></li><li><a href="https://megatrends.cards/es/mt20-el-hombre-y-el-espacio/">El ser humano y el espacio</a> · <a href="https://megatrends.cards/en/mt20-humans-and-space/">Humans and space</a></li><li><a href="https://megatrends.cards/es/mt21-desplazamiento-del-poder-economico/">Desplazamiento del poder económico</a> · <a href="https://megatrends.cards/en/mt21-shift-of-economic-power/">Shift of economic power</a></li><li><a href="https://megatrends.cards/es/mt22-fragilidad-economica/">Fragilidad económica</a> · <a href="https://megatrends.cards/en/mt22-economic-fragility/">Economic fragility</a></li><li><a href="https://megatrends.cards/es/mt23-desigualdad/">Desigualdad</a> · <a href="https://megatrends.cards/en/mt23-inequality/">Inequality</a></li><li><a href="https://megatrends.cards/es/mt24-pobreza-y-nuevos-horizontes/">Pobreza y nuevos horizontes</a> · <a href="https://megatrends.cards/en/mt24-poverty-and-new-horizons/">Poverty and new horizons</a></li><li><a href="https://megatrends.cards/es/mt25-comercio-y-fragmentacion/">Comercio y fragmentación</a> · <a href="https://megatrends.cards/en/mt25-trade-and-fragmentation/">Trade and fragmentation</a></li><li><a href="https://megatrends.cards/es/mt26-poder-politico/">Poder político</a> · <a href="https://megatrends.cards/en/mt26-political-power/">Political power</a></li><li><a href="https://megatrends.cards/es/mt27-cooperacion-internacional/">Cooperación internacional</a> · <a href="https://megatrends.cards/en/mt27-international-cooperation/">International cooperation</a></li><li><a href="https://megatrends.cards/es/mt28-seguridad-y-vigilancia/">Seguridad y vigilancia</a> · <a href="https://megatrends.cards/en/mt28-security-and-surveillance/">Security and surveillance</a></li><li><a href="https://megatrends.cards/es/mt29-guerra-de-ultima-generacion/">Guerra de última generación</a> · <a href="https://megatrends.cards/en/mt29-next-generation-warfare/">Next-generation warfare</a></li><li><a href="https://megatrends.cards/es/mt30-confianza-en-las-instituciones/">Confianza en las instituciones</a> · <a href="https://megatrends.cards/en/mt30-trust-in-institutions/">Trust in institutions</a></li></ul></nav></noscript>
-<link rel="stylesheet" href="actividades.css?v=1">
+<link rel="stylesheet" href="actividades.css?v=2">
 <script src="actividades.js?v=1"></script>
 </body>
 </html>
