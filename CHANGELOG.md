@@ -7,6 +7,12 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ---
 
+## 01-01-2027 (mañana) · tres errores más del informe en PDF
+
+- `PDF` `text` En el informe de MT Mixer en español, el recuadro «Fuerza común» nombra las megatendencias que empuja. Antes escribía «Empuja a la vez y undefined».
+- `PDF` `data` Inteligencia artificial muestra la cifra mundial de su carta, con su año, su fuente y su gráfica, y dice «Sin dato por país». Antes decía que no había datos.
+- `PDF` `text` En español dice «impulsores», como en la web, y no «drivers».
+
 ## 01-01-2027 · el informe en PDF, con cuatro datos más y todo en inglés
 
 - `PDF` `data` En el informe de MT Mixer, Soledad y nuevos hogares, Fragilidad económica, Desigualdad y Confianza en las instituciones ya muestran el dato del país, con su año, su puesto, su fuente y su gráfica. Antes decía que no había datos. Como en la web, no lleva cifra mundial y dice por qué; si el país no tiene dato, lo dice.
