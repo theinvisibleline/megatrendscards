@@ -7,6 +7,11 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ---
 
+## 02-01-2027 · vistas Todas y Fila
+
+- `fix` Todas, en iPad vertical: cuatro columnas en vez de cinco, y ninguna foto pisa el texto.
+- `fix` Fila: la sombra de las tarjetas se apaga sola, en vez de cortarse en una línea recta encima de la barra.
+
 ## 02-01-2027 · iPad, luz de Inicio y Resumen
 
 - `fix` iPad: la foto de cada tarjeta se coloca bien y ya no queda debajo del texto. Inicio y el reproductor miden la pantalla que de verdad se ve, y la tarjeta no sale cortada.

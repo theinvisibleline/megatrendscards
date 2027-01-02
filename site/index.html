@@ -440,6 +440,8 @@ body.fk-gal .fshr:not(.xcov){z-index:auto}
 .d3 .hud .vwb[aria-pressed=true] rect{fill:currentColor}
 /* vista plana: todas a la vista */
 .d3[data-mode=plano] .stg{position:relative;top:auto!important;bottom:auto!important;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;padding:76px 14px 96px}
+/* Todas: con cinco columnas en el iPad vertical no le quedaba sitio a la foto y se montaba en el texto (2-1-2027) */
+@media(min-width:500px) and (max-width:999px){.d3[data-mode=plano] .stg{grid-template-columns:repeat(auto-fill,minmax(165px,1fr))}}
 @media(min-width:1000px){.d3[data-mode=plano] .stg{grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:18px;padding:130px 4vw 110px}}
 .d3[data-mode=plano] .c3{position:relative;left:auto;top:auto;width:auto;transform:none!important;opacity:1!important;--dk:0!important;animation:lsIn .45s both;animation-delay:calc(var(--k,0)*18ms)}
 .d3[data-mode=plano] .c3h{font-size:17px}
@@ -641,6 +643,8 @@ body.sym-off.pg-dk .top .burger:not(.xcov),body.sym-off.hd-osc:not(.on-home) .to
 #hv-A.d3[data-mode=tablero]>.hsent,#hv-A.d3[data-mode=plano]>.hsent,#hv-A.d3[data-mode=tablero]>.hvpop,#hv-A.d3[data-mode=plano]>.hvpop{position:fixed}
 #hv-A.d3[data-mode=fila] .stg{top:46px!important;bottom:110px!important;padding:20px 8vw;align-items:center}
 #hv-A.d3[data-mode=fila] .c3{height:calc(100% - 20px)!important;width:auto!important;aspect-ratio:9/16!important}
+/* Fila: la sombra de las tarjetas se cortaba en una línea recta encima de la barra; ahora se apaga sola (2-1-2027) */
+#hv-A.d3[data-mode=fila]:not(.acos) .stg{-webkit-mask-image:linear-gradient(#000 calc(100% - 26px),transparent);mask-image:linear-gradient(#000 calc(100% - 26px),transparent)}
 @media(max-width:999px){#hv-A.d3[data-mode=tablero] .stg{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:170px}}
 /* menú: más aire arriba y símbolo más pequeño */
 .mpanel .mtop{height:auto!important;padding-top:calc(16px + env(safe-area-inset-top));padding-bottom:4px}
@@ -8266,7 +8270,7 @@ function fkPlace(){const fk=document.querySelector('#f-cover .fk'),st=fk&&typeof
     if(cub)subjFit(m,b,T+14,(i?top(q,ult):Bp)-20,Object.assign({py:.62,fill:1,maxW:.86},FKCUB[st.f]||{}));else subjFit(m,b,T+(ch?10:18),BB,ch?Object.assign(FO,{fill:1,min:.25}):FO)})}
 function c3Place(force){document.querySelectorAll('.d3 .c3:not(.c3z)[style*="--img"]').forEach(c=>{if(!force&&c.dataset.sp)return;const mm=c.querySelector('.c3m'),k=c.querySelector('.c3k'),bb=c.querySelector('.c3b'),f=c.dataset.foto;/* no se lee del atributo style: Safari lo reescribe como img\/p05\.jpg y la foto se quedaba sin colocar (2-1-2027) */if(!mm||!k||!bb||!f)return;if(c3RO&&!c._ro){c._ro=1;c3RO.observe(mm);c3RO.observe(bb)}
   subjBox(f).then(b=>{const T=k.offsetTop+k.offsetHeight+14,B=bb.offsetTop+(bb.querySelector('.c3h')||bb).offsetTop-10;
-    if(subjFit(mm,(DKFIT[f]||{}).b||b,T,B,Object.assign(mm.querySelector('.anv')?{py:.5,fill:.92,maxW:.8}:{cover:1,py:.4,fill:.92,maxW:.8},DKFIT[f]||{},c.closest('.home-d3[data-mode=pila]')?{min:.2}:{})))c.dataset.sp=1})})}
+    if(subjFit(mm,(DKFIT[f]||{}).b||b,T,B,Object.assign(mm.querySelector('.anv')?{py:.5,fill:.92,maxW:.8}:{cover:1,py:.4,fill:.92,maxW:.8},DKFIT[f]||{},{min:.2})))c.dataset.sp=1})})}
 /* iPad: el alto que de verdad se ve. Al cargar, Chrome puede dar en svh el alto de toda la pantalla, sin descontar sus barras, y corregirlo después sin avisar. Se toma la medida menor; si todas dan la pantalla entera, se descuentan las barras (2-1-2027) */
 const IPAD=/iPad/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1),VIS={h:0,w:0,p:null};
 function altoVis(){if(!IPAD)return innerHeight;const v=window.visualViewport;if(v&&Math.abs(v.scale-1)>.02&&VIS.h)return VIS.h;
