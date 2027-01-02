@@ -37,8 +37,8 @@ MT08:
   world: {provider: manual, unit: "%", source: "IPU, Women in parliament (all chambers)", note: "27.5% on 1 Jan 2026; the map uses lower or single chamber only"}
   country: {provider: wdi, code: SG.GEN.PARL.ZS, unit: "%", source: "IPU via World Bank", relation: direct}
 MT09:
-  world: {provider: manual, unit: years, source: "WHO Global Health Estimates", note: "Life expectancy 73.3 and healthy life expectancy 62.8 (2023)"}
-  country: {provider: wdi, code: SP.DYN.LE00.IN, unit: years, source: "UN WPP via World Bank", relation: proxy, note: "Decision 19-12-2026: switch the map to WHO series at build time"}
+  world: {provider: manual, unit: years, source: "UN WPP via World Bank", note: "73.3 in 2023 (David, 2-1-2027: stays at 2023, like the image and the audio); healthy life expectancy 62.8 (WHO) only in the text"}
+  country: {provider: wdi, code: SP.DYN.LE00.IN, unit: years, source: "UN WPP via World Bank", relation: direct}
 MT10:
   world: {provider: wdi, code: SP.URB.TOTL.IN.ZS, unit: "%", source: "UN WUP via World Bank"}
   country: {provider: wdi, code: SP.URB.TOTL.IN.ZS, unit: "%", source: "UN WUP via World Bank", relation: direct}
@@ -49,7 +49,7 @@ MT12:
   world: {provider: wdi, code: SE.TER.ENRR, unit: "% gross", source: "UNESCO UIS via World Bank"}
   country: {provider: wdi, code: SE.TER.ENRR, unit: "% gross", source: "UNESCO UIS via World Bank", relation: direct}
 MT13:
-  world: {provider: wdi, code: SL.EMP.TOTL.SP.ZS, unit: "%", source: "ILO modelled estimate via World Bank"}
+  world: {provider: manual, unit: "%", source: "ILO, Employment and Social Trends 2026", note: "57.9% in 2025; full series in proyecciones/series"}
   country: {provider: wdi, code: SL.EMP.TOTL.SP.ZS, unit: "%", source: "ILO modelled estimate via World Bank", relation: direct}
 MT14:
   world: {provider: wdi, code: IT.NET.USER.ZS, unit: "%", source: "ITU via World Bank"}
@@ -72,7 +72,7 @@ MT20:
   world: {provider: owid, code: yearly-number-of-objects-launched-into-outer-space, entity: World, unit: objects, source: "UNOOSA via OWID"}
   country: {provider: owid, code: yearly-number-of-objects-launched-into-outer-space, unit: objects, source: "UNOOSA via OWID", relation: direct}
 MT21:
-  world: {provider: manual, unit: "% of world GDP (PPP)", source: "IMF World Economic Outlook", note: "Asia and Pacific ≈47% (October 2026 estimate)"}
+  world: {provider: manual, unit: "% of world GDP (PPP)", source: "IMF World Economic Outlook", note: "Asia and Pacific 46.3% in 2025 (October 2026 WEO)"}
   country: {provider: wdi, code: NY.GDP.PCAP.PP.KD, unit: "int. US$ 2021", source: "World Bank", relation: proxy}
 MT22:
   world: {provider: manual, unit: "% of GDP", source: "IMF Global Debt Database", note: "Just over 235% in 2024; update with the 2026 edition if released"}

@@ -1383,12 +1383,12 @@
      },
      "indicator": {
       "en": {
-       "name": "Life expectancy and healthy life expectancy at birth",
-       "source": "WHO, Global Health Estimates"
+       "name": "Life expectancy at birth",
+       "source": "UN WPP / World Bank"
       },
       "es": {
-       "name": "Esperanza de vida y esperanza de vida saludable al nacer",
-       "source": "OMS, Global Health Estimates"
+       "name": "Esperanza de vida al nacer",
+       "source": "ONU WPP / Banco Mundial"
       }
      },
      "context": {
@@ -1412,8 +1412,8 @@
       "es": "La esperanza de vida resume la mortalidad actual; no es la vida de un recién nacido ni los años sanos."
      },
      "situation": {
-      "en": "Global life expectancy reached 73.3 years in 2023, almost the same as before the pandemic (73.4 in 2019), but healthy life expectancy is 62.8 years and is recovering more slowly (WHO). Non-communicable diseases now cause 74% of deaths, compared with 58% in 2000. Chronic diseases, mental health, antimicrobial resistance and cuts to health aid now weigh more heavily.",
-      "es": "La esperanza de vida mundial llegó a 73,3 años en 2023, casi lo mismo que antes de la pandemia (73,4 en 2019), pero la esperanza de vida saludable es de 62,8 años y se recupera más despacio (OMS). Las enfermedades no transmisibles causan ya el 74 % de las muertes, frente al 58 % en 2000. Ahora pesan más las enfermedades crónicas, la salud mental, la resistencia antimicrobiana y los recortes en ayuda sanitaria."
+      "en": "Global life expectancy reached 73.3 years in 2023, almost the same as before the pandemic according to the WHO (73.4 in 2019), but healthy life expectancy is 62.8 years and is recovering more slowly (WHO). Non-communicable diseases now cause 74% of deaths, compared with 58% in 2000. Chronic diseases, mental health, antimicrobial resistance and cuts to health aid now weigh more heavily.",
+      "es": "La esperanza de vida mundial llegó a 73,3 años en 2023, casi lo mismo que antes de la pandemia según la OMS (73,4 en 2019), pero la esperanza de vida saludable es de 62,8 años y se recupera más despacio (OMS). Las enfermedades no transmisibles causan ya el 74 % de las muertes, frente al 58 % en 2000. Ahora pesan más las enfermedades crónicas, la salud mental, la resistencia antimicrobiana y los recortes en ayuda sanitaria."
      },
      "accelerators": {
       "en": [
@@ -1504,26 +1504,25 @@
       "world": {
        "provider": "manual",
        "unit": "years",
-       "source": "WHO Global Health Estimates",
-       "note": "Life expectancy 73.3 and healthy life expectancy 62.8 (2023)"
+       "source": "UN WPP via World Bank",
+       "note": "73.3 in 2023 (David, 2-1-2027: stays at 2023, like the image and the audio); healthy life expectancy 62.8 (WHO) only in the text"
       },
       "country": {
        "provider": "wdi",
        "code": "SP.DYN.LE00.IN",
        "unit": "years",
        "source": "UN WPP via World Bank",
-       "relation": "proxy",
-       "note": "Decision 19-12-2026: switch the map to WHO series at build time"
+       "relation": "direct"
       }
      },
      "figure": {
       "es": {
        "value": "73,3 años",
-       "detail": "= −0,1 años desde 2019 · Mundo 2023 · Esperanza de vida al nacer"
+       "detail": "▲ +1,8 años en 10 años · Mundo 2023 · Esperanza de vida al nacer"
       },
       "en": {
        "value": "73.3 years",
-       "detail": "= −0.1 years since 2019 · World 2023 · Life expectancy at birth"
+       "detail": "▲ +1.8 years in 10 years · World 2023 · Life expectancy at birth"
       }
      }
     },
@@ -2238,10 +2237,10 @@
      },
      "series": {
       "world": {
-       "provider": "wdi",
-       "code": "SL.EMP.TOTL.SP.ZS",
+       "provider": "manual",
        "unit": "%",
-       "source": "ILO modelled estimate via World Bank"
+       "source": "ILO, Employment and Social Trends 2026",
+       "note": "57.9% in 2025; full series in proyecciones/series"
       },
       "country": {
        "provider": "wdi",
@@ -2253,12 +2252,12 @@
      },
      "figure": {
       "es": {
-       "value": "58,1 %",
-       "detail": "= +0,1 pts en 10 años · Mundo 2025 · Relación empleo-población"
+       "value": "57,9 %",
+       "detail": "= −0,1 pts en 10 años · Mundo 2025 · Relación empleo-población"
       },
       "en": {
-       "value": "58.1%",
-       "detail": "= +0.1 pts in 10 years · World 2025 · Employment-to-population ratio"
+       "value": "57.9%",
+       "detail": "= −0.1 pts in 10 years · World 2025 · Employment-to-population ratio"
       }
      }
     },
@@ -3787,8 +3786,8 @@
       "es": "La serie mundial es la participación de Asia y el Pacífico en el PIB mundial a PPA (FMI); el mapa, PIB por persona. La cuota del PIB no mide influencia política. La región es la que define el FMI: incluye también Asia Central, el Cáucaso, Turquía, Australia y Nueva Zelanda, pero no Oriente Medio."
      },
      "situation": {
-      "en": "Asia and the Pacific already account for about 47% of world GDP at purchasing power parity, five points more than a decade ago (IMF, October 2026 estimate). China and India explain most of it. The world’s economic centre of gravity is moving east and south, and with it influence over trade, technology and diplomacy.",
-      "es": "Asia y el Pacífico representan ya cerca del 47 % del PIB mundial a paridad de poder adquisitivo, cinco puntos más que hace una década (FMI, estimación de octubre de 2026). China e India explican la mayor parte. El centro de gravedad económico del mundo se mueve hacia el este y el sur, y con él la influencia en comercio, tecnología y diplomacia."
+      "en": "Asia and the Pacific already account for about 46% of world GDP at purchasing power parity, five points more than a decade ago (IMF, 2025 figure). China and India explain most of it. The world’s economic centre of gravity is moving east and south, and with it influence over trade, technology and diplomacy.",
+      "es": "Asia y el Pacífico representan ya cerca del 46 % del PIB mundial a paridad de poder adquisitivo, cinco puntos más que hace una década (FMI, dato de 2025). China e India explican la mayor parte. El centro de gravedad económico del mundo se mueve hacia el este y el sur, y con él la influencia en comercio, tecnología y diplomacia."
      },
      "accelerators": {
       "en": [
@@ -3880,7 +3879,7 @@
        "provider": "manual",
        "unit": "% of world GDP (PPP)",
        "source": "IMF World Economic Outlook",
-       "note": "Asia and Pacific ≈47% (October 2026 estimate)"
+       "note": "Asia and Pacific 46.3% in 2025 (October 2026 WEO)"
       },
       "country": {
        "provider": "wdi",
@@ -3892,12 +3891,12 @@
      },
      "figure": {
       "es": {
-       "value": "47,0 %",
-       "detail": "▲ +5,1 pts en 10 años · Mundo 2026 · Participación de Asia y el Pacífico en el PIB mundial (PPA)"
+       "value": "46,3 %",
+       "detail": "▲ +5,3 pts en 10 años · Mundo 2025 · Participación de Asia y el Pacífico en el PIB mundial (PPA)"
       },
       "en": {
-       "value": "47.0%",
-       "detail": "▲ +5.1 pts in 10 years · World 2026 · Asia and Pacific share of world GDP (PPP)"
+       "value": "46.3%",
+       "detail": "▲ +5.3 pts in 10 years · World 2025 · Asia and Pacific share of world GDP (PPP)"
       }
      }
     },
@@ -4285,8 +4284,8 @@
       "es": "Una mesa puesta como en el servicio a la habitación de un hotel: mantel de lino, cubiertos de plata y una tarjeta de «ALL DAY MENU» (menú para todo el día). La campana se levanta despacio y el plato del día son tres monedas de un dólar, que simbolizan la línea de la pobreza extrema: tres dólares al día en poder adquisitivo de 2021. Lo que para unos es una propina, para cientos de millones es más de lo que tienen para todo el día."
      },
      "highlight": {
-      "en": "In 1990, just over four in ten people lived in extreme poverty; today it is one in ten, one of the greatest achievements in history. But since the pandemic progress has stalled, and unless per capita growth picks up, the World Bank projects that more people will live in extreme poverty in 2030 than in 2026. What worked until now is no longer enough.",
-      "es": "En 1990, algo más de cuatro de cada diez personas vivían en pobreza extrema; hoy es una de cada diez, uno de los mayores logros de la historia. Pero desde la pandemia el avance se estancó, y si el crecimiento por habitante no se acelera, el Banco Mundial prevé que en 2030 habrá más personas en pobreza extrema que en 2026. Lo que funcionó hasta aquí ya no alcanza."
+      "en": "In 1990, just over four in ten people lived in extreme poverty; today it is one in ten, one of the greatest achievements in history. But since the pandemic progress has stalled. With the growth the World Bank expects today, 782 million people would live in extreme poverty in 2030, slightly fewer than the 811 million of 2026. If countries went back to growing as they did between 2010 and 2019, there would be more than today. What worked until now is no longer enough.",
+      "es": "En 1990, algo más de cuatro de cada diez personas vivían en pobreza extrema; hoy es una de cada diez, uno de los mayores logros de la historia. Pero desde la pandemia el avance se estancó. Con el crecimiento que hoy espera el Banco Mundial, en 2030 habría 782 millones de personas en pobreza extrema, algo menos que los 811 millones de 2026. Si los países volvieran a crecer como entre 2010 y 2019, habría más que hoy. Lo que funcionó hasta aquí ya no alcanza."
      },
      "definition": {
       "en": "For decades, fewer and fewer people lived in extreme poverty; since the pandemic, progress has almost stalled.",

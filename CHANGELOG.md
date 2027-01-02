@@ -7,6 +7,17 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ---
 
+## 02-01-2027 · hacia dónde va cada megatendencia
+
+- `design` La gráfica principal de las 30 cartas sigue hacia el futuro. Con proyección publicada, la línea continúa a trazos, o en puntos sueltos si la fuente no da un valor cada año. Si la proyección mide otra cosa, la cifra se escribe al lado, sin unirla. Nunca une dos fuentes.
+- `data` Debajo, «Hacia dónde va»: qué dice la fuente. En 15 cartas dice «No se encontró dato fiable de proyección» y lleva una especulación cerrada, marcada con una E en un recuadro punteado. En la ficha, en las páginas fijas y en el PDF (solo el texto), en español e inglés.
+- `data` MT13 Trabajo: la cifra pasa a 57,9 % (2025), de la OIT, para que sea la misma serie que su proyección. Antes, 58,1 % vía Banco Mundial.
+- `data` MT21 Poder económico: la cifra pasa a 46,3 % (2025). El 47,0 % era de 2026, que el FMI cuenta como proyección.
+- `data` MT09 Salud pública: cifra, gráfica y proyección pasan de la OMS a ONU WPP vía Banco Mundial. La cifra sigue en 73,3 (2023); «Estable» pasa a «Sube» (+1,8 años desde 2013). La OMS queda citada en el texto.
+- `audio` Pobreza y Poder económico, en español e inglés: frases nuevas grabadas y su texto en el reproductor. Pobreza dice ahora los dos supuestos del Banco Mundial para 2030; Poder económico dice 46 %, con datos de 2025.
+- `text` Pobreza: párrafo destacado nuevo, igual que el audio.
+- `PDF` Los 60 PDF, con el apartado nuevo.
+
 ## 02-01-2027 · crédito en inglés
 
 - `text` El crédito en inglés del footer, el menú y las fichas dice «Created by Albus Studio. Supported by the Dohrnii Family Foundation».

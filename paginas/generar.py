@@ -7,6 +7,7 @@ import json, re, html, unicodedata, datetime, pathlib, sys
 import yaml
 from PIL import Image, ImageChops
 import acerca
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent / 'proyecciones')); import piezas
 R = pathlib.Path(__file__).resolve().parent.parent; S = R / 'site'; B = 'https://megatrends.cards'
 D = json.load(open(R / 'paginas/datos.json')); HOY = datetime.date.today().isoformat()
 e = lambda t: html.escape(str(t), quote=True)
@@ -46,13 +47,14 @@ h1{font-weight:300;font-size:clamp(38px,6vw,64px);line-height:1.04;letter-spacin
 .pn{display:flex;justify-content:space-between;gap:20px;margin-top:26px;font-size:15px}.pn a{padding:12px 0}
 footer{margin-top:48px;border-top:1px solid #dcdcd8;padding:18px 0 28px;color:#5f646b;font-size:14px;line-height:18px}footer .w{display:flex;flex-wrap:wrap;gap:0 24px}footer .w>*{padding:3px 0}footer span a{color:#0a0a0a;text-decoration:none}
 @media(min-width:820px){.top{grid-template-columns:1fr 1fr;gap:56px;align-items:center;padding-top:36px}.im{order:2}.g{grid-template-columns:1fr 1fr}.ix{display:grid;grid-template-columns:1fr 1fr;gap:0 56px}}"""
+CSS += (R / 'proyecciones/estilo.css').read_text() + '.fut{margin-top:44px}'
 LOGO = '<svg viewBox="0 0 100 140" aria-hidden="true"><g transform="translate(0 20)" font-family="RF" fill="currentColor" font-size="45"><text x="9.35" y="44">M</text><text x="53.75" y="44">T</text><text x="9.35" y="88.4">C</text></g></svg>'
 def marco(l, titulo, desc, ruta, alt, img, cuerpo, ld, color='#0a0a0a', tipo='article', og=None, acerca_=False):
     ot, od = og or (titulo, desc)   # og: texto al compartir, si es distinto del de Google
     o = 'en' if l == 'es' else 'es'; en = alt['en']; es = alt['es']
     # Acerca trae su propia cabecera, menú y pie, los de la web (acerca.py)
     tema = ' data-theme="dia" data-font="a" data-card="a" data-ft="A"' if acerca_ else ''   # los de la web, que usa su hoja de estilo
-    hoja = 'acerca.css?v=5' if acerca_ else 'paginas.css?v=2'
+    hoja = 'acerca.css?v=5' if acerca_ else 'paginas.css?v=3'
     centro = '<body>\n' + cuerpo if acerca_ else f'''<body style="--c:{color}">
 <header><div class="w"><a class="lg" href="/" aria-label="Megatrends Cards">{LOGO}<span>MEGATRENDS CARDS</span></a><a class="px lan" href="{alt[o]}" hreflang="{o}" lang="{o}">{TX[l]['otra']}</a></div></header>
 <main class="w">
@@ -89,7 +91,7 @@ def marco(l, titulo, desc, ruta, alt, img, cuerpo, ld, color='#0a0a0a', tipo='ar
 {centro}
 <script>(function(){{var h=/^#escucha(-\\d+)?$/.exec(location.hash),m=/\\/(mt\\d\\d)-/.exec(location.pathname);if(h&&m){{try{{localStorage.setItem('ma-lang','{l}')}}catch(x){{}}location.replace('/#escucha-'+m[1]+(h[1]||''))}}}})()</script>
 <script>document.addEventListener('click',function(e){{if(e.target.closest('a[href="/"],a[href^="/#"],a[href^="/fuentes/"],a.lg'))try{{localStorage.setItem('ma-lang','{l}')}}catch(x){{}}}})</script>
-<script src="/cuenta.js?v=2" defer></script>
+<script src="/cuenta.js?v=2" defer></script>{'<script src="/proyecciones/base.js?v=1" defer></script>' if 'class="mtp"' in cuerpo else ''}
 </body>
 </html>
 '''
@@ -141,8 +143,9 @@ def main(imagenes=True):
 <div class="top"><div class="im"><img src="/img/f/{n}.jpg" width="900" height="900" alt="{e(al)}" fetchpriority="high"></div>
 <div><p class="px k"><i></i>{id_} · {e(x['cln'])}</p><h1>{e(d['title'])}</h1><p class="def">{e(d['def'])}</p>
 {f'<p class="v"><b>{cifra(d["val"])}</b><span>{e(d["valSub"])}</span></p>' if d['val'] else ''}<div class="bt"><a href="/#ficha-{n}">{t['open']}</a><a href="/pdf/{l}/{id_}.pdf" data-prt>{t['pdf']}</a></div></div></div>
+<section class="fut">{piezas.pieza(id_, l)}</section>
 {f'<div class="q"><p class="px">{t["q"]}</p><p>{e(d["q"])}</p></div>' if d['q'] else ''}
-<div class="g"><div>{''.join(map(sec, d['left']))}</div><div>{''.join(map(sec, d['right']))}</div></div>
+<div class="g"><div>{''.join(map(sec, [p for p in d['left'] if p[0] not in ('Hacia dónde va', 'Where it is heading')]))}</div><div>{''.join(map(sec, d['right']))}</div></div>
 <section class="rf"><h2>{t['src']}</h2><p class="s">{e(d['src'])}</p><ol>{rf}</ol><p><a href="/fuentes/#{id_}">{t['more']}</a></p></section>
 </article>
 <nav class="nx" aria-label="{t['cl']}"><p class="px">{t['cl']}</p>{her}</nav>

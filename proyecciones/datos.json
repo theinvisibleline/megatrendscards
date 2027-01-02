@@ -1,0 +1,2081 @@
+{
+ "pdf": {"es": ["10²⁹", "10 elevado a 29"], "en": ["10²⁹", "10 to the power of 29"]},
+ "aprobado": "David, 2 de enero de 2027, 09:46 de Panamá: «Aprobar todo»",
+ "criterio": "Proyección = camino que la fuente considera central. Extrapolación = si el ritmo actual sigue. Escenario = bajo ciertas condiciones. Meta = lo que se quiere lograr; no cuenta.",
+ "cartas": {
+  "MT01": {
+   "nombre": {
+    "en": "Climate change",
+    "es": "Cambio climático"
+   },
+   "cluster": "C01",
+   "grupo": "otra",
+   "texto": {
+    "es": "El Met Office británico prevé que 2027 esté 1,70 °C por encima de 1850–1900, con un margen de 1,58 a 1,82. Para fin de siglo solo hay escenarios del IPCC: entre 1,4 y 4,4 °C según cuánto emitamos, y 2,7 °C en el intermedio. Parten de una base distinta a la de esta carta.",
+    "en": "The UK Met Office forecasts that 2027 will be 1.70 °C above 1850–1900, with a range of 1.58 to 1.82. For the end of the century there are only IPCC scenarios: between 1.4 and 4.4 °C depending on how much we emit, and 2.7 °C in the intermediate one. They use a different baseline from this card."
+   },
+   "ahora": {
+    "es": "1,19 °C sobre 1951–1980 (2025)",
+    "en": "1.19 °C above 1951–1980 (2025)"
+   },
+   "despues": {
+    "es": "1,70 °C sobre 1850–1900 (2027)",
+    "en": "1.70 °C above 1850–1900 (2027)"
+   },
+   "fuente": {
+    "es": "Met Office, diciembre de 2026; IPCC, Sexto Informe, Grupo I, 2021",
+    "en": "Met Office, December 2026; IPCC, Sixth Assessment Report, Working Group I, 2021"
+   },
+   "urls": [
+    "https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2026/2027-heading-for-a-global-temperature-record",
+    "https://www.ipcc.ch/report/ar6/wg1/downloads/report/IPCC_AR6_WGI_SPM_Stand_Alone.pdf"
+   ],
+   "proyeccion": {
+    "tipo": "proyección (2027) y escenarios (2100)",
+    "misma_medida": false,
+    "unidad": "°C sobre 1850–1900",
+    "valores_redondeados": [
+     {
+      "anio": 2025,
+      "valor": 1.41
+     },
+     {
+      "anio": 2027,
+      "valor": 1.7
+     }
+    ],
+    "licencia": "Open Government Licence v3.0 (con atribución: «Contains public sector information licensed under the Open Government Licence v3.0»); excluye logos y material de terceros",
+    "licencia_url": "https://www.metoffice.gov.uk/policies/tandc"
+   }
+  },
+  "MT02": {
+   "nombre": {
+    "en": "Energy transition",
+    "es": "Transición energética"
+   },
+   "cluster": "C04",
+   "grupo": "linea",
+   "texto": {
+    "es": "Las renovables pasarían del 33 % de la electricidad mundial en 2025 al 37 % en 2027 y al 43 % en 2031, según la previsión principal de la Agencia Internacional de la Energía, que parte de una cifra algo menor que la de esta carta. Más allá solo hay escenarios: entre el 58 % y el 87 % en 2050, según las políticas.",
+    "en": "Renewables would grow from 33% of the world’s electricity in 2025 to 37% in 2027 and 43% in 2031, according to the main forecast of the International Energy Agency, which starts from a slightly lower figure than this card. Beyond that there are only scenarios: between 58% and 87% by 2050, depending on policy."
+   },
+   "ahora": {
+    "es": "33,8 % (2025)",
+    "en": "33.8% (2025)"
+   },
+   "despues": {
+    "es": "43 % (2031)",
+    "en": "43% (2031)"
+   },
+   "fuente": {
+    "es": "AIE, Renewables 2026 y Electricity Mid-Year Update 2026; escenarios, World Energy Outlook 2026",
+    "en": "IEA, Renewables 2026 and Electricity Mid-Year Update 2026; scenarios, World Energy Outlook 2026"
+   },
+   "urls": [
+    "https://www.iea.org/reports/renewables-2026/renewable-electricity",
+    "https://www.iea.org/reports/electricity-mid-year-update-2026/executive-summary",
+    "https://www.iea.org/files/89d1ee44-1629-4c32-bf8f-1fa02fed074c/WorldEnergyOutlook2026.pdf"
+   ],
+   "proyeccion": {
+    "tipo": "proyección",
+    "misma_medida": true,
+    "unidad": "%",
+    "valores_redondeados": [
+     {
+      "anio": 2025,
+      "valor": 33
+     },
+     {
+      "anio": 2027,
+      "valor": 37
+     },
+     {
+      "anio": 2031,
+      "valor": 43
+     }
+    ],
+    "licencia": "CC BY 4.0",
+    "licencia_url": "https://www.iea.org/reports/renewables-2026/executive-summary"
+   }
+  },
+  "MT03": {
+   "nombre": {
+    "en": "Water",
+    "es": "Agua"
+   },
+   "cluster": "C01",
+   "grupo": "punto",
+   "texto": {
+    "es": "Si el ritmo actual sigue igual, el 77 % de la población tendría agua potable segura en 2030, frente al 74 % de 2024 (OMS y UNICEF). La meta de la ONU para ese año es que la tengan todas las personas.",
+    "en": "If the current pace holds, 77% of people would have safely managed drinking water in 2030, up from 74% in 2024 (WHO and UNICEF). The UN goal for that year is that everyone has it."
+   },
+   "ahora": {
+    "es": "74 % (2024)",
+    "en": "74% (2024)"
+   },
+   "despues": {
+    "es": "77 % (2030)",
+    "en": "77% (2030)"
+   },
+   "fuente": {
+    "es": "OMS y UNICEF, Progress on household drinking water, sanitation and hygiene 2000–2024, 2025",
+    "en": "WHO and UNICEF, Progress on household drinking water, sanitation and hygiene 2000–2024, 2025"
+   },
+   "urls": [
+    "https://data.unicef.org/wp-content/uploads/2025/09/jmp-2025-wash-households-launch.pdf"
+   ],
+   "proyeccion": {
+    "tipo": "extrapolación",
+    "misma_medida": true,
+    "unidad": "%",
+    "valores_redondeados": [
+     {
+      "anio": 2024,
+      "valor": 74
+     },
+     {
+      "anio": 2030,
+      "valor": 77
+     }
+    ],
+    "licencia": "CC BY-NC-SA 3.0 IGO (no comercial, compartir igual)",
+    "licencia_url": "https://data.unicef.org/wp-content/uploads/2025/09/jmp-2025-wash-households-launch.pdf"
+   }
+  },
+  "MT04": {
+   "nombre": {
+    "en": "Food",
+    "es": "Alimento"
+   },
+   "cluster": "C01",
+   "grupo": "punto",
+   "texto": {
+    "es": "El hambre bajaría del 7,8 % de la población en 2025 al 6 % en 2030: unos 511 millones de personas, según la FAO y otras agencias de la ONU. Es su cálculo más favorable tras el conflicto en Oriente Medio; si la crisis dura, serían 522 millones.",
+    "en": "Hunger would fall from 7.8% of the population in 2025 to 6% in 2030: about 511 million people, according to FAO and other UN agencies. This is their more favourable estimate after the conflict in the Middle East; if the crisis lasts, it would be 522 million."
+   },
+   "ahora": {
+    "es": "7,8 % (2025)",
+    "en": "7.8% (2025)"
+   },
+   "despues": {
+    "es": "6 % (2030)",
+    "en": "6% (2030)"
+   },
+   "fuente": {
+    "es": "FAO, FIDA, UNICEF, PMA y OMS, SOFI 2026",
+    "en": "FAO, IFAD, UNICEF, WFP and WHO, SOFI 2026"
+   },
+   "urls": [
+    "https://data.unicef.org/wp-content/uploads/2026/07/SOFI-2026.pdf"
+   ],
+   "proyeccion": {
+    "tipo": "proyección",
+    "misma_medida": true,
+    "unidad": "%",
+    "valores_redondeados": [
+     {
+      "anio": 2025,
+      "valor": 7.8
+     },
+     {
+      "anio": 2030,
+      "valor": 6
+     }
+    ],
+    "licencia": "CC BY 4.0",
+    "licencia_url": "https://data.unicef.org/wp-content/uploads/2026/07/SOFI-2026.pdf"
+   }
+  },
+  "MT05": {
+   "nombre": {
+    "en": "Pollution",
+    "es": "Contaminación"
+   },
+   "cluster": "C01",
+   "grupo": "punto",
+   "texto": {
+    "es": "El Met Office británico prevé 432,2 ppm de CO₂ en Mauna Loa en 2027, con un margen de 0,5, frente a unas 427 en 2025. A más largo plazo depende de cuánto emitamos: solo hay escenarios.",
+    "en": "The UK Met Office forecasts 432.2 ppm of CO₂ at Mauna Loa in 2027, give or take 0.5, up from about 427 in 2025. Further ahead it depends on how much we emit: there are only scenarios."
+   },
+   "ahora": {
+    "es": "427 ppm (2025)",
+    "en": "427 ppm (2025)"
+   },
+   "despues": {
+    "es": "432,2 ppm (2027)",
+    "en": "432.2 ppm (2027)"
+   },
+   "fuente": {
+    "es": "Met Office, Mauna Loa carbon dioxide forecast for 2027",
+    "en": "Met Office, Mauna Loa carbon dioxide forecast for 2027"
+   },
+   "urls": [
+    "https://www.metoffice.gov.uk/research/climate/seasonal-to-decadal/seasonal-forecast/forecasts/co2-forecast-for-2027"
+   ],
+   "proyeccion": {
+    "tipo": "proyección",
+    "misma_medida": true,
+    "unidad": "ppm",
+    "valores_redondeados": [
+     {
+      "anio": 2025,
+      "valor": 427.0
+     },
+     {
+      "anio": 2027,
+      "valor": 432.2
+     }
+    ],
+    "licencia": "Open Government Licence v3.0 (con atribución: «Contains public sector information licensed under the Open Government Licence v3.0»); excluye logos y material de terceros",
+    "licencia_url": "https://www.metoffice.gov.uk/policies/tandc"
+   }
+  },
+  "MT06": {
+   "nombre": {
+    "en": "Biodiversity",
+    "es": "Biodiversidad"
+   },
+   "cluster": "C01",
+   "grupo": "sin",
+   "texto": {
+    "es": "No se encontró dato fiable de proyección. Solo encontramos un estudio de 2016, y cubre una parte de los mamíferos terrestres, no el índice completo.",
+    "en": "No reliable projection was found. We only found a 2016 study, and it covers part of the world’s land mammals, not the whole index."
+   },
+   "ahora": {
+    "es": "menos de 0,75 (2025)",
+    "en": "below 0.75 (2025)"
+   },
+   "despues": {
+    "es": "Sin dato fiable",
+    "en": "No reliable data"
+   },
+   "fuente": {
+    "es": "Visconti y otros, Conservation Letters, 2016",
+    "en": "Visconti et al., Conservation Letters, 2016"
+   },
+   "urls": [
+    "https://dspace.library.uu.nl/bitstream/1874/328169/1/Projecting.pdf"
+   ],
+   "especulacion": {
+    "premisas": [
+     {
+      "letra": "A",
+      "texto": {
+       "es": "El índice ha bajado de 0,80 en 1993 a menos de 0,75 en 2025 (ONU, 2026).",
+       "en": "The index has fallen from 0.80 in 1993 to below 0.75 in 2025 (UN, 2026)."
+      },
+      "fuentes": [
+       {
+        "nombre": "Naciones Unidas, Informe ODS 2026, Objetivo 15",
+        "anio": 2026,
+        "url": "https://unstats.un.org/sdgs/report/2026/Goal-15/"
+       }
+      ]
+     },
+     {
+      "letra": "B",
+      "texto": {
+       "es": "En los mamíferos estudiados, sin cambios de política, seguiría cayendo hasta 2050 a un ritmo parecido (Visconti, 2016).",
+       "en": "For the mammals studied, without policy change, it would keep falling to 2050 at a similar pace (Visconti, 2016)."
+      },
+      "fuentes": [
+       {
+        "nombre": "Visconti y otros, Conservation Letters",
+        "anio": 2016,
+        "url": "https://dspace.library.uu.nl/bitstream/1874/328169/1/Projecting.pdf"
+       }
+      ]
+     },
+     {
+      "letra": "C",
+      "texto": {
+       "es": "En contra: la conservación ya frena parte de la caída (Butchart, 2025).",
+       "en": "On the other hand, conservation is already slowing part of the decline (Butchart, 2025)."
+      },
+      "fuentes": [
+       {
+        "nombre": "Butchart y otros, Phil. Trans. R. Soc. B (texto completo leído en Undermind)",
+        "anio": 2025,
+        "url": "https://doi.org/10.1098/rstb.2023.0206"
+       }
+      ]
+     }
+    ],
+    "conclusion": {
+     "es": "hacia 2035 el índice seguiría bajando, quizá más despacio si crece la conservación",
+     "en": "by 2035 the index would still be falling, perhaps more slowly if conservation grows"
+    },
+    "plausibilidad": {
+     "es": "alta",
+     "en": "high"
+    },
+    "razon": {
+     "es": "Baja desde 1993 y reacciona con retraso. Solo vale para la dirección, no para la cifra.",
+     "en": "It has been falling since 1993 and reacts with a delay. This covers the direction only, not the figure."
+    }
+   }
+  },
+  "MT07": {
+   "nombre": {
+    "en": "Ageing",
+    "es": "Envejecimiento"
+   },
+   "cluster": "C02",
+   "grupo": "linea",
+   "texto": {
+    "es": "La población de 65 años o más pasaría del 10,4 % en 2025 al 11,7 % en 2030, al 14,3 % en 2040 y al 16,3 % en 2050: casi una de cada seis personas. Es la proyección media de la ONU, publicada por el Banco Mundial.",
+    "en": "People aged 65 and over would rise from 10.4% of the population in 2025 to 11.7% in 2030, 14.3% in 2040 and 16.3% in 2050: almost one in six. This is the UN’s medium projection, published by the World Bank."
+   },
+   "ahora": {
+    "es": "10,4 % (2025)",
+    "en": "10.4% (2025)"
+   },
+   "despues": {
+    "es": "16,3 % (2050)",
+    "en": "16.3% (2050)"
+   },
+   "fuente": {
+    "es": "Banco Mundial, con datos de la ONU (World Population Prospects), julio de 2026",
+    "en": "World Bank, based on UN data (World Population Prospects), July 2026"
+   },
+   "urls": [
+    "https://api.worldbank.org/v2/country/WLD/indicator/SP.POP.65UP.TO.ZS?source=40&format=json"
+   ],
+   "proyeccion": {
+    "tipo": "proyección",
+    "misma_medida": true,
+    "unidad": "%",
+    "valores_redondeados": [
+     {
+      "anio": 2025,
+      "valor": 10.4
+     },
+     {
+      "anio": 2030,
+      "valor": 11.7
+     },
+     {
+      "anio": 2035,
+      "valor": 13.1
+     },
+     {
+      "anio": 2040,
+      "valor": 14.3
+     },
+     {
+      "anio": 2045,
+      "valor": 15.2
+     },
+     {
+      "anio": 2050,
+      "valor": 16.3
+     }
+    ],
+    "licencia": "CC BY 4.0 (en los metadatos de la serie: «License_Type: CC BY-4.0»; también en la ficha del catálogo del Banco Mundial)",
+    "licencia_url": "https://api.worldbank.org/v2/sources/40/series/SP.POP.65UP.TO.ZS;SP.URB.TOTL.IN.ZS;SP.DYN.LE00.IN/metadata?format=json"
+   }
+  },
+  "MT08": {
+   "nombre": {
+    "en": "Gender roles and diversity",
+    "es": "Roles de género y diversidad"
+   },
+   "cluster": "C02",
+   "grupo": "sin",
+   "texto": {
+    "es": "No se encontró dato fiable de proyección. Hay plazos, no cifras por año: al ritmo de 2025, la paridad en los parlamentos tardaría unos 75 años (Unión Interparlamentaria, 2026).",
+    "en": "No reliable projection was found. There are time frames, not yearly figures: at the 2025 pace, parity in parliaments would take about 75 years (Inter-Parliamentary Union, 2026)."
+   },
+   "ahora": {
+    "es": "27,5 % (enero de 2026)",
+    "en": "27.5% (January 2026)"
+   },
+   "despues": {
+    "es": "Sin dato fiable",
+    "en": "No reliable data"
+   },
+   "fuente": {
+    "es": "Unión Interparlamentaria, Women in Parliament in 2025, 2026",
+    "en": "Inter-Parliamentary Union, Women in Parliament in 2025, 2026"
+   },
+   "urls": [
+    "https://www.ipu.org/file/23329/download"
+   ],
+   "especulacion": {
+    "premisas": [
+     {
+      "letra": "A",
+      "texto": {
+       "es": "El avance se ha frenado: 0,3 puntos por segundo año seguido (UIP, 2026).",
+       "en": "Progress has slowed: 0.3 points for the second year running (IPU, 2026)."
+      },
+      "fuentes": [
+       {
+        "nombre": "UIP, Women in Parliament in 2025",
+        "anio": 2026,
+        "url": "https://www.ipu.org/file/23329/download"
+       }
+      ]
+     },
+     {
+      "letra": "B",
+      "texto": {
+       "es": "Las cuotas funcionan: 30,9 % de mujeres donde las hay y 23,3 % donde no, en las cámaras renovadas en 2025 (UIP, 2026).",
+       "en": "Quotas work: 30.9% women where they exist and 23.3% where they do not, in chambers renewed in 2025 (IPU, 2026)."
+      },
+      "fuentes": [
+       {
+        "nombre": "UIP, Women in Parliament in 2025",
+        "anio": 2026,
+        "url": "https://www.ipu.org/file/23329/download"
+       }
+      ]
+     },
+     {
+      "letra": "C",
+      "texto": {
+       "es": "En contra: la proporción bajó en 54 países (ONU Mujeres, 2026).",
+       "en": "On the other hand, the share fell in 54 countries (UN Women, 2026)."
+      },
+      "fuentes": [
+       {
+        "nombre": "ONU Mujeres y ONU DESA, Gender Snapshot 2026",
+        "anio": 2026,
+        "url": "https://unstats.un.org/sdgs/gender-snapshot/2026/GenderSnapshot2026.pdf"
+       }
+      ]
+     }
+    ],
+    "conclusion": {
+     "es": "hacia 2035 la proporción subiría despacio y seguiría lejos de la mitad",
+     "en": "by 2035 the share would rise slowly and still be far from half"
+    },
+    "plausibilidad": {
+     "es": "alta",
+     "en": "high"
+    },
+    "razon": {
+     "es": "La serie se mueve poco cada año y ningún cálculo publicado ve la paridad antes de 2060.",
+     "en": "The series moves little each year, and no published calculation sees parity before 2060."
+    }
+   }
+  },
+  "MT09": {
+   "nombre": {
+    "en": "Public health",
+    "es": "Salud pública"
+   },
+   "cluster": "C02",
+   "grupo": "linea",
+   "texto": {
+    "es": "La esperanza de vida seguiría subiendo: de 73,3 años en 2023 a 74,5 en 2030 y 76,9 en 2050, según las proyecciones de la ONU que publica el Banco Mundial. Otro pronóstico, del instituto IHME, da 78,2 años en 2050, con un margen de 75,2 a 80,3.",
+    "en": "Life expectancy would keep rising: from 73.3 years in 2023 to 74.5 in 2030 and 76.9 in 2050, according to UN projections published by the World Bank. Another forecast, by the IHME institute, gives 78.2 years in 2050, with a range of 75.2 to 80.3."
+   },
+   "ahora": {
+    "es": "73,3 años (2023)",
+    "en": "73.3 years (2023)"
+   },
+   "despues": {
+    "es": "76,9 años (2050)",
+    "en": "76.9 years (2050)"
+   },
+   "fuente": {
+    "es": "Banco Mundial, con datos de la ONU, julio de 2026; IHME, The Lancet, 2024",
+    "en": "World Bank, based on UN data, July 2026; IHME, The Lancet, 2024"
+   },
+   "urls": [
+    "https://api.worldbank.org/v2/country/WLD/indicator/SP.DYN.LE00.IN?source=40&format=json&date=2015:2050&per_page=100",
+    "https://doi.org/10.1016/s0140-6736(24)00685-8"
+   ],
+   "proyeccion": {
+    "tipo": "proyección",
+    "misma_medida": true,
+    "unidad": "años",
+    "valores_redondeados": [
+     {
+      "anio": 2023,
+      "valor": 73.3
+     },
+     {
+      "anio": 2030,
+      "valor": 74.5
+     },
+     {
+      "anio": 2035,
+      "valor": 75.1
+     },
+     {
+      "anio": 2040,
+      "valor": 75.7
+     },
+     {
+      "anio": 2045,
+      "valor": 76.3
+     },
+     {
+      "anio": 2050,
+      "valor": 76.9
+     }
+    ],
+    "licencia": "CC BY 4.0 (en los metadatos de la serie: «License_Type: CC BY-4.0»; también en la ficha del catálogo del Banco Mundial)",
+    "licencia_url": "https://api.worldbank.org/v2/sources/40/series/SP.POP.65UP.TO.ZS;SP.URB.TOTL.IN.ZS;SP.DYN.LE00.IN/metadata?format=json"
+   }
+  },
+  "MT10": {
+   "nombre": {
+    "en": "Urban development",
+    "es": "Desarrollo urbano"
+   },
+   "cluster": "C02",
+   "grupo": "linea",
+   "texto": {
+    "es": "La población urbana pasaría del 57,8 % en 2025 al 59,2 % en 2030, al 62,8 % en 2040 y al 67,2 % en 2050: dos de cada tres personas. La proyección usa la definición de «urbano» de cada país, igual que esta carta.",
+    "en": "The urban population would rise from 57.8% in 2025 to 59.2% in 2030, 62.8% in 2040 and 67.2% in 2050: two in three people. The projection uses each country’s own definition of “urban”, as this card does."
+   },
+   "ahora": {
+    "es": "58 % (2025)",
+    "en": "58% (2025)"
+   },
+   "despues": {
+    "es": "67,2 % (2050)",
+    "en": "67.2% (2050)"
+   },
+   "fuente": {
+    "es": "Banco Mundial, con datos de la ONU (World Urbanization Prospects), julio de 2026",
+    "en": "World Bank, based on UN data (World Urbanization Prospects), July 2026"
+   },
+   "urls": [
+    "https://api.worldbank.org/v2/country/WLD/indicator/SP.URB.TOTL.IN.ZS?source=40&format=json"
+   ],
+   "proyeccion": {
+    "tipo": "proyección",
+    "misma_medida": true,
+    "unidad": "%",
+    "valores_redondeados": [
+     {
+      "anio": 2025,
+      "valor": 57.8
+     },
+     {
+      "anio": 2030,
+      "valor": 59.2
+     },
+     {
+      "anio": 2035,
+      "valor": 60.9
+     },
+     {
+      "anio": 2040,
+      "valor": 62.8
+     },
+     {
+      "anio": 2045,
+      "valor": 64.9
+     },
+     {
+      "anio": 2050,
+      "valor": 67.2
+     }
+    ],
+    "licencia": "CC BY 4.0 (en los metadatos de la serie: «License_Type: CC BY-4.0»; también en la ficha del catálogo del Banco Mundial)",
+    "licencia_url": "https://api.worldbank.org/v2/sources/40/series/SP.POP.65UP.TO.ZS;SP.URB.TOTL.IN.ZS;SP.DYN.LE00.IN/metadata?format=json"
+   }
+  },
+  "MT11": {
+   "nombre": {
+    "en": "Migration",
+    "es": "Migración"
+   },
+   "cluster": "C02",
+   "grupo": "sin",
+   "texto": {
+    "es": "No se encontró dato fiable de proyección. Los estudios publicados no coinciden: para mediados de siglo van del 3,5 %, por debajo de lo que ya hay hoy, a cerca del 6 %.",
+    "en": "No reliable projection was found. Published studies disagree: for mid-century they range from 3.5%, below today’s level, to about 6%."
+   },
+   "ahora": {
+    "es": "3,7 % (2024)",
+    "en": "3.7% (2024)"
+   },
+   "despues": {
+    "es": "Sin dato fiable",
+    "en": "No reliable data"
+   },
+   "fuente": {
+    "es": "Campos, Banco de España, 2017; Kluge y otros, Demographic Research, 2024",
+    "en": "Campos, Bank of Spain, 2017; Kluge et al., Demographic Research, 2024"
+   },
+   "urls": [
+    "https://doi.org/10.2139/ssrn.3062705",
+    "https://www.demographic-research.org/volumes/vol51/11/51-11.pdf"
+   ],
+   "especulacion": {
+    "premisas": [
+     {
+      "letra": "A",
+      "texto": {
+       "es": "La proporción ha subido despacio: 2,7 % en 1990 y 3,2 % en 2015 (Population and Development Review, 2024).",
+       "en": "The share has risen slowly: 2.7% in 1990 and 3.2% in 2015 (Population and Development Review, 2024)."
+      },
+      "fuentes": [
+       {
+        "nombre": "The Globalization of International Migration? (Population and Development Review)",
+        "anio": 2024,
+        "url": "https://doi.org/10.1111/padr.12686"
+       }
+      ]
+     },
+     {
+      "letra": "B",
+      "texto": {
+       "es": "En 2040–2045 migraría casi un 50 % más de gente que en 2015–2020, en parte porque habrá más población (PNAS, 2022).",
+       "en": "Almost 50% more people would migrate in 2040–2045 than in 2015–2020, partly because there will be more people (PNAS, 2022)."
+      },
+      "fuentes": [
+       {
+        "nombre": "Welch y Raftery, PNAS",
+        "anio": 2022,
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9436307/"
+       }
+      ]
+     },
+     {
+      "letra": "C",
+      "texto": {
+       "es": "En contra: otra proyección espera que los flujos anuales bajen un poco (KNOMAD, 2024).",
+       "en": "On the other hand, another projection expects yearly flows to fall slightly (KNOMAD, 2024)."
+      },
+      "fuentes": [
+       {
+        "nombre": "Buettner y Muenz, KNOMAD/Banco Mundial, documento 59",
+        "anio": 2024,
+        "url": "https://documents1.worldbank.org/curated/en/099840008232423385/pdf/IDU-0fb139a0-21de-4651-82d9-6a593759331e.pdf"
+       }
+      ]
+     }
+    ],
+    "conclusion": {
+     "es": "hacia 2035 la proporción sería parecida a la actual o algo mayor",
+     "en": "by 2035 the share would be similar to today’s or slightly higher"
+    },
+    "plausibilidad": {
+     "es": "media",
+     "en": "medium"
+    },
+    "razon": {
+     "es": "La tendencia larga es lenta y al alza, pero una guerra o un cierre de fronteras puede torcerla.",
+     "en": "The long trend is slow and upward, but a war or a border closure could bend it."
+    }
+   }
+  },
+  "MT12": {
+   "nombre": {
+    "en": "Education and knowledge",
+    "es": "Educación y conocimiento"
+   },
+   "cluster": "C03",
+   "grupo": "sin",
+   "texto": {
+    "es": "No se encontró dato fiable de proyección. Hay cálculos del número de estudiantes, y difieren en casi 150 millones para 2030. Ninguno da el porcentaje.",
+    "en": "No reliable projection was found. There are estimates of the number of students, and they differ by almost 150 million for 2030. None gives the percentage."
+   },
+   "ahora": {
+    "es": "cerca del 44 % (2025)",
+    "en": "about 44% (2025)"
+   },
+   "despues": {
+    "es": "Sin dato fiable",
+    "en": "No reliable data"
+   },
+   "fuente": {
+    "es": "Times Higher Education, 2025; Calderon, 2018",
+    "en": "Times Higher Education, 2025; Calderon, 2018"
+   },
+   "urls": [
+    "https://www.timeshighereducation.com/cms-academic/sites/default/files/2025-11/Towards%202035%20Projecting%20the%20future%20of%20global%20higher%20education.pdf",
+    "https://cdn02.pucp.education/academico/2018/08/23165810/na_mass_revis_230818.pdf"
+   ],
+   "especulacion": {
+    "premisas": [
+     {
+      "letra": "A",
+      "texto": {
+       "es": "La matrícula pasó del 19 % en 2000 al 44 % en 2024 (UNESCO, 2026).",
+       "en": "Enrolment went from 19% in 2000 to 44% in 2024 (UNESCO, 2026)."
+      },
+      "fuentes": [
+       {
+        "nombre": "Instituto de Estadística de la UNESCO",
+        "anio": 2026,
+        "url": "https://www.uis.unesco.org/sites/default/files/medias/fichiers/2026/04/EDSC-12-8.1-INF-Pre-primary%20and%20post-secondary.pdf"
+       }
+      ]
+     },
+     {
+      "letra": "B",
+      "texto": {
+       "es": "Los jóvenes que completan estudios superiores pasarían del 23 % en 2018 al 32 % en 2030 si el ritmo sigue (Nature, 2020).",
+       "en": "Young people completing higher education would go from 23% in 2018 to 32% in 2030 if the pace holds (Nature, 2020)."
+      },
+      "fuentes": [
+       {
+        "nombre": "Friedman y otros, Nature",
+        "anio": 2020,
+        "url": "https://doi.org/10.1038/s41586-020-2198-8"
+       }
+      ]
+     },
+     {
+      "letra": "C",
+      "texto": {
+       "es": "En contra: hace una década se esperaba pasar del 50 % en 2025, y no ocurrió (Marginson, 2015).",
+       "en": "On the other hand, a decade ago it was expected to pass 50% by 2025, and it did not (Marginson, 2015)."
+      },
+      "fuentes": [
+       {
+        "nombre": "Times Higher Education, sobre Simon Marginson",
+        "anio": 2015,
+        "url": "https://timeshighereducation.com/node/125798"
+       }
+      ]
+     }
+    ],
+    "conclusion": {
+     "es": "hacia 2035 la matrícula sería mayor que hoy y se acercaría a la mitad de los jóvenes",
+     "en": "by 2035 enrolment would be higher than today and close to half of young people"
+    },
+    "plausibilidad": {
+     "es": "alta",
+     "en": "high"
+    },
+    "razon": {
+     "es": "Sube desde hace un cuarto de siglo. El ritmo es más incierto: la previsión anterior falló.",
+     "en": "It has been rising for a quarter of a century. The pace is less certain: the previous forecast missed."
+    }
+   }
+  },
+  "MT13": {
+   "nombre": {
+    "en": "Work",
+    "es": "Trabajo"
+   },
+   "cluster": "C03",
+   "grupo": "linea",
+   "texto": {
+    "es": "La Organización Internacional del Trabajo proyecta una bajada leve: del 57,9 % de personas con empleo en 2025 al 57,7 % en 2026 y al 57,6 % en 2027. No encontramos una proyección suya para años posteriores.",
+    "en": "The International Labour Organization projects a slight decline: from 57.9% of people in work in 2025 to 57.7% in 2026 and 57.6% in 2027. We did not find an ILO projection for later years."
+   },
+   "ahora": {
+    "es": "57,9 % (2025)",
+    "en": "57.9% (2025)"
+   },
+   "despues": {
+    "es": "57,6 % (2027)",
+    "en": "57.6% (2027)"
+   },
+   "fuente": {
+    "es": "OIT, Employment and Social Trends 2026, enero de 2026",
+    "en": "ILO, Employment and Social Trends 2026, January 2026"
+   },
+   "urls": [
+    "https://ilostat.ilo.org/dataviz/weso/"
+   ],
+   "proyeccion": {
+    "tipo": "proyección",
+    "misma_medida": true,
+    "unidad": "%",
+    "valores_redondeados": [
+     {
+      "anio": 2025,
+      "valor": 57.9
+     },
+     {
+      "anio": 2026,
+      "valor": 57.7
+     },
+     {
+      "anio": 2027,
+      "valor": 57.6
+     }
+    ],
+    "licencia": "CC BY 4.0 (datos y publicaciones de la OIT desde mayo de 2023). Citar a la OIT; una adaptación debe llevar su aviso y no puede usar su emblema.",
+    "licencia_url": "https://www.ilo.org/rights-and-permissions"
+   }
+  },
+  "MT14": {
+   "nombre": {
+    "en": "Virtualisation and ubiquity",
+    "es": "Virtualización y ubicuidad"
+   },
+   "cluster": "C03",
+   "grupo": "sin",
+   "texto": {
+    "es": "No se encontró dato fiable de proyección. La Unión Internacional de Telecomunicaciones publica el dato de cada año, no una cifra futura. Lo más cercano mide otra cosa: internet en el móvil, 64 % en 2030 (GSMA).",
+    "en": "No reliable projection was found. The International Telecommunication Union publishes the figure for each year, not a future one. The closest thing measures something else: mobile internet, 64% in 2030 (GSMA)."
+   },
+   "ahora": {
+    "es": "76 % (2026)",
+    "en": "76% (2026)"
+   },
+   "despues": {
+    "es": "Sin dato fiable",
+    "en": "No reliable data"
+   },
+   "fuente": {
+    "es": "GSMA, The Mobile Economy 2025",
+    "en": "GSMA, The Mobile Economy 2025"
+   },
+   "urls": [
+    "https://www.gsma.com/mobileeconomy/wp-content/uploads/2025/04/030325-The-Mobile-Economy-2025.pdf"
+   ],
+   "especulacion": {
+    "premisas": [
+     {
+      "letra": "A",
+      "texto": {
+       "es": "El uso de internet pasó del 74 % en 2025 al 76 % en 2026 (UIT, 2026).",
+       "en": "Internet use went from 74% in 2025 to 76% in 2026 (ITU, 2026)."
+      },
+      "fuentes": [
+       {
+        "nombre": "UIT",
+        "anio": 2026,
+        "url": "https://www.itu.int/itu-d/reports/statistics/2026/10/13/ff26-internet-use/"
+       }
+      ]
+     },
+     {
+      "letra": "B",
+      "texto": {
+       "es": "Crece rápido donde menos hay: un 8,7 % en un año en los países menos adelantados (UIT, 2026).",
+       "en": "It is growing fast where it is lowest: 8.7% in a year in the least developed countries (ITU, 2026)."
+      },
+      "fuentes": [
+       {
+        "nombre": "UIT",
+        "anio": 2026,
+        "url": "https://www.itu.int/itu-d/reports/statistics/2026/10/13/ff26-internet-use/"
+       }
+      ]
+     },
+     {
+      "letra": "C",
+      "texto": {
+       "es": "En contra: los países ricos están cerca del tope y habrá quien no quiera conectarse (UIT, 2026).",
+       "en": "On the other hand, rich countries are close to the ceiling and some people may never want to connect (ITU, 2026)."
+      },
+      "fuentes": [
+       {
+        "nombre": "UIT",
+        "anio": 2026,
+        "url": "https://www.itu.int/itu-d/reports/statistics/2026/10/13/ff26-internet-use/"
+       }
+      ]
+     }
+    ],
+    "conclusion": {
+     "es": "hacia 2035 habría más gente conectada, pero todavía quedaría fuera una parte, sobre todo en los países más pobres",
+     "en": "by 2035 more people would be online, but some would still be left out, mostly in the poorest countries"
+    },
+    "plausibilidad": {
+     "es": "alta",
+     "en": "high"
+    },
+    "razon": {
+     "es": "La subida es continua y la propia UIT ve lejana la conexión universal en esos países.",
+     "en": "The rise is steady, and the ITU itself sees universal connection as distant in those countries."
+    }
+   }
+  },
+  "MT15": {
+   "nombre": {
+    "en": "Consumption",
+    "es": "Consumo"
+   },
+   "cluster": "C03",
+   "grupo": "otra",
+   "texto": {
+    "es": "Si siguen las tendencias y políticas de hoy, cada persona usaría en 2060 un 29 % más de materiales que en 2020. Con políticas fuertes de eficiencia, energía y alimentación, un 3 % menos. Son dos escenarios del PNUMA, no pronósticos.",
+    "en": "If today’s trends and policies continue, each person would use 29% more materials in 2060 than in 2020. With strong policies on efficiency, energy and food, 3% less. These are two UNEP scenarios, not forecasts."
+   },
+   "ahora": {
+    "es": "casi 14 t por persona (2022)",
+    "en": "almost 14 t per person (2022)"
+   },
+   "despues": {
+    "es": "+29 % por persona (2060, frente a 2020)",
+    "en": "+29% per person (2060, versus 2020)"
+   },
+   "fuente": {
+    "es": "PNUMA, Global Resources Outlook 2024",
+    "en": "UNEP, Global Resources Outlook 2024"
+   },
+   "urls": [
+    "https://circulareconomy.europa.eu/platform/sites/default/files/2024-03/gro24_full_report_1mar_final_for_web.pdf"
+   ],
+   "proyeccion": {
+    "tipo": "escenario",
+    "misma_medida": false,
+    "unidad": "% de cambio por persona",
+    "valores_redondeados": [
+     {
+      "anio": 2020,
+      "valor": 0
+     },
+     {
+      "anio": 2060,
+      "valor": 29
+     }
+    ],
+    "licencia": "Reproducción permitida para fines educativos o no lucrativos citando la fuente; el uso comercial requiere permiso escrito del PNUMA.",
+    "licencia_url": "https://circulareconomy.europa.eu/platform/sites/default/files/2024-03/gro24_full_report_1mar_final_for_web.pdf"
+   }
+  },
+  "MT16": {
+   "nombre": {
+    "en": "Loneliness and new households",
+    "es": "Soledad y nuevos hogares"
+   },
+   "cluster": "C03",
+   "grupo": "sin",
+   "texto": {
+    "es": "No se encontró dato fiable de proyección. Tampoco hay una cifra mundial de hoy que continuar. Sí hay proyecciones oficiales de algunos países: en Japón, del 38,0 % de los hogares en 2020 al 44,3 % en 2050.",
+    "en": "No reliable projection was found. Nor is there a present-day world figure to continue from. Some countries do have official projections: in Japan, from 38.0% of households in 2020 to 44.3% in 2050."
+   },
+   "ahora": {
+    "es": "sin cifra mundial",
+    "en": "no world figure"
+   },
+   "despues": {
+    "es": "Sin dato fiable",
+    "en": "No reliable data"
+   },
+   "fuente": {
+    "es": "Instituto Nacional de Población de Japón (IPSS), 2024, vía Ministerio de Salud",
+    "en": "Japan’s National Institute of Population (IPSS), 2024, via the Ministry of Health"
+   },
+   "urls": [
+    "https://www.mhlw.go.jp/content/12600000/001607189.pdf"
+   ],
+   "especulacion": {
+    "premisas": [
+     {
+      "letra": "A",
+      "texto": {
+       "es": "Japón prevé más hogares de una persona hasta 2050, y Alemania entre 18,5 y 19,2 millones, frente a 17,9 en 2024 (IPSS, 2024; Destatis, 2026).",
+       "en": "Japan expects more one-person households up to 2050, and Germany between 18.5 and 19.2 million, up from 17.9 in 2024 (IPSS, 2024; Destatis, 2026)."
+      },
+      "fuentes": [
+       {
+        "nombre": "IPSS, vía Ministerio de Salud de Japón",
+        "anio": 2024,
+        "url": "https://www.mhlw.go.jp/content/12600000/001607189.pdf"
+       },
+       {
+        "nombre": "Destatis",
+        "anio": 2026,
+        "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_386_122.html"
+       }
+      ]
+     },
+     {
+      "letra": "B",
+      "texto": {
+       "es": "Donde la población envejece, crecen los hogares de una y dos personas (Esteve, 2024).",
+       "en": "Where populations age, households of one and two people grow (Esteve, 2024)."
+      },
+      "fuentes": [
+       {
+        "nombre": "Esteve y otros, Genus",
+        "anio": 2024,
+        "url": "https://doi.org/10.1186/s41118-024-00211-6"
+       }
+      ]
+     },
+     {
+      "letra": "C",
+      "texto": {
+       "es": "En contra: en África y casi toda Asia vivir solo sigue siendo raro (Esteve, 2024).",
+       "en": "On the other hand, living alone is still rare in Africa and most of Asia (Esteve, 2024)."
+      },
+      "fuentes": [
+       {
+        "nombre": "Esteve y otros, Genus",
+        "anio": 2024,
+        "url": "https://doi.org/10.1186/s41118-024-00211-6"
+       }
+      ]
+     }
+    ],
+    "conclusion": {
+     "es": "hacia 2035 habría más hogares de una sola persona, sobre todo de mayores y en países envejecidos",
+     "en": "by 2035 there would be more one-person households, mostly older people in ageing countries"
+    },
+    "plausibilidad": {
+     "es": "media",
+     "en": "medium"
+    },
+    "razon": {
+     "es": "Las proyecciones leídas son de países ricos, y falta una medición mundial de partida.",
+     "en": "The projections we read are from rich countries, and there is no world baseline."
+    }
+   }
+  },
+  "MT17": {
+   "nombre": {
+    "en": "Artificial intelligence",
+    "es": "Inteligencia artificial"
+   },
+   "cluster": "C04",
+   "grupo": "punto",
+   "texto": {
+    "es": "Si la tendencia siguiera, los modelos más grandes de 2030 se entrenarían con unas 10²⁹ operaciones: 29 en la escala de esta carta, frente a 26,7 en 2025, según Epoch AI. Supone que no faltarán energía, chips, datos ni dinero.",
+    "en": "If the trend continued, the largest models of 2030 would be trained with about 10²⁹ operations: 29 on this card’s scale, up from 26.7 in 2025, according to Epoch AI. It assumes there will be no shortage of energy, chips, data or money."
+   },
+   "ahora": {
+    "es": "26,7 (2025)",
+    "en": "26.7 (2025)"
+   },
+   "despues": {
+    "es": "29 (2030)",
+    "en": "29 (2030)"
+   },
+   "fuente": {
+    "es": "Epoch AI, What will AI look like in 2030?, 2025",
+    "en": "Epoch AI, What will AI look like in 2030?, 2025"
+   },
+   "urls": [
+    "https://epoch.ai/files/AI_2030.pdf"
+   ],
+   "proyeccion": {
+    "tipo": "extrapolación",
+    "misma_medida": true,
+    "unidad": "log₁₀ FLOP",
+    "valores_redondeados": [
+     {
+      "anio": 2025,
+      "valor": 26.7
+     },
+     {
+      "anio": 2030,
+      "valor": 29
+     }
+    ],
+    "licencia": "CC BY (Creative Commons Attribution)",
+    "licencia_url": "https://epoch.ai/blog/what-will-ai-look-like-in-2030"
+   }
+  },
+  "MT18": {
+   "nombre": {
+    "en": "Data revolution",
+    "es": "Revolución de los datos"
+   },
+   "cluster": "C04",
+   "grupo": "sin",
+   "texto": {
+    "es": "No se encontró dato fiable de proyección. Solo hay previsiones del total de conexiones: de 1.690 millones en 2025 a 2.060 millones en 2032 (Ericsson). No se pueden comparar con una cifra por cada 100 personas.",
+    "en": "No reliable projection was found. There are only forecasts of total connections: from 1.69 billion in 2025 to 2.06 billion in 2032 (Ericsson). They cannot be compared with a figure per 100 people."
+   },
+   "ahora": {
+    "es": "20,1 por cada 100 personas (2025)",
+    "en": "20.1 per 100 people (2025)"
+   },
+   "despues": {
+    "es": "Sin dato fiable",
+    "en": "No reliable data"
+   },
+   "fuente": {
+    "es": "Ericsson Mobility Report, noviembre de 2026",
+    "en": "Ericsson Mobility Report, November 2026"
+   },
+   "urls": [
+    "https://www.ericsson.com/4acc91/assets/local/reports-papers/mobility-report/documents/2026/ericsson-mobility-report-november-2026.pdf"
+   ],
+   "especulacion": {
+    "premisas": [
+     {
+      "letra": "A",
+      "texto": {
+       "es": "El total de conexiones fijas crecería cerca de un 3 % al año hasta 2032 (Ericsson, 2026).",
+       "en": "Total fixed connections would grow about 3% a year to 2032 (Ericsson, 2026)."
+      },
+      "fuentes": [
+       {
+        "nombre": "Ericsson Mobility Report, noviembre de 2026",
+        "anio": 2026,
+        "url": "https://www.ericsson.com/4acc91/assets/local/reports-papers/mobility-report/documents/2026/ericsson-mobility-report-november-2026.pdf"
+       }
+      ]
+     },
+     {
+      "letra": "B",
+      "texto": {
+       "es": "La tasa ya llegó a 21 por cada 100 personas en 2026 (UIT, 2026).",
+       "en": "The rate had already reached 21 per 100 people in 2026 (ITU, 2026)."
+      },
+      "fuentes": [
+       {
+        "nombre": "UIT, Facts and Figures 2026",
+        "anio": 2026,
+        "url": "https://www.itu.int/itu-d/reports/statistics/2026/10/13/ff26-subscriptions/"
+       }
+      ]
+     },
+     {
+      "letra": "C",
+      "texto": {
+       "es": "En contra: los mercados grandes se saturan y en los países pobres desplegar sigue siendo caro (Point Topic, 2025; UIT, 2026).",
+       "en": "On the other hand, large markets are filling up and rollout is still expensive in poor countries (Point Topic, 2025; ITU, 2026)."
+      },
+      "fuentes": [
+       {
+        "nombre": "Point Topic, diciembre de 2025",
+        "anio": 2025,
+        "url": "https://www.point-topic.com/post/fttp-broadband-subscribers-to-reach-1-2billion-by-2030"
+       },
+       {
+        "nombre": "UIT, Facts and Figures 2026",
+        "anio": 2026,
+        "url": "https://www.itu.int/itu-d/reports/statistics/2026/10/13/ff26-subscriptions/"
+       }
+      ]
+     }
+    ],
+    "conclusion": {
+     "es": "hacia 2035 la tasa seguiría subiendo, más despacio que en la última década",
+     "en": "by 2035 the rate would still be rising, more slowly than in the past decade"
+    },
+    "plausibilidad": {
+     "es": "alta",
+     "en": "high"
+    },
+    "razon": {
+     "es": "La previsión del total y la tendencia apuntan al mismo lado.",
+     "en": "The forecast for the total and the trend point the same way."
+    }
+   }
+  },
+  "MT19": {
+   "nombre": {
+    "en": "Biotechnology",
+    "es": "Biotecnología"
+   },
+   "cluster": "C04",
+   "grupo": "sin",
+   "texto": {
+    "es": "No se encontró dato fiable de proyección. Un estudio de 2019 calcula un 2,3 % del PIB para 2050, pero suma el gasto mundial de otra forma y queda por debajo del 2,6 % que ya da el Banco Mundial.",
+    "en": "No reliable projection was found. A 2019 study puts it at 2.3% of GDP by 2050, but it adds up world spending differently and falls below the 2.6% the World Bank already reports."
+   },
+   "ahora": {
+    "es": "2,6 % del PIB (2023)",
+    "en": "2.6% of GDP (2023)"
+   },
+   "despues": {
+    "es": "Sin dato fiable",
+    "en": "No reliable data"
+   },
+   "fuente": {
+    "es": "Dehmer y otros, PLoS ONE, 2019",
+    "en": "Dehmer et al., PLoS ONE, 2019"
+   },
+   "urls": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/instance/6440631/bin/pone.0213801.s004.pdf"
+   ],
+   "especulacion": {
+    "premisas": [
+     {
+      "letra": "A",
+      "texto": {
+       "es": "El gasto pasó del 1,47 % del PIB en 2000 al 1,98 % en 2025, con el cálculo de la OMPI (2026).",
+       "en": "Spending went from 1.47% of GDP in 2000 to 1.98% in 2025, on WIPO’s calculation (2026)."
+      },
+      "fuentes": [
+       {
+        "nombre": "OMPI, Global Innovation Index",
+        "anio": 2026,
+        "url": "https://www.wipo.int/en/web/global-innovation-index/w/blogs/2026/who-is-driving-the-world-s-usd-3-3-trillion-rd-economy"
+       }
+      ]
+     },
+     {
+      "letra": "B",
+      "texto": {
+       "es": "Un estudio que prolonga la historia ve una subida lenta hasta 2050 (PLoS ONE, 2019).",
+       "en": "A study that extends past trends sees a slow rise to 2050 (PLoS ONE, 2019)."
+      },
+      "fuentes": [
+       {
+        "nombre": "Dehmer y otros, PLoS ONE, tabla S4",
+        "anio": 2019,
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/6440631/bin/pone.0213801.s004.pdf"
+       }
+      ]
+     },
+     {
+      "letra": "C",
+      "texto": {
+       "es": "En contra: el gasto crece más despacio que antes: 3,7 % en 2025 y 4,6 % en 2024 (OMPI, 2026).",
+       "en": "On the other hand, spending is growing more slowly: 3.7% in 2025 and 4.6% in 2024 (WIPO, 2026)."
+      },
+      "fuentes": [
+       {
+        "nombre": "OMPI, Global Innovation Index",
+        "anio": 2026,
+        "url": "https://www.wipo.int/en/web/global-innovation-index/w/blogs/2026/who-is-driving-the-world-s-usd-3-3-trillion-rd-economy"
+       }
+      ]
+     }
+    ],
+    "conclusion": {
+     "es": "hacia 2035 el mundo dedicaría a investigar una parte del PIB parecida o algo mayor que hoy",
+     "en": "by 2035 the world would spend a similar or slightly larger share of GDP on research"
+    },
+    "plausibilidad": {
+     "es": "media",
+     "en": "medium"
+    },
+    "razon": {
+     "es": "La tendencia larga sube, pero los últimos datos frenan y el nivel cambia según quién calcule.",
+     "en": "The long trend is up, but recent data slow down and the level depends on who does the sums."
+    }
+   }
+  },
+  "MT20": {
+   "nombre": {
+    "en": "Humans and space",
+    "es": "El ser humano y el espacio"
+   },
+   "cluster": "C04",
+   "grupo": "sin",
+   "texto": {
+    "es": "No se encontró dato fiable de proyección. Lo publicado difiere mucho: la consultora Novaspace espera 6.730 satélites al año de media hasta 2035, y un modelo que solo prolonga la tendencia da 10.743 en 2035.",
+    "en": "No reliable projection was found. What has been published differs widely: the consultancy Novaspace expects an average of 6,730 satellites a year to 2035, and a model that only extends the trend gives 10,743 in 2035."
+   },
+   "ahora": {
+    "es": "4.510 objetos (2025)",
+    "en": "4,510 objects (2025)"
+   },
+   "despues": {
+    "es": "Sin dato fiable",
+    "en": "No reliable data"
+   },
+   "fuente": {
+    "es": "Novaspace, 2026; Delmondes y otros, IEEE Access, 2026",
+    "en": "Novaspace, 2026; Delmondes et al., IEEE Access, 2026"
+   },
+   "urls": [
+    "https://nova.space/press-release/67300-satellites-to-launch-by-2035-reshaping-global-space-economy/",
+    "https://doi.org/10.1109/ACCESS.2026.3759056"
+   ],
+   "especulacion": {
+    "premisas": [
+     {
+      "letra": "A",
+      "texto": {
+       "es": "Novaspace espera, de media, más lanzamientos al año que el récord de 2025 (Novaspace, 2026).",
+       "en": "Novaspace expects, on average, more launches a year than the 2025 record (Novaspace, 2026)."
+      },
+      "fuentes": [
+       {
+        "nombre": "Novaspace",
+        "anio": 2026,
+        "url": "https://nova.space/press-release/67300-satellites-to-launch-by-2035-reshaping-global-space-economy/"
+       }
+      ]
+     },
+     {
+      "letra": "B",
+      "texto": {
+       "es": "La tendencia de los últimos años también apunta a más (IEEE Access, 2026).",
+       "en": "The trend of recent years also points to more (IEEE Access, 2026)."
+      },
+      "fuentes": [
+       {
+        "nombre": "Delmondes y otros, IEEE Access",
+        "anio": 2026,
+        "url": "https://doi.org/10.1109/ACCESS.2026.3759056"
+       }
+      ]
+     },
+     {
+      "letra": "C",
+      "texto": {
+       "es": "En contra: lo anunciado no siempre se lanza (GAO, 2022), y la basura espacial sigue creciendo (ESA, 2026).",
+       "en": "On the other hand, what is announced is not always launched (GAO, 2022), and space debris keeps growing (ESA, 2026)."
+      },
+      "fuentes": [
+       {
+        "nombre": "GAO (Estados Unidos)",
+        "anio": 2022,
+        "url": "https://www.gao.gov/assets/gao-22-105166.pdf"
+       },
+       {
+        "nombre": "ESA, Space Environment Report 2026",
+        "anio": 2026,
+        "url": "https://www.esa.int/Space_Safety/Space_Debris/ESA_Space_Environment_Report_2026"
+       }
+      ]
+     }
+    ],
+    "conclusion": {
+     "es": "hacia 2035 se lanzarían más objetos al año que hoy, pero a saltos",
+     "en": "by 2035 more objects a year would be launched than today, but in fits and starts"
+    },
+    "plausibilidad": {
+     "es": "media",
+     "en": "medium"
+    },
+    "razon": {
+     "es": "Coinciden en la dirección, no en el tamaño, y todo depende de unas pocas empresas.",
+     "en": "They agree on direction, not size, and it all depends on a few companies."
+    }
+   }
+  },
+  "MT21": {
+   "nombre": {
+    "en": "Shift of economic power",
+    "es": "Desplazamiento del poder económico"
+   },
+   "cluster": "C05",
+   "grupo": "linea",
+   "texto": {
+    "es": "Asia y el Pacífico pasaría del 46,3 % del PIB mundial en 2025 al 48,8 % en 2030 y al 49,2 % en 2031, según el Fondo Monetario Internacional: cerca de la mitad de la economía del mundo, medida en paridad de poder adquisitivo.",
+    "en": "Asia and the Pacific would go from 46.3% of world GDP in 2025 to 48.8% in 2030 and 49.2% in 2031, according to the International Monetary Fund: close to half of the world economy, measured at purchasing power parity."
+   },
+   "ahora": {
+    "es": "46,3 % (2025)",
+    "en": "46.3% (2025)"
+   },
+   "despues": {
+    "es": "49,2 % (2031)",
+    "en": "49.2% (2031)"
+   },
+   "fuente": {
+    "es": "FMI, World Economic Outlook, octubre de 2026",
+    "en": "IMF, World Economic Outlook, October 2026"
+   },
+   "urls": [
+    "https://www.imf.org/external/datamapper/api/v1/PPPSH/APQ"
+   ],
+   "proyeccion": {
+    "tipo": "proyección",
+    "misma_medida": true,
+    "unidad": "% del PIB mundial",
+    "valores_redondeados": [
+     {
+      "anio": 2025,
+      "valor": 46.3
+     },
+     {
+      "anio": 2026,
+      "valor": 47.0
+     },
+     {
+      "anio": 2027,
+      "valor": 47.5
+     },
+     {
+      "anio": 2028,
+      "valor": 47.9
+     },
+     {
+      "anio": 2029,
+      "valor": 48.3
+     },
+     {
+      "anio": 2030,
+      "valor": 48.8
+     },
+     {
+      "anio": 2031,
+      "valor": 49.2
+     }
+    ],
+    "licencia": "Condiciones del FMI para datos: permite descargar, copiar, crear obras derivadas, publicar y vender; exige exactitud y atribución al FMI, y declarar si se transforman los datos.",
+    "licencia_url": "https://www.imf.org/external/terms.htm"
+   }
+  },
+  "MT22": {
+   "nombre": {
+    "en": "Economic fragility",
+    "es": "Fragilidad económica"
+   },
+   "cluster": "C05",
+   "grupo": "otra",
+   "texto": {
+    "es": "El FMI proyecta solo la parte pública: del 94,6 % del PIB mundial en 2026 al 100,3 % en 2030 y al 101,5 % en 2031. No encontramos proyección de la suma de deuda pública y privada, que es lo que mide esta carta.",
+    "en": "The IMF projects only the public part: from 94.6% of world GDP in 2026 to 100.3% in 2030 and 101.5% in 2031. We found no projection for public and private debt together, which is what this card measures."
+   },
+   "ahora": {
+    "es": "algo más del 235 % del PIB, deuda total (2024)",
+    "en": "just over 235% of GDP, total debt (2024)"
+   },
+   "despues": {
+    "es": "101,5 % del PIB, solo deuda pública (2031)",
+    "en": "101.5% of GDP, public debt only (2031)"
+   },
+   "fuente": {
+    "es": "FMI, World Economic Outlook, octubre de 2026",
+    "en": "IMF, World Economic Outlook, October 2026"
+   },
+   "urls": [
+    "https://www.imf.org/external/datamapper/api/v1/GGXWDG_NGDP/WEOWORLD"
+   ],
+   "proyeccion": {
+    "tipo": "proyección",
+    "misma_medida": false,
+    "unidad": "% del PIB, solo deuda pública",
+    "valores_redondeados": [
+     {
+      "anio": 2026,
+      "valor": 94.6
+     },
+     {
+      "anio": 2027,
+      "valor": 95.8
+     },
+     {
+      "anio": 2028,
+      "valor": 97.4
+     },
+     {
+      "anio": 2029,
+      "valor": 98.9
+     },
+     {
+      "anio": 2030,
+      "valor": 100.3
+     },
+     {
+      "anio": 2031,
+      "valor": 101.5
+     }
+    ],
+    "licencia": "Condiciones del FMI para datos: permite descargar, copiar, crear obras derivadas, publicar y vender; exige exactitud y atribución al FMI, y declarar si se transforman los datos.",
+    "licencia_url": "https://www.imf.org/external/terms.htm"
+   }
+  },
+  "MT23": {
+   "nombre": {
+    "en": "Inequality",
+    "es": "Desigualdad"
+   },
+   "cluster": "C05",
+   "grupo": "sin",
+   "texto": {
+    "es": "No se encontró dato fiable de proyección. El World Inequality Lab publica escenarios, no pronósticos, y ninguno sigue la riqueza del 10 % más rico.",
+    "en": "No reliable projection was found. The World Inequality Lab publishes scenarios, not forecasts, and none follows the wealth of the richest 10%."
+   },
+   "ahora": {
+    "es": "75 % de la riqueza y 53 % del ingreso (2025)",
+    "en": "75% of wealth and 53% of income (2025)"
+   },
+   "despues": {
+    "es": "Sin dato fiable",
+    "en": "No reliable data"
+   },
+   "fuente": {
+    "es": "World Inequality Lab, Global Justice Report, 2026",
+    "en": "World Inequality Lab, Global Justice Report, 2026"
+   },
+   "urls": [
+    "https://globaljusticeproject.wid.world/www-site/uploads/2026/09/GJR_Summary_WebsiteVersion.pdf"
+   ],
+   "especulacion": {
+    "premisas": [
+     {
+      "letra": "A",
+      "texto": {
+       "es": "Si siguen las tendencias, el ingreso del 1 % más rico casi no cambia: del 17,3 % al 17,8 % en 2050 (World Inequality Lab, 2025).",
+       "en": "If trends hold, the income share of the richest 1% barely changes: from 17.3% to 17.8% by 2050 (World Inequality Lab, 2025)."
+      },
+      "fuentes": [
+       {
+        "nombre": "World Inequality Lab, documento de trabajo 2025/09",
+        "anio": 2025,
+        "url": "https://prod.wid.world/www-site/uploads/2025/05/WorldInequalityLab_WP2025_09_Global-Income-Inequality-by-2050_Convergence-Redistribution-and-Climate-Change_Final.pdf"
+       }
+      ]
+     },
+     {
+      "letra": "B",
+      "texto": {
+       "es": "En riqueza, el 0,1 % más rico pasaría de una cuarta parte del total en 2070 (World Inequality Lab, 2022).",
+       "en": "In wealth, the richest 0.1% would pass a quarter of the total by 2070 (World Inequality Lab, 2022)."
+      },
+      "fuentes": [
+       {
+        "nombre": "World Inequality Report 2022",
+        "anio": 2022,
+        "url": "https://wir2022.wid.world/chapter-4/"
+       }
+      ]
+     },
+     {
+      "letra": "C",
+      "texto": {
+       "es": "En contra: con impuestos mundiales y países más parejos, la parte de arriba caería mucho (World Inequality Lab, 2026).",
+       "en": "On the other hand, with global taxes and more equal countries, the top share would fall a lot (World Inequality Lab, 2026)."
+      },
+      "fuentes": [
+       {
+        "nombre": "World Inequality Lab, Global Justice Report 2026",
+        "anio": 2026,
+        "url": "https://globaljusticeproject.wid.world/www-site/uploads/2026/09/GJR_Summary_WebsiteVersion.pdf"
+       }
+      ]
+     }
+    ],
+    "conclusion": {
+     "es": "sin grandes reformas, hacia 2035 el 10 % más rico seguiría con cerca de la mitad del ingreso, y su parte de la riqueza se mantendría o subiría algo",
+     "en": "without major reforms, by 2035 the richest 10% would still have about half of income, and their share of wealth would hold or rise slightly"
+    },
+    "plausibilidad": {
+     "es": "media",
+     "en": "medium"
+    },
+    "razon": {
+     "es": "Lo del ingreso tiene apoyo publicado; lo de la riqueza se deduce de un grupo más pequeño.",
+     "en": "The income part has published support; the wealth part is inferred from a smaller group."
+    }
+   }
+  },
+  "MT24": {
+   "nombre": {
+    "en": "Poverty and new horizons",
+    "es": "Pobreza y nuevos horizontes"
+   },
+   "cluster": "C05",
+   "grupo": "linea",
+   "texto": {
+    "es": "Con el crecimiento que hoy se prevé, la pobreza extrema bajaría al 9,2 % en 2030: unos 782 millones de personas. Si los países volvieran a crecer como entre 2010 y 2019, habría más pobres que hoy. Los dos cálculos son del Banco Mundial.",
+    "en": "With the growth expected today, extreme poverty would fall to 9.2% in 2030: about 782 million people. If countries went back to growing as they did between 2010 and 2019, there would be more people in poverty than today. Both calculations are from the World Bank."
+   },
+   "ahora": {
+    "es": "10,1 % (2024)",
+    "en": "10.1% (2024)"
+   },
+   "despues": {
+    "es": "9,2 % (2030)",
+    "en": "9.2% (2030)"
+   },
+   "fuente": {
+    "es": "Banco Mundial, PIP Poverty Projections, septiembre de 2026, e informe Poverty, Prosperity, and Planet 2026",
+    "en": "World Bank, PIP Poverty Projections, September 2026, and Poverty, Prosperity, and Planet 2026"
+   },
+   "urls": [
+    "https://ddh-openapi.worldbank.org/resources/DR0096369/data?top=36&skip=34",
+    "https://www.worldbank.org/3pr"
+   ],
+   "proyeccion": {
+    "tipo": "proyección",
+    "misma_medida": true,
+    "unidad": "%",
+    "valores_redondeados": [
+     {
+      "anio": 2024,
+      "valor": 10.1
+     },
+     {
+      "anio": 2025,
+      "valor": 9.9
+     },
+     {
+      "anio": 2026,
+      "valor": 9.8
+     },
+     {
+      "anio": 2027,
+      "valor": 9.6
+     },
+     {
+      "anio": 2028,
+      "valor": 9.4
+     },
+     {
+      "anio": 2029,
+      "valor": 9.3
+     },
+     {
+      "anio": 2030,
+      "valor": 9.2
+     }
+    ],
+    "licencia": "Creative Commons Attribution 4.0 (leída en la ficha del catálogo)",
+    "licencia_url": "https://datacatalog.worldbank.org/search/dataset/0067066/pip-poverty-projections"
+   }
+  },
+  "MT25": {
+   "nombre": {
+    "en": "Trade and fragmentation",
+    "es": "Comercio y fragmentación"
+   },
+   "cluster": "C05",
+   "grupo": "sin",
+   "texto": {
+    "es": "No se encontró dato fiable de proyección. La consultora BCG imagina cuatro mundos para 2050, con el comercio entre el 35 % y el 61 % del PIB, y aclara que no son pronósticos.",
+    "en": "No reliable projection was found. The consultancy BCG imagines four worlds for 2050, with trade between 35% and 61% of GDP, and says they are not forecasts."
+   },
+   "ahora": {
+    "es": "57 % del PIB (2024)",
+    "en": "57% of GDP (2024)"
+   },
+   "despues": {
+    "es": "Sin dato fiable",
+    "en": "No reliable data"
+   },
+   "fuente": {
+    "es": "BCG Henderson Institute, Scenarios 2050, abril de 2026",
+    "en": "BCG Henderson Institute, Scenarios 2050, April 2026"
+   },
+   "urls": [
+    "https://web-assets.bcg.com/20/b1/521bbd2d431fba3b32dac5af5d64/bcg-scenarios-2050-apr-2026-web.pdf"
+   ],
+   "especulacion": {
+    "premisas": [
+     {
+      "letra": "A",
+      "texto": {
+       "es": "El comercio crecería un 3,7 % en 2026 y un 4,7 % en 2027 (OMC, 2026).",
+       "en": "Trade would grow 3.7% in 2026 and 4.7% in 2027 (WTO, 2026)."
+      },
+      "fuentes": [
+       {
+        "nombre": "OMC, Global Trade Outlook, octubre de 2026",
+        "anio": 2026,
+        "url": "https://www.wto.org/english/res_e/booksp_e/gtos1026_e.pdf"
+       }
+      ]
+     },
+     {
+      "letra": "B",
+      "texto": {
+       "es": "A largo plazo, un estudio de la OMC lo ve crecer algo más que el PIB hasta 2050 (2023).",
+       "en": "In the long run, a WTO staff study sees it growing slightly faster than GDP to 2050 (2023)."
+      },
+      "fuentes": [
+       {
+        "nombre": "OMC, ERSD-2023-03",
+        "anio": 2023,
+        "url": "https://www.wto.org/english/res_e/reser_e/ersd202303_e.pdf"
+       }
+      ]
+     },
+     {
+      "letra": "C",
+      "texto": {
+       "es": "En contra: si el mundo se parte en bloques, las exportaciones caerían mucho más que el PIB (OMC, 2026).",
+       "en": "On the other hand, if the world splits into blocs, exports would fall much more than GDP (WTO, 2026)."
+      },
+      "fuentes": [
+       {
+        "nombre": "OMC, World Trade Report 2026",
+        "anio": 2026,
+        "url": "https://www.wto.org/english/news_e/news26_e/wtr_15sep26_483_e.htm"
+       }
+      ]
+     }
+    ],
+    "conclusion": {
+     "es": "hacia 2035 el comercio pesaría en el PIB más o menos lo que hoy, y cambiaría más con quién se comercia que cuánto",
+     "en": "by 2035 trade would weigh about as much in GDP as today, and who trades with whom would change more than how much"
+    },
+    "plausibilidad": {
+     "es": "media",
+     "en": "medium"
+    },
+    "razon": {
+     "es": "Las previsiones cercanas apuntan arriba, pero el resultado depende de decisiones políticas.",
+     "en": "Near-term forecasts point up, but the outcome depends on political decisions."
+    }
+   }
+  },
+  "MT26": {
+   "nombre": {
+    "en": "Political power",
+    "es": "Poder político"
+   },
+   "cluster": "C06",
+   "grupo": "sin",
+   "texto": {
+    "es": "No se encontró dato fiable de proyección. Una proyección de 2015 esperaba casi un 80 % en democracia para 2060. Usa otra clasificación, y desde entonces el mundo ha ido en sentido contrario.",
+    "en": "No reliable projection was found. A 2015 projection expected almost 80% in democracies by 2060. It uses another classification, and since then the world has moved the other way."
+   },
+   "ahora": {
+    "es": "26 % vive en democracias (2025)",
+    "en": "26% live in democracies (2025)"
+   },
+   "despues": {
+    "es": "Sin dato fiable",
+    "en": "No reliable data"
+   },
+   "fuente": {
+    "es": "Centro Pardee, Universidad de Denver, 2015",
+    "en": "Pardee Center, University of Denver, 2015"
+   },
+   "urls": [
+    "https://korbel.du.edu/file/18038"
+   ],
+   "especulacion": {
+    "premisas": [
+     {
+      "letra": "A",
+      "texto": {
+       "es": "En 2025, 44 países se volvían más autocráticos (V-Dem, 2026).",
+       "en": "In 2025, 44 countries were becoming more autocratic (V-Dem, 2026)."
+      },
+      "fuentes": [
+       {
+        "nombre": "V-Dem, Democracy Report 2026",
+        "anio": 2026,
+        "url": "https://www.v-dem.net/documents/75/V-Dem_Institute_Democracy_Report_2026_lowres.pdf"
+       }
+      ]
+     },
+     {
+      "letra": "B",
+      "texto": {
+       "es": "En una simulación, el mundo no supera su máximo democrático de 2010 hasta 2042 (V-Dem, 2025).",
+       "en": "In one simulation, the world does not pass its 2010 democratic peak until 2042 (V-Dem, 2025)."
+      },
+      "fuentes": [
+       {
+        "nombre": "V-Dem, documento de trabajo 152 (Randahl)",
+        "anio": 2025,
+        "url": "https://v-dem.net/media/publications/WP_152.pdf"
+       }
+      ]
+     },
+     {
+      "letra": "C",
+      "texto": {
+       "es": "En contra: el 42 % de los retrocesos en democracias acabó dando la vuelta entre 1994 y 2023 (V-Dem, 2025).",
+       "en": "On the other hand, 42% of setbacks in democracies were reversed between 1994 and 2023 (V-Dem, 2025)."
+      },
+      "fuentes": [
+       {
+        "nombre": "V-Dem, Policy Brief 42",
+        "anio": 2025,
+        "url": "https://v-dem.net/media/publications/PB_42.pdf"
+       }
+      ]
+     }
+    ],
+    "conclusion": {
+     "es": "hacia 2035 la mayoría de la población seguiría viviendo en autocracias",
+     "en": "by 2035 most people would still live in autocracies"
+    },
+    "plausibilidad": {
+     "es": "media",
+     "en": "medium"
+    },
+    "razon": {
+     "es": "La recuperación parece lenta, pero un cambio en un solo país enorme mueve toda la cifra.",
+     "en": "Recovery looks slow, but a change in one very large country shifts the whole figure."
+    }
+   }
+  },
+  "MT27": {
+   "nombre": {
+    "en": "International cooperation",
+    "es": "Cooperación internacional"
+   },
+   "cluster": "C06",
+   "grupo": "otra",
+   "texto": {
+    "es": "La OCDE prevé que la ayuda neta baje del 0,25 % del ingreso nacional de los donantes en 2025 al 0,23 % en 2026 y al 0,21 % en 2028. Es otra forma de contar la ayuda: por eso no parte del 0,27 % de esta carta.",
+    "en": "The OECD expects net aid to fall from 0.25% of donors’ national income in 2025 to 0.23% in 2026 and 0.21% in 2028. It is another way of counting aid, which is why it does not start from this card’s 0.27%."
+   },
+   "ahora": {
+    "es": "0,27 % del INB (2025)",
+    "en": "0.27% of GNI (2025)"
+   },
+   "despues": {
+    "es": "0,21 % del INB, ayuda neta (2028)",
+    "en": "0.21% of GNI, net aid (2028)"
+   },
+   "fuente": {
+    "es": "OCDE, ODA projections for 2026 and the near-term, junio de 2026",
+    "en": "OECD, ODA projections for 2026 and the near-term, June 2026"
+   },
+   "urls": [
+    "https://www.oecd.org/en/publications/oda-projections-for-2026-and-the-near-term_d7c74fa2-en/full-report.html"
+   ],
+   "proyeccion": {
+    "tipo": "proyección",
+    "misma_medida": false,
+    "unidad": "% del INB, ayuda neta",
+    "valores_redondeados": [
+     {
+      "anio": 2025,
+      "valor": 0.25
+     },
+     {
+      "anio": 2026,
+      "valor": 0.23
+     },
+     {
+      "anio": 2028,
+      "valor": 0.21
+     }
+    ],
+    "licencia": "Creative Commons Atribución 4.0 (CC BY 4.0). Pide citar la obra y, si se adapta, añadir la frase de adaptación de la OCDE; no usar su logotipo.",
+    "licencia_url": "https://www.oecd.org/en/publications/oda-projections-for-2026-and-the-near-term_d7c74fa2-en/full-report/disclaimer.html"
+   }
+  },
+  "MT28": {
+   "nombre": {
+    "en": "Security and surveillance",
+    "es": "Seguridad y vigilancia"
+   },
+   "cluster": "C06",
+   "grupo": "sin",
+   "texto": {
+    "es": "No se encontró dato fiable de proyección. No encontramos ninguna previsión de cuántos cortes habrá, solo un índice de riesgo por país.",
+    "en": "No reliable projection was found. We found no published forecast of how many shutdowns there will be, only a risk index by country."
+   },
+   "ahora": {
+    "es": "313 cortes (2025)",
+    "en": "313 shutdowns (2025)"
+   },
+   "despues": {
+    "es": "Sin dato fiable",
+    "en": "No reliable data"
+   },
+   "fuente": {
+    "es": "Access Now, #KeepItOn, 2026",
+    "en": "Access Now, #KeepItOn, 2026"
+   },
+   "urls": [
+    "https://www.accessnow.org/wp-content/uploads/2026/03/KeepItOn-Internet-Shutdowns-2025-Annual-Report.pdf"
+   ],
+   "especulacion": {
+    "premisas": [
+     {
+      "letra": "A",
+      "texto": {
+       "es": "Los cortes suben desde 2020 y 2025 marcó el récord (Access Now, 2026).",
+       "en": "Shutdowns have risen since 2020, and 2025 set the record (Access Now, 2026)."
+      },
+      "fuentes": [
+       {
+        "nombre": "Access Now / #KeepItOn",
+        "anio": 2026,
+        "url": "https://www.accessnow.org/wp-content/uploads/2026/03/KeepItOn-Internet-Shutdowns-2025-Annual-Report.pdf"
+       }
+      ]
+     },
+     {
+      "letra": "B",
+      "texto": {
+       "es": "La guerra es el primer motivo: 125 cortes en 14 países (Access Now, 2026).",
+       "en": "War is the leading trigger: 125 shutdowns in 14 countries (Access Now, 2026)."
+      },
+      "fuentes": [
+       {
+        "nombre": "Access Now / #KeepItOn",
+        "anio": 2026,
+        "url": "https://www.accessnow.org/wp-content/uploads/2026/03/KeepItOn-Internet-Shutdowns-2025-Annual-Report.pdf"
+       }
+      ]
+     },
+     {
+      "letra": "C",
+      "texto": {
+       "es": "En contra: el internet por satélite es más difícil de apagar (CSIS, 2026).",
+       "en": "On the other hand, satellite internet is harder to switch off (CSIS, 2026)."
+      },
+      "fuentes": [
+       {
+        "nombre": "CSIS",
+        "anio": 2026,
+        "url": "https://www.csis.org/analysis/bridging-gap-leo-satellite-internet-and-human-rights"
+       }
+      ]
+     }
+    ],
+    "conclusion": {
+     "es": "hacia 2035 los cortes seguirían siendo frecuentes, con más bloqueos locales y menos apagones totales",
+     "en": "by 2035 shutdowns would still be frequent, with more local blocking and fewer total blackouts"
+    },
+    "plausibilidad": {
+     "es": "media",
+     "en": "medium"
+    },
+    "razon": {
+     "es": "Las causas siguen ahí, pero el total depende de pocos países. El paso a cortes locales es deducción nuestra.",
+     "en": "The causes remain, but the total depends on a few countries. The shift to local blocking is our own inference."
+    }
+   }
+  },
+  "MT29": {
+   "nombre": {
+    "en": "Next-generation warfare",
+    "es": "Guerra de última generación"
+   },
+   "cluster": "C06",
+   "grupo": "sin",
+   "texto": {
+    "es": "No se encontró dato fiable de proyección. El sistema VIEWS, de Uppsala y Oslo, prevé muertes por país y por mes hasta 2029, pero no publica un total mundial.",
+    "en": "No reliable projection was found. The VIEWS system, from Uppsala and Oslo, forecasts deaths by country and month to 2029, but publishes no world total."
+   },
+   "ahora": {
+    "es": "unas 153.600 muertes (2025)",
+    "en": "about 153,600 deaths (2025)"
+   },
+   "despues": {
+    "es": "Sin dato fiable",
+    "en": "No reliable data"
+   },
+   "fuente": {
+    "es": "VIEWS, PRIO y Universidad de Uppsala, 2026",
+    "en": "VIEWS, PRIO and Uppsala University, 2026"
+   },
+   "urls": [
+    "https://viewsforecasting.org/data/"
+   ],
+   "especulacion": {
+    "premisas": [
+     {
+      "letra": "A",
+      "texto": {
+       "es": "En 2025 hubo 65 conflictos con participación de algún Estado, un récord (UCDP, 2026).",
+       "en": "In 2025 there were 65 conflicts involving a state, a record (UCDP, 2026)."
+      },
+      "fuentes": [
+       {
+        "nombre": "UCDP (Davies, Pettersson y Öberg)",
+        "anio": 2026,
+        "url": "https://academic.oup.com/jpr/advance-article/doi/10.1093/jopres/xjag046/8703754"
+       }
+      ]
+     },
+     {
+      "letra": "B",
+      "texto": {
+       "es": "Una sola guerra, la de Rusia y Ucrania, causó cerca del 62 % de las muertes (UCDP, 2026).",
+       "en": "A single war, between Russia and Ukraine, caused about 62% of the deaths (UCDP, 2026)."
+      },
+      "fuentes": [
+       {
+        "nombre": "UCDP (Davies, Pettersson y Öberg)",
+        "anio": 2026,
+        "url": "https://academic.oup.com/jpr/advance-article/doi/10.1093/jopres/xjag046/8703754"
+       }
+      ]
+     },
+     {
+      "letra": "C",
+      "texto": {
+       "es": "En contra: en los escenarios con más desarrollo, la parte de países en guerra baja a lo largo del siglo (Petrova, 2023).",
+       "en": "On the other hand, in scenarios with more development, the share of countries at war falls over the century (Petrova, 2023)."
+      },
+      "fuentes": [
+       {
+        "nombre": "Petrova y otros, Environmental Research Letters",
+        "anio": 2023,
+        "url": "https://doi.org/10.1088/1748-9326/acb163"
+       }
+      ]
+     }
+    ],
+    "conclusion": {
+     "es": "hacia 2035 el total bajaría si termina la guerra que hoy concentra la mayoría de las muertes",
+     "en": "by 2035 the total would fall if the war that now accounts for most deaths ends"
+    },
+    "plausibilidad": {
+     "es": "baja",
+     "en": "low"
+    },
+    "razon": {
+     "es": "Otra guerra grande bastaría para dispararlo, y los modelos serios no predicen el total mundial a diez años.",
+     "en": "Another large war would be enough to send it up, and serious models do not predict the world total ten years ahead."
+    }
+   }
+  },
+  "MT30": {
+   "nombre": {
+    "en": "Trust in institutions",
+    "es": "Confianza en las instituciones"
+   },
+   "cluster": "C06",
+   "grupo": "sin",
+   "texto": {
+    "es": "No se encontró dato fiable de proyección. Ni la OCDE ni los estudios que leímos proyectan la confianza en el gobierno.",
+    "en": "No reliable projection was found. Neither the OECD nor the studies we read project trust in government."
+   },
+   "ahora": {
+    "es": "40 % (2025, países de la OCDE)",
+    "en": "40% (2025, OECD countries)"
+   },
+   "despues": {
+    "es": "Sin dato fiable",
+    "en": "No reliable data"
+   },
+   "fuente": {
+    "es": "OCDE, encuesta de confianza, resultados de 2026",
+    "en": "OECD, trust survey, 2026 results"
+   },
+   "urls": [
+    "https://www.oecd.org/en/publications/oecd-survey-on-drivers-of-trust-in-public-institutions-2026-results_9eb63fec-en/full-report/drivers-of-trust-over-time-lessons-from-the-third-wave-of-the-oecd-trust-survey_440749ab.html"
+   ],
+   "especulacion": {
+    "premisas": [
+     {
+      "letra": "A",
+      "texto": {
+       "es": "La confianza cayó entre 2021 y 2023 y luego se mantuvo (OCDE, 2026).",
+       "en": "Trust fell between 2021 and 2023 and then held steady (OECD, 2026)."
+      },
+      "fuentes": [
+       {
+        "nombre": "OCDE, encuesta de confianza, resultados 2026",
+        "anio": 2026,
+        "url": "https://www.oecd.org/en/publications/oecd-survey-on-drivers-of-trust-in-public-institutions-2026-results_9eb63fec-en/full-report/drivers-of-trust-over-time-lessons-from-the-third-wave-of-the-oecd-trust-survey_440749ab.html"
+       }
+      ]
+     },
+     {
+      "letra": "B",
+      "texto": {
+       "es": "En las democracias bajó poco a poco entre 1990 y 2019 (British Journal of Political Science, 2025).",
+       "en": "In democracies it fell gradually between 1990 and 2019 (British Journal of Political Science, 2025)."
+      },
+      "fuentes": [
+       {
+        "nombre": "Valgarðsson y otros, British Journal of Political Science",
+        "anio": 2025,
+        "url": "https://www.cambridge.org/core/journals/british-journal-of-political-science/article/crisis-of-political-trust-global-trends-in-institutional-trust-from-1958-to-2019/7EF4EDA709F27C691380CFC1BCECF6B8"
+       }
+      ]
+     },
+     {
+      "letra": "C",
+      "texto": {
+       "es": "En contra: ningún modelo probado predijo la confianza futura mejor que una referencia simple (American Psychologist, 2021).",
+       "en": "On the other hand, no model tested predicted future trust better than a simple baseline (American Psychologist, 2021)."
+      },
+      "fuentes": [
+       {
+        "nombre": "Stavrova, Evans y Brandt, American Psychologist (leído solo el resumen)",
+        "anio": 2021,
+        "url": "https://doi.org/10.1037/amp0000815"
+       }
+      ]
+     }
+    ],
+    "conclusion": {
+     "es": "hacia 2035 la confianza seguiría por debajo de la mitad, con subidas y bajadas",
+     "en": "by 2035 trust would still be below half, with ups and downs"
+    },
+    "plausibilidad": {
+     "es": "media",
+     "en": "medium"
+    },
+    "razon": {
+     "es": "La tendencia larga baja, pero cambia rápido con cada gobierno y cada crisis.",
+     "en": "The long trend is down, but it changes quickly with each government and each crisis."
+    }
+   }
+  }
+ }
+}

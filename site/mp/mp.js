@@ -687,7 +687,7 @@ var MT = {
  24: { n: 'Pobreza y nuevos horizontes', c: 'C05', h: 0, f: 'Banco Mundial, datos de 2024 y proyección a 2030', x: [
   { s: '▼', w: 'Baja', v: '4 → 1', q: 4, ic: 'persona', n: 10, a: 1, l: 'de cada 10 personas en pobreza extrema, de 1990 a hoy' },
   { s: '%', w: 'Hoy', v: '824', ic: 'persona', n: 100, a: 10.1, l: 'millones de personas: el 10,1 % de la humanidad' },
-  { s: '▲', w: 'Puede subir', v: '2030', ic: 'moneda', n: 0, l: 'podría haber más pobreza extrema que en 2026' }],
+  { s: '%', w: 'Depende', v: '2030', ic: 'moneda', n: 0, l: 'algo menos pobreza extrema que hoy, o más, según cuánto crezcan los países' }],
   z: 'Lo que funcionó hasta aquí ya no alcanza.', q: '¿Bastará lo que nos trajo hasta aquí?' },
  26: { n: 'Poder político', c: 'C06', h: 0, f: 'V-Dem, informe de democracia 2026, datos de 2025', x: [
   { s: '%', w: 'Hoy', v: '74 %', ic: 'persona', n: 100, a: 74, l: 'de la población mundial vive en autocracias' },
@@ -1062,7 +1062,7 @@ var D = MTC_DATO, N = {
   { t: 118.5, s: '▲', w: 'Sube', v: '14.266', ic: 'satelite', n: 0, l: 'satélites activos. A finales de 2015 eran 1.381' }] },
  21: { f: 'Fondo Monetario Internacional, octubre de 2026', h: 1, x: [
   { t: 64.9, s: '▲', w: 'Cambia', v: '1 → varios', ic: 'globo', n: 0, l: 'centros económicos que compiten y se necesitan' },
-  { t: 109, s: '▲', w: 'Sube', v: '47 %', k: 42, q: 42, ic: 'moneda', n: 100, a: 47, l: 'del PIB mundial (PPA), de Asia y el Pacífico: cinco puntos más en diez años' },
+  { t: 109, s: '▲', w: 'Sube', v: '46 %', k: 41, q: 41, ic: 'moneda', n: 100, a: 46, l: 'del PIB mundial (PPA), de Asia y el Pacífico: cinco puntos más en diez años' },
   { t: 125, s: '%', w: 'Hoy', v: '2 países', ic: 'globo', n: 2, a: 2, l: 'China e India explican la mayor parte' }] },
  22: { f: 'Fondo Monetario Internacional, 2024 · UNCTAD, 2023', h: 1, x: [
   { t: 105.9, s: '%', w: 'Hoy', v: '235 %', k: 258, ic: 'moneda', n: 0, l: 'del PIB mundial: deuda de gobiernos, hogares y empresas no financieras. En 2020, el 258 %' },

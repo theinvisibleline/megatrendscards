@@ -32,11 +32,11 @@ definition:
   es: Vivimos más años, con enfermedades nuevas y sistemas de salud bajo presión.
 indicator:
   en:
-    name: Life expectancy and healthy life expectancy at birth
-    source: WHO, Global Health Estimates
+    name: Life expectancy at birth
+    source: UN WPP / World Bank
   es:
-    name: Esperanza de vida y esperanza de vida saludable al nacer
-    source: OMS, Global Health Estimates
+    name: Esperanza de vida al nacer
+    source: ONU WPP / Banco Mundial
 context:
   en: In 1950 a person lived, on average, less than 50 years. Today, more than 73. Vaccines, clean water,
     antibiotics and better nutrition changed human history.
@@ -64,12 +64,12 @@ limitation:
   es: La esperanza de vida resume la mortalidad actual; no es la vida de un recién nacido ni los años
     sanos.
 situation:
-  en: Global life expectancy reached 73.3 years in 2023, almost the same as before the pandemic (73.4
-    in 2019), but healthy life expectancy is 62.8 years and is recovering more slowly (WHO). Non-communicable
+  en: Global life expectancy reached 73.3 years in 2023, almost the same as before the pandemic according
+    to the WHO (73.4 in 2019), but healthy life expectancy is 62.8 years and is recovering more slowly (WHO). Non-communicable
     diseases now cause 74% of deaths, compared with 58% in 2000. Chronic diseases, mental health, antimicrobial
     resistance and cuts to health aid now weigh more heavily.
-  es: La esperanza de vida mundial llegó a 73,3 años en 2023, casi lo mismo que antes de la pandemia (73,4
-    en 2019), pero la esperanza de vida saludable es de 62,8 años y se recupera más despacio (OMS). Las
+  es: La esperanza de vida mundial llegó a 73,3 años en 2023, casi lo mismo que antes de la pandemia según
+    la OMS (73,4 en 2019), pero la esperanza de vida saludable es de 62,8 años y se recupera más despacio (OMS). Las
     enfermedades no transmisibles causan ya el 74 % de las muertes, frente al 58 % en 2000. Ahora pesan
     más las enfermedades crónicas, la salud mental, la resistencia antimicrobiana y los recortes en ayuda
     sanitaria.
@@ -108,6 +108,10 @@ editorial_notes_es:
 - 'Situación: se añade el 74 % de muertes por enfermedades no transmisibles (OMS, 2023).'
 - 'Decisión aprobada para el montaje: el indicador pasa de ONU WPP a la serie de la OMS (esperanza de
   vida y esperanza de vida saludable), para que mapa, imagen y texto usen la misma fuente.'
+- 'Cambio de fuente decidido por David (02-01-2027): cifra, gráfica y proyección pasan de la OMS a ONU
+  WPP vía Banco Mundial, para que dato y proyección sean de la misma serie. La cifra sigue en 73,3 (2023);
+  «Estable» pasa a «Sube» (+1,8 años, 2013–2023). La OMS queda citada en la situación (73,4 en 2019 y 62,8),
+  en la imagen y en el audio.'
 - 'Revisión cruzada de GPT (aprobada por David, 19-12-2026): MT09-01 y MT09-02 (indicador y definición
   de la OMS, coherentes con la decisión de montaje), MT09-03 (la brecha son años de plena salud perdidos,
   ponderados por gravedad) y MT09-04.'

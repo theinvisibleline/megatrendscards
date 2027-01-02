@@ -72,12 +72,12 @@ limitation:
     PIB por persona. La cuota del PIB no mide influencia política. La región es la que define el FMI:
     incluye también Asia Central, el Cáucaso, Turquía, Australia y Nueva Zelanda, pero no Oriente Medio.'
 situation:
-  en: Asia and the Pacific already account for about 47% of world GDP at purchasing power parity, five
-    points more than a decade ago (IMF, October 2026 estimate). China and India explain most of it. The
+  en: Asia and the Pacific already account for about 46% of world GDP at purchasing power parity, five
+    points more than a decade ago (IMF, 2025 figure). China and India explain most of it. The
     world’s economic centre of gravity is moving east and south, and with it influence over trade, technology
     and diplomacy.
-  es: Asia y el Pacífico representan ya cerca del 47 % del PIB mundial a paridad de poder adquisitivo,
-    cinco puntos más que hace una década (FMI, estimación de octubre de 2026). China e India explican
+  es: Asia y el Pacífico representan ya cerca del 46 % del PIB mundial a paridad de poder adquisitivo,
+    cinco puntos más que hace una década (FMI, dato de 2025). China e India explican
     la mayor parte. El centro de gravedad económico del mundo se mueve hacia el este y el sur, y con él
     la influencia en comercio, tecnología y diplomacia.
 accelerators:
@@ -119,3 +119,5 @@ editorial_notes_es:
   por país; «Qué mide» lo dice en una frase.'
 - 'Revisión cruzada de GPT (aprobada por David, 19-12-2026): MT21-01 (sin «dos siglos»), MT21-02 (Frena)
   y MT21-03 (la PPA es un factor de conversión).'
+- 'La cifra pasa de 47 % (estimación de 2026) a 46 %, dato de 2025 (46,3 %), aprobado por David el
+  02-01-2027: el FMI trata 2026 como proyección. El audio lo dice igual, en español y en inglés.'

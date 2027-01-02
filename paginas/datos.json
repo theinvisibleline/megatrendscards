@@ -43,6 +43,10 @@
      [
       "Cómo leerlo",
       "Un año suelto no es la tendencia: mira la pendiente de la serie. Un año por encima de 1,5 °C no significa todavía haber superado el límite de París."
+     ],
+     [
+      "Hacia dónde va",
+      "El Met Office británico prevé que 2027 esté 1,70 °C por encima de 1850–1900, con un margen de 1,58 a 1,82. Para fin de siglo solo hay escenarios del IPCC: entre 1,4 y 4,4 °C según cuánto emitamos, y 2,7 °C en el intermedio. Parten de una base distinta a la de esta carta."
      ]
     ],
     "right": [
@@ -122,6 +126,10 @@
      [
       "Cómo leerlo",
       "Que suba no prueba que bajen las emisiones: mide la electricidad, no toda la energía, y la demanda puede crecer más rápido que las renovables."
+     ],
+     [
+      "Hacia dónde va",
+      "Las renovables pasarían del 33 % de la electricidad mundial en 2025 al 37 % en 2027 y al 43 % en 2031, según la previsión principal de la Agencia Internacional de la Energía, que parte de una cifra algo menor que la de esta carta. Más allá solo hay escenarios: entre el 58 % y el 87 % en 2050, según las políticas."
      ]
     ],
     "right": [
@@ -201,6 +209,10 @@
      [
       "Cómo leerlo",
       "Mide el acceso en casa, no la escasez física del río o del acuífero. Un país puede mejorar el acceso mientras su agua se agota."
+     ],
+     [
+      "Hacia dónde va",
+      "Si el ritmo actual sigue igual, el 77 % de la población tendría agua potable segura en 2030, frente al 74 % de 2024 (OMS y UNICEF). La meta de la ONU para ese año es que la tengan todas las personas."
      ]
     ],
     "right": [
@@ -280,6 +292,10 @@
      [
       "Cómo leerlo",
       "Mide calorías, no calidad de la dieta. Una población puede comer suficiente y aun así estar mal nutrida."
+     ],
+     [
+      "Hacia dónde va",
+      "El hambre bajaría del 7,8 % de la población en 2025 al 6 % en 2030: unos 511 millones de personas, según la FAO y otras agencias de la ONU. Es su cálculo más favorable tras el conflicto en Oriente Medio; si la crisis dura, serían 522 millones."
      ]
     ],
     "right": [
@@ -359,6 +375,10 @@
      [
       "Cómo leerlo",
       "El CO₂ no representa toda la contaminación: el aire que respiras y los plásticos se miden aparte, y pueden ir en otra dirección."
+     ],
+     [
+      "Hacia dónde va",
+      "El Met Office británico prevé 432,2 ppm de CO₂ en Mauna Loa en 2027, con un margen de 0,5, frente a unas 427 en 2025. A más largo plazo depende de cuánto emitamos: solo hay escenarios."
      ]
     ],
     "right": [
@@ -439,6 +459,10 @@
      [
       "Cómo leerlo",
       "Que baje significa que, en conjunto, las especies están más cerca de extinguirse. El índice mide el riesgo de extinción de las especies evaluadas, no su abundancia."
+     ],
+     [
+      "Hacia dónde va",
+      "No se encontró dato fiable de proyección. Solo encontramos un estudio de 2016, y cubre una parte de los mamíferos terrestres, no el índice completo."
      ]
     ],
     "right": [
@@ -518,6 +542,10 @@
      [
       "Cómo leerlo",
       "Una edad fija no dice nada de salud ni de dependencia: vivimos más años, pero los años ganados no siempre se viven con buena salud."
+     ],
+     [
+      "Hacia dónde va",
+      "La población de 65 años o más pasaría del 10,4 % en 2025 al 11,7 % en 2030, al 14,3 % en 2040 y al 16,3 % en 2050: casi una de cada seis personas. Es la proyección media de la ONU, publicada por el Banco Mundial."
      ]
     ],
     "right": [
@@ -597,6 +625,10 @@
      [
       "Cómo leerlo",
       "Tener escaños no es tener poder: no mide ministerios, liderazgo ni resultados de las políticas. Es la cara más visible del cambio."
+     ],
+     [
+      "Hacia dónde va",
+      "No se encontró dato fiable de proyección. Hay plazos, no cifras por año: al ritmo de 2025, la paridad en los parlamentos tardaría unos 75 años (Unión Interparlamentaria, 2026)."
      ]
     ],
     "right": [
@@ -662,7 +694,7 @@
     "title": "Salud pública",
     "def": "Vivimos más años, con enfermedades nuevas y sistemas de salud bajo presión.",
     "val": "73,3 años",
-    "valSub": "= −0,1 años desde 2019 · Mundo 2023 · Esperanza de vida al nacer",
+    "valSub": "▲ +1,8 años en 10 años · Mundo 2023 · Esperanza de vida al nacer",
     "q": "¿Viviremos más años, o más años enfermos?",
     "left": [
      [
@@ -680,12 +712,16 @@
      [
       "Cómo leerlo",
       "Resume la mortalidad de hoy, no predice la vida de nadie y, por sí sola, no distingue los años sanos de los años con enfermedad."
+     ],
+     [
+      "Hacia dónde va",
+      "La esperanza de vida seguiría subiendo: de 73,3 años en 2023 a 74,5 en 2030 y 76,9 en 2050, según las proyecciones de la ONU que publica el Banco Mundial. Otro pronóstico, del instituto IHME, da 78,2 años en 2050, con un margen de 75,2 a 80,3."
      ]
     ],
     "right": [
      [
       "Situación",
-      "La esperanza de vida mundial llegó a 73,3 años en 2023, casi lo mismo que antes de la pandemia (73,4 en 2019), pero la esperanza de vida saludable es de 62,8 años y se recupera más despacio (OMS). Las enfermedades no transmisibles causan ya el 74 % de las muertes, frente al 58 % en 2000. Ahora pesan más las enfermedades crónicas, la salud mental, la resistencia antimicrobiana y los recortes en ayuda sanitaria."
+      "La esperanza de vida mundial llegó a 73,3 años en 2023, casi lo mismo que antes de la pandemia según la OMS (73,4 en 2019), pero la esperanza de vida saludable es de 62,8 años y se recupera más despacio (OMS). Las enfermedades no transmisibles causan ya el 74 % de las muertes, frente al 58 % en 2000. Ahora pesan más las enfermedades crónicas, la salud mental, la resistencia antimicrobiana y los recortes en ayuda sanitaria."
      ],
      [
       "Acelera la tendencia",
@@ -712,7 +748,7 @@
       ]
      ]
     ],
-    "src": "Fuente: OMS, Global Health Estimates",
+    "src": "Fuente: ONU WPP vía Banco Mundial (WDI)",
     "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 31-12-2026"
    }
   },
@@ -759,6 +795,10 @@
      [
       "Cómo leerlo",
       "Cuánta gente vive en ciudades depende de cómo se cuente. Con el método común de la ONU, en 2025 el 45 % de la población vivía en ciudades y el 81 % en ciudades o pueblos. El mapa usa las definiciones nacionales de zona urbana."
+     ],
+     [
+      "Hacia dónde va",
+      "La población urbana pasaría del 57,8 % en 2025 al 59,2 % en 2030, al 62,8 % en 2040 y al 67,2 % en 2050: dos de cada tres personas. La proyección usa la definición de «urbano» de cada país, igual que esta carta."
      ]
     ],
     "right": [
@@ -838,6 +878,10 @@
      [
       "Cómo leerlo",
       "Es una foto (cuántos viven fuera), no un flujo (cuántos se mueven cada año), y no distingue por qué se fueron. No mide la migración climática."
+     ],
+     [
+      "Hacia dónde va",
+      "No se encontró dato fiable de proyección. Los estudios publicados no coinciden: para mediados de siglo van del 3,5 %, por debajo de lo que ya hay hoy, a cerca del 6 %."
      ]
     ],
     "right": [
@@ -917,6 +961,10 @@
      [
       "Cómo leerlo",
       "Mide acceso, no calidad ni aprendizaje. Puede superar el 100 % cuando estudian personas mayores o menores que la edad típica."
+     ],
+     [
+      "Hacia dónde va",
+      "No se encontró dato fiable de proyección. Hay cálculos del número de estudiantes, y difieren en casi 150 millones para 2030. Ninguno da el porcentaje."
      ]
     ],
     "right": [
@@ -977,8 +1025,8 @@
     "kick": "MT13 · SOCIEDAD",
     "title": "Trabajo",
     "def": "La tecnología y los cambios demográficos transforman los trabajos que existen, quién los hace y cómo se hacen.",
-    "val": "58,1 %",
-    "valSub": "= +0,1 pts en 10 años · Mundo 2025 · Relación empleo-población",
+    "val": "57,9 %",
+    "valSub": "= −0,1 pts en 10 años · Mundo 2025 · Relación empleo-población",
     "q": "¿Bastará con tener empleo para vivir?",
     "left": [
      [
@@ -996,6 +1044,10 @@
      [
       "Cómo leerlo",
       "No dice nada de la calidad, las horas ni el salario. Un empleo informal y precario cuenta igual que uno estable."
+     ],
+     [
+      "Hacia dónde va",
+      "La Organización Internacional del Trabajo proyecta una bajada leve: del 57,9 % de personas con empleo en 2025 al 57,7 % en 2026 y al 57,6 % en 2027. No encontramos una proyección suya para años posteriores."
      ]
     ],
     "right": [
@@ -1028,7 +1080,7 @@
       ]
      ]
     ],
-    "src": "Fuente: OIT (estimación modelada) vía Banco Mundial (WDI)",
+    "src": "Fuente: OIT, Employment and Social Trends 2026",
     "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 31-12-2026"
    }
   },
@@ -1075,6 +1127,10 @@
      [
       "Cómo leerlo",
       "Estar conectado no es inclusión digital. Una conexión lenta y cara por el teléfono cuenta igual que la fibra óptica."
+     ],
+     [
+      "Hacia dónde va",
+      "No se encontró dato fiable de proyección. La Unión Internacional de Telecomunicaciones publica el dato de cada año, no una cifra futura. Lo más cercano mide otra cosa: internet en el móvil, 64 % en 2030 (GSMA)."
      ]
     ],
     "right": [
@@ -1154,6 +1210,10 @@
      [
       "Cómo leerlo",
       "Las toneladas son una medida de presión sobre el planeta, no del daño. Si solo miramos la extracción nacional, las importaciones pueden ocultar parte de la presión; la huella también cuenta las materias primas extraídas en el extranjero."
+     ],
+     [
+      "Hacia dónde va",
+      "Si siguen las tendencias y políticas de hoy, cada persona usaría en 2060 un 29 % más de materiales que en 2020. Con políticas fuertes de eficiencia, energía y alimentación, un 3 % menos. Son dos escenarios del PNUMA, no pronósticos."
      ]
     ],
     "right": [
@@ -1233,6 +1293,10 @@
      [
       "Cómo leerlo",
       "Vivir solo, sentirse solo y no tener apoyo son cosas distintas. El año de referencia varía entre países."
+     ],
+     [
+      "Hacia dónde va",
+      "No se encontró dato fiable de proyección. Tampoco hay una cifra mundial de hoy que continuar. Sí hay proyecciones oficiales de algunos países: en Japón, del 38,0 % de los hogares en 2020 al 44,3 % en 2050."
      ]
     ],
     "right": [
@@ -1312,6 +1376,10 @@
      [
       "Cómo leerlo",
       "Cada punto más en la escala significa 10 veces más cómputo. Es un insumo, no una medida de inteligencia ni de cuánta gente usa la IA."
+     ],
+     [
+      "Hacia dónde va",
+      "Si la tendencia siguiera, los modelos más grandes de 2030 se entrenarían con unas 10 elevado a 29 operaciones: 29 en la escala de esta carta, frente a 26,7 en 2025, según Epoch AI. Supone que no faltarán energía, chips, datos ni dinero."
      ]
     ],
     "right": [
@@ -1391,6 +1459,10 @@
      [
       "Cómo leerlo",
       "Mide conexiones fijas, no el uso móvil ni la cantidad de datos. Datos guardados, creados y transmitidos son medidas distintas."
+     ],
+     [
+      "Hacia dónde va",
+      "No se encontró dato fiable de proyección. Solo hay previsiones del total de conexiones: de 1.690 millones en 2025 a 2.060 millones en 2032 (Ericsson). No se pueden comparar con una cifra por cada 100 personas."
      ]
     ],
     "right": [
@@ -1470,6 +1542,10 @@
      [
       "Cómo leerlo",
       "Incluye toda la I+D, no solo biotecnología. Un genoma barato no significa acceso clínico equitativo."
+     ],
+     [
+      "Hacia dónde va",
+      "No se encontró dato fiable de proyección. Un estudio de 2019 calcula un 2,3 % del PIB para 2050, pero suma el gasto mundial de otra forma y queda por debajo del 2,6 % que ya da el Banco Mundial."
      ]
     ],
     "right": [
@@ -1549,6 +1625,10 @@
      [
       "Cómo leerlo",
       "Contar objetos no mide su valor económico ni el riesgo de colisión. Un solo cohete puede poner decenas de satélites en órbita."
+     ],
+     [
+      "Hacia dónde va",
+      "No se encontró dato fiable de proyección. Lo publicado difiere mucho: la consultora Novaspace espera 6.730 satélites al año de media hasta 2035, y un modelo que solo prolonga la tendencia da 10.743 en 2035."
      ]
     ],
     "right": [
@@ -1609,8 +1689,8 @@
     "kick": "MT21 · ECONOMÍA",
     "title": "Desplazamiento del poder económico",
     "def": "El centro de gravedad de la economía mundial se mueve hacia Asia.",
-    "val": "47,0 %",
-    "valSub": "▲ +5,1 pts en 10 años · Mundo 2026 · Participación de Asia y el Pacífico en el PIB mundial (PPA)",
+    "val": "46,3 %",
+    "valSub": "▲ +5,3 pts en 10 años · Mundo 2025 · Participación de Asia y el Pacífico en el PIB mundial (PPA)",
     "q": "¿Cómo cambia el orden mundial cuando cambia su centro económico?",
     "left": [
      [
@@ -1628,12 +1708,16 @@
      [
       "Cómo leerlo",
       "La PPA descuenta las diferencias de precios entre países, para comparar cuánto se produce. La cuota del PIB refleja el peso de la producción, sin medir la influencia política ni el bienestar por persona. Cambia con cada revisión de precios internacionales."
+     ],
+     [
+      "Hacia dónde va",
+      "Asia y el Pacífico pasaría del 46,3 % del PIB mundial en 2025 al 48,8 % en 2030 y al 49,2 % en 2031, según el Fondo Monetario Internacional: cerca de la mitad de la economía del mundo, medida en paridad de poder adquisitivo."
      ]
     ],
     "right": [
      [
       "Situación",
-      "Asia y el Pacífico representan ya cerca del 47 % del PIB mundial a paridad de poder adquisitivo, cinco puntos más que hace una década (FMI, estimación de octubre de 2026). China e India explican la mayor parte. El centro de gravedad económico del mundo se mueve hacia el este y el sur, y con él la influencia en comercio, tecnología y diplomacia."
+      "Asia y el Pacífico representan ya cerca del 46 % del PIB mundial a paridad de poder adquisitivo, cinco puntos más que hace una década (FMI, dato de 2025). China e India explican la mayor parte. El centro de gravedad económico del mundo se mueve hacia el este y el sur, y con él la influencia en comercio, tecnología y diplomacia."
      ],
      [
       "Acelera la tendencia",
@@ -1707,6 +1791,10 @@
      [
       "Cómo leerlo",
       "Un ratio alto no predice una crisis con fecha. Importa quién debe, en qué moneda, a qué plazo y a quién."
+     ],
+     [
+      "Hacia dónde va",
+      "El FMI proyecta solo la parte pública: del 94,6 % del PIB mundial en 2026 al 100,3 % en 2030 y al 101,5 % en 2031. No encontramos proyección de la suma de deuda pública y privada, que es lo que mide esta carta."
      ]
     ],
     "right": [
@@ -1786,6 +1874,10 @@
      [
       "Cómo leerlo",
       "Son estimaciones que combinan cuentas nacionales, encuestas y datos fiscales. La riqueza es más difícil de medir que el ingreso, y las participaciones mundiales ocultan diferencias en la distribución dentro de cada país."
+     ],
+     [
+      "Hacia dónde va",
+      "No se encontró dato fiable de proyección. El World Inequality Lab publica escenarios, no pronósticos, y ninguno sigue la riqueza del 10 % más rico."
      ]
     ],
     "right": [
@@ -1865,6 +1957,10 @@
      [
       "Cómo leerlo",
       "La línea cambió en 2025; no se deben unir series con líneas distintas. Tampoco dice cuán por debajo de la línea está la gente."
+     ],
+     [
+      "Hacia dónde va",
+      "Con el crecimiento que hoy se prevé, la pobreza extrema bajaría al 9,2 % en 2030: unos 782 millones de personas. Si los países volvieran a crecer como entre 2010 y 2019, habría más pobres que hoy. Los dos cálculos son del Banco Mundial."
      ]
     ],
     "right": [
@@ -1944,6 +2040,10 @@
      [
       "Cómo leerlo",
       "Lo afectan los precios de las materias primas y cuenta varias veces los insumos que cruzan fronteras. No mide por sí solo la formación de bloques."
+     ],
+     [
+      "Hacia dónde va",
+      "No se encontró dato fiable de proyección. La consultora BCG imagina cuatro mundos para 2050, con el comercio entre el 35 % y el 61 % del PIB, y aclara que no son pronósticos."
      ]
     ],
     "right": [
@@ -2023,6 +2123,10 @@
      [
       "Cómo leerlo",
       "Medir la democracia exige juicio experto. Contar países o contar personas da cuadros distintos."
+     ],
+     [
+      "Hacia dónde va",
+      "No se encontró dato fiable de proyección. Una proyección de 2015 esperaba casi un 80 % en democracia para 2060. Usa otra clasificación, y desde entonces el mundo ha ido en sentido contrario."
      ]
     ],
     "right": [
@@ -2102,6 +2206,10 @@
      [
       "Cómo leerlo",
       "La ayuda es una definición estadística negociada, no una medida de beneficio. Cooperación no es solo ayuda."
+     ],
+     [
+      "Hacia dónde va",
+      "La OCDE prevé que la ayuda neta baje del 0,25 % del ingreso nacional de los donantes en 2025 al 0,23 % en 2026 y al 0,21 % en 2028. Es otra forma de contar la ayuda: por eso no parte del 0,27 % de esta carta."
      ]
     ],
     "right": [
@@ -2181,6 +2289,10 @@
      [
       "Cómo leerlo",
       "Es un recuento mínimo de casos documentados, y se revisa con los años. Mide cortes, no vigilancia: la vigilancia digital puede crecer sin cortes ni censura visible."
+     ],
+     [
+      "Hacia dónde va",
+      "No se encontró dato fiable de proyección. No encontramos ninguna previsión de cuántos cortes habrá, solo un índice de riesgo por país."
      ]
     ],
     "right": [
@@ -2260,6 +2372,10 @@
      [
       "Cómo leerlo",
       "El recuento puede quedarse corto. Excluye las muertes indirectas y la violencia contra civiles fuera de combate. Tampoco mide el uso de ciberataques."
+     ],
+     [
+      "Hacia dónde va",
+      "No se encontró dato fiable de proyección. El sistema VIEWS, de Uppsala y Oslo, prevé muertes por país y por mes hasta 2029, pero no publica un total mundial."
      ]
     ],
     "right": [
@@ -2339,6 +2455,10 @@
      [
       "Cómo leerlo",
       "Cubre países de la OCDE y candidatos, no el mundo, y se hace cada dos años. Confiar en el gobierno no es confiar en todas las instituciones."
+     ],
+     [
+      "Hacia dónde va",
+      "No se encontró dato fiable de proyección. Ni la OCDE ni los estudios que leímos proyectan la confianza en el gobierno."
      ]
     ],
     "right": [
@@ -2420,6 +2540,10 @@
      [
       "How to read it",
       "A single year is not the trend: look at the slope of the series. One year above 1.5 °C does not yet mean the Paris limit has been crossed."
+     ],
+     [
+      "Where it is heading",
+      "The UK Met Office forecasts that 2027 will be 1.70 °C above 1850–1900, with a range of 1.58 to 1.82. For the end of the century there are only IPCC scenarios: between 1.4 and 4.4 °C depending on how much we emit, and 2.7 °C in the intermediate one. They use a different baseline from this card."
      ]
     ],
     "right": [
@@ -2499,6 +2623,10 @@
      [
       "How to read it",
       "A rising share doesn't prove emissions are falling: it measures electricity, not all energy, and demand can grow faster than renewables."
+     ],
+     [
+      "Where it is heading",
+      "Renewables would grow from 33% of the world’s electricity in 2025 to 37% in 2027 and 43% in 2031, according to the main forecast of the International Energy Agency, which starts from a slightly lower figure than this card. Beyond that there are only scenarios: between 58% and 87% by 2050, depending on policy."
      ]
     ],
     "right": [
@@ -2578,6 +2706,10 @@
      [
       "How to read it",
       "It measures access at home, not the physical scarcity of a river or aquifer. A country can improve access while its water runs out."
+     ],
+     [
+      "Where it is heading",
+      "If the current pace holds, 77% of people would have safely managed drinking water in 2030, up from 74% in 2024 (WHO and UNICEF). The UN goal for that year is that everyone has it."
      ]
     ],
     "right": [
@@ -2657,6 +2789,10 @@
      [
       "How to read it",
       "It measures calories, not diet quality. A population can eat enough and still be malnourished."
+     ],
+     [
+      "Where it is heading",
+      "Hunger would fall from 7.8% of the population in 2025 to 6% in 2030: about 511 million people, according to FAO and other UN agencies. This is their more favourable estimate after the conflict in the Middle East; if the crisis lasts, it would be 522 million."
      ]
     ],
     "right": [
@@ -2736,6 +2872,10 @@
      [
       "How to read it",
       "CO₂ doesn't represent all pollution: the air you breathe and plastics are measured separately, and they can move in another direction."
+     ],
+     [
+      "Where it is heading",
+      "The UK Met Office forecasts 432.2 ppm of CO₂ at Mauna Loa in 2027, give or take 0.5, up from about 427 in 2025. Further ahead it depends on how much we emit: there are only scenarios."
      ]
     ],
     "right": [
@@ -2816,6 +2956,10 @@
      [
       "How to read it",
       "A falling index means that, overall, species are closer to extinction. It measures the extinction risk of assessed species, not their abundance."
+     ],
+     [
+      "Where it is heading",
+      "No reliable projection was found. We only found a 2016 study, and it covers part of the world’s land mammals, not the whole index."
      ]
     ],
     "right": [
@@ -2895,6 +3039,10 @@
      [
       "How to read it",
       "A fixed age says nothing about health or dependency: we live longer, but the extra years are not always spent in good health."
+     ],
+     [
+      "Where it is heading",
+      "People aged 65 and over would rise from 10.4% of the population in 2025 to 11.7% in 2030, 14.3% in 2040 and 16.3% in 2050: almost one in six. This is the UN’s medium projection, published by the World Bank."
      ]
     ],
     "right": [
@@ -2974,6 +3122,10 @@
      [
       "How to read it",
       "Seats are not power: the figure doesn't measure ministries, leadership or policy outcomes. It is the most visible face of change."
+     ],
+     [
+      "Where it is heading",
+      "No reliable projection was found. There are time frames, not yearly figures: at the 2025 pace, parity in parliaments would take about 75 years (Inter-Parliamentary Union, 2026)."
      ]
     ],
     "right": [
@@ -3039,7 +3191,7 @@
     "title": "Public health",
     "def": "We live longer, with new diseases and health systems under pressure.",
     "val": "73.3 years",
-    "valSub": "= −0.1 years since 2019 · World 2023 · Life expectancy at birth",
+    "valSub": "▲ +1.8 years in 10 years · World 2023 · Life expectancy at birth",
     "q": "Will we live more years, or more years in poor health?",
     "left": [
      [
@@ -3057,12 +3209,16 @@
      [
       "How to read it",
       "It summarises today's mortality; it doesn't predict anyone's life and, on its own, it doesn't separate healthy years from years with illness."
+     ],
+     [
+      "Where it is heading",
+      "Life expectancy would keep rising: from 73.3 years in 2023 to 74.5 in 2030 and 76.9 in 2050, according to UN projections published by the World Bank. Another forecast, by the IHME institute, gives 78.2 years in 2050, with a range of 75.2 to 80.3."
      ]
     ],
     "right": [
      [
       "Situation",
-      "Global life expectancy reached 73.3 years in 2023, almost the same as before the pandemic (73.4 in 2019), but healthy life expectancy is 62.8 years and is recovering more slowly (WHO). Non-communicable diseases now cause 74% of deaths, compared with 58% in 2000. Chronic diseases, mental health, antimicrobial resistance and cuts to health aid now weigh more heavily."
+      "Global life expectancy reached 73.3 years in 2023, almost the same as before the pandemic according to the WHO (73.4 in 2019), but healthy life expectancy is 62.8 years and is recovering more slowly (WHO). Non-communicable diseases now cause 74% of deaths, compared with 58% in 2000. Chronic diseases, mental health, antimicrobial resistance and cuts to health aid now weigh more heavily."
      ],
      [
       "Drives the trend",
@@ -3089,7 +3245,7 @@
       ]
      ]
     ],
-    "src": "Source: WHO, Global Health Estimates",
+    "src": "Source: UN WPP via World Bank (WDI)",
     "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 31-12-2026"
    }
   },
@@ -3136,6 +3292,10 @@
      [
       "How to read it",
       "How many people live in cities depends on how you count. Using the UN's harmonised method, 45% of people lived in cities in 2025 and 81% in cities or towns. The map uses national definitions of urban areas."
+     ],
+     [
+      "Where it is heading",
+      "The urban population would rise from 57.8% in 2025 to 59.2% in 2030, 62.8% in 2040 and 67.2% in 2050: two in three people. The projection uses each country’s own definition of “urban”, as this card does."
      ]
     ],
     "right": [
@@ -3215,6 +3375,10 @@
      [
       "How to read it",
       "It is a snapshot (how many live abroad), not a flow (how many move each year), and it doesn't say why they left. It doesn't measure climate migration."
+     ],
+     [
+      "Where it is heading",
+      "No reliable projection was found. Published studies disagree: for mid-century they range from 3.5%, below today’s level, to about 6%."
      ]
     ],
     "right": [
@@ -3294,6 +3458,10 @@
      [
       "How to read it",
       "It measures access, not quality or learning. It can exceed 100% when people older or younger than the typical age are studying."
+     ],
+     [
+      "Where it is heading",
+      "No reliable projection was found. There are estimates of the number of students, and they differ by almost 150 million for 2030. None gives the percentage."
      ]
     ],
     "right": [
@@ -3354,8 +3522,8 @@
     "kick": "MT13 · SOCIETY",
     "title": "Work",
     "def": "Technology and demographic change are reshaping which jobs exist, who does them and how the work is done.",
-    "val": "58.1%",
-    "valSub": "= +0.1 pts in 10 years · World 2025 · Employment-to-population ratio",
+    "val": "57.9%",
+    "valSub": "= −0.1 pts in 10 years · World 2025 · Employment-to-population ratio",
     "q": "Will having a job be enough to live on?",
     "left": [
      [
@@ -3373,6 +3541,10 @@
      [
       "How to read it",
       "It says nothing about quality, hours or pay. An informal, precarious job counts the same as a stable one."
+     ],
+     [
+      "Where it is heading",
+      "The International Labour Organization projects a slight decline: from 57.9% of people in work in 2025 to 57.7% in 2026 and 57.6% in 2027. We did not find an ILO projection for later years."
      ]
     ],
     "right": [
@@ -3405,7 +3577,7 @@
       ]
      ]
     ],
-    "src": "Source: ILO (modelled estimate) via World Bank (WDI)",
+    "src": "Source: ILO, Employment and Social Trends 2026",
     "foot": "Megatrends Cards · Albus Studio · CC BY 4.0 · 31-12-2026"
    }
   },
@@ -3452,6 +3624,10 @@
      [
       "How to read it",
       "Being connected is not digital inclusion. A slow, expensive phone connection counts the same as fibre."
+     ],
+     [
+      "Where it is heading",
+      "No reliable projection was found. The International Telecommunication Union publishes the figure for each year, not a future one. The closest thing measures something else: mobile internet, 64% in 2030 (GSMA)."
      ]
     ],
     "right": [
@@ -3531,6 +3707,10 @@
      [
       "How to read it",
       "Tonnes are a measure of pressure on the planet, not of damage. If we look only at domestic extraction, imports can hide some of the pressure; the footprint also counts raw materials extracted abroad."
+     ],
+     [
+      "Where it is heading",
+      "If today’s trends and policies continue, each person would use 29% more materials in 2060 than in 2020. With strong policies on efficiency, energy and food, 3% less. These are two UNEP scenarios, not forecasts."
      ]
     ],
     "right": [
@@ -3610,6 +3790,10 @@
      [
       "How to read it",
       "Living alone, feeling lonely and lacking support are different things. The reference year varies by country."
+     ],
+     [
+      "Where it is heading",
+      "No reliable projection was found. Nor is there a present-day world figure to continue from. Some countries do have official projections: in Japan, from 38.0% of households in 2020 to 44.3% in 2050."
      ]
     ],
     "right": [
@@ -3689,6 +3873,10 @@
      [
       "How to read it",
       "Each step up the scale means 10 times more compute. It is an input, not a measure of intelligence or of how many people use AI."
+     ],
+     [
+      "Where it is heading",
+      "If the trend continued, the largest models of 2030 would be trained with about 10 to the power of 29 operations: 29 on this card’s scale, up from 26.7 in 2025, according to Epoch AI. It assumes there will be no shortage of energy, chips, data or money."
      ]
     ],
     "right": [
@@ -3768,6 +3956,10 @@
      [
       "How to read it",
       "It measures fixed connections, not mobile use or the amount of data. Data stored, created and transmitted are different measures."
+     ],
+     [
+      "Where it is heading",
+      "No reliable projection was found. There are only forecasts of total connections: from 1.69 billion in 2025 to 2.06 billion in 2032 (Ericsson). They cannot be compared with a figure per 100 people."
      ]
     ],
     "right": [
@@ -3847,6 +4039,10 @@
      [
       "How to read it",
       "It includes all R&D, not just biotechnology. A cheap genome doesn't mean equitable clinical access."
+     ],
+     [
+      "Where it is heading",
+      "No reliable projection was found. A 2019 study puts it at 2.3% of GDP by 2050, but it adds up world spending differently and falls below the 2.6% the World Bank already reports."
      ]
     ],
     "right": [
@@ -3926,6 +4122,10 @@
      [
       "How to read it",
       "Counting objects doesn't measure their economic value or the risk of collision. A single rocket can put dozens of satellites in orbit."
+     ],
+     [
+      "Where it is heading",
+      "No reliable projection was found. What has been published differs widely: the consultancy Novaspace expects an average of 6,730 satellites a year to 2035, and a model that only extends the trend gives 10,743 in 2035."
      ]
     ],
     "right": [
@@ -3986,8 +4186,8 @@
     "kick": "MT21 · ECONOMY",
     "title": "Shift of economic power",
     "def": "The world economy's centre of gravity is moving towards Asia.",
-    "val": "47.0%",
-    "valSub": "▲ +5.1 pts in 10 years · World 2026 · Asia and Pacific share of world GDP (PPP)",
+    "val": "46.3%",
+    "valSub": "▲ +5.3 pts in 10 years · World 2025 · Asia and Pacific share of world GDP (PPP)",
     "q": "How does the world order change when its economic centre shifts?",
     "left": [
      [
@@ -4005,12 +4205,16 @@
      [
       "How to read it",
       "PPP removes price differences between countries, so that output can be compared. The GDP share reflects the weight of the region's output without measuring political influence or individual well-being. It changes with each revision of international prices."
+     ],
+     [
+      "Where it is heading",
+      "Asia and the Pacific would go from 46.3% of world GDP in 2025 to 48.8% in 2030 and 49.2% in 2031, according to the International Monetary Fund: close to half of the world economy, measured at purchasing power parity."
      ]
     ],
     "right": [
      [
       "Situation",
-      "Asia and the Pacific already account for about 47% of world GDP at purchasing power parity, five points more than a decade ago (IMF, October 2026 estimate). China and India explain most of it. The world's economic centre of gravity is moving east and south, and with it influence over trade, technology and diplomacy."
+      "Asia and the Pacific already account for about 46% of world GDP at purchasing power parity, five points more than a decade ago (IMF, 2025 figure). China and India explain most of it. The world's economic centre of gravity is moving east and south, and with it influence over trade, technology and diplomacy."
      ],
      [
       "Drives the trend",
@@ -4084,6 +4288,10 @@
      [
       "How to read it",
       "A high ratio doesn't predict a crisis on a given date. What matters is who owes, in what currency, over what term and to whom."
+     ],
+     [
+      "Where it is heading",
+      "The IMF projects only the public part: from 94.6% of world GDP in 2026 to 100.3% in 2030 and 101.5% in 2031. We found no projection for public and private debt together, which is what this card measures."
      ]
     ],
     "right": [
@@ -4163,6 +4371,10 @@
      [
       "How to read it",
       "These are estimates that combine national accounts, surveys and tax data. Wealth is harder to measure than income, and global shares mask differences in distribution within each country."
+     ],
+     [
+      "Where it is heading",
+      "No reliable projection was found. The World Inequality Lab publishes scenarios, not forecasts, and none follows the wealth of the richest 10%."
      ]
     ],
     "right": [
@@ -4242,6 +4454,10 @@
      [
       "How to read it",
       "The line changed in 2025; series using different lines should not be joined. Nor does it say how far below the line people are."
+     ],
+     [
+      "Where it is heading",
+      "With the growth expected today, extreme poverty would fall to 9.2% in 2030: about 782 million people. If countries went back to growing as they did between 2010 and 2019, there would be more people in poverty than today. Both calculations are from the World Bank."
      ]
     ],
     "right": [
@@ -4321,6 +4537,10 @@
      [
       "How to read it",
       "It is affected by commodity prices and counts inputs that cross borders several times. On its own, it doesn't measure the formation of blocs."
+     ],
+     [
+      "Where it is heading",
+      "No reliable projection was found. The consultancy BCG imagines four worlds for 2050, with trade between 35% and 61% of GDP, and says they are not forecasts."
      ]
     ],
     "right": [
@@ -4400,6 +4620,10 @@
      [
       "How to read it",
       "Measuring democracy requires expert judgement. Counting countries or counting people gives different pictures."
+     ],
+     [
+      "Where it is heading",
+      "No reliable projection was found. A 2015 projection expected almost 80% in democracies by 2060. It uses another classification, and since then the world has moved the other way."
      ]
     ],
     "right": [
@@ -4479,6 +4703,10 @@
      [
       "How to read it",
       "Aid is a negotiated statistical definition, not a measure of benefit. Cooperation is not only aid."
+     ],
+     [
+      "Where it is heading",
+      "The OECD expects net aid to fall from 0.25% of donors’ national income in 2025 to 0.23% in 2026 and 0.21% in 2028. It is another way of counting aid, which is why it does not start from this card’s 0.27%."
      ]
     ],
     "right": [
@@ -4558,6 +4786,10 @@
      [
       "How to read it",
       "It is a minimum count of documented cases, and it is revised over the years. It measures shutdowns, not surveillance: digital surveillance can grow without shutdowns or visible censorship."
+     ],
+     [
+      "Where it is heading",
+      "No reliable projection was found. We found no published forecast of how many shutdowns there will be, only a risk index by country."
      ]
     ],
     "right": [
@@ -4637,6 +4869,10 @@
      [
       "How to read it",
       "The count may be an underestimate. It excludes indirect deaths and violence against civilians outside combat. It does not measure the use of cyberattacks either."
+     ],
+     [
+      "Where it is heading",
+      "No reliable projection was found. The VIEWS system, from Uppsala and Oslo, forecasts deaths by country and month to 2029, but publishes no world total."
      ]
     ],
     "right": [
@@ -4716,6 +4952,10 @@
      [
       "How to read it",
       "It covers OECD and candidate countries, not the world, and is carried out every two years. Trusting the government is not trusting all institutions."
+     ],
+     [
+      "Where it is heading",
+      "No reliable projection was found. Neither the OECD nor the studies we read project trust in government."
      ]
     ],
     "right": [

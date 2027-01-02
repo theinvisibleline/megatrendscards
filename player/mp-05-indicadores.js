@@ -27,7 +27,7 @@ var MT = {
  24: { n: 'Pobreza y nuevos horizontes', c: 'C05', h: 0, f: 'Banco Mundial, datos de 2024 y proyección a 2030', x: [
   { s: '▼', w: 'Baja', v: '4 → 1', q: 4, ic: 'persona', n: 10, a: 1, l: 'de cada 10 personas en pobreza extrema, de 1990 a hoy' },
   { s: '%', w: 'Hoy', v: '824', ic: 'persona', n: 100, a: 10.1, l: 'millones de personas: el 10,1 % de la humanidad' },
-  { s: '▲', w: 'Puede subir', v: '2030', ic: 'moneda', n: 0, l: 'podría haber más pobreza extrema que en 2026' }],
+  { s: '%', w: 'Depende', v: '2030', ic: 'moneda', n: 0, l: 'algo menos pobreza extrema que hoy, o más, según cuánto crezcan los países' }],
   z: 'Lo que funcionó hasta aquí ya no alcanza.', q: '¿Bastará lo que nos trajo hasta aquí?' },
  26: { n: 'Poder político', c: 'C06', h: 0, f: 'V-Dem, informe de democracia 2026, datos de 2025', x: [
   { s: '%', w: 'Hoy', v: '74 %', ic: 'persona', n: 100, a: 74, l: 'de la población mundial vive en autocracias' },

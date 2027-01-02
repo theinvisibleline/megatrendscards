@@ -67,7 +67,7 @@ var D = MTC_DATO, N = {
   { t: 118.5, s: '▲', w: 'Sube', v: '14.266', ic: 'satelite', n: 0, l: 'satélites activos. A finales de 2015 eran 1.381' }] },
  21: { f: 'Fondo Monetario Internacional, octubre de 2026', h: 1, x: [
   { t: 64.9, s: '▲', w: 'Cambia', v: '1 → varios', ic: 'globo', n: 0, l: 'centros económicos que compiten y se necesitan' },
-  { t: 109, s: '▲', w: 'Sube', v: '47 %', k: 42, q: 42, ic: 'moneda', n: 100, a: 47, l: 'del PIB mundial (PPA), de Asia y el Pacífico: cinco puntos más en diez años' },
+  { t: 109, s: '▲', w: 'Sube', v: '46 %', k: 41, q: 41, ic: 'moneda', n: 100, a: 46, l: 'del PIB mundial (PPA), de Asia y el Pacífico: cinco puntos más en diez años' },
   { t: 125, s: '%', w: 'Hoy', v: '2 países', ic: 'globo', n: 2, a: 2, l: 'China e India explican la mayor parte' }] },
  22: { f: 'Fondo Monetario Internacional, 2024 · UNCTAD, 2023', h: 1, x: [
   { t: 105.9, s: '%', w: 'Hoy', v: '235 %', k: 258, ic: 'moneda', n: 0, l: 'del PIB mundial: deuda de gobiernos, hogares y empresas no financieras. En 2020, el 258 %' },

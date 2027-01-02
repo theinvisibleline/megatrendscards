@@ -14,6 +14,7 @@ try:
         for l in ('es', 'en'):
             c = b.new_context(viewport={'width': 1200, 'height': 900}); c.add_init_script("for(const k of ['ck','pwa','tour'])localStorage.setItem('ma-'+k,'1');localStorage.setItem('ma-lang','%s')" % l)
             g = c.new_page(); g.goto(f'http://127.0.0.1:{srv.server_port}/_gen.html'); g.wait_for_timeout(3500)
+            g.evaluate("l=>MTP.carga(l).then(()=>1)", l)
             o[l] = g.evaluate("()=>{const G=window.__G;return G.MTS.map(m=>({id:m.id,cl:m.cl,cln:document.documentElement.lang==='en'?G.T(G.CLN[m.cl]):G.CLN[m.cl],still:G.STILL[m.id],d:G.prData(m)}))}")
             # la parte de la web que lleva la página Acerca
             g.evaluate("location.hash='metodos'"); g.wait_for_timeout(900)
