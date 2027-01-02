@@ -7,6 +7,11 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ---
 
+## 01-01-2027 (noche) · portada de Inicio con el celular acostado
+
+- `fix` Con el celular acostado, los laterales, la portada y el pie tienen un solo color; la luz de la tarjeta se apaga antes de los bordes y la portada ocupa toda la pantalla.
+- `fix` Al bajar por la página, los laterales ya no se vuelven blancos cuando la tarjeta pasa por arriba.
+
 ## 01-01-2027 (noche) · se retira Inicio de borde a borde
 
 - `hotfix` En un iPhone real, el cambio de abajo desplazaba la página a la derecha. Inicio vuelve a la versión anterior, con los laterales de un solo tono oscuro.

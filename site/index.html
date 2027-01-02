@@ -3839,6 +3839,11 @@ html body #m-light#m-light#m-light{display:none!important}
 html body.on-home{background-color:transparent}html body.pg-dk{background-color:rgb(39,41,45)}
 /* celular acostado: Inicio mide la pantalla, la tarjeta usa todo el alto a escala y la barra pasa a la esquina */
 @media(max-height:500px) and (min-width:560px){
+/* un solo fondo de lado a lado: laterales, portada y pie comparten color, y la luz se apaga antes de llegar a los bordes */
+#v-inicio:not(.xcov),#hv-A.d3.home-d3:not(.xcov){background:rgb(28,29,33)}
+#hv-A.d3.home-d3[data-mode=pila],#hv-A.d3.home-d3[data-mode=fila]{height:100svh;height:100dvh}
+#hv-A.d3.home-d3[data-mode=pila]{overflow:hidden;overflow-x:clip;overflow-y:visible}
+#hv-A.d3.home-d3::before{top:50%!important;width:min(620px,84%)!important;height:100%!important;background:radial-gradient(closest-side,color-mix(in srgb,var(--glow,white) 34%,rgb(28,29,33)) 0%,color-mix(in srgb,var(--glow,white) 24%,rgb(28,29,33)) 30%,color-mix(in srgb,var(--glow,white) 11%,rgb(28,29,33)) 58%,color-mix(in srgb,var(--glow,white) 3%,rgb(28,29,33)) 82%,rgb(28,29,33) 100%)!important}
 #hv-A.d3.home-d3[data-mode=pila]{min-height:300px}
 #hv-A.d3.home-d3.bajo[data-mode=pila] .stg{top:12px!important;bottom:12px!important}
 #hv-A.d3.home-d3[data-mode=pila]>.hsent{left:auto!important;right:max(16px,env(safe-area-inset-right))!important;bottom:max(14px,env(safe-area-inset-bottom))!important;transform:none!important;width:172px;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:10px}
@@ -7325,7 +7330,7 @@ function tcGrad(bi,t){const R='rgb',re=new RegExp(R+'a?\\(([^)]+)\\)\\s*([\\d.]+
   let a=st[0],b=st[st.length-1];for(let i=0;i<st.length-1;i++)if(t>=st[i][0]&&t<=st[i+1][0]){a=st[i];b=st[i+1];break}
   const k=b[0]>a[0]?(t-a[0])/(b[0]-a[0]):0,c=[0,1,2].map(j=>Math.round(a[1][j]+(b[1][j]-a[1][j])*Math.min(1,Math.max(0,k))));return R+'('+c.join(',')+')'}
 let tcLast='';
-function tcSet(){if(typeof MPL!=='undefined'&&MPL.open)return;const x=innerWidth/2;let e=document.elementsFromPoint(x,1).find(z=>!z.closest('.top'))||document.body,col=null;
+function tcSet(){if(typeof MPL!=='undefined'&&MPL.open)return;const x=innerWidth/2;let e=document.elementsFromPoint(x,1).find(z=>!z.closest('.top')&&!(innerHeight<=500&&z.closest('#hv-A .stg')))||document.body,col=null;/* acostado, los laterales toman el fondo y no la tarjeta que pasa por arriba */
   while(e&&e!==document.documentElement){const cs=getComputedStyle(e);
     if(e.id==='hv-A'&&cs.backgroundImage.indexOf('radial')===0){col=tcGrad(cs.backgroundImage,.57);if(col)break}
     const m=cs.backgroundColor.match(/\((.+)\)/);if(m){const q=m[1].split(',').map(Number);if((q.length<4?1:q[3])>=.6){col='rgb('+q.slice(0,3).join(',')+')';break}}
