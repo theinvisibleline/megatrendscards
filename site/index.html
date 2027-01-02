@@ -4156,6 +4156,26 @@ body.tour-on .hvpop,body.tour-on .hsheet{z-index:2147483001!important}
 .xcov .fk .fk-s.fk-ctx .fk-lead{font-size:19px;max-width:22ch}
 .xcov .fk .fk-im .fk-p{font-size:14.5px;line-height:1.42}
 @media(min-width:1000px){.xcov .fk .fk-bl{display:none}.xcov .fk .fk-s.fk-ctx{bottom:auto}}
+/* pasos con texto sobre la foto: el velo blanco sube para que se lea con cualquier foto */
+.xcov .fk.fk[data-s="1"] .fk-bl,.xcov .fk.fk[data-s="2"] .fk-bl{background:rgba(255,255,255,.72)}
+.xcov .fk .fk-bl{transition:--bl 1.1s cubic-bezier(.45,0,.2,1),background .6s}
+/* iPad en vertical: texto a la izquierda y foto nítida a la derecha, siempre en el mismo sitio; nada se escribe sobre ella */
+@media(min-width:700px) and (max-width:999px) and (min-height:700px){
+.xcov .fk.fk[data-v]{width:100%;max-width:none}
+.xcov .fk.fk[data-s] .fk-bl,.xcov .fk.fk .fk-g{display:none}
+.xcov .fk.fk .fk-hd{padding-left:40px;padding-right:40px}
+.xcov .fk.fk .fk-m{left:47%;right:0}
+.xcov.fkdeck .fk[data-mt=MT23] .fk-m .anv{-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 9%,#000 84%,transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 9%,#000 84%,transparent 100%)}
+#f-cover .fk.fk[data-mt=MT06] .fk-m{-webkit-mask-image:none;mask-image:none}
+#f-cover .fk[data-mt=MT06] .fk-m .anv{-webkit-mask-image:linear-gradient(to bottom,transparent 2%,#000 11%);mask-image:linear-gradient(to bottom,transparent 2%,#000 11%)}
+.xcov .fk.fk .fk-s,.xcov .fk.fk .fk-s.fk-ctx{left:40px;right:auto;width:calc(45% - 40px);padding:0;top:66px;bottom:0;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.xcov .fk.fk .fk-s .fk-d{font-size:26px;line-height:1.2;max-width:none}
+.xcov .fk.fk .fk-s.fk-ctx .fk-lead{max-width:none;font-size:20px;line-height:1.24}
+.xcov .fk.fk .fk-s .fk-n{font-size:88px;flex-wrap:wrap;row-gap:4px}
+.xcov .fk.fk .fk-s .fk-p{max-width:none}
+.xcov .fk.fk .fk-s .fk-dsc{margin-left:0}
+.xcov .fk.fk .fk-bars{left:40px;right:76px}.xcov .fk.fk .fk-ps{right:26px}
+}
 
 #f-cover .fk[data-mt="MT06"] .fk-m{-webkit-mask-image:linear-gradient(to bottom,transparent 4%,black 17%);mask-image:linear-gradient(to bottom,transparent 4%,black 17%)}
 
@@ -5829,7 +5849,7 @@ html.snap{scroll-snap-type:y proximity}
 <footer class="wrap foot"></footer>
 </main>
 
-<script src="world.js"></script><script src="globe.js"></script><script src="content.js?v=12"></script><script>window.__MAC&&window.__MAC.EN||document.write('<script src="content.js?r=1"><\/script>')</script><link rel="stylesheet" href="proyecciones/estilo.css?v=1"><script src="proyecciones/base.js?v=1"></script><script src="anim.js?v=6"></script><script src="cuenta.js?v=2"></script><script src="novedades.js?v=1"></script>
+<script src="world.js"></script><script src="globe.js"></script><script src="content.js?v=12"></script><script>window.__MAC&&window.__MAC.EN||document.write('<script src="content.js?r=1"><\/script>')</script><link rel="stylesheet" href="proyecciones/estilo.css?v=1"><script src="proyecciones/base.js?v=1"></script><script src="anim.js?v=7"></script><script src="cuenta.js?v=2"></script><script src="novedades.js?v=1"></script>
 <script>
 {
 if(!window.__MAC||!window.__MAC.EN){window.__mtcFail();throw new Error('content.js')}
@@ -8360,6 +8380,7 @@ function fkPlace(){const fk=document.querySelector('#f-cover .fk'),st=fk&&typeof
   subjBox(st.f).then(b=>{const m=fk.querySelector('.fk-m'),hd=fk.querySelector('.fk-hd'),ss=[...fk.querySelectorAll('.fk-s')];if(!m||!hd||!ss.length||!fk.isConnected)return;
     const r=fk.getBoundingClientRect(),FO=Object.assign({py:.62,fill:.9,maxW:.8},FKFIT[st.f]||{});
     if(matchMedia('(min-width:1000px)').matches){Object.assign(FO,{py:.5,fill:.92,maxW:.92});subjFit(m,b,m.clientHeight*.06,Math.min(m.clientHeight*.94,m.clientHeight-(innerHeight>innerWidth?110:64)),FO);return}
+    if(matchMedia('(min-width:700px) and (min-height:700px)').matches){ss.forEach(e=>e.style.zoom='');const H=m.clientHeight,T0=hd.getBoundingClientRect().bottom-r.top+20;subjFit(m,b,T0,H-90,Object.assign({py:.5,fill:.94,maxW:.89,min:.25,k:{'img/p02':.84,'img/p04':.93,'img/p22':.87,'img/p24':.94,'img/p12':.9,'img/p06':.9}[st.f]||1}));return}
     /* primera y última lámina: la imagen llena el espacio entre el título y el texto. En las demás se queda sobre el texto de «La imagen» */
     /* pantallas bajas: el texto que no cabe bajo el título se reduce, no lo pisa */
     const h0=hd.getBoundingClientRect().bottom;ss.forEach((e,j)=>{if(!j)return;e.style.zoom='';const c=[...e.children].filter(x=>x.offsetParent);if(!c.length)return;const y=c[0].getBoundingClientRect().top-(e.classList.contains('on')?0:-8),z=c[c.length-1].getBoundingClientRect().bottom+(e.classList.contains('on')?0:8),h=z-y,L=z-h0-12;if(h>L&&L>60)e.style.zoom=Math.max(.72,L/h).toFixed(3)});

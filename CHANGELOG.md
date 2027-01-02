@@ -7,6 +7,12 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ---
 
+## 02-01-2027 · la ficha en el iPad vertical
+
+- `design` Con el iPad en vertical, la portada de cada ficha pone el texto a la izquierda y la foto fija y nítida a la derecha, en los cinco pasos. Antes el texto iba sobre la foto desenfocada.
+- `design` En el celular, la foto desenfocada detrás del texto queda más clara en los pasos 2 y 3.
+- `design` MT05 Contaminación: la esponja manchada ya no muestra uniones.
+
 ## 02-01-2027 · instalar la app
 
 - `design` «Instalar la app» abre una ventana con los pasos dibujados, según el navegador que se usa, en español e inglés. Al cerrarla, el menú y la página siguen donde estaban. Antes cerraba el menú y volvía a la baraja.
