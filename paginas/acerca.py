@@ -10,8 +10,8 @@ META = {
  'es': ('Qué es Megatrends Cards, de Albus Studio', '30 cartas abiertas sobre megatendencias, con datos, fuentes y una pregunta en cada una. Qué son, cómo usarlas en clase o en un taller y quién las hace.'),
  'en': ('What is Megatrends Cards, by Albus Studio', '30 open cards on megatrends, each with data, sources and a question. What they are, how to use them in a class or workshop, and who makes them.')}
 TX = {
- 'es': dict(menu='Menú', abrir='Abrir el menú', cerrar='Cerrar el menú', buscar='Buscar', sec='Secciones del menú', otra='English', fo='Fuentes originales', wb='Vía Banco Mundial (WDI)', owid='Vía Our World in Data', datos='Datos', hilos='Las 30 megatendencias como hilos de datos desde 2000', pes=('Explorar', 'Proyecto', 'Actividades')),
- 'en': dict(menu='Menu', abrir='Open the menu', cerrar='Close the menu', buscar='Search', sec='Menu sections', otra='Español', fo='Original sources', wb='Via the World Bank (WDI)', owid='Via Our World in Data', datos='Data', hilos='The 30 megatrends as threads of data since 2000', pes=('Explore', 'Project', 'Activities'))}
+ 'es': dict(idi='Idioma', menu='Menú', abrir='Abrir el menú', cerrar='Cerrar el menú', buscar='Buscar', sec='Secciones del menú', otra='English', fo='Fuentes originales', wb='Vía Banco Mundial (WDI)', owid='Vía Our World in Data', datos='Datos', hilos='Las 30 megatendencias como hilos de datos desde 2000', pes=('Explorar', 'Proyecto', 'Actividades')),
+ 'en': dict(idi='Language', menu='Menu', abrir='Open the menu', cerrar='Close the menu', buscar='Search', sec='Menu sections', otra='Español', fo='Original sources', wb='Via the World Bank (WDI)', owid='Via Our World in Data', datos='Data', hilos='The 30 megatrends as threads of data since 2000', pes=('Explore', 'Project', 'Activities'))}
 AUTOR, ESTUDIO, OBRA = B + '/#david-martan', 'https://albusstudio.com/#org', B + '/#mtc'
 X = '<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M1 1l14 14M15 1L1 15"/></svg>'
 LUPA = '<svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><circle cx="7.8" cy="7.8" r="6"/><path d="M12.3 12.3L17 17"/></svg>'
@@ -27,14 +27,14 @@ def armazon(l, cuerpo):
     w, t, o = WEB[l], TX[l], 'en' if l == 'es' else 'es'
     marca = re.search(r'<a class="word".*?</a>', w['cabecera'], re.S)[0]
     top = f'<header class="top"><div class="wrap">{enlaces(marca, l)}<button type="button" class="burger" id="burger" aria-label="{t["abrir"]}" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button></div></header>'
-    otra = lambda cl, tx: f'<a class="{cl}" href="{RUTAS[o]}" hreflang="{o}" lang="{o}" data-otra aria-label="{t["otra"]}">{tx}</a>'
-    menu = f'''<div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="{t['menu']}"><div class="mpanel"><div id="m-h"><div class="mnu-top"><a href="/" class="mnu-w" aria-label="Megatrends Cards">MEGATRENDS CARDS</a><span>{otra('mnu-l', o.upper())}<button type="button" class="mnu-x" data-mhx aria-label="{t['cerrar']}">{X}</button></span></div>
+    def idioma(h):   # en la web son botones; aquí, enlaces a la misma página en el otro idioma
+        return re.sub(r'<button type="button" data-setlang="(\w\w)" lang="\w\w" aria-pressed="\w+">(.*?)</button>', lambda m: f'<a href="{RUTAS[m[1]]}" hreflang="{m[1]}" lang="{m[1]}"{" aria-current=true" if m[1] == l else " data-otra"}>{m[2]}</a>', h)
+    menu = f'''<div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="{t['menu']}"><div class="mpanel"><div id="m-h"><div class="mnu-top"><a href="/" class="mnu-w" aria-label="Megatrends Cards">MEGATRENDS CARDS</a><span><button type="button" class="mnu-x" data-mhx aria-label="{t['cerrar']}">{X}</button></span></div>
 <div class="mnu-row"><div class="mnu-tabs" role="tablist" aria-label="{t['sec']}">{''.join(f'<button type="button" role="tab" id="mt-{k}" aria-controls="mp-{k}" aria-selected="{str(k == "pro").lower()}" data-mtab="{k}">{n}</button>' for k, n in zip(('exp', 'pro'), t['pes']))}<a href="/#play">{t['pes'][2]}</a></div><a class="mnu-ib" href="/#buscar" aria-label="{t['buscar']}">{LUPA}</a></div>
-{''.join(f'<div class="mnu-b" id="mp-{k}" role="tabpanel" aria-labelledby="mt-{k}"{"" if k == "pro" else " hidden"}>{enlaces(w["menu"][k], l)}</div>' for k in ('exp', 'pro'))}</div></div></div>'''
-    pie = enlaces(w['pie'], l)
+{''.join(f'<div class="mnu-b" id="mp-{k}" role="tabpanel" aria-labelledby="mt-{k}"{"" if k == "pro" else " hidden"}>{enlaces(w["menu"][k], l)}</div>' for k in ('exp', 'pro'))}<div class="mnu-pie"><div class="mnu-idi"><span>{t['idi']}</span>{idioma(re.search(r'<div class="ft-lan".*?</div>', w['pie'], re.S)[0])}</div></div></div></div></div>'''
+    pie = idioma(enlaces(w['pie'], l))
     pie = re.sub(r'<button type="button" data-ck="1">(.*?)</button>', r'<a href="/#privacidad">\1</a>', pie)
     pie = pie.replace(' data-mtcp', '').replace(f'href="{B}/{l}/"', f'href="/{l}/"')
-    pie = re.sub(r'<button type="button" data-setlang="(\w\w)" aria-pressed="(\w+)">(\w\w)</button>', lambda m: f'<a href="{RUTAS[m[1]]}" hreflang="{m[1]}" lang="{m[1]}"{" aria-current=true" if m[1] == l else " data-otra"}>{m[3]}</a>', pie)
     return f'{top}\n{menu}\n<main id="v-about" data-ab="a" data-mode=""><div class="wrap"><div id="ab-body">\n{cuerpo}</div></div>\n<footer class="wrap foot">{pie}</footer></main>\n<script type="application/json" id="hilos">{json.dumps(w["hilos"], ensure_ascii=False, separators=(",", ":"))}</script>\n<script src="/acerca.js?v=1"></script>'
 def hilos(l):
     """Los mismos hilos que mueve acerca.js, quietos, para quien no ejecuta nada."""

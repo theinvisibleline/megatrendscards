@@ -7,6 +7,16 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ---
 
+## 02-01-2027 · por qué es gratis, footer nuevo e idioma a la vista
+
+- `text` Acerca explica por qué es gratuito, con la idea de Foresight Commons y el apoyo de Dohrnii Family Foundation. Sale el párrafo que iba sobre el video.
+- `design` Footer nuevo: la suscripción en una línea aparte, el idioma destacado con el inglés primero, y «Creado por Albus Studio, con el apoyo de Dohrnii Family Foundation». Fondo blanco en todas las páginas claras.
+- `design` El menú lleva el idioma siempre a la vista, en las tres pestañas. Sale el «EN» pequeño de arriba.
+- `text` Las 30 fichas y la lista, en los dos idiomas, llevan el mismo crédito.
+- `data` MT25: el artículo de S. Jean es de 2025, no de 2026.
+- `text` © 2027.
+- `fix` En Inicio, en computador, la barra «Ver todas / en el mundo» ya no tapa el final del footer.
+
 ## 02-01-2027 · laterales de Acerca y Métodos con el celular acostado
 
 - `fix` Con el celular acostado, los laterales y la barra de arriba de Acerca y Métodos llevan el mismo gris de la página.
