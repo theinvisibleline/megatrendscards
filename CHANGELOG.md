@@ -7,6 +7,10 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ---
 
+## 02-01-2027 · instalar la app
+
+- `design` «Instalar la app» abre una ventana con los pasos dibujados, según el navegador que se usa, en español e inglés. Al cerrarla, el menú y la página siguen donde estaban. Antes cerraba el menú y volvía a la baraja.
+
 ## 02-01-2027 · vistas Todas y Fila
 
 - `fix` Todas, en iPad vertical: cuatro columnas en vez de cinco, y ninguna foto pisa el texto.

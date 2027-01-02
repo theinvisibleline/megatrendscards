@@ -3947,10 +3947,49 @@ html.vis #fk-grid .d3[data-mode=plano] .hud{bottom:calc(100% - var(--vis) + 14px
 #pv td:first-child,#pv th:first-child{white-space:nowrap!important;padding-right:14px}
 /* menú abierto: el contenido de detrás se oculta (en iPhone, las cartas en 3D del mazo atravesaban el menú) */
 body:has(#menu.open) main{visibility:hidden}
-/* carta 00 de instalación abierta desde el menú: encima del contenido, sin ir a la portada */
-#pw00-bg{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.45);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);opacity:0;transition:opacity .3s}
-#pw00-bg.on{opacity:1}
-#pw00.pw-ov{position:fixed!important;z-index:61!important;left:50%!important;top:50%!important;width:min(340px,calc(100vw - 40px))!important;height:min(560px,calc(100svh - 96px))!important;margin:0;translate:-50% -50%}
+/* ===== Instalar la app · pop-up con los pasos del navegador que se usa (2-1-2027). Se abre encima de donde estés, con el menú abierto si venías de él ===== */
+#pwi{position:fixed;inset:0;margin:0;padding:0;border:0;width:100%;max-width:none;height:100vh;height:100dvh;max-height:none;background:transparent;color:rgb(14,15,20);overflow:visible;font:400 15px/1.35 "MA Card",sans-serif;letter-spacing:-.01em;-webkit-tap-highlight-color:transparent;overscroll-behavior:contain}
+html.vis #pwi{height:var(--vis)}
+#pwi[open]{display:flex;align-items:center;justify-content:center}
+#pwi::backdrop{background:transparent}
+#pwi .pwi-v{position:absolute;inset:0 0 -200px;background:rgba(20,21,23,.42);-webkit-backdrop-filter:blur(5px);backdrop-filter:blur(5px);touch-action:none;animation:pwiV .25s both}
+#pwi .pwi-c{position:relative;box-sizing:border-box;display:flex;flex-direction:column;max-height:calc(100% - 32px);background:white;border-radius:28px;box-shadow:0 24px 70px -18px rgba(0,0,0,.38);overflow:hidden;animation:pwiC .32s cubic-bezier(.2,.8,.2,1) both}
+#pwi .pwi-s{overflow-y:auto;overscroll-behavior:contain;min-height:0;flex:0 1 auto;scrollbar-width:none}
+#pwi .pwi-h{display:flex;align-items:center;gap:16px;padding-right:44px}
+#pwi .pwi-h img{width:52px;height:52px;border-radius:13px;flex:none;display:block}
+#pwi h2{margin:0;font:400 26px/1.1 "MA Card",sans-serif;letter-spacing:-.03em!important;font-weight:400!important;color:inherit;outline:0}
+#pwi .pwi-h p{margin:5px 0 0;font-size:14px;line-height:1.35;color:rgb(92,92,97);max-width:none;text-wrap:balance}
+#pwi button{all:unset;box-sizing:border-box;cursor:pointer}
+#pwi button:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+#pwi .pwi-x{position:absolute;right:14px;top:14px;width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;z-index:2;background:white}
+#pwi .pwi-ok{height:48px;border-radius:999px;background:rgb(14,15,20);color:white;font-size:15px;text-align:center;padding:0 28px;flex:none}
+#pwi .pwi-ok:focus-visible{outline-color:rgb(14,15,20)}
+#pwi ol{list-style:none;margin:0;padding:0}
+#pwi li>span{min-width:0}
+#pwi li b{display:block;font-weight:400;font-size:16px;line-height:1.25;letter-spacing:-.015em}
+#pwi li small{display:block;margin-top:4px;font:400 13px/1.35 "MA Card",sans-serif;letter-spacing:-.005em;text-transform:none;color:rgb(92,92,97)}
+#pwi li em{font:400 12px/1 "MA Pixel Sq",monospace;letter-spacing:.05em;color:rgb(102,102,102)}
+@keyframes pwiV{from{opacity:0}}@keyframes pwiC{from{opacity:0;transform:translateY(14px) scale(.985)}}@keyframes pwiS{from{transform:translateY(100%)}}
+#pwi.sale .pwi-v,#pwi.sale .pwi-c{transition:opacity .16s;opacity:0}
+@media(prefers-reduced-motion:reduce){#pwi .pwi-v,#pwi .pwi-c{animation:none!important}}
+#pwi .pwi-c{width:min(920px,calc(100% - 48px));padding:28px}
+#pwi .pwi-c.uno{width:min(440px,calc(100% - 32px))}
+#pwi ol{display:grid;grid-template-columns:repeat(var(--n,3),minmax(0,1fr));gap:16px;margin:26px 0 24px}
+#pwi li i{display:block;height:184px;border-radius:20px;background:rgb(242,242,242);overflow:hidden;margin-bottom:16px;position:relative}
+#pwi li i::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 1px rgba(0,0,0,.07)}
+#pwi li i svg{display:block;width:100%;height:100%;overflow:visible;font-style:normal}
+#pwi li{position:relative}
+#pwi li>span{display:block;padding:0 8px 0 30px;position:relative}
+#pwi li em{position:absolute;left:2px;top:4px}
+#pwi .pwi-f{display:flex;justify-content:flex-end;flex:none}
+@media(min-width:600px) and (max-width:819px) and (min-height:501px){#pwi li i{height:150px}}
+@media(max-width:599px) and (orientation:portrait){#pwi[open]{align-items:flex-end}#pwi .pwi-c,#pwi .pwi-c.uno{width:100%;border-radius:28px 28px 0 0;padding:24px 20px calc(20px + env(safe-area-inset-bottom,0px));max-height:calc(100% - 12px);animation-name:pwiS}#pwi .pwi-x{right:10px;top:12px}
+ #pwi ol{grid-template-columns:minmax(0,1fr);gap:10px;margin:22px 0 20px}#pwi li{display:grid;grid-template-columns:128px minmax(0,1fr);gap:16px;align-items:center}#pwi li i{height:100px;margin:0;border-radius:18px}#pwi li>span{padding:0}#pwi li em{position:static;display:block;margin-bottom:7px}
+ #pwi .pwi-ok{width:100%}}
+@media(max-height:500px) and (orientation:landscape){#pwi .pwi-c{width:min(760px,calc(100% - 32px));padding:16px 22px 14px;max-height:calc(100% - 12px)}#pwi .pwi-x{right:10px;top:8px}#pwi .pwi-h img{width:40px;height:40px;border-radius:10px}#pwi h2{font-size:22px}#pwi .pwi-h p{margin-top:2px;font-size:13px}#pwi ol{gap:12px;margin:12px 0 10px}#pwi li i{height:clamp(84px,calc(100dvh - 252px),130px);border-radius:16px;margin-bottom:10px}#pwi li b{font-size:15px}#pwi li small{margin-top:2px;font-size:12px}#pwi .pwi-ok{height:40px}}
+@media(max-width:599px) and (max-height:540px) and (orientation:portrait){#pwi li i{height:78px}#pwi ol{gap:8px;margin:14px 0 14px}#pwi .pwi-c{padding-top:16px;padding-bottom:12px}#pwi li em{margin-bottom:4px}}
+#pwi .pwi-c.uno ol{grid-template-columns:minmax(0,1fr)}#pwi .pwi-c.uno li{display:block}#pwi .pwi-c.uno li i{margin:0}
+@media(max-width:599px) and (orientation:portrait){#pwi .pwi-c.uno li i{height:160px}}
 /* ===== Menú C3 · «Carta» (20-12-2026) ===== */
 #menu .msearch .msq:not(.xcov){border:0!important;border-radius:999px;background:var(--bg);padding:0 16px;height:46px;box-sizing:border-box}
 #menu .msearch .msq input:not(.xcov){font-family:"MA Card",sans-serif!important;letter-spacing:0!important;text-transform:none!important;font-size:15px!important}
@@ -8192,8 +8231,8 @@ function pwaShowMenu(){return !pwaStandalone()&&pwaGet()!=='i'}
 function pwaCan(){return !!PWA.ev||pwaIOS}
 /* contador de visitas: una por sesión del navegador */
 (function(){try{if(!sessionStorage.getItem('ma-sesion')){sessionStorage.setItem('ma-sesion','1');localStorage.setItem('ma-visitas',String((+localStorage.getItem('ma-visitas')||0)+1));if(localStorage.getItem('ma-ck')!=='1')sessionStorage.setItem('ma-sesion','ck')}}catch(e){}})();
-addEventListener('beforeinstallprompt',e=>{e.preventDefault();PWA.ev=e;try{renderMenu((location.hash.slice(1)||'inicio').toLowerCase())}catch(_){}setTimeout(pwaAuto,600)});
-addEventListener('appinstalled',()=>{pwaSet('i');PWA.ev=null;pwaClose(-1);try{renderMenu((location.hash.slice(1)||'inicio').toLowerCase())}catch(_){}});
+addEventListener('beforeinstallprompt',e=>{e.preventDefault();PWA.ev=e;if(PWI.el&&PWI.el.open)pwiPinta();try{renderMenu((location.hash.slice(1)||'inicio').toLowerCase())}catch(_){}setTimeout(pwaAuto,600)});
+addEventListener('appinstalled',()=>{pwaSet('i');PWA.ev=null;pwaClose(-1);pwiCierra();try{renderMenu((location.hash.slice(1)||'inicio').toLowerCase())}catch(_){}});
 function pwaFill(){const el=$('pw00');if(!el)return;const and=!!PWA.ev,ios=!and&&pwaIOS;
   el.querySelector('.ck00-k').textContent=L2('En tu pantalla','On your screen');
   el.querySelector('h2').innerHTML=L2('Lleva la baraja<br>contigo.','Take the deck<br>with you.');
@@ -8204,24 +8243,86 @@ function pwaFill(){const el=$('pw00');if(!el)return;const and=!!PWA.ev,ios=!and&
   el.querySelector('.pw00-no').textContent=L2('Ahora no','Not now')}
 function pwaFront(){const h=$('hv-A');if(!h||h.offsetParent===null||h.dataset.mode&&h.dataset.mode!=='pila')return null;let best=null,bz=-1;const W=innerWidth;
   h.querySelectorAll('.stg .c3').forEach(c=>{const r=c.getBoundingClientRect(),cx=r.left+r.width/2;if(cx<0||cx>W||r.width<40||getComputedStyle(c).opacity<.5)return;const z=parseInt(c.style.zIndex||getComputedStyle(c).zIndex)||0;if(z>bz){bz=z;best=c}});return best}
-function pwaPlace(){const el=$('pw00'),t=pwaFront();if(!el||el.hidden||PWA.ov)return;if(!t){el.style.visibility='hidden';return}el.style.visibility='';const host=el.offsetParent||el.parentNode,hr=host.getBoundingClientRect(),r=t.getBoundingClientRect();
+function pwaPlace(){const el=$('pw00'),t=pwaFront();if(!el||el.hidden)return;if(!t){el.style.visibility='hidden';return}el.style.visibility='';const host=el.offsetParent||el.parentNode,hr=host.getBoundingClientRect(),r=t.getBoundingClientRect();
   el.style.left=(r.left-hr.left-1)+'px';el.style.top=(r.top-hr.top-1)+'px';el.style.width=(r.width+2)+'px';el.style.height=(r.height+2)+'px'}
 function pwaMount(){const el=$('pw00');if(!el||!el.hidden||!pwaFront()||window.__ck00On)return false;pwaFill();el.hidden=false;pwaPlace();el.classList.add('ck00-in');PWA.open=true;document.body.classList.add('ck00-on');
   addEventListener('resize',pwaPlace);PWA.tk=setInterval(pwaPlace,400);return true}
-function pwaClose(dir){const el=$('pw00');if(!el||el.hidden)return;PWA.open=false;clearInterval(PWA.tk);removeEventListener('resize',pwaPlace);document.body.classList.remove('ck00-on');if(PWA.ov){const bg=$('pw00-bg');if(bg){bg.classList.remove('on');setTimeout(()=>bg.hidden=true,300)}document.body.classList.remove('locked')}
+function pwaClose(dir){const el=$('pw00');if(!el||el.hidden)return;PWA.open=false;clearInterval(PWA.tk);removeEventListener('resize',pwaPlace);document.body.classList.remove('ck00-on');
   el.classList.remove('ck00-in');el.style.transform='none';void el.offsetWidth;el.classList.add('ck00-out');el.style.transform='translate('+(dir*120)+'%,30px) rotate('+(dir*18)+'deg)';
-  setTimeout(()=>{el.hidden=true;el.style.transform='';el.classList.remove('ck00-out');if(PWA.ov){PWA.ov=false;el.classList.remove('pw-ov');if(PWA.home)PWA.home.appendChild(el)}},620)}
-document.addEventListener('keydown',e=>{if(e.key==='Escape'&&PWA.ov)pwaClose(-1)});
-function pwaAuto(){if(PWA.open||pwaStandalone()||pwaGet()||!pwaCan())return;if(window.top!==window)return;
+  setTimeout(()=>{el.hidden=true;el.style.transform='';el.classList.remove('ck00-out')},620)}
+function pwaAuto(){if(PWA.open||PWI.el&&PWI.el.open||pwaStandalone()||pwaGet()||!pwaCan())return;if(window.top!==window)return;
   let v=0,s='';try{v=+localStorage.getItem('ma-visitas')||0;s=sessionStorage.getItem('ma-sesion')||''}catch(e){}
   if(v<3||s==='ck'||(localStorage.getItem('ma-ck')!=='1'))return;const I=$('intro');if(I&&!I.classList.contains('done'))return;pwaMount()}
-function pwaOpen(){if(pwaStandalone())return;const el=$('pw00');if(!el||!el.hidden)return;
-  if(!PWA.home)PWA.home=el.parentNode;document.body.appendChild(el);el.classList.add('pw-ov');el.style.left=el.style.top=el.style.width=el.style.height='';el.style.visibility='';
-  let bg=$('pw00-bg');if(!bg){bg=document.createElement('div');bg.id='pw00-bg';bg.addEventListener('click',()=>pwaClose(-1));document.body.appendChild(bg)}
-  bg.hidden=false;requestAnimationFrame(()=>bg.classList.add('on'));
-  pwaFill();el.hidden=false;el.classList.add('ck00-in');PWA.open=true;PWA.ov=true;document.body.classList.add('locked')}
+/* ===== Instalar la app · pop-up (2-1-2027, pedido de David: sin volver a la baraja) =====
+   Lo abren [data-pwaopen] y #instalar. Los pasos salen del navegador que se usa (ayuda oficial de Apple, Google, Mozilla y Microsoft, dic 2026).
+   Los nombres de los botones van en el idioma del aparato, que es como la persona los ve. En Chrome de iPad e iPhone en español latino el paso 2 no cita el nombre:
+   Apple dice «Agregar a Inicio» y Google «Agregar a la pantalla principal». La invitación de la baraja (#pw00) sigue igual. */
+const PWI={el:null,lock:false,de:null};
+function pwiCaso(){const u=pwaUA,v=r=>+((u.match(r)||[])[1]||0),es=L2(1,0),lg=(navigator.language||'').toLowerCase();
+  const d=lg.startsWith('en')?2:lg.startsWith('es')?(lg==='es-es'||lg==='es'?1:0):es?0:2,N=(...a)=>'«'+a[d]+'»',Q=s=>es?s:s.replace(/«/g,'“').replace(/»/g,'”');
+  const P=(t,s,g)=>[Q(t),s?Q(s):'',g],ini=N('Agregar a Inicio','Añadir a pantalla de inicio','Add to Home Screen'),add=N('Agregar','Añadir','Add'),li=ini.slice(1,-1);
+  const copia=(nav,l)=>({k:'copia',l:l||L2('Este navegador no instala apps web. Ábrela en '+nav+'.','This browser can’t install web apps. Open it in '+nav+'.'),p:[P(L2('Copia el enlace','Copy the link'),'megatrends.cards',['enlace']),P(L2('Ábrelo en '+nav,'Open it in '+nav),L2('Pégalo en la barra de direcciones','Paste it in the address bar'),['barra',0,'nada']),P(L2('Toca «Instalar la app»','Tap “Install the app”'),L2('Está en el menú','It’s in the menu'),['boton'])]});
+  if(PWA.ev)return {k:'inst',p:[]};
+  if(pwaIOS){const ipad=IPAD,cr=/CriOS/.test(u),otro=/FxiOS|EdgiOS|OPiOS|OPT\/|DuckDuckGo|YaBrowser/.test(u),ver=v(/Version\/(\d+)/);
+    if(pwaInApp||!/Safari\//.test(u))return copia('Safari',L2('Estás dentro de otra app. Ábrela en Safari para instalarla.','You’re inside another app. Open it in Safari to install it.'));
+    const web=cr||otro||ver>=26?L2(`Deja activado ${N('Abrir como app web','Abrir como app web','Open as Web App')}`,`Keep ${N('Abrir como app web','Abrir como app web','Open as Web App')} on`):L2('Arriba, a la derecha','At the top right');
+    const baja=L2('Baja por la lista hasta encontrarlo','Scroll down the list to find it'),mas=L2(`Si no aparece, toca ${N('Ver más','Ver más','View More')}`,`If it’s not there, tap ${N('Ver más','Ver más','View More')}`);
+    const uno=otro?P(L2('Abre Compartir','Open Share'),L2('En el menú de tu navegador','In your browser’s menu'),['barra',0,'comp'])
+      :cr?P(L2('Toca Compartir','Tap Share'),L2('A la derecha de la dirección','To the right of the address'),['barra',0,ipad?'compp':'comp'])
+      :ipad?P(L2('Toca Compartir','Tap Share'),L2('Arriba, a la derecha','At the top right'),['barra',0,'comps'])
+      :ver>=27?P(L2('Abre el menú de página y toca Compartir','Open the page menu and tap Share'),L2('A la izquierda de la dirección','To the left of the address'),['barra',1,'pag'])
+      :ver>=26?P(L2('Toca Compartir','Tap Share'),L2('Si no lo ves, está en «•••»','If you don’t see it, it’s in “•••”'),['barra',1,'comp'])
+      :P(L2('Toca Compartir','Tap Share'),L2('En la barra del navegador','In the browser bar'),['barra',1,'comp']);
+    return {k:'ok',p:[uno,P(cr&&!d?L2('Elige agregarla a Inicio','Choose “Agregar a…”'):L2(`Elige ${ini}`,`Choose ${ini}`),otro?L2('Si no aparece, ábrela en Safari','If it’s not there, open it in Safari'):ipad||cr?mas:baja,['fila',cr&&!d?'Agregar a…':li,'mas']),P(L2(`Toca ${add}`,`Tap ${add}`),web,['casa'])]}}
+  const ya=L2('Queda junto a tus otras apps','It sits with your other apps');
+  if(/Android/.test(u)){const ff=/Firefox\//.test(u),ins=N('Instalar','Instalar','Install');
+    if(pwaInApp||/; wv\)/.test(u))return copia('Chrome',L2('Estás dentro de otra app. Ábrela en Chrome para instalarla.','You’re inside another app. Open it in Chrome to install it.'));
+    const cr=/Chrome\//.test(u)&&!/SamsungBrowser|EdgA|OPR\//.test(u);
+    return {k:'ok',p:[P(L2('Abre el menú del navegador','Open the browser menu'),cr||ff?L2('Los tres puntos, junto a la dirección','The three dots, next to the address'):'',['barra',0,'pts']),P(L2(`Elige ${ins}`,`Choose ${ins}`),cr?L2(`Dentro de ${N('Instalar y crear acceso directo','Instalar y crear acceso directo','Install and create shortcut')}`,`Under ${N('Instalar y crear acceso directo','Instalar y crear acceso directo','Install and create shortcut')}`):ff?'':L2('O «Agregar a la pantalla de inicio»','Or “Add to Home screen”'),['fila',ins.slice(1,-1),'baja']),P(L2('Confirma en el aviso','Confirm the prompt'),ya,['casa'])]}}
+  const mac=/Macintosh/.test(u),win=/Windows/.test(u),ff=v(/Firefox\/(\d+)/),dock=N('Agregar al Dock','Añadir al Dock','Add to Dock');
+  if(ff)return win&&ff>=143?{k:'ok',p:[P(L2('Haz clic en el botón de apps web','Click the web apps button'),L2('En la barra de direcciones','In the address bar'),['barra',0,'app']),P(L2('Ábrela desde la barra de tareas','Open it from the taskbar'),L2('Firefox la deja ahí','Firefox puts it there'),['casa','dock'])]}:copia(mac?L2('Safari o Chrome','Safari or Chrome'):'Chrome');
+  if(mac&&/Version\/\d+.*Safari/.test(u)&&!/Chrome|Edg/.test(u)){if(v(/Version\/(\d+)/)<17)return copia('Chrome');
+    return {k:'ok',p:[P(L2(`Abre ${N('Archivo','Archivo','File')}`,`Open ${N('Archivo','Archivo','File')}`),L2('En la barra de menús, arriba','In the menu bar, at the top'),['menu',N('Archivo','Archivo','File').slice(1,-1)]),P(L2(`Elige ${dock}`,`Choose ${dock}`),L2('También está en Compartir','It’s also under Share'),['fila',dock.slice(1,-1),'']),P(L2(`Haz clic en ${add}`,`Click ${add}`),ya,['casa','dock'])]}}
+  const ed=/Edg\//.test(u),it=ed?N('Instala este sitio como una aplicación','Instala este sitio como una aplicación','Install this site as an app'):N('Instalar página como app…','Instalar página como aplicación…','Install page as app…');
+  return {k:'ok',p:[P(L2('Abre el menú del navegador','Open the browser menu'),L2('Los tres puntos, arriba a la derecha','The three dots, at the top right'),['barra',0,'pts']),P(L2(`Elige ${it}`,`Choose ${it}`),ed?L2(`En ${N('Más herramientas','Más herramientas','More tools')}, ${N('Aplicaciones','Aplicaciones','Apps')}`,`Under ${N('Más herramientas','Más herramientas','More tools')}, ${N('Aplicaciones','Aplicaciones','Apps')}`):L2(`En ${N('Transmitir, guardar y compartir','Enviar, guardar y compartir','Cast, save, and share')}`,`Under ${N('Transmitir, guardar y compartir','Enviar, guardar y compartir','Cast, save, and share')}`),['fila',it.slice(1,-1),'baja']),P(L2('Confirma en el aviso','Confirm the prompt'),ya,['casa','dock'])]}}
+const PWI_G={comp:'<path d="M0 2.5V-8.5M-3.8 -5L0 -8.8 3.8 -5"/><path d="M-3 -2.5H-5.5V8H5.5V-2.5H3"/>',mas:'<rect x="-7.5" y="-7.5" width="15" height="15" rx="3.5"/><path d="M0 -3.6V3.6M-3.6 0H3.6"/>',baja:'<rect x="-5.5" y="-8" width="11" height="16" rx="2.6"/><path d="M0 -4V3.4M-2.9 .8L0 3.7 2.9 .8"/>',pag:'<path d="M-6.5 -5H6.5M-6.5 0H6.5M-6.5 5H2"/>',app:'<rect x="-7" y="-7" width="14" height="14" rx="3"/><path d="M0 -3.4V2.8M-2.6 .3L0 2.9 2.6 .3"/>',enlace:'<path d="M-2 2A4 4 0 0 0 3.6 2L6.4 -.8A4 4 0 0 0 .8 -6.4L0 -5.6M2 -2A4 4 0 0 0 -3.6 -2L-6.4 .8A4 4 0 0 0 -.8 6.4L0 5.6"/>',pts:'<path d="M0 -5.5V-5.4M0 0V.1M0 5.5V5.6" stroke-width="3"/>'};
+const pwiG=(k,x,y,c,s=1)=>`<g transform="translate(${x} ${y}) scale(${s})" fill="none" stroke="${c}" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">${PWI_G[k]||''}</g>`;
+/* dibujo de cada paso: lo que la persona va a ver, con lo que hay que tocar en negro */
+function pwiDib([t,a,b]){const K='rgb(14,15,20)',G='rgb(226,226,228)',M='rgb(140,142,148)',R=(x,y,w,h,r,f)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${f}"/>`,T=(x,y,s,f,z=13,an='start')=>`<text x="${x}" y="${y}" font-family="MA Card,sans-serif" font-size="${z}" letter-spacing="-.1" fill="${f}" text-anchor="${an}">${s}</text>`,C=(x,y,k)=>`<circle cx="${x}" cy="${y}" r="21" fill="${K}"/>`+pwiG(k,x,y,'white',1.15);let o='',vb=236;
+  if(t==='barra'){const y=a?104:66,izq=b==='pag',k={compp:'comp',comps:'comp',comp:'comp',pag:'pag',pts:'pts',app:'app'}[b];
+    o+=a?R(34,-130,212,272,22,'white')+[18,34,50].map((q,i)=>R(56,q,[150,168,104][i],7,3.5,G)).join(''):R(b==='compp'||b==='comps'?-130:34,34,b==='compp'||b==='comps'?380:212,300,22,'white')+[112,128,144].map((q,i)=>R(b==='compp'||b==='comps'?18:56,q,[150,168,104][i],7,3.5,G)).join('');
+    if(b==='compp'||b==='comps')o+=R(-60,y-15,199,30,15,'rgb(240,240,241)')+T(128,y+4.5,'megatrends.cards',K,12,'end')+C(168,y,'comp')+(b==='compp'?`<rect x="199" y="${y-7}" width="14" height="14" rx="4" fill="none" stroke="${M}" stroke-width="1.4"/>`+[226,231.5,237].map(x=>`<circle cx="${x}" cy="${y}" r="1.5" fill="${M}"/>`).join(''):`<path d="M199 ${y}h12M205 ${y-6}v12" stroke="${M}" stroke-width="1.5" stroke-linecap="round"/><rect x="223" y="${y-4}" width="10" height="10" rx="2.5" fill="none" stroke="${M}" stroke-width="1.4"/><path d="M226.500 ${y-7.500}h8a2 2 0 0 1 2 2v8" fill="none" stroke="${M}" stroke-width="1.4" stroke-linecap="round"/>`);
+    else if(b==='nada')o+=R(46,y-16,188,32,16,K)+T(140,y+4.5,'megatrends.cards','white',13,'middle');
+    else o+=R(izq?92:46,y-16,izq?142:138,32,16,'rgb(240,240,241)')+T(izq?163:115,y+4.5,'megatrends.cards',K,13,'middle')+C(izq?66:211,y,k)}
+  else if(t==='fila'){const z=a.length>20?11.5:13,w=Math.max(176,a.length*z*.49+60),x=140-w/2;vb=Math.max(236,w+48);o+=R(x-10,24,w+20,290,22,'white')+R(x+12,42,90,7,3.5,G)+R(x+w-26,38,14,14,4,G)+R(x,64,w,42,13,K)+T(x+14,85+z*.35,a,'white',z)+pwiG(b,x+w-21,85,'white',1)+R(x+12,124,116,7,3.5,G)+R(x+w-26,120,14,14,4,G)+R(x+12,152,76,7,3.5,G)+R(x+w-26,148,14,14,4,G)}
+  else if(t==='casa'){const ic=(x,y,s)=>`<image href="icons/icon-192.png" x="${x}" y="${y}" width="${s}" height="${s}" clip-path="inset(0 round ${s*.24}px)"/>`;
+    if(a==='dock')o+=R(-20,-20,320,190,0,'rgb(242,242,242)')+R(44,78,192,64,20,'white')+[56,184].map(x=>R(x,90,40,40,10,G)).join('')+ic(112,82,56);
+    else o+=R(56,-130,168,420,26,'white')+[-44,10,136,190].map(y=>[74,123,172].map(x=>R(x,y,34,34,9,G)).join('')).join('')+R(74,64,34,34,9,G)+ic(118,57,44)+R(172,64,34,34,9,G)+T(140,118,'Megatrends',K,11.5,'middle')}
+  else if(t==='menu')o+=R(-60,-130,400,172,0,'white')+T(36,27,'Safari',M,14)+R(80,8,a.length*8+22,28,8,K)+T(91,27,a,'white',14)+R(a.length*8+116,18,44,7,3.5,G)+R(a.length*8+172,18,36,7,3.5,G)+R(80,48,150,200,14,'white')+[66,84,102,120].map((q,i)=>R(96,q,[90,70,104,60][i],7,3.5,G)).join('');
+  else if(t==='enlace')o+=R(40,54,200,48,24,'white')+T(64,82.500,'megatrends.cards',K,13.5)+C(214,78,'enlace');
+  else if(t==='boton')o+=R(70,34,150,88,22,K)+pwiG('baja',94,58,'white',1.1)+T(86,106,L2('Instalar la app','Install the app'),'white',14.5);
+  return `<svg viewBox="${140-vb/2} 8 ${vb} 140" aria-hidden="true">${o}</svg>`}
+function pwiPinta(){const c=pwiCaso(),el=PWI.el;PWI.k=c.k;
+  const ld=c.l||L2('Se abre como una app, sin tienda y sin cuenta.','It opens like an app, no store, no account.');
+  el.lang=LANG;el.innerHTML=`<div class="pwi-v" data-pwix></div><div class="pwi-c${c.p.length?'':' uno'}" style="--n:${c.p.length||1}"><button type="button" class="pwi-x" data-pwix aria-label="${L2('Cerrar','Close')}">${MH_X}</button><div class="pwi-s"><div class="pwi-h"><img src="icons/icon-192.png" alt="" width="52" height="52"><div><h2 id="pwi-h" tabindex="-1" autofocus>${L2('Instala la app','Install the app')}</h2><p id="pwi-p">${ld}</p></div></div>
+    <ol>${c.p.length?c.p.map(([t,s,g],i)=>`<li><i>${pwiDib(g)}</i><span><em aria-hidden="true">0${i+1}</em><b>${t}</b>${s?`<small>${s}</small>`:''}</span></li>`).join(''):`<li><i>${pwiDib(['casa',/Android/.test(pwaUA)?'':'dock'])}</i></li>`}</ol></div>
+    <div class="pwi-f"><button type="button" class="pwi-ok" data-pwiok>${c.k==='inst'?L2('Instalar','Install'):c.k==='copia'?L2('Copiar el enlace','Copy the link'):L2('Entendido','Got it')}</button></div></div>`}
+function pwiAbre(){if(pwaStandalone()||PWI.el&&PWI.el.open)return;let el=PWI.el;
+  if(!el){el=PWI.el=document.createElement('dialog');el.id='pwi';el.setAttribute('aria-labelledby','pwi-h');el.setAttribute('aria-describedby','pwi-p');document.body.appendChild(el);
+    ['wheel','touchmove'].forEach(k=>el.addEventListener(k,e=>{const s=e.target.closest('.pwi-s');if(!s||s.scrollHeight<=s.clientHeight)e.preventDefault()},{passive:false}));
+    el.addEventListener('cancel',e=>{e.preventDefault();pwiCierra()});
+    el.addEventListener('click',async e=>{const t=e.target;if(t.closest('[data-pwix]')){pwiCierra();return}if(!t.closest('[data-pwiok]'))return;
+      if(PWI.k==='inst'&&PWA.ev){const ev=PWA.ev;PWA.ev=null;ev.prompt();let r={};try{r=await ev.userChoice}catch(_){}pwaSet(r&&r.outcome==='accepted'?'i':'1');pwiCierra();return}
+      if(PWI.k==='copia'){const b=t.closest('[data-pwiok]'),u='https://megatrends.cards/';try{await navigator.clipboard.writeText(u);b.textContent=L2('Enlace copiado','Link copied')}catch(_){b.textContent='megatrends.cards'}return}
+      pwaSet('1');pwiCierra()})}
+  PWI.de=document.activeElement;PWI.lock=!document.body.classList.contains('locked');document.body.classList.add('locked');el.classList.remove('sale');pwiPinta();
+  if(el.showModal)el.showModal();else el.setAttribute('open','')}
+function pwiCierra(){const el=PWI.el;if(!el||!el.open||el.classList.contains('sale'))return;el.classList.add('sale');setTimeout(()=>{el.classList.remove('sale');if(el.close)el.close();else el.removeAttribute('open');if(PWI.lock)document.body.classList.remove('locked');
+  const f=PWI.de&&PWI.de.isConnected?PWI.de:document.querySelector('#menu.open .mnu-ins,#menu.open .mnu-x');if(f)f.focus({preventScroll:true})},170)}
+/* Escape cierra solo el pop-up: el menú, la ficha o el player que haya debajo no se enteran */
+addEventListener('keydown',e=>{if(e.key==='Escape'&&PWI.el&&PWI.el.open){e.preventDefault();e.stopImmediatePropagation();pwiCierra()}},true);
 document.addEventListener('click',e=>{const t=e.target;
-  if(t.closest&&t.closest('[data-pwaopen]')){e.preventDefault();const m=$('menu');if(m&&m.classList.contains('open')){m.classList.remove('open');document.body.classList.remove('locked');$('burger').setAttribute('aria-expanded',false)}setTimeout(pwaOpen,250);return}
+  if(t.closest&&t.closest('[data-pwaopen]')){e.preventDefault();pwiAbre();return}
   const el=$('pw00');if(!el||el.hidden)return;
   if(t.closest('#pw00 .ck00-ok')){if(PWA.ev){const ev=PWA.ev;PWA.ev=null;ev.prompt();(ev.userChoice||Promise.resolve({})).then(r=>{pwaSet(r&&r.outcome==='accepted'?'i':'1');pwaClose(-1)})}else{pwaSet('1');pwaClose(-1)}return}
   if(t.closest('#pw00 .pw00-no')){pwaSet('1');pwaClose(-1)}});
@@ -8230,8 +8331,8 @@ document.addEventListener('click',e=>{const t=e.target;
   document.addEventListener('pointermove',e=>{if(x0===null)return;dx=e.clientX-x0;el().style.transform='translateX('+dx+'px) rotate('+(dx/20)+'deg)'});
   const up=()=>{if(x0===null)return;x0=null;const p=el();p.style.transition='';if(Math.abs(dx)>90){pwaSet('1');pwaClose(dx<0?-1:1)}else p.style.transform=''};
   document.addEventListener('pointerup',up);document.addEventListener('pointercancel',up)})();
-addEventListener('hashchange',()=>{if(location.hash==='#instalar'||location.hash==='#install'){history.replaceState(null,'',location.pathname+location.search+'#inicio');route();setTimeout(pwaOpen,300);return}setTimeout(pwaAuto,700)});
-if(location.hash==='#instalar'||location.hash==='#install'){setTimeout(()=>{history.replaceState(null,'',location.pathname+location.search+'#inicio');try{route()}catch(e){}setTimeout(pwaOpen,300)},1500)}
+addEventListener('hashchange',()=>{if(location.hash==='#instalar'||location.hash==='#install'){history.replaceState(null,'',location.pathname+location.search+'#inicio');route();setTimeout(pwiAbre,300);return}setTimeout(pwaAuto,700)});
+if(location.hash==='#instalar'||location.hash==='#install'){setTimeout(()=>{history.replaceState(null,'',location.pathname+location.search+'#inicio');try{route()}catch(e){}setTimeout(pwiAbre,300)},1500)}
 setTimeout(pwaAuto,2500);{const I=$('intro');if(I)new MutationObserver(()=>{if(I.classList.contains('done'))setTimeout(pwaAuto,900)}).observe(I,{attributes:true,attributeFilter:['class']})}
 document.addEventListener('click',e=>{const o=e.target.closest('[data-fto]');if(o){try{localStorage.setItem('mtc-ft',o.dataset.fto)}catch{}document.documentElement.dataset.ft=o.dataset.fto;document.querySelectorAll('[data-fto]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.fto===o.dataset.fto));return}});
 document.addEventListener('click',e=>{const h=e.target.closest('.acc-h');if(h){const s=h.closest('.acc');s.classList.contains('open')?accClose(s):accOpen(s);return}
