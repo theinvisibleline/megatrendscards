@@ -7,6 +7,11 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ---
 
+## 02-01-2027 · Desigualdad, los cables completos
+
+- `design` MT23 Desigualdad: la foto se completó, con ayuda de IA, para que todos los cables entren en un hueco del fondo a cada lado. Ya no se cortan ni se desvanecen en la ficha, las tarjetas, el reproductor ni la imagen para compartir.
+- `design` MT23: en el celular la foto va casi a todo el ancho en todos los pasos; el texto de «La imagen» baja un poco de tamaño para dejarle sitio.
+
 ## 02-01-2027 · los cables de Desigualdad
 
 - `fix` MT23 Desigualdad: en el celular y en pantallas de menos de 1000 px de ancho, los cables de la foto se desvanecen en el borde en vez de cortarse en línea recta.

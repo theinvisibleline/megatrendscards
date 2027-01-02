@@ -66,12 +66,11 @@ MTC.escena = (function () {
   }
   function pal(mt, t) { var g = M.guion(mt), k = -1; while (k < g.t.length - 1 && g.t[k + 1] <= t + .04) k++; var f = 0; while (f < g.fr.length - 1 && g.fr[f][1] < k) f++; return { g: g, k: k, f: f, z: g.fr[f] }; }
   function fondo(s, P) { return P.lista ? '#F2F2F2' : P.hoja && P.lado || s.pan !== 'player' ? '#FFFFFF' : P.modo === 'texto' ? MTC_LUZ.plano(s.paso ? s.pasoN : s.mt) : P.modo === 'palabras' ? '#F2F2F2' : '#FFFFFF'; }
-  /* la foto entera, lo más grande que cabe. Desigualdad va de borde a borde, porque sus cables salen de la imagen;
-     si el alto no alcanza, va centrada y sus dos lados se funden, como en su ficha */
+  /* la foto entera, lo más grande que cabe */
   function cuadro(mt, P) {
-    var f = P.foto, y0 = P.ac ? 42 : 64, y1 = f.h - P.sub - (P.ac ? 8 : 14), lat = P.ac ? 16 : f.w < 620 ? 28 : 56, q, fu = false;
-    if (mt === 23) { y0 = P.ac ? 8 : 20; var k = (y1 - y0) / .774; fu = k < f.w * .96; if (!fu) k = f.w; q = { s: k, x: (f.w - k) / 2, y: (y0 + y1 - k) / 2 }; } else q = M.r3.encuadre(mt, f.w - 2 * lat, y1 - y0, f.w / 2, (y0 + y1) / 2);
-    return { t: 'translate(' + Math.round(q.x) + 'px,' + Math.round(q.y) + 'px) scale(' + (q.s / 640).toFixed(4) + ')', m: fu ? 'linear-gradient(90deg,transparent 0,#000 18%,#000 82%,transparent 100%)' : mt === 6 && f.w < 620 ? 'linear-gradient(180deg,transparent 0,#000 ' + Math.round(640 * 50 / q.s) + 'px)' : '' };
+    var f = P.foto, y0 = P.ac ? 42 : 64, y1 = f.h - P.sub - (P.ac ? 8 : 14), lat = P.ac ? 16 : f.w < 620 ? 28 : 56, q;
+    q = M.r3.encuadre(mt, f.w - 2 * lat, y1 - y0, f.w / 2, (y0 + y1) / 2);
+    return { t: 'translate(' + Math.round(q.x) + 'px,' + Math.round(q.y) + 'px) scale(' + (q.s / 640).toFixed(4) + ')', m: mt === 6 && f.w < 620 ? 'linear-gradient(180deg,transparent 0,#000 ' + Math.round(640 * 50 / q.s) + 'px)' : '' };
   }
   function coloca(el, mt, P) { var q = cuadro(mt, P); el.style.transform = q.t; el.style.webkitMaskImage = el.style.maskImage = q.m; }
   function pinta(a) {

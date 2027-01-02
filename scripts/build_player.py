@@ -29,5 +29,5 @@ for l in ('es', 'en'):
     d = json.load(open(P + f'datos_{l}.json', encoding='utf8'))
     open(S + f'mp-{l}.js', 'w', encoding='utf8').write(
         'window.MTC_DATOS=' + json.dumps(d, ensure_ascii=False, separators=(',', ':')) +
-        ';(function(D){for(var n in D.tt){var a=D.tt[n],x=0;D.tt[n]=a.map(function(v){x+=v;return x/100})}D.img=Array.from({length:30},function(_,i){return"mp/c"+("0"+(i+1)).slice(-2)+".jpg"});window.MP_IMG={};window.MP_RUTA=function(h){return h}})(MTC_DATOS);\n')
+        ';(function(D){for(var n in D.tt){var a=D.tt[n],x=0;D.tt[n]=a.map(function(v){x+=v;return x/100})}D.img=Array.from({length:30},function(_,i){return"mp/c"+("0"+(i+1)).slice(-2)+".jpg"+(i==22?"?v=2":"")});window.MP_IMG={};window.MP_RUTA=function(h){return h}})(MTC_DATOS);\n')
 print({f: os.path.getsize(S + f) for f in sorted(os.listdir(S)) if not f.endswith('jpg')})

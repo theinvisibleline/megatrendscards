@@ -120,10 +120,9 @@ def recorte(x):
     x0, y0, x1, y1 = ImageChops.difference(im, Image.new('RGB', im.size, 'white')).convert('L').point(lambda v: 255 if v > 28 else 0).getbbox()
     if x['id'] == 'MT27': y0, y1 = 120, 1250     # el tubo sigue hasta abajo: se corta en la bolsa
     lado = int(max(x1 - x0, y1 - y0) * 1.12)
-    if x['id'] == 'MT23': lado = W               # los cables tocan el borde derecho
+    if x['id'] == 'MT23': lado = int(lado * 1.12)   # los dos huecos se ven enteros también en la imagen para compartir
     cx, cy = (x0 + x1) // 2, (y0 + y1) // 2
     a, b = cx - lado // 2, 0 if x['id'] == 'MT06' else cy - lado // 2
-    if x['id'] == 'MT23': a = 0
     f = Image.new('RGB', (lado, lado), 'white'); f.paste(im, (-a, -b))   # fondo blanco si el objeto es más alto que ancho
     return f.resize((900, 900), Image.LANCZOS)
 def main(imagenes=True):
