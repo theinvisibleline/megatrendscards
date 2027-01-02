@@ -7,6 +7,11 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ---
 
+## 01-01-2027 (noche) · la tarjeta de Inicio conserva su proporción en ventanas bajas
+
+- `design` En Inicio, en ventanas de menos de 820 px de alto, la tarjeta se reduce entera, con foto y letra a la vez, y conserva siempre la misma proporción. En el celular vertical no cambia.
+- `design` En la portada de la ficha, en computador, la cifra arranca alineada con el título y el texto, y el botón de las tarjetas queda abajo a la derecha, fuera de la foto.
+
 ## 01-01-2027 (noche) · los textos ya no caen sobre las fotos en pantallas pequeñas
 
 - `design` En la ficha, por debajo de 1000 px, la foto de «La imagen» se ve siempre entera bajo el título. Si falta alto, el texto baja hasta 12,5 px. En celulares pequeños, el título no pisa la etiqueta del clúster y la frase deja sitio al icono de las tarjetas.

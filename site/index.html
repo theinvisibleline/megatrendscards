@@ -3820,8 +3820,13 @@ html body #m-light#m-light#m-light{display:none!important}
 /* la cifra crece con la ventana, pero la caja no pasa de 1180: tope para que quepa con su unidad */
 #f-cover.xcov .fk .fk-n{font-size:clamp(88px,8vw,104px);flex-wrap:wrap;row-gap:0}
 #f-cover.xcov .fk .fk-m,#f-cover.xcov .fk[data-v] .fk-m{position:sticky;top:0;height:100vh;height:100svh}
-#f-cover.xcov .fk .fk-all{position:sticky!important;top:50vh!important;right:auto!important;grid-column:2;grid-row:1;justify-self:end;margin-top:50vh}
+#f-cover.xcov .fk .fk-all{position:sticky!important;top:calc(100svh - 64px)!important;right:auto!important;transform:none!important;grid-column:2;grid-row:1;justify-self:end;margin-top:calc(100svh - 64px)}/* abajo a la derecha, fuera de la foto */
+#f-cover.xcov .fk .fk-n{margin-left:-.04em}#f-cover.xcov .fk .fk-n[data-d1="1"]{margin-left:-.095em}/* la cifra arranca donde el título y el texto */
 }
+
+/* Inicio en ventanas bajas: --q va de 0 (820 px de alto o más) a 1 (560). La tarjeta gana alto y se reduce entera, a escala, desde d3Lay (1-1-2027) */
+#hv-A.d3.home-d3.bajo[data-mode=pila] .stg{top:calc(46px - 28px*var(--q,0))!important;bottom:calc(124px - 24px*var(--q,0))!important}
+#hv-A.d3.home-d3.bajo[data-mode=pila] .c3k{opacity:calc(1 - 2*var(--q,0)*min(1,var(--dk,0)*9));transition:opacity .25s}/* en la pila apretada, las de detrás no asoman media etiqueta */
 
 /* Video en Acerca (21-12-2026) */
 .ab-vid{margin:8px 0 0;display:grid;gap:10px}
@@ -7332,7 +7337,7 @@ function renderDeck(m,st){const el=$('f-cover'),c=COL[m.cl],o=mom(m),l=m.layer&&
   $('v-ficha').classList.add('v-hascov','v-deck');el.hidden=false;el.className='xcov fkdeck';el.style.setProperty('--c',c);el.style.setProperty('--fx',fx);el.style.setProperty('--img','none');
   const S=[];
   S.push(`<div class="fk-s"><div class="fk-cm"><i></i>${m.id} · ${esc(CLN[m.cl])}</div><p class="fk-ct">${esc(m.n)}</p><p class="fk-d">${esc(m.def)}</p></div>`);
-  S.push(`<div class="fk-s mid fk-ind">${val?`<p class="fk-n">${val}<small>${esc(unit||'')}</small></p><div class="fk-dl"><b>${dl.trim()}</b><span>· ${GEOL(o)} ${yr}</span></div>`:`<p class="fk-lead">${esc(lab||m.ind)}</p>`}
+  S.push(`<div class="fk-s mid fk-ind">${val?`<p class="fk-n" data-d1="${String(val).charAt(0)}">${val}<small>${esc(unit||'')}</small></p><div class="fk-dl"><b>${dl.trim()}</b><span>· ${GEOL(o)} ${yr}</span></div>`:`<p class="fk-lead">${esc(lab||m.ind)}</p>`}
    ${T4?`<div class="fk-k">${L2('Qué mide','What it measures')}</div><p class="fk-p">${esc(T4[2])}</p><div class="fk-k">${L2('Cómo leerlo','How to read it')}</div><p class="fk-p">${esc(T4[3])}</p>`:''}
    <p class="fk-sr">${esc(T(src||m.src))} · <a href="#f-sources" data-jump="f-sources">${L2('Fuentes y límites','Sources and limits')} ↓</a></p></div>`);
   S.push(`<div class="fk-s fk-ctx">${T4?`<p class="fk-lead">${esc(T4[0])}</p><p class="fk-p">${esc(T4[1])}</p>`:`<p class="fk-lead">${esc(m.def)}</p>`}</div>`);
@@ -7376,12 +7381,12 @@ function d3Wake(el){if(!el.offsetParent&&getComputedStyle(el).position!=='fixed'
 const c3Tab=(c,on)=>{if(c._tb===on)return;c._tb=on;c.querySelectorAll('.c3l,.c3s').forEach(x=>{x.tabIndex=on?0:-1})};
 function d3Lay(el,f=0){const st=el.querySelector('.stg');if(!st)return;d3Wake(el);
   if(el.dataset.mode!=='pila'){st.querySelectorAll('.c3').forEach(c=>{c.style.transform='';c.style.zIndex='';c.style.opacity='';c3Tab(c,true)});return}
-  const W=st.clientWidth,H=st.clientHeight,hm=el.classList.contains('home-d3'),cw=hm?Math.min(W-48,(H-72)*.58,540):Math.min(W*.86,(H-90)*9/16,400),ch=hm?Math.min(H-72,cw*1.72):cw*16/9,top=Math.max(hm?66:70,H-ch-2),cx=W/2;el.style.setProperty('--ch',ch+'px');
+  const hm=el.classList.contains('home-d3'),lim=x=>Math.max(0,Math.min(1,x)),wd=hm?lim((innerWidth-560)/100):0,q=lim((820-el.clientHeight)/260)*wd;/* q: 0 desde 820 px de alto y en celular vertical; 1 a 560 px de alto */if(hm){el.style.setProperty('--q',q.toFixed(3));el.classList.toggle('bajo',q>0)}const W=st.clientWidth,H=st.clientHeight,ps=72-40*q,rw=hm?Math.min(W-48,(H-ps)*.58,540):Math.min(W*.86,(H-90)*9/16,400),cw=q>0?Math.max(rw,rw+(335-rw)*wd):rw,ch=hm?Math.min((H-ps)*cw/rw,cw*1.72):cw*16/9,kz=rw/cw,top=Math.max(hm?66-40*q:70,H-ch*kz-2),cx=W/2;/* la tarjeta se compone a 335 px de ancho y kz la reduce entera: misma proporción y misma composición */el.style.setProperty('--ch',ch+'px');
   el.style.setProperty('--cw',cw+'px');el.style.setProperty('--top',top+'px');const I=el._d3.i+f;
   st.querySelectorAll('.c3').forEach(c=>{const d=+c.dataset.i-I;let t,o=1,dk=0;
-    if(d<-.02){const u=Math.min(1,-d);t=`translate3d(${cx-cw/2-u*W*1.35}px,${u*24}px,0) rotate(${-u*7}deg)`;o=u<.55?1:Math.max(0,1-(u-.55)*2.4)}
-    else{const P=hm?34:46,Q=hm?.82:.78;let y=0;for(let k=1;k<=Math.floor(d);k++)y+=P*Math.pow(Q,k-1);y+=(d-Math.floor(d))*P*Math.pow(Q,Math.floor(d));y=Math.min(top-4,y);
-      const sc=1-Math.min(.32,d*.055);t=`translate3d(${cx-cw/2}px,${-y}px,0) scale(${sc})`;o=d>(hm?3.2:14)?0:1;dk=Math.min(hm?.32:.75,d*(hm?.11:.13))}
+    if(d<-.02){const u=Math.min(1,-d);t=`translate3d(${cx-cw/2-u*W*1.35}px,${u*24}px,0) rotate(${-u*7}deg) scale(${kz})`;o=u<.55?1:Math.max(0,1-(u-.55)*2.4)}
+    else{const P=hm?34-23*q:46,Q=hm?.82:.78;let y=0;for(let k=1;k<=Math.floor(d);k++)y+=P*Math.pow(Q,k-1);y+=(d-Math.floor(d))*P*Math.pow(Q,Math.floor(d));y=Math.min(top-4,y);
+      const sc=kz*(1-Math.min(.32,d*.055));t=`translate3d(${cx-cw/2}px,${-y}px,0) scale(${sc})`;o=d>(hm?3.2:14)?0:1;dk=Math.min(hm?.32:.75,d*(hm?.11:.13))}
     c.style.transform=t;c.style.opacity=o;c.style.setProperty('--dk',dk);c.style.zIndex=1000-Math.round(d*10);c3Tab(c,Math.round(d)===0)});
   const n=el.querySelector('.hud .n'),tx=`${String(el._d3.i+1).padStart(2,'0')} / ${el._d3.n}`;if(n)n.textContent=tx;const hn=el.querySelector(':scope>.hsent .hs-n');if(hn)hn.textContent=tx;const fc=st.querySelectorAll('.c3')[el._d3.i];if(fc)el.style.setProperty('--glow',fc.style.getPropertyValue('--c')||(__TC("#FFFFFF")));if(el.id==='hv-A'&&el._lastI!==el._d3.i){el._lastI=el._d3.i;try{hfDescribe(el)}catch{}}}
 function d3List(el,open){const l=el.querySelector('.lst');if(!l)return;const on=open===undefined?l.hidden:open;l.hidden=!on;el.classList.toggle('lsto',on);el.querySelectorAll('.lsb').forEach(b=>b.setAttribute('aria-expanded',on));if(on){const cur=l.querySelector(`[data-d3j="${el._d3.i}"]`);l.querySelectorAll('[data-d3j]').forEach(x=>x.classList.toggle('on',x===cur));if(cur)cur.scrollIntoView({block:'center'})}}
@@ -8292,7 +8297,7 @@ const FKFIT={'img/p23':{maxW:1},'img/p12':{k:.84},'img/p05':{k:.88},'img/x07':{k
 function fkPlace(){const fk=document.querySelector('#f-cover .fk'),st=fk&&typeof fid!=='undefined'&&STILL[fid];if(!st)return;
   subjBox(st.f).then(b=>{const m=fk.querySelector('.fk-m'),hd=fk.querySelector('.fk-hd'),ss=[...fk.querySelectorAll('.fk-s')];if(!m||!hd||!ss.length||!fk.isConnected)return;
     const r=fk.getBoundingClientRect(),FO=Object.assign({py:.62,fill:.9,maxW:.8},FKFIT[st.f]||{});
-    if(matchMedia('(min-width:1000px)').matches){Object.assign(FO,{py:.5,fill:.92,maxW:.92});subjFit(m,b,m.clientHeight*.06,m.clientHeight*.94,FO);return}
+    if(matchMedia('(min-width:1000px)').matches){Object.assign(FO,{py:.5,fill:.92,maxW:.92});subjFit(m,b,m.clientHeight*.06,Math.min(m.clientHeight*.94,m.clientHeight-64),FO);return}
     /* primera y última lámina: la imagen llena el espacio entre el título y el texto. En las demás se queda sobre el texto de «La imagen» */
     /* pantallas bajas: el texto que no cabe bajo el título se reduce, no lo pisa */
     const h0=hd.getBoundingClientRect().bottom;ss.forEach((e,j)=>{if(!j)return;e.style.zoom='';const c=[...e.children].filter(x=>x.offsetParent);if(!c.length)return;const y=c[0].getBoundingClientRect().top-(e.classList.contains('on')?0:-8),z=c[c.length-1].getBoundingClientRect().bottom+(e.classList.contains('on')?0:8),h=z-y,L=z-h0-12;if(h>L&&L>60)e.style.zoom=Math.max(.72,L/h).toFixed(3)});
