@@ -7,6 +7,10 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ---
 
+## 02-01-2027 · crédito en inglés
+
+- `text` El crédito en inglés del footer, el menú y las fichas dice «Created by Albus Studio. Supported by the Dohrnii Family Foundation».
+
 ## 02-01-2027 · arreglos del repaso
 
 - `fix` El menú ya no tapa los créditos en Proyecto, y en Acerca el idioma no toca el borde de abajo.

@@ -15,9 +15,9 @@ def slug(t): return re.sub(r'[^a-z0-9]+', '-', unicodedata.normalize('NFD', t).e
 FIJAS = {('en', 'MT14'): 'virtualization-and-ubiquity', ('es', 'MT20'): 'el-hombre-y-el-espacio'}
 RUTA = {l: {x['id']: f"/{l}/{x['id'].lower()}-{FIJAS.get((l, x['id'])) or slug(x['d']['title'])}/" for x in D[l]} for l in D}
 TX = {
- 'es': dict(un='Creado por', ap='con el apoyo de ', open='Abrir la carta interactiva', pdf='Descargar en PDF', src='Fuentes', all='Las 30 megatendencias', otra='English', q='La pregunta', cl='Del mismo clúster', mt='Megatendencia', prev='Anterior', next='Siguiente',
+ 'es': dict(un='Creado por', ap=', con el apoyo de ', lic='CC BY 4.0', open='Abrir la carta interactiva', pdf='Descargar en PDF', src='Fuentes', all='Las 30 megatendencias', otra='English', q='La pregunta', cl='Del mismo clúster', mt='Megatendencia', prev='Anterior', next='Siguiente',
    roles=dict(data='Dato', measurement='Medición', debate='Debate', scenario='Escenario'), more='Ver todas las fuentes', priv='Privacidad', ix_t='Megatrends Cards: el mundo que viene, en 30 cartas', ix_d='30 megatendencias, del envejecimiento a la IA, con datos y fuentes. Y actividades para explorarlas en tu empresa, en la universidad o por tu cuenta.', ls_d='Lista de las 30 megatendencias, en seis clústeres: planeta, demografía, sociedad, tecnología, economía y política. Cada una con su definición, su pregunta y sus fuentes.', home='Ir a la baraja', ac='Acerca'),
- 'en': dict(un='Created by', ap='with the support of ', open='Open the interactive card', pdf='Download the PDF', src='Sources', all='The 30 megatrends', otra='Español', q='The question', cl='From the same cluster', mt='Megatrend', prev='Previous', next='Next',
+ 'en': dict(un='Created by', ap='. Supported by the ', lic='CC&nbsp;BY&nbsp;4.0', open='Open the interactive card', pdf='Download the PDF', src='Sources', all='The 30 megatrends', otra='Español', q='The question', cl='From the same cluster', mt='Megatrend', prev='Previous', next='Next',
    roles=dict(data='Data', measurement='Measurement', debate='Debate', scenario='Scenario'), more='See all sources', priv='Privacy', ix_t='Megatrends Cards: the world ahead, in 30 cards', ix_d='30 megatrends, from ageing to AI, with data and sources. Plus activities to explore them at your company, at university or on your own.', ls_d='A list of the 30 megatrends, in six clusters: planet, demography, society, technology, economy and politics. Each with its definition, its question and its sources.', home='Go to the deck', ac='About')}
 CSS = """@font-face{font-family:G;src:url(/fonts/Geist-Light.woff2) format("woff2");font-weight:300;font-display:swap}
 @font-face{font-family:G;src:url(/fonts/Geist-Regular.woff2) format("woff2");font-weight:400;font-display:swap}
@@ -58,7 +58,7 @@ def marco(l, titulo, desc, ruta, alt, img, cuerpo, ld, color='#0a0a0a', tipo='ar
 <main class="w">
 {cuerpo}
 </main>
-<footer><div class="w"><span>Megatrends Cards · {TX[l]['un']} <a href="https://albusstudio.com/" target="_blank" rel="noopener">Albus Studio</a>, {TX[l]['ap']}<a href="https://dff.foundation" target="_blank" rel="noopener">Dohrnii Family Foundation</a> · CC BY 4.0</span><a href="{acerca.RUTAS[l]}">{TX[l]['ac']}</a><a href="/{l}/">{TX[l]['all']}</a><a href="/#privacidad">{TX[l]['priv']}</a></div></footer>'''
+<footer><div class="w"><span>Megatrends Cards · {TX[l]['un']} <a href="https://albusstudio.com/" target="_blank" rel="noopener">Albus Studio</a>{TX[l]['ap']}<a href="https://dff.foundation" target="_blank" rel="noopener">Dohrnii Family Foundation</a> · {TX[l]['lic']}</span><a href="{acerca.RUTAS[l]}">{TX[l]['ac']}</a><a href="/{l}/">{TX[l]['all']}</a><a href="/#privacidad">{TX[l]['priv']}</a></div></footer>'''
     return f'''<!doctype html>
 <html lang="{l}"{tema}>
 <head>
