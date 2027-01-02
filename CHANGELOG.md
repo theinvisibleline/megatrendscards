@@ -7,6 +7,14 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ---
 
+## 02-01-2027 · una sola página Acerca, con dirección propia
+
+- «Acerca del proyecto» pasa a ser una página fija: /es/acerca/ y /en/about/. Se lee entera sin JavaScript. Seis capítulos: Qué es, Para qué sirve, Método y fuentes, Procedencia, Versión Atlas 1 y Más allá del dato.
+- Método, organizaciones, referentes, procedencia y las 30 referencias se mudan ahí desde «Métodos de investigación», que queda solo con la Investigación.
+- Nuevo: cómo usar las cartas en cinco pasos, la diferencia con las cartas de Sitra y cómo citar y reutilizar.
+- Los textos de Acerca viven en un solo sitio: paginas/acerca/es.html y en.html.
+- Los enlaces viejos (#about, #referencias, #metodos/referencias, #mas-alla, #evaluadores) llevan a su capítulo.
+
 ## 02-01-2027 · línea de avance del player al girar el celular
 
 - `fix` La línea de avance del player sigue la voz al girar el celular.

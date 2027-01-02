@@ -2,7 +2,7 @@
 
 Open data behind [Megatrends Cards](https://megatrends.cards): 30 megatrends in 6 clusters, with the text of every card, its indicator, the data series and the research that backs each figure. English and Spanish.
 
-**Site:** https://megatrends.cards · **Sources page:** https://megatrends.cards/fuentes/ (sources by cluster and megatrend) · **Changes:** [CHANGELOG.md](CHANGELOG.md)
+**Site:** https://megatrends.cards · **What it is:** https://megatrends.cards/en/about/ · **Sources page:** https://megatrends.cards/fuentes/ (sources by cluster and megatrend) · **Changes:** [CHANGELOG.md](CHANGELOG.md)
 
 *Datos abiertos de Megatrends Cards: 30 megatendencias en 6 clústeres, con el texto de cada carta, su indicador, las series de datos y la investigación que respalda cada cifra. En español e inglés. La página de fuentes cambia de idioma con el botón EN / ES.*
 
@@ -23,7 +23,7 @@ scripts/
 reports/                  results of the last download and DOI check
 docs/                     the sources page, published at /fuentes/
 site/                     the Megatrends Cards site, published at megatrends.cards
-paginas/                  builds one static page per megatrend and language (site/es, site/en)
+paginas/                  builds one static page per megatrend and language (site/es, site/en), and the About page (texts in paginas/acerca/)
 contador/                 the site's own usage counter (daily totals, no cookies or identifiers)
 entrada/                     the opening line of the home page: texts, generator and tests (writes site/entrada.js)
 CHANGELOG.md              every delivery to the public site

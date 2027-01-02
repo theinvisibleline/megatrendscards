@@ -299,7 +299,7 @@ def build_html(clusters, mts):
 <p class="meta" data-i18n="roles"></p>
 <nav class="cl">{nav}</nav>
 {"".join(secs)}
-<footer><p data-i18n="license"></p><p><a href="{REPO_URL}">{REPO_URL}</a></p></footer>
+<footer><p data-i18n="license"></p><p><a class="es" href="/es/acerca/">Acerca de Megatrends Cards</a><a class="en" href="/en/about/">About Megatrends Cards</a></p><p><a href="{REPO_URL}">{REPO_URL}</a></p></footer>
 </div><script>{JS % json.dumps(I18N, ensure_ascii=False)}</script></body></html>'''
 
 
