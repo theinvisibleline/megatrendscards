@@ -7,6 +7,13 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ---
 
+## 02-01-2027 · la suscripción del footer se guarda sola
+
+- `code` «Suscribirme», en el footer de toda la web y de Acerca, guarda el correo en la lista sin abrir la app de correo, y avisa si salió bien o no. El contador «suscribir» cuenta solo lo guardado.
+- `text` Al tocar el campo: «Te das de baja cuando quieras. Privacidad».
+- `text` Privacidad explica que los dos formularios guardan el correo del mismo modo.
+- `design` Al escribir, la raya del campo se engrosa en vez del recuadro negro. Sobre negro, los errores van en un rojizo más claro.
+
 ## 02-01-2027 · por qué es gratis, footer nuevo e idioma a la vista
 
 - `text` Acerca explica por qué es gratuito, con la idea de Foresight Commons y el apoyo de Dohrnii Family Foundation. Sale el párrafo que iba sobre el video.

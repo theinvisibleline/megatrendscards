@@ -35,7 +35,7 @@ def armazon(l, cuerpo):
     pie = idioma(enlaces(w['pie'], l))
     pie = re.sub(r'<button type="button" data-ck="1">(.*?)</button>', r'<a href="/#privacidad">\1</a>', pie)
     pie = pie.replace(' data-mtcp', '').replace(f'href="{B}/{l}/"', f'href="/{l}/"')
-    return f'{top}\n{menu}\n<main id="v-about" data-ab="a" data-mode=""><div class="wrap"><div id="ab-body">\n{cuerpo}</div></div>\n<footer class="wrap foot">{pie}</footer></main>\n<script type="application/json" id="hilos">{json.dumps(w["hilos"], ensure_ascii=False, separators=(",", ":"))}</script>\n<script src="/acerca.js?v=1"></script>'
+    return f'{top}\n{menu}\n<main id="v-about" data-ab="a" data-mode=""><div class="wrap"><div id="ab-body">\n{cuerpo}</div></div>\n<footer class="wrap foot">{pie}</footer></main>\n<script type="application/json" id="hilos">{json.dumps(w["hilos"], ensure_ascii=False, separators=(",", ":"))}</script>\n<script src="/acerca.js?v=2"></script>\n<script src="/novedades.js?v=1"></script>'
 def hilos(l):
     """Los mismos hilos que mueve acerca.js, quietos, para quien no ejecuta nada."""
     o = ''

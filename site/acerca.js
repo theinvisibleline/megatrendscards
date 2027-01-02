@@ -31,9 +31,6 @@ addEventListener('pageshow',e=>{if(e.persisted&&menu.classList.contains('open'))
 {let ly=scrollY,r=0;const pie=D.querySelector('.foot');addEventListener('scroll',()=>{if(!r)r=requestAnimationFrame(()=>{r=0;const y=scrollY,c=D.body.classList,f=pie.getBoundingClientRect().top<innerHeight*.9;if(y<60)c.remove('sym-off');else if(y>ly+2||f)c.add('sym-off');else if(y<ly-2)c.remove('sym-off');ly=y})},{passive:true})}
 /* ---- idioma: la otra página se abre en el mismo capítulo ---- */
 D.addEventListener('click',e=>{const a=e.target.closest('a[data-otra]');if(!a)return;try{localStorage.setItem('ma-lang',a.lang)}catch(x){}const g=D.querySelector('.abg.ver');a.hash=g&&g!==G[0]?'#'+g.id:''},true);
-/* ---- correo de novedades: igual que en la web ---- */
-D.addEventListener('submit',e=>{const f=e.target.closest('[data-sub]');if(!f)return;e.preventDefault();const m=f.querySelector('input[type=email]');if(!m.value||!m.checkValidity()){m.reportValidity();return}
-  location.href='mailto:contact@megatrends.cards?subject='+encodeURIComponent(en?'Megatrends Cards subscription':'Suscripción a Megatrends Cards')+'&body='+encodeURIComponent((en?'Please send updates to: ':'Quiero recibir las novedades en: ')+m.value)});
 /* ---- evaluadores por causa ---- */
 const ev=D.querySelector('.ev');ev.addEventListener('click',e=>{const b=e.target.closest('[data-evf]');if(!b)return;const k=b.dataset.evf;ev.querySelectorAll('[data-evf]').forEach(x=>x.setAttribute('aria-pressed',x===b));ev.querySelectorAll('[data-c]').forEach(c=>c.classList.toggle('off',k!=='all'&&c.dataset.c!==k))});
 /* ---- tarjetas de usos ---- */
