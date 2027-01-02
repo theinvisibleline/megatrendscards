@@ -3835,11 +3835,6 @@ html body #m-light#m-light#m-light{display:none!important}
 /* en celulares pequeños el título y la cifra bajan lo justo para que quepan */
 #hv-A.d3.home-d3[data-mode=pila] .c3h{font-size:min(30px,calc((var(--cw) - 32px)/7.35))}
 #hv-A.d3.home-d3[data-mode=pila] .c3n .v{font-size:min(40px,calc((var(--cw) - 32px)*.2))}
-/* iPhone acostado, Inicio de borde a borde (ver vfSet): menú, pie, barra y cartas se quedan dentro de la zona segura */
-@media(max-height:500px) and (orientation:landscape){
-body.on-home .top .wrap,#v-inicio>.foot.wrap{padding-left:max(20px,env(safe-area-inset-left))!important;padding-right:max(20px,env(safe-area-inset-right))!important}
-#hv-A.d3.home-d3:is([data-mode=plano],[data-mode=tablero]) .stg{margin-left:max(0px,calc(env(safe-area-inset-left) - 14px))!important;margin-right:max(0px,calc(env(safe-area-inset-right) - 14px))!important}
-}
 /* iPhone acostado: Safari pinta los laterales con el fondo de body por encima del de html; en Inicio body queda transparente y manda el color que pone tcSet; en las otras pantallas oscuras lleva el tono de arriba del degradado */
 html body.on-home{background-color:transparent}html body.pg-dk{background-color:rgb(39,41,45)}
 /* celular acostado: Inicio mide la pantalla, la tarjeta usa todo el alto a escala y la barra pasa a la esquina */
@@ -7337,10 +7332,6 @@ function tcSet(){if(typeof MPL!=='undefined'&&MPL.open)return;const x=innerWidth
     e=e.parentElement}
   if(!col)col=getComputedStyle(document.body).backgroundColor;
   if(col!==tcLast){tcLast=col;const t=document.getElementById('mtc-tc');if(t)t.setAttribute('content',col);document.documentElement.style.backgroundColor=col}}
-/* iPhone acostado: en Inicio la página ocupa también los laterales de la cámara; con el menú, el player o cualquier otra pantalla vuelve a la zona segura (2-1-2027) */
-{const mv=document.querySelector('meta[name=viewport]'),v0=mv&&mv.content,mq=matchMedia('(orientation:landscape) and (max-height:500px)');
-if(mv&&/iPhone/.test(navigator.userAgent)){const vfSet=()=>{const c=document.body.classList,v=mq.matches&&c.contains('on-home')&&!c.contains('locked')?v0+', viewport-fit=cover':v0;if(mv.content!==v)mv.content=v};
-  new MutationObserver(vfSet).observe(document.body,{attributes:true,attributeFilter:['class']});mq.addEventListener?mq.addEventListener('change',vfSet):mq.addListener(vfSet);addEventListener('load',vfSet);vfSet()}}
 let tcQ=0;function tcSoon(){if(tcQ)return;tcQ=1;requestAnimationFrame(()=>{tcQ=0;tcSet()})}
 addEventListener('scroll',tcSoon,{passive:true});addEventListener('hashchange',()=>{setTimeout(tcSet,120);setTimeout(tcSet,700)});addEventListener('load',()=>{for(const d of [200,700,1500])setTimeout(()=>{hdCov();tcSet()},d)});
 new MutationObserver(tcSoon).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme','class']});new MutationObserver(tcSoon).observe(document.body,{attributes:true,attributeFilter:['class']});

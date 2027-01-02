@@ -7,6 +7,10 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ---
 
+## 01-01-2027 (noche) · se retira Inicio de borde a borde
+
+- `hotfix` En un iPhone real, el cambio de abajo desplazaba la página a la derecha. Inicio vuelve a la versión anterior, con los laterales de un solo tono oscuro.
+
 ## 01-01-2027 (noche) · Inicio de borde a borde con el iPhone acostado
 
 - `design` En Inicio, con el iPhone acostado, el fondo llega hasta los bordes de la pantalla. El menú, la barra, las cartas y el pie quedan fuera de la zona de la cámara. Al abrir el menú, el player u otra pantalla, los laterales vuelven a un solo tono.
