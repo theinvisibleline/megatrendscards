@@ -7,6 +7,10 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ---
 
+## 02-01-2027 · laterales de Acerca y Métodos con el celular acostado
+
+- `fix` Con el celular acostado, los laterales y la barra de arriba de Acerca y Métodos llevan el mismo gris de la página.
+
 ## 02-01-2027 · una sola página Acerca, con dirección propia
 
 - «Acerca del proyecto» pasa a ser una página fija: /es/acerca/ y /en/about/. Se lee entera sin JavaScript. Seis capítulos: Qué es, Para qué sirve, Método y fuentes, Procedencia, Versión Atlas 1 y Más allá del dato.

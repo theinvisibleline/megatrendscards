@@ -494,3 +494,5 @@ html:not(.js) .abm-tr{flex-wrap:wrap}
 @media(min-width:700px){#v-about[data-ab="a"] :is(.ab-met,.ab-orgs.g){column-gap:36px}}
 @media print{.js .abg{display:block!important}.top,.menu,.abt,.ab-next{display:none!important}}
 .ft-bot .ft-lg a{display:block;padding:4px 8px;line-height:16px;color:inherit;opacity:.6}.ft-bot .ft-lg a[aria-current]{opacity:1}
+/* iPhone acostado: Safari pinta los laterales con el fondo de body; aquí, el mismo gris de la página, también en la barra de arriba */
+@media(max-height:500px) and (orientation:landscape) and (pointer:coarse){html body{background-color:color-mix(in srgb,var(--ink) 5%,var(--bg))}body:not(.sym-off) .top:not(.xcov){background:color-mix(in srgb,var(--ink) 5%,var(--bg))}}

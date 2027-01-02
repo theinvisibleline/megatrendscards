@@ -3841,12 +3841,13 @@ html body #m-light#m-light#m-light{display:none!important}
 #hv-A.d3.home-d3[data-mode=pila] .c3n .v{font-size:min(40px,calc((var(--cw) - 32px)*.2))}
 /* iPhone acostado: Safari pinta los laterales con el fondo de body por encima del de html; en Inicio body queda transparente y manda el color que pone tcSet; en las otras pantallas oscuras lleva el tono de arriba del degradado */
 html body.on-home{background-color:transparent}html body.pg-dk{background-color:rgb(39,41,45)}
-/* celular acostado, lo demás que es oscuro: en Actividades y en «Todas las tarjetas» de la ficha la luz se apaga antes de los bordes y termina en el tono de los laterales; con el menú o el player abiertos, los laterales toman su color */
+/* celular acostado, lo demás que es oscuro: en Actividades y en «Todas las tarjetas» de la ficha la luz se apaga antes de los bordes y termina en el tono de los laterales; con el menú o el player abiertos, los laterales toman su color; en Métodos, que es gris, la barra de arriba y los laterales son del mismo gris */
 @media(max-height:500px) and (orientation:landscape) and (pointer:coarse){
 html body.pg-dk:not(.locked),html body.fk-gal{background-color:rgb(20,21,23)}
 html body #fk-grid#fk-grid{background:radial-gradient(50% 70% at 50% 40%,rgb(90,92,97) 0%,rgb(58,60,64) 30%,rgb(36,37,42) 62%,rgb(20,21,23) 100%)!important}
 html body.pg-dk #v-lab,html body.pg-dk #v-mezclar,html body.pg-dk #v-jugar,html body.pg-dk #v-duelo{background:radial-gradient(50% 70% at 50% 40%,rgb(90,92,97) 0%,rgb(58,60,64) 30%,rgb(36,37,42) 62%,rgb(20,21,23) 100%) fixed!important}
 html body.pg-dk .top:not(.xcov)::before{background:linear-gradient(180deg,rgb(20,21,23) 62%,rgba(20,21,23,0))}
+html body:where(:has(#v-about:not([hidden]))){background-color:color-mix(in srgb,var(--ink) 5%,var(--bg))}body:has(#v-about:not([hidden])):not(.sym-off) .top:not(.xcov){background:color-mix(in srgb,var(--ink) 5%,var(--bg))}
 html body:has(#menu.open){background-color:transparent}
 html body:has(#mtc-mp:not([hidden])){background-color:rgb(255,255,255)}
 }
