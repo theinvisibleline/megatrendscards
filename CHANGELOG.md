@@ -7,6 +7,10 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ---
 
+## 02-01-2027 · las demás pantallas con el celular acostado
+
+- `fix` Con el celular acostado, las vistas Fila, Todas y Tablero, «Todas las tarjetas», el player y las actividades se componen para ese alto.
+
 ## 01-01-2027 (noche) · portada de Inicio con el celular acostado
 
 - `fix` Con el celular acostado, los laterales, la portada y el pie tienen un solo color; la luz de la tarjeta se apaga antes de los bordes y la portada ocupa toda la pantalla.

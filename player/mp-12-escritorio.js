@@ -6,10 +6,16 @@ MTC.plan = function () {
   var M = MTC, s = M.app ? M.app.state : {}, W = innerWidth, H = innerHeight, R = Math.round, lim = function (a, x, b) { return Math.max(a, Math.min(b, x)); };
   var lado = W > H * 1.02 || W >= 760 && H < 900, P = M.P = { W: W, H: H, lado: lado, hoja: !!(s.comp || s.alt), lista: s.pan === 'lista' };
   /* donde caben la foto y el panel a la vez; si no, la pantalla del teléfono */
-  P.esc = M.esc = lado ? W >= 760 && H >= 480 : W >= 600 && H >= 900; if (!P.esc) return P;
-  var modo = P.modo = P.lista ? 'lista' : s.modo === 'portada' ? 'color' : s.modo, gr = W >= 900 && H >= 900, bh, fin = M.app && s.t >= M.guion(s.mt).col && !s.paso, x0 = P.x0 = W < 700 ? 24 : 32;
+  /* celular acostado: lado a lado, compacto */
+  P.ac = lado && W >= 560 && H >= 300 && H <= 500 && matchMedia('(pointer:coarse)').matches; document.getElementById('mtc-mp').classList.toggle('mp-acos', P.ac);
+  P.esc = M.esc = P.ac || (lado ? W >= 760 && H >= 480 : W >= 600 && H >= 900); if (!P.esc) return P;
+  var modo = P.modo = P.lista ? 'lista' : s.modo === 'portada' ? 'color' : s.modo, gr = W >= 900 && H >= 900, bh, fin = M.app && s.t >= M.guion(s.mt).col && !s.paso, x0 = P.x0 = P.ac ? 16 : W < 700 ? 24 : 32;
   P.toda = P.hoja && !lado; P.oscuro = modo === 'texto' && !(P.hoja && lado);
-  if (lado) {
+  if (P.ac) {
+    /* el panel de color es una ficha con aire alrededor: así los laterales del iPhone, que Safari pinta de un solo color, siguen blancos */
+    var aw = R(lim(308, W * .445, 384)), ca = P.ca = !P.hoja && modo !== 'color' ? 8 : 0; bh = 58;
+    P.foto = { x: 0, y: 0, w: W - aw, h: H - bh }; P.panel = { x: W - aw, y: 48, w: aw - ca, h: H - bh - 48 - ca }; P.tabs = { x: W - aw + 4, y: ca / 2, w: aw - 56, h: 44 };
+  } else if (lado) {
     var pw = R(lim(360, W * .4, 680)); if (W >= 1050) pw = Math.max(420, pw); bh = H < 600 ? 76 : 88;
     P.foto = { x: 0, y: 0, w: W - pw, h: H - bh }; P.panel = { x: W - pw, y: 64, w: pw, h: H - bh - 64 }; P.tabs = { x: W - pw + 8, y: 0, w: pw - 70, h: 64 };
   } else {
@@ -18,17 +24,23 @@ MTC.plan = function () {
   P.bar = { x: 0, y: H - bh, w: W, h: bh };
   /* subtítulo: dos renglones, o la nota y los botones al terminar */
   P.gr = gr && P.foto.w >= 700; P.fz = P.gr ? 34 : P.foto.w < 520 ? 23 : P.foto.w < 690 ? 26 : 28; P.lh = P.gr ? 46 : P.foto.w < 520 ? 32 : P.foto.w < 690 ? 36 : 38; P.sub = (P.foto.w < 620 ? 3 : 2) * P.lh + (lado ? 34 : 28);
-  if (fin) P.sub = Math.max(P.sub, P.foto.w < 480 ? 196 : P.foto.w < 720 ? 158 : 128);
+  if (P.ac) { P.gr = false; var ch = H < 360 || P.foto.w < 430; P.fz = ch ? 17 : 19; P.lh = ch ? 23 : 26; P.sub = (P.foto.w < 430 ? 3 : 2) * P.lh + 12; if (fin) P.sub = P.foto.w < 440 ? 116 : 102; }
+  else if (fin) P.sub = Math.max(P.sub, P.foto.w < 480 ? 196 : P.foto.w < 720 ? 158 : 128);
   /* escala del panel: la letra pequeña nunca por debajo de la del teléfono cuando el alto lo permite */
   var p = P.p = P.panel, e; P.ancha = !lado; P.arr = 46;
-  if (P.toda) { P.p = { x: 0, y: 0, w: W, h: H }; P.arr = 0; e = Math.min(H / 560, W / 390, gr ? 1.35 : 1.15); }
+  if (P.ac) {
+    if (P.hoja) { P.arr = 0; e = Math.min(p.h / (s.alt ? 272 : 232), p.w / 390, 1.1); }
+    else if (P.lista) { P.arr = 0; e = lim(.84, p.w / 400, 1); }
+    else if (modo === 'color') { P.arr = 58; e = 1; while (e > .72 && (p.w / e < 320 || MTC_DATO.cabeE(s.paso ? s.pasoN : s.mt, p.w / e).al * e > p.h)) e -= .01; }
+    else e = modo === 'texto' ? p.w < 320 ? .7 : .78 : .72;
+  } else if (P.toda) { P.p = { x: 0, y: 0, w: W, h: H }; P.arr = 0; e = Math.min(H / 560, W / 390, gr ? 1.35 : 1.15); }
   else if (P.hoja) { P.p = { x: p.x, y: 0, w: p.w, h: p.y + p.h }; P.arr = 0; e = Math.min(P.p.h / 500, p.w / 390, 1.4); }
   else if (P.lista) { P.arr = 0; e = lim(1, p.w / (lado ? 440 : 760), 1.15); }
   else if (modo === 'color') { P.arr = 58; e = Math.min(p.h / (lado ? 514 : 372), lado ? p.w / 392 : p.w / 620, 1.5); }
   else if (modo === 'texto') { e = lado ? lim(.95, p.h / 616, 1.5) : lim(1, p.h / 300, 1.45); e = Math.min(e, p.w / 380); }
   else e = Math.min(lim(.95, p.h / (lado ? 616 : 340), 1.4), p.w / (lado ? 370 : 560));
   P.e = e; var alto = P.p.h / e; P.w = R((P.p.w - (lado || P.toda ? 0 : 2 * (x0 - 20 * e))) / e); P.alto = P.lista || P.hoja ? alto : 755;
-  P.txT = P.arr + R(lado ? lim(24, alto - 330, 106) : lim(14, (alto - 200) / 2, 40)); P.palT = P.arr + 8; P.palH = R(lim(120, alto - 28, 576)); P.filas = Math.max(2, Math.min(6, Math.floor((P.palH + 8) / 68)));
+  P.txT = P.arr + R(lado ? lim(24, alto - 330, 106) : lim(14, (alto - 200) / 2, 40)); P.palT = P.arr + 8; P.palH = R(lim(120, alto - 28, 576)); if (P.ac) P.txT = P.arr + R(Math.max(10, (alto - (p.w < 320 ? 290 : H < 360 ? 190 : 230)) / 2)); P.filas = Math.max(2, Math.min(6, Math.floor((P.palH + 8) / 68)));
   M.ancho = P.w;
   /* antes de dibujar, para que la lista mida bien dónde está la carta que suena */
   document.getElementById('mtc-mp').classList.toggle('mp-ancho', P.ancha && P.lista); document.getElementById('mp-marco').style.setProperty('--mh', P.alto.toFixed(1) + 'px'); return P;
@@ -45,7 +57,7 @@ MTC.escena = (function () {
     if (!base) { base = document.createElement('div'); base.id = 'mp-base'; host.insertBefore(base, host.firstChild); } base.replaceChildren();
     G = { foto: el('div', 'mp-e-foto', '', base), fT: el('div', 'mp-e-ft', '', base), sub: el('div', 'mp-e-sub'), marca: el('div', 'mp-e-marca', 'MEGATRENDS CARDS'), tabs: el('div', 'mp-e-tabs'), ra: el('div', 'mp-e-ra'), bar: el('div', 'mp-e-bar'), t: {} };
     [['color', 'Datos'], ['texto', 'Texto'], ['palabras', 'Palabras'], ['lista', 'Las 30']].forEach(function (x) { G.t[x[0]] = b(G.tabs, '', MP_T(x[1]), function () { app.toco(); if (x[0] === 'lista') app.setState({ pan: 'lista', alt: false, comp: false }); else app.setState({ pan: 'player', modo: x[0], alt: false, comp: false }); }); });
-    G.sale = b(caja, 'Cerrar el reproductor', '<svg width="18" height="10" viewBox="0 0 18 11" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round"><path d="M1.500 1.500L9 9l7.500-7.500"/></svg>', function () { M.cierra(); }, 'mp-e-x');
+    G.sale = b(caja, 'Cerrar el reproductor', '<svg width="18" height="10" viewBox="0 0 18 11" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round"><path d="M1.500 1.500L9 9l7.500-7.500"/></svg>', function () { if (M.P.ac && M.P.hoja) app.setState({ comp: false, alt: false }); else M.cierra(); }, 'mp-e-x');
     var li = el('div', 'mp-e-lin', '<canvas></canvas>', G.bar); G.rg = el('input', '', '', G.bar); G.rg.type = 'range'; G.rg.max = 1000; G.rg.setAttribute('aria-label', MP_T('Avance del episodio')); G.rg.oninput = hazlo('mueve');
     var f = el('div', 'mp-e-fila', '', G.bar); G.fila = f; G.play = b(f, 'Reproducir', '', hazlo('play'), 'mp-e-play'); var ti = el('div', 'mp-e-tit', '<b></b><span role="status"></span>', f); G.n = ti.firstChild; G.h = ti.lastChild;
     b(f, 'Retroceder 15 segundos', '−15', hazlo('menos15')); b(f, 'Avanzar 15 segundos', '+15', hazlo('mas15')); b(f, 'Siguiente', PATH.sig, function () { app.r.avanza(1); }); el('span', '', '', f).style.width = '28px';
@@ -57,8 +69,8 @@ MTC.escena = (function () {
   /* la foto entera, lo más grande que cabe. Desigualdad va de borde a borde, porque sus cables salen de la imagen;
      si el alto no alcanza, va centrada y sus dos lados se funden, como en su ficha */
   function cuadro(mt, P) {
-    var f = P.foto, y0 = 64, y1 = f.h - P.sub - 14, lat = f.w < 620 ? 28 : 56, q, fu = false;
-    if (mt === 23) { y0 = 20; var k = (y1 - y0) / .774; fu = k < f.w * .96; if (!fu) k = f.w; q = { s: k, x: (f.w - k) / 2, y: (y0 + y1 - k) / 2 }; } else q = M.r3.encuadre(mt, f.w - 2 * lat, y1 - y0, f.w / 2, (y0 + y1) / 2);
+    var f = P.foto, y0 = P.ac ? 42 : 64, y1 = f.h - P.sub - (P.ac ? 8 : 14), lat = P.ac ? 16 : f.w < 620 ? 28 : 56, q, fu = false;
+    if (mt === 23) { y0 = P.ac ? 8 : 20; var k = (y1 - y0) / .774; fu = k < f.w * .96; if (!fu) k = f.w; q = { s: k, x: (f.w - k) / 2, y: (y0 + y1 - k) / 2 }; } else q = M.r3.encuadre(mt, f.w - 2 * lat, y1 - y0, f.w / 2, (y0 + y1) / 2);
     return { t: 'translate(' + Math.round(q.x) + 'px,' + Math.round(q.y) + 'px) scale(' + (q.s / 640).toFixed(4) + ')', m: fu ? 'linear-gradient(90deg,transparent 0,#000 18%,#000 82%,transparent 100%)' : mt === 6 && f.w < 620 ? 'linear-gradient(180deg,transparent 0,#000 ' + Math.round(640 * 50 / q.s) + 'px)' : '' };
   }
   function coloca(el, mt, P) { var q = cuadro(mt, P); el.style.transform = q.t; el.style.webkitMaskImage = el.style.maskImage = q.m; }
@@ -77,10 +89,10 @@ MTC.escena = (function () {
     /* panel; mientras pasa a otra carta se apaga, para no mostrar cifras de la anterior */
     var fo = fondo(s, P), p = P.p; hueco.style.cssText = 'left:' + p.x + 'px;top:' + p.y + 'px;width:' + p.w + 'px;height:' + p.h + 'px;right:auto;bottom:auto;background:' + (P.toda ? 'none;z-index:5' : fo);
     marco.style.width = P.w + 'px'; marco.style.transform = 'translate(' + Math.round((p.w - P.w * P.e) / 2) + 'px,' + Math.round(-P.arr * P.e) + 'px) scale(' + P.e.toFixed(4) + ')'; marco.style.opacity = s.paso && s.pan === 'player' ? 0 : '';
-    px(G.fT, P.lado ? { x: P.panel.x, y: 0, w: P.panel.w, h: 65 } : { x: 0, y: P.foto.h, w: P.W, h: 57 }); G.fT.style.background = fo;
-    var tap = P.hoja && P.lado, cl = P.oscuro ? '#FFF' : '#0A0A0A'; px(G.tabs, P.tabs); G.tabs.style.color = cl; G.tabs.style.display = tap ? 'none' : ''; G.sale.hidden = tap; G.sale.style.color = P.lado ? cl : '#0A0A0A';
+    host.classList.toggle('mp-ficha', !!(P.ac && P.ca)); px(G.fT, P.ac ? { x: P.panel.x, y: P.ca, w: P.panel.w, h: P.panel.y - P.ca + 1 } : P.lado ? { x: P.panel.x, y: 0, w: P.panel.w, h: 65 } : { x: 0, y: P.foto.h, w: P.W, h: 57 }); G.fT.style.background = fo;
+    var tap = P.hoja && P.lado && !P.ac, cl = P.oscuro ? '#FFF' : '#0A0A0A'; px(G.tabs, P.tabs); G.tabs.style.color = cl; G.tabs.style.display = tap ? 'none' : ''; G.sale.hidden = tap; G.sale.style.color = P.lado ? cl : '#0A0A0A';
     G.ra.style.cssText = fo !== '#FFFFFF' ? 'display:none' : P.lado ? 'top:0;width:1px;height:' + P.foto.h + 'px;left:' + P.foto.w + 'px' : 'left:' + P.x0 + 'px;right:' + P.x0 + 'px;height:1px;top:' + P.foto.h + 'px';
-    for (var q in G.t) G.t[q].setAttribute('aria-pressed', q === P.modo); G.marca.style.left = P.x0 + 'px';
+    for (var q in G.t) G.t[q].setAttribute('aria-pressed', q === P.modo && !(P.ac && P.hoja)); G.marca.style.left = P.x0 + 'px';
     /* subtítulos */
     var g = M.guion(s.mt), jin = g.jin && s.t >= g.jin[0] && s.t < g.jin[1], cie = g.cie && s.t >= g.cie[0] && s.t < g.cie[1], fin = s.t >= g.col, W = pal(s.mt, s.t), ks, ht;
     if (s.paso) { ks = 'p' + mt; ht = '<small>' + MP_T(v.pasoT) + '</small><i>' + v.pasoNum + '</i>' + M.D.es[mt - 1]; }
@@ -92,7 +104,7 @@ MTC.escena = (function () {
     if (ks !== kSub) { kSub = ks; G.sub.innerHTML = ht; var bs = G.sub.querySelectorAll('button'); if (s.carga === 2) { if (bs[0]) bs[0].onclick = function () { app.reintenta(); }; } else if (fin && bs.length) { bs[0].onclick = hazlo('aFuentes'); bs[1].onclick = hazlo('comparte'); } }
     G.sub.style.left = P.x0 + 'px'; G.sub.style.width = Math.min(P.gr ? 920 : 760, P.foto.w - 2 * P.x0) + 'px'; G.sub.style.top = P.foto.h - P.sub + 'px'; G.sub.style.fontSize = P.fz + 'px'; G.sub.style.lineHeight = P.lh + 'px';
     /* barra */
-    px(G.bar, P.bar); G.fila.style.left = P.x0 + 'px'; G.fila.style.top = P.bar.h < 88 ? '13px' : '19px'; G.n.textContent = v.bNom; G.h.textContent = MP_T(v.bT);
+    px(G.bar, P.bar); G.fila.style.left = P.x0 + 'px'; G.fila.style.top = P.ac ? '4px' : P.bar.h < 88 ? '13px' : '19px'; G.n.textContent = v.bNom; G.h.textContent = MP_T(v.bT);
     if (!!G.cg !== (s.carga === 1)) { if (G.cg) { G.cg(); G.cg = null; G.h.style.opacity = ''; } else { var ln = el('div', 'mc-linea', '', lin.parentNode), av = el('span', 'mp-e-av', '', G.h.parentNode), qa = M.aviso(av); ln.style.cssText = av.style.position = 'absolute'; ln.style.inset = '0'; ln.setAttribute('aria-hidden', 'true'); av.setAttribute('aria-hidden', 'true'); av.style.cssText = 'position:absolute;left:0;top:23px;height:20px;margin:0;opacity:1'; if (window.MTCCarga) G.h.style.opacity = 0; G.cg = function () { qa(); ln.remove(); av.remove(); }; } } G.rg.value = v.rango; var ic = s.carga === 2 ? 'otra' : v.icoS ? 'pausa' : 'play', kp = ic + (s.carga === 1); if (G.kp !== kp) { G.kp = kp; G.play.innerHTML = PATH[ic]; G.play.setAttribute('aria-label', MP_T(v.bAria)); }
     if (G.kc !== v.gKey) { G.kc = v.gKey; G.cor.setAttribute('aria-label', MP_T(v.gAria)); G.cor.setAttribute('aria-pressed', v.gSi); G.cor.innerHTML = '<svg width="19" height="18" viewBox="0 0 19 18" fill="' + (v.gSi ? 'currentColor' : 'none') + '" stroke="currentColor" stroke-width="1.600" stroke-linejoin="round"><path d="M9.500 16.300C3.600 12.300 1.300 9.400 1.300 6.100 1.300 3.500 3.200 1.500 5.600 1.500c1.600 0 3 .9 3.900 2.300.900-1.400 2.300-2.300 3.900-2.300 2.400 0 4.300 2 4.300 4.600 0 3.300-2.300 6.200-8.200 10.200z"/></svg>'; }
     if (!lin.__mtc) v.cvBarra(lin);

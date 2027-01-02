@@ -3837,6 +3837,63 @@ html body #m-light#m-light#m-light{display:none!important}
 #hv-A.d3.home-d3[data-mode=pila] .c3n .v{font-size:min(40px,calc((var(--cw) - 32px)*.2))}
 /* iPhone acostado: Safari pinta los laterales con el fondo de body por encima del de html; en Inicio body queda transparente y manda el color que pone tcSet; en las otras pantallas oscuras lleva el tono de arriba del degradado */
 html body.on-home{background-color:transparent}html body.pg-dk{background-color:rgb(39,41,45)}
+/* celular acostado, lo demás que es oscuro: en Actividades y en «Todas las tarjetas» de la ficha la luz se apaga antes de los bordes y termina en el tono de los laterales; con el menú o el player abiertos, los laterales toman su color */
+@media(max-height:500px) and (orientation:landscape) and (pointer:coarse){
+html body.pg-dk:not(.locked),html body.fk-gal{background-color:rgb(20,21,23)}
+html body #fk-grid#fk-grid{background:radial-gradient(50% 70% at 50% 40%,rgb(90,92,97) 0%,rgb(58,60,64) 30%,rgb(36,37,42) 62%,rgb(20,21,23) 100%)!important}
+html body.pg-dk #v-lab,html body.pg-dk #v-mezclar,html body.pg-dk #v-jugar,html body.pg-dk #v-duelo{background:radial-gradient(50% 70% at 50% 40%,rgb(90,92,97) 0%,rgb(58,60,64) 30%,rgb(36,37,42) 62%,rgb(20,21,23) 100%) fixed!important}
+html body.pg-dk .top:not(.xcov)::before{background:linear-gradient(180deg,rgb(20,21,23) 62%,rgba(20,21,23,0))}
+html body:has(#menu.open){background-color:transparent}
+html body:has(#mtc-mp:not([hidden])){background-color:rgb(255,255,255)}
+}
+/* celular acostado, vistas Fila y Todas de Inicio y galería de la ficha (ver d3Ac): una sola proporción por vista, la tarjeta entera y los controles a la derecha, en el mismo sitio que en la pila */
+#hv-A.d3.home-d3.acos[data-mode=fila]{min-height:300px}
+#hv-A.d3.home-d3.acos[data-mode=fila] .stg{top:0!important;bottom:0!important;right:196px;align-items:flex-start;gap:16px;padding:14px 28px 14px 16px!important;scroll-padding-left:16px;-webkit-mask-image:linear-gradient(90deg,transparent,black 14px,black calc(100% - 52px),transparent);mask-image:linear-gradient(90deg,transparent,black 14px,black calc(100% - 52px),transparent)}
+#hv-A.d3.home-d3.acos[data-mode=fila] .c3{width:335px!important;height:595.56px!important;aspect-ratio:auto!important;transform:scale(var(--kz))!important;transform-origin:0 0;margin:0 calc(335px*(var(--kz) - 1)) 0 0;scroll-snap-align:start}
+.d3.acos[data-mode=plano] .stg{grid-template-columns:repeat(var(--col),calc(200px*var(--kz)))!important;grid-auto-rows:calc(355.56px*var(--kz));gap:16px!important;justify-content:center;padding:14px 200px 14px 14px!important}
+#fk-grid .d3.acos[data-mode=plano] .stg{padding-left:64px!important}
+.d3.acos[data-mode=plano] .c3,#hv-A.d3.home-d3.acos[data-mode=plano] .c3{width:200px!important;height:355.56px!important;aspect-ratio:auto!important;transform:scale(var(--kz))!important;transform-origin:0 0}
+#hv-A.d3.home-d3.acos:is([data-mode=fila],[data-mode=plano],[data-mode=tablero]) .c3{box-shadow:0 1px 2px rgba(0,0,0,.25),0 8px 18px rgba(0,0,0,.28)!important}
+#hv-A.d3.home-d3.acos:is([data-mode=fila],[data-mode=plano],[data-mode=tablero])>.hsent{left:auto!important;right:16px!important;bottom:14px!important;transform:none!important;width:172px;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:10px}
+#hv-A.d3.home-d3.acos:is([data-mode=plano],[data-mode=tablero])>.hsent{position:sticky;right:auto!important;margin:-127px 16px 14px auto;background:rgba(238,238,236,.86)!important;border-color:rgba(255,255,255,.55)!important}
+#hv-A.d3.home-d3.acos:is([data-mode=plano],[data-mode=tablero])>.hsent :is(span,button,b,svg):not(.xcov){color:rgb(10,10,10)!important}
+#hv-A.d3.home-d3.acos:is([data-mode=plano],[data-mode=tablero])>.hsent .hs-v[aria-expanded=true],#hv-A.d3.home-d3.acos:is([data-mode=plano],[data-mode=tablero])>.hsent .hs-v[aria-expanded=true] svg{color:rgb(255,255,255)!important}
+#hv-A.d3.home-d3.acos:is([data-mode=fila],[data-mode=plano],[data-mode=tablero])>.hsent .hs-l{grid-column:1/-1;grid-row:1;min-width:0;max-width:100%}
+#hv-A.d3.home-d3.acos:is([data-mode=fila],[data-mode=plano],[data-mode=tablero])>.hsent :is(.hs-x,.hs-r){grid-row:2;padding:0;margin:0;border:0;display:block}
+#hv-A.d3.home-d3.acos:is([data-mode=fila],[data-mode=plano],[data-mode=tablero])>.hsent .hs-v{width:100%}
+#hv-A.d3.home-d3.acos:is([data-mode=fila],[data-mode=plano],[data-mode=tablero]) .hvpop{left:auto!important;right:196px!important;bottom:14px!important;transform:none!important}
+#hv-A.d3.home-d3.acos[data-mode=tablero] .stg{padding-right:200px!important}
+#fk-grid .d3.acos[data-mode=plano]:not(.xcov) .c3{box-shadow:0 1px 2px rgba(0,0,0,.25),0 8px 18px rgba(0,0,0,.28)}
+#hv-A.d3.home-d3.acos:is([data-mode=fila],[data-mode=plano],[data-mode=tablero])::before{display:none}
+body.on-home:has(#hv-A.acos:is([data-mode=plano],[data-mode=tablero])) .top .burger:not(.xcov){background:transparent}
+.d3.acos[data-mode=plano] .c3k .pl{max-width:calc(100% - 32px)}
+#fk-grid .d3.acos[data-mode=pila] .stg{top:12px;bottom:12px}
+#fk-grid .d3.acos:is([data-mode=pila],[data-mode=plano]) .hud{left:auto!important;right:16px!important;bottom:14px!important;width:172px;height:54px}
+/* celular acostado, Actividades y las tres actividades: el título sube a la línea del logo y lo que se usa queda a la vista al abrir */
+@media(max-height:500px) and (orientation:landscape) and (pointer:coarse) and (min-width:560px){
+#v-lab .lab-h,#v-mezclar .mx-h:not(.xcov){position:relative;z-index:21;height:76px;padding:0 64px 0 42px;box-sizing:border-box;display:flex;align-items:center;gap:22px;pointer-events:none}
+#v-lab .lab-h h1.lab-t,#v-mezclar .mx-h h1.mx-t{font-size:31px!important;line-height:1;margin:0;white-space:nowrap;letter-spacing:-.03em;flex:none}
+#v-lab .lab-h p,#v-mezclar .mx-h p.mx-d{margin:0;font-size:13px;line-height:1.35;max-width:36ch;text-wrap:balance}
+#v-lab .lab-k,#v-mezclar .mx-k{display:none}
+#v-lab .lab-tr{display:flex;overflow-x:auto;margin:0 -20px;padding:0 20px 2px;scroll-padding-inline:20px;gap:12px}
+#v-lab .lab-c{width:min(43%,350px);max-width:none;height:clamp(226px,100dvh - 100px,330px)}
+#v-lab .lab-ill:not(.xcov){height:auto;flex:1;min-height:0;position:relative}#v-lab .lab-art{position:absolute;left:3%;top:10%;width:94%;height:84%;margin:0}
+#v-lab .lab-b{flex:none}#v-lab .lab-c h2{font-size:22px;margin-top:11px}#v-lab .lab-c p{font-size:12.5px;line-height:1.35;margin-top:4px;min-height:2.7em}#v-lab .lab-m{margin:7px 0 9px;font-size:10.5px}#v-lab .lab-go:not(.xcov){padding:10px 18px;font-size:14px}
+#v-lab .lab-dots{display:flex;margin:9px 0 24px}
+#v-mezclar .mx-h .back:not(.xcov){margin:0;pointer-events:auto;order:3;margin-left:auto;padding:12px 0;white-space:nowrap}
+#v-mezclar .dj.mxb{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);column-gap:28px;align-content:center;align-items:center;min-height:calc(100dvh - 92px);padding:0!important;margin-bottom:22px}
+#v-mezclar .dj.mxb>*{grid-column:2;margin-left:0;margin-right:0}#v-mezclar .dj.mxb>.dj-stage{grid-column:1;grid-row:1/span 12;padding:6px 0;height:auto}
+#v-mezclar .dj.mxb .deck{width:min((100dvh - 124px)*5/7,210px,(100vw - 40px)*.235)}#v-mezclar .dj.mxb .deck .cd{padding:11px 12px}#v-mezclar .cd-nm{font-size:19px}#v-mezclar .cd-cl{margin-top:6px}#v-mezclar .cd-v b{font-size:21px}#v-mezclar .cd-v small:not(.xcov){font-size:9.5px}
+#v-mezclar .dj.mxb .dj-ctl{max-width:none;margin-top:0}#v-mezclar .dj.mxb .dj-act{margin-top:20px}#v-mezclar .dj.mxb .dj-act .dj-btn{flex:1;white-space:nowrap}
+@media(min-width:720px){#v-lab .lab-tr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));overflow:visible;margin:0;padding:0}#v-lab .lab-c p{min-height:4.05em;text-wrap:balance}#v-lab .lab-c{width:auto;height:clamp(236px,100dvh - 94px,340px)}#v-lab .lab-dots{display:none}#v-lab .lab-tr{margin-bottom:26px}}
+@media(max-width:719px){#v-lab .lab-tr{-webkit-mask-image:linear-gradient(90deg,transparent,black 18px,black calc(100% - 40px),transparent);mask-image:linear-gradient(90deg,transparent,black 18px,black calc(100% - 40px),transparent)}}
+@media(max-width:719px){#v-mezclar .mx-h p.mx-d{display:none}}
+#v-duelo .page-h.tv-ph:not(.xcov),#v-jugar .vd-k1:not(.xcov){position:relative;z-index:21;height:76px;padding:0 76px 0 42px!important;margin:0;box-sizing:border-box;display:flex;align-items:center;pointer-events:none}#v-duelo .tv-ph .back{position:relative;top:5px}#v-duelo .tv-ph .back,#v-jugar .vd-k1 .back{margin:0;padding:12px 0;pointer-events:auto}
+#v-duelo .tv-top{margin:0 0 10px}#v-duelo .tvq{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);column-gap:24px;align-content:start;padding:16px 18px}
+#v-duelo .tvq>*{grid-column:1}#v-duelo .tvq>:first-child:not(.tvq-n){justify-self:start;margin-bottom:8px}#v-duelo .tvq>.tva-cards{grid-column:2;grid-row:1/span 12;margin:0;align-self:start}#v-duelo .tva-cards{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}#v-duelo .tva-c{aspect-ratio:auto;width:100%;height:clamp(168px,100dvh - 158px,240px)}
+#v-duelo .tvq .tvq-h{margin-top:6px}#v-duelo .tvq-h span{font-size:17px}#v-duelo .tvq-h b{font-size:23px;text-wrap:balance}#v-duelo .tvq-s{margin-top:9px!important;justify-self:start}#v-duelo .tvq-hint{margin-top:9px;font-size:13px}
+html #v-jugar .vd-h{padding-top:0!important;display:grid;grid-template-columns:auto 1fr;align-items:center}#v-jugar .vd-h .vd-k1{grid-column:1/-1}html #v-jugar .vd-h h1.vd-t{font-size:33px!important;margin:0!important}html #v-jugar .vd-h .vd-hz{margin:0!important;justify-self:end}#v-jugar .vd-hz button{white-space:nowrap}html #v-jugar .vd-st{margin-top:14px!important}#v-jugar .vd-sh{margin-top:16px}#v-jugar .vd-pc{margin-top:12px}
+}
 /* celular acostado: Inicio mide la pantalla, la tarjeta usa todo el alto a escala y la barra pasa a la esquina */
 @media(max-height:500px) and (min-width:560px){
 /* un solo fondo de lado a lado: laterales, portada y pie comparten color, y la luz se apaga antes de llegar a los bordes */
@@ -7404,14 +7461,19 @@ function c3Wake(c){if(!c||!c.classList.contains('c3z'))return;c.classList.remove
 const c3IO=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){c3IO.unobserve(e.target);c3Wake(e.target)}},{rootMargin:'500px'});
 function d3Wake(el){if(!el.offsetParent&&getComputedStyle(el).position!=='fixed')return;const cs=el.querySelectorAll('.c3');if(el.dataset.mode!=='pila'){cs.forEach(c=>{if(c.classList.contains('c3z'))c3IO.observe(c)});return}const i=el._d3.i,n=el.classList.contains('home-d3')?3:6;cs.forEach(c=>{const d=+c.dataset.i-i;if(d>=-2&&d<=n)c3Wake(c)})}
 const c3Tab=(c,on)=>{if(c._tb===on)return;c._tb=on;c.querySelectorAll('.c3l,.c3s').forEach(x=>{x.tabIndex=on?0:-1})};
-function d3Lay(el,f=0){const st=el.querySelector('.stg');if(!st)return;d3Wake(el);
+/* celular acostado: en Fila, en Todas y en la galería de la ficha la tarjeta se compone a un tamaño fijo y se reduce entera, como en la pila de Inicio; los controles van en una columna a la derecha */
+function d3Ac(el){const ac=innerWidth>=560&&innerHeight<=500&&matchMedia('(pointer:coarse)').matches,m=el.dataset.mode;el.classList.toggle('acos',ac);if(!ac)return ac;
+  if(m==='fila')el.style.setProperty('--kz',((el.clientHeight-28)*9/16/335).toFixed(4));
+  else if(m==='plano'){const A=el.clientWidth-(el.classList.contains('home-d3')?214:264),g=16;if(el._acW!==innerWidth){el._acW=innerWidth;el._acH=innerHeight}
+    const n=Math.max(2,Math.floor((A+g)/(150+g)));el.style.setProperty('--col',n);el.style.setProperty('--kz',(Math.min((A-(n-1)*g)/n,(el._acH-28)*9/16)/200).toFixed(4))}return ac}
+function d3Lay(el,f=0){const st=el.querySelector('.stg');if(!st)return;d3Wake(el);const ac=d3Ac(el);
   if(el.dataset.mode!=='pila'){st.querySelectorAll('.c3').forEach(c=>{c.style.transform='';c.style.zIndex='';c.style.opacity='';c3Tab(c,true)});return}
-  const hm=el.classList.contains('home-d3'),lim=x=>Math.max(0,Math.min(1,x)),wd=hm?innerWidth>=560&&innerHeight<=500?1:lim((innerWidth-560)/100):0,q=lim((820-el.clientHeight)/260)*wd;/* q: 0 desde 820 px de alto y en celular vertical; 1 a 560 px de alto */if(hm){el.style.setProperty('--q',q.toFixed(3));el.classList.toggle('bajo',q>0)}const W=st.clientWidth,H=st.clientHeight,ps=72-40*q,rw=hm?Math.min(W-48,(H-ps)*.58,540):Math.min(W*.86,(H-90)*9/16,400),cw=q>0?Math.max(rw,rw+(335-rw)*wd):rw,ch=hm?Math.min((H-ps)*cw/rw,cw*1.72):cw*16/9,kz=rw/cw,top=Math.max(hm?66-40*q:70,H-ch*kz-2),cx=W/2;/* la tarjeta se compone a 335 px de ancho y kz la reduce entera: misma proporción y misma composición */el.style.setProperty('--ch',ch+'px');
+  const hm=el.classList.contains('home-d3'),lim=x=>Math.max(0,Math.min(1,x)),wd=hm?innerWidth>=560&&innerHeight<=500?1:lim((innerWidth-560)/100):0,q=hm?lim((820-el.clientHeight)/260)*wd:ac?1:0,hc=hm||ac;/* q: 0 desde 820 px de alto y en celular vertical; 1 a 560 px de alto */if(hm){el.style.setProperty('--q',q.toFixed(3));el.classList.toggle('bajo',q>0)}const W=st.clientWidth,H=st.clientHeight,ps=72-40*q,rw=hm?Math.min(W-48,(H-ps)*.58,540):ac?(H-ps)*9/16:Math.min(W*.86,(H-90)*9/16,400),cw=ac&&!hm?335:q>0?Math.max(rw,rw+(335-rw)*wd):rw,ch=hm?Math.min((H-ps)*cw/rw,cw*1.72):cw*16/9,kz=rw/cw,top=Math.max(hc?66-40*q:70,H-ch*kz-2),cx=W/2;/* la tarjeta se compone a 335 px de ancho y kz la reduce entera: misma proporción y misma composición */el.style.setProperty('--ch',ch+'px');
   el.style.setProperty('--cw',cw+'px');el.style.setProperty('--top',top+'px');const I=el._d3.i+f;
   st.querySelectorAll('.c3').forEach(c=>{const d=+c.dataset.i-I;let t,o=1,dk=0;
     if(d<-.02){const u=Math.min(1,-d);t=`translate3d(${cx-cw/2-u*W*1.35}px,${u*24}px,0) rotate(${-u*7}deg) scale(${kz})`;o=u<.55?1:Math.max(0,1-(u-.55)*2.4)}
-    else{const P=hm?34-23*q:46,Q=hm?.82:.78;let y=0;for(let k=1;k<=Math.floor(d);k++)y+=P*Math.pow(Q,k-1);y+=(d-Math.floor(d))*P*Math.pow(Q,Math.floor(d));y=Math.min(top-4,y);
-      const sc=kz*(1-Math.min(.32,d*.055));t=`translate3d(${cx-cw/2}px,${-y}px,0) scale(${sc})`;o=d>(hm?3.2:14)?0:1;dk=Math.min(hm?.32:.75,d*(hm?.11:.13))}
+    else{const P=hc?34-23*q:46,Q=hc?.82:.78;let y=0;for(let k=1;k<=Math.floor(d);k++)y+=P*Math.pow(Q,k-1);y+=(d-Math.floor(d))*P*Math.pow(Q,Math.floor(d));y=Math.min(top-4,y);
+      const sc=kz*(1-Math.min(.32,d*.055));t=`translate3d(${cx-cw/2}px,${-y}px,0) scale(${sc})`;o=d>(hc?3.2:14)?0:1;dk=Math.min(hc?.32:.75,d*(hc?.11:.13))}
     c.style.transform=t;c.style.opacity=o;c.style.setProperty('--dk',dk);c.style.zIndex=1000-Math.round(d*10);c3Tab(c,Math.round(d)===0)});
   const n=el.querySelector('.hud .n'),tx=`${String(el._d3.i+1).padStart(2,'0')} / ${el._d3.n}`;if(n)n.textContent=tx;const hn=el.querySelector(':scope>.hsent .hs-n');if(hn)hn.textContent=tx;const fc=st.querySelectorAll('.c3')[el._d3.i];if(fc)el.style.setProperty('--glow',fc.style.getPropertyValue('--c')||(__TC("#FFFFFF")));if(el.id==='hv-A'&&el._lastI!==el._d3.i){el._lastI=el._d3.i;try{hfDescribe(el)}catch{}}}
 function d3List(el,open){const l=el.querySelector('.lst');if(!l)return;const on=open===undefined?l.hidden:open;l.hidden=!on;el.classList.toggle('lsto',on);el.querySelectorAll('.lsb').forEach(b=>b.setAttribute('aria-expanded',on));if(on){const cur=l.querySelector(`[data-d3j="${el._d3.i}"]`);l.querySelectorAll('[data-d3j]').forEach(x=>x.classList.toggle('on',x===cur));if(cur)cur.scrollIntoView({block:'center'})}}
@@ -7719,8 +7781,8 @@ window.MTC_SITIO={au:mpAu,archivo:mpFile,suena:()=>!MPL.mudo,
 /* AUD_V: al reemplazar un MP3, sumarle uno aquí para que nadie oiga el anterior guardado */
 /* carga el player una sola vez */
 function mpCarga(){if(MPL.p)return MPL.p;const js=u=>new Promise((ok,no)=>{const s=document.createElement('script');s.src=u;s.async=false;s.onload=ok;s.onerror=()=>{s.remove();no(u)};document.head.appendChild(s)});
-  const cs=new Promise((ok,no)=>{const l=document.createElement('link');l.rel='stylesheet';l.href='mp/mp.css?v=14';l.onload=ok;l.onerror=()=>{l.remove();no('css')};document.head.appendChild(l)});
-  MPL.p=Promise.all([cs,js('mp/mp-'+mpL()+'.js?v=14').then(()=>js('mp/mp.js?v=15'))]).then(()=>{MPL.ok=true;const F=[['400','20px Geist'],['500','20px Geist'],['600','20px Geist'],['400','12px GeistPixel'],['400','12px RF']];F.forEach(x=>{try{document.fonts.load(x[0]+' '+x[1])}catch(e){}});mpPinta()}).catch(e=>{MPL.p=null;throw e});return MPL.p}
+  const cs=new Promise((ok,no)=>{const l=document.createElement('link');l.rel='stylesheet';l.href='mp/mp.css?v=15';l.onload=ok;l.onerror=()=>{l.remove();no('css')};document.head.appendChild(l)});
+  MPL.p=Promise.all([cs,js('mp/mp-'+mpL()+'.js?v=14').then(()=>js('mp/mp.js?v=16'))]).then(()=>{MPL.ok=true;const F=[['400','20px Geist'],['500','20px Geist'],['600','20px Geist'],['400','12px GeistPixel'],['400','12px RF']];F.forEach(x=>{try{document.fonts.load(x[0]+' '+x[1])}catch(e){}});mpPinta()}).catch(e=>{MPL.p=null;throw e});return MPL.p}
 /* si el player aún no ha llegado, el audio arranca ya con el toque (el iPhone lo exige) y la pantalla lo alcanza */
 function mpVe(f,n){if(MPL.ok){f();return}if(n&&!MPL.mudo){const a=mpAu();a.__f=mpFile(n);a.src=a.__f;const p=a.play();if(p)p.catch(()=>{})}
   mpCarga().then(f,()=>{if(MPL.au)MPL.au.pause();const d=document.querySelector('.lsn-t');if(d)d.textContent=L2('Sin conexión','No connection')})}

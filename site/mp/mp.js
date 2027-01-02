@@ -821,16 +821,16 @@ var D = window.MTC_DATO, h = D.h, io = h.io, sal = h.sal, L = h.L, c1 = h.cl01, 
 /* x: segundo en que la voz dice cada dato (mismo orden que MT[n].x) · q: segundo de la pregunta */
 var TI = { 6: { x: [113.5, 98.6, 131.2], q: 188.5 }, 9: { x: [118.2, 131, 140.4], q: 209.4 }, 16: { x: [108.3, 37.5, 51.8], q: 209.7 }, 2: { x: [111.8, 119.4, 138.4], q: 209.9 }, 24: { x: [47.8, 105.7, 150.2], q: 177 }, 26: { x: [55.5, 98, 120.5], q: 182.3 } };
 function orden(n) { return [0, 1, 2].sort(function (a, b) { return TI[n].x[a] - TI[n].x[b]; }); }
-var MED = { A: { y: 64, r: 112 }, B: { y: 64, hh: 104 }, C: { y: 64, r: 110 }, D: { y: 64, hh: 108, r: 152, q: 362 } };
-var Tg = { r: 17, n: 88, l: 19, lh: 26, g1: 20, g2: 18 }, Tl = { r: 13, n: 36, l: 14, lh: 18, g1: 11, g2: 10 }, Tc = { r: 13, n: 32, l: 14, lh: 18, g1: 10, g2: 10 }, Tp = { r: 13, n: 58, l: 16, lh: 21, g1: 13, g2: 13 }, Ts = { r: 13, n: 32, l: 14, lh: 18, g1: 11, g2: 11, nw: 128 };
+var MED = { A: { y: 64, r: 112 }, B: { y: 64, hh: 104, cre: 24, s: 20, b: 166, ic: 34 }, E: { y: 64, hh: 48, cre: 0, s: 13, ic: 28 }, C: { y: 64, r: 110 }, D: { y: 64, hh: 108, r: 152, q: 362 } };
+var Tg = { r: 17, n: 88, l: 19, lh: 26, g1: 20, g2: 18 }, Tl = { r: 13, n: 36, l: 14, lh: 18, g1: 11, g2: 10 }, Tc = { r: 13, n: 32, l: 14, lh: 18, g1: 10, g2: 10 }, Tb = { r: 13, n: 58, l: 16, lh: 21, g1: 13, g2: 13 }, Tz = { r: 13, n: 32, l: 14, lh: 18, g1: 11, g2: 11, nw: 128 }, Ep = { r: 13, n: 46, l: 15, lh: 19, g1: 9, g2: 10 }, Es = { r: 13, n: 28, l: 14, lh: 17, g1: 9, g2: 9 };
 function mm(s) { return Math.floor(s / 60) + ':' + ('0' + Math.floor(s % 60)).slice(-2); }
 function linea(x, X, y, w, a) { x.globalAlpha = 1; x.fillStyle = LI; x.fillRect(X, y, w * a, 1); }
 function iconos(x, S, d, tt, n, f, extra) { f.n = n; h.grupo(x, S, Object.assign({ d: d }, extra || {}), tt, f); }
 /* portada de la vista: icono y nombre mientras la voz describe la imagen */
 function inicio(x, S, t, a, voz) {
-  if (a <= 0) return; var e = sal(t / .8), M = S.M, P = par(M), w = 112; x.globalAlpha = a * c1(t / .3 + .2);
-  P.forEach(function (k, i) { var z = w * (.9 + .1 * sal((t - i * .15) / .8)) * (1 + .035 * voz), cx = 20 + w / 2 + i * (w + 26); x.fillStyle = i ? NE : S.c; x.beginPath(); h.icono(x, k, cx, 146, z); x.fill(); h.vena(x, k, cx, 146, z); });
-  x.fillStyle = NE; h.fuente(x, 40, 500, -.04); var n = h.texto(x, M.n, 18, 262, 316, 42); x.fillStyle = G2; h.fuente(x, 17, 400, -.012); x.fillText(S.cl, 20, 262 + n * 42 - 10); x.globalAlpha = 1;
+  if (a <= 0) return; var e = sal(t / .8), M = S.M, P = par(M), E = S.E, w = E ? 74 : 112; x.globalAlpha = a * c1(t / .3 + .2);
+  P.forEach(function (k, i) { var z = w * (.9 + .1 * sal((t - i * .15) / .8)) * (1 + .035 * voz), cx = 20 + w / 2 + i * (w + (E ? 20 : 26)), cy = E ? 112 : 146; x.fillStyle = i ? NE : S.c; x.beginPath(); h.icono(x, k, cx, cy, z); x.fill(); h.vena(x, k, cx, cy, z); });
+  x.fillStyle = NE; h.fuente(x, E ? 30 : 40, 500, -.04); var Y = E ? 190 : 262, lh = E ? 32 : 42, n = h.texto(x, M.n, E ? 19 : 18, Y, E ? S.w - 40 : 316, lh); x.fillStyle = G2; h.fuente(x, E ? 15 : 17, 400, -.012); x.fillText(S.cl, 20, Y + n * lh - 10); x.globalAlpha = 1;
 }
 /* los dos iconos de la megatendencia: primero el del dato principal */
 function par(M) { var r = [M.x[M.h].ic]; M.x.forEach(function (d) { if (r.indexOf(d.ic) < 0) r.push(d.ic); }); return r; }
@@ -863,21 +863,22 @@ function vA(x, S, t) {
 /* pregunta de la versión A a pantalla completa: el signo queda encima */
 
 /* B · Siempre a la vista: manda el dato que se oye; los otros dos esperan debajo */
-function vB(x, S, t) {
-  var o = S.o, T = S.T, W = S.W, M = S.M, a0 = t - S.j1, y = MED.B.y, hh = MED.B.hh + 24 * (1 - io((t - S.cie + .6) / .8)), W2 = S.w - 40;
+/* E · la misma vista B, compacta, para el celular acostado: la pregunta ocupa el lugar de los dos datos de espera */
+function vB(x, S, t, E) {
+  var o = S.o, T = S.T, W = S.W, M = S.M, a0 = t - S.j1, K = E ? MED.E : MED.B, Tp = E ? Ep : Tb, Ts = E ? Object.assign({ nw: S.w / 2 - 63 }, Es) : Tz, Kb = E ? D.cabeE(S.n, S.w).b : K.b, y = K.y, hh = K.hh + K.cre * (1 - io((t - S.cie + .6) / .8)), W2 = S.w - 40;
   if (a0 <= 0) return;
   var pasos = [[S.j1 - 9, [o[0], o[1], o[2]]], [T.x[o[1]], [o[1], o[0], o[2]]], [T.x[o[2]], [o[2], o[0], o[1]]]], ot = o.filter(function (i) { return i !== M.h; }); pasos.push([S.cie - .6, [M.h, ot[0], ot[1]]]);
   var k = 0; pasos.forEach(function (p, i) { if (t >= p[0]) k = i; }); var hoy = pasos[k][1], an = pasos[Math.max(0, k - 1)][1], m = k ? io((t - pasos[k][0]) / .8) : 1, mt = k ? c1((t - pasos[k][0] - .4) / .35) : 1, ms = k ? 1 - c1((t - pasos[k][0]) / .25) : 0;
-  var cw = (W2 - 22) / 2, yS = y + hh + 166, Xs = [0, 20, 20 + cw + 22];
+  var cw = (W2 - 22) / 2, yS = y + hh + Kb, Xs = [0, 20, 20 + cw + 22], fq = 1 - c1((t - S.cie + .5) / .4), ve = E && t >= T.q ? 1 - c1((t - T.q) / .3) * fq : 1;
   o.forEach(function (i) {
-    var d = M.x[i], n = d.n, F = n && n <= 14 ? h.rej(n, 20, y, W, hh, h.colsA(n), .84) : n ? h.rej(n, 20, y, W, hh, 20, .78) : h.rej(0, 20, y, hh, hh), p1 = hoy.indexOf(i), p0 = an.indexOf(i), en = function (p) { return p ? [Xs[p] + cw - 13, yS + 34] : null; }, N = F.length;
-    var f = function (q) { var e = sal((a0 - q / N * .5 - (p1 ? .35 + p1 * .15 : 0)) / .65), P = function (p) { var s = en(p); return s ? [s[0], s[1], q ? 0 : 22] : F[q]; }, A = P(p0), B = P(p1); return [L(A[0], B[0], m), L(A[1], B[1], m) + (1 - e) * 18, L(A[2], B[2], m) * e]; };
+    var d = M.x[i], n = d.n, F = n && n <= 14 ? h.rej(n, 20, y, W, hh, h.colsA(n), .84) : n ? h.rej(n, 20, y, W, hh, 20, .78) : h.rej(0, 20, y, hh, hh), p1 = hoy.indexOf(i), p0 = an.indexOf(i), en = function (p) { return p ? [Xs[p] + cw - 13, yS + K.ic] : null; }, N = F.length; if (p1 && ve <= 0) return;
+    var f = function (q) { var e = sal((a0 - q / N * .5 - (p1 ? .35 + p1 * .15 : 0)) / .65) * (p1 ? ve : 1), P = function (p) { var s = en(p); return s ? [s[0], s[1], q ? 0 : 22] : F[q]; }, A = P(p0), B = P(p1); return [L(A[0], B[0], m), L(A[1], B[1], m) + (1 - e) * 18, L(A[2], B[2], m) * e]; };
     iconos(x, S, d, p1 ? 99 : k ? t - pasos[k][0] : a0, N, f, p1 ? { uno: 1 } : null); if (p1 && N > 0) { /* un solo icono, siempre en color */ var z = f(0); if (z[2] > 8 && m > .5) { x.fillStyle = S.c; x.beginPath(); h.icono(x, d.ic, z[0], z[1], z[2]); x.fill(); h.vena(x, d.ic, z[0], z[1], z[2]); } }
-    (p0 === p1 ? [[p1, 1]] : [[p1, mt], [p0, ms]]).forEach(function (z) { var p = z[0], a = z[1] * c1((a0 - .4 - p * .15) / .4); if (a <= 0) return; if (p) h.bloque(x, d, Xs[p], yS, cw, a, Ts, 9); else h.bloque(x, d, 20, y + hh + 20, W2 - 10, a, Tp, k ? (t - pasos[k][0] - .3) / 1 : (a0 - .6) / 1); });
+    (p0 === p1 ? [[p1, 1]] : [[p1, mt], [p0, ms]]).forEach(function (z) { var p = z[0], a = z[1] * c1((a0 - .4 - p * .15) / .4) * (p ? ve : 1); if (a <= 0) return; if (p) h.bloque(x, d, Xs[p], yS, cw, a, Ts, 9); else h.bloque(x, d, 20, y + hh + K.s, W2 - 10, a, Tp, k ? (t - pasos[k][0] - .3) / 1 : (a0 - .6) / 1); });
   });
-  linea(x, 20, yS - 15, W2, io((a0 - .3) / .6)); var fq = 1 - c1((t - S.cie + .5) / .4), yq = yS + 118; linea(x, 20, yq, W2, io((a0 - .5) / .6));
-  if (t >= T.q && fq > 0) preg(x, S, t - T.q, 20, yq + 20, W2 - 50, 20, 25, 3, 70, fq);
-  S.zonas = [1, 2].map(function (p) { var i = hoy[p]; return { y: yS - 8, al: 112, X: p === 1 ? 0 : Xs[2] - 11, w: S.w / 2, t: T.x[i], n: M.x[i].w + ': ' + M.x[i].v + ' ' + M.x[i].l }; });
+  linea(x, 20, yS - (E ? 11 : 15), W2, io((a0 - .3) / .6)); var yq = yS + 118; if (!E) linea(x, 20, yq, W2, io((a0 - .5) / .6));
+  if (t >= T.q && fq > 0) { if (E) preg(x, S, t - T.q - .25, 20, yS + 8, W2 - 50, 19, 23, 3, 70, fq); else preg(x, S, t - T.q, 20, yq + 20, W2 - 50, 20, 25, 3, 70, fq); }
+  S.zonas = ve < .5 ? [] : [1, 2].map(function (p) { var i = hoy[p]; return { y: yS - 8, al: E ? 92 : 112, X: p === 1 ? 0 : Xs[2] - 11, w: S.w / 2, t: T.x[i], n: M.x[i].w + ': ' + M.x[i].v + ' ' + M.x[i].l }; });
 }
 
 /* D · panel más ancho que alto (iPad vertical): el dato que se oye a la izquierda; los otros dos, uno sobre otro, a la derecha */
@@ -915,13 +916,19 @@ function vC(x, S, t) {
 /* mismo bloque, apagado: aún no se ha oído */
 h.bloque2 = function (x, d, X, y, w, a, T) { if (a <= 0) return; x.globalAlpha = a; x.fillStyle = GA; var sw = h.sig(x, d.s, X, y + T.r * .37, T.r * .82); h.fuente(x, T.r, 500, -.01); x.fillText(d.w, X + sw + T.r * .5, y + T.r * .74); h.fuente(x, 100, 500, -.05); var aw = x.measureText(d.v).width / 100, z = Math.min(T.n, w / aw), yn = y + T.r * .74 + T.g1 + T.n * .71; x.save(); x.translate(X - z * .05, yn); x.scale(z / 100, z / 100); x.fillText(d.v, 0, 0); x.restore(); h.fuente(x, T.l, 400, -.012); h.texto(x, d.l, X, yn + T.g2 + T.l * .72, w, T.lh); x.globalAlpha = 1; };
 
+/* vista E: con w de ancho, dónde empiezan los dos datos de espera y cuánto alto pide, según los renglones de las etiquetas de esta carta */
+var rE, mE = {}; D.cabeE = function (n, w) {
+  var k = n + '|' + Math.round(w), q = mE[k]; if (q || !D.hay(n)) return q || { b: 120, al: 250 }; rE = rE || document.createElement('canvas').getContext('2d');
+  function ren(T, a) { return Math.max.apply(null, D.MT[n].x.map(function (d) { h.fuente(rE, T.l, 400, -.012); return h.parte(rE, d.l, a).length; })); }
+  var a = ren(Ep, w - 50), c = ren(Es, (w - 62) / 2), b = MED.E.s + 96 + (a - 1) * Ep.lh; return mE[k] = { b: b, al: 6 + MED.E.hh + b + 63 + Math.max(1, c - 1) * Es.lh };
+};
 D.par = par; D.TI = TI; D.orden = orden; D.hay = function (n) { return !!TI[n]; };
 /* donde empieza el bloque de cierre (logotipo, nota y fuentes) en cada versión */
 D.yCierre = { A: 64 + 112 * 3 + 22, B: 64 + 104 + 166 + 118 + 16, C: 64 + 110 * 3 + 24 };
 D.vista = function (x, V, n, w, t, g, voz) {
   var M = D.MT[n]; x.textAlign = 'left'; x.textBaseline = 'alphabetic'; x.globalAlpha = 1; if (!M || !TI[n]) return { zonas: [] };
-  var S = { M: M, T: TI[n], o: orden(n), c: D.CL[M.c][1], cl: D.CL[M.c][0], w: w, W: w - 76, j0: g.jin[0], j1: g.jin[1], cie: g.cie[0], zonas: [] };
-  inicio(x, S, t, 1 - c1((t - S.j0 + .3) / .4), voz || 0); if (t > S.j1) (V === 'A' ? vA : V === 'D' ? vD : V === 'B' ? vB : vC)(x, S, t); x.globalAlpha = 1; return S;
+  var S = { n: n, E: V === 'E', M: M, T: TI[n], o: orden(n), c: D.CL[M.c][1], cl: D.CL[M.c][0], w: w, W: w - 76, j0: g.jin[0], j1: g.jin[1], cie: g.cie[0], zonas: [] };
+  inicio(x, S, t, 1 - c1((t - S.j0 + .3) / .4), voz || 0); if (t > S.j1) (V === 'A' ? vA : V === 'D' ? vD : V === 'B' || V === 'E' ? vB : vC)(x, S, t, V === 'E'); x.globalAlpha = 1; return S;
 };
 /* imagen para compartir: 1080 × 1920 */
 D.tarjeta = function (V, n) { var c = document.createElement('canvas'); c.width = 1080; c.height = 1920; var y = c.getContext('2d'); y.scale(1080 / 390, 1080 / 390); D.pinta(y, D.escena(V === 'B' ? 'B' : 'A', n, 390 * 16 / 9), 99); return c; };
@@ -1219,7 +1226,7 @@ class Component extends MPR.C {
     return Object.assign(v, rail, {
       imP: 'translate(' + pf.x + 'px,' + pf.y + 'px) scale(' + (pf.s / 640).toFixed(4) + ')', clsP: s.desde === 'ficha' ? '' : 'amplia', gSi: me.mias.includes(s.mt), gFill: me.mias.includes(s.mt) ? 'currentColor' : 'none', gKey: s.mt + '-' + me.mias.includes(s.mt), gAria: me.mias.includes(s.mt) ? 'Quitar de tus megatendencias' : 'Añadir a tus megatendencias',
       gCambia: () => { me.toco(); const ya = me.mias.includes(s.mt); me.mias = ya ? me.mias.filter((n) => n !== s.mt) : me.mias.concat(s.mt).sort((a, b) => a - b); try { localStorage.setItem('mtc-mias', JSON.stringify(me.mias)); } catch (e) { } me.dice(ya ? v.nombre + ' ya no está en tus megatendencias' : v.nombre + ' está en tus megatendencias', !ya); },
-      alt2: !!s.alt, noAlt: () => { me.toco(); me.setState({ alt: false }); }, inal: !!s.inal, noInal: !s.inal, altE: M.esc ? M.ipad ? 'Este iPad' : 'Este computador' : 'Este teléfono', altS: s.inal ? 'Suena en otro dispositivo' : M.esc ? M.ipad ? 'Suena en este iPad' : 'Suena en este computador' : 'Suena en este teléfono', al1: s.inal ? '#F2F2F2' : '#0A0A0A', al1c: s.inal ? '#0A0A0A' : '#FFFFFF', al2: s.inal ? '#0A0A0A' : '#F2F2F2', al2c: s.inal ? '#FFFFFF' : '#0A0A0A', altT2: s.inal ? 'Altavoz o televisor' : 'Otro altavoz o televisor', altU2: s.inal ? 'Conectado. Toca para cambiar' : 'Bluetooth, AirPlay o TV',
+      alt2: !!s.alt, noAlt: () => { me.toco(); me.setState({ alt: false }); }, inal: !!s.inal, noInal: !s.inal, altE: M.esc && !M.P.ac ? M.ipad ? 'Este iPad' : 'Este computador' : 'Este teléfono', altS: s.inal ? 'Suena en otro dispositivo' : M.esc && !M.P.ac ? M.ipad ? 'Suena en este iPad' : 'Suena en este computador' : 'Suena en este teléfono', al1: s.inal ? '#F2F2F2' : '#0A0A0A', al1c: s.inal ? '#0A0A0A' : '#FFFFFF', al2: s.inal ? '#0A0A0A' : '#F2F2F2', al2c: s.inal ? '#FFFFFF' : '#0A0A0A', altT2: s.inal ? 'Altavoz o televisor' : 'Otro altavoz o televisor', altU2: s.inal ? 'Conectado. Toca para cambiar' : 'Bluetooth, AirPlay o TV',
       aqui: () => { if (s.inal) me.sistema(); else { me.toco(); me.setState({ alt: false }); } }, sistema: () => me.sistema(), altavoz: () => { me.toco(); me.setState({ alt: true, comp: false }); }, altavoz0: () => { me.toco(); const a = me.r.audio; try { if (a && a.webkitShowPlaybackTargetPicker) { a.webkitShowPlaybackTargetPicker(); return; } if (a && a.remote && a.remote.prompt) { a.remote.prompt().catch(() => me.dice('No hay altavoces ni televisores cerca')); return; } } catch (e) { } },
       avS: !!s.avT, avT: s.avT, avV: !!s.avV, avK: s.avN, avB: bl ? '#FFFFFF' : '#0A0A0A', avC: bl ? '#0A0A0A' : '#FFFFFF', avVer: () => { me.toco(); me.setState({ avT: '', pan: 'lista', comp: false }); }, dedoA: this.dedoA, dedoB: this.dedoB,
       vO: s.limpia || s.ent ? 0 : 1, vT: me.tocoV ? 'opacity .45s ease' : 'opacity 1.4s ease .9s', cO: s.ent ? 0 : 1, cP: s.ent ? 'none' : 'auto', limpia: () => { if (Date.now() - (me.desliza || 0) < 400) return; me.tocoV = true; me.setState({ limpia: !s.limpia }); }, limAria: s.limpia ? 'Volver a mostrar el texto' : 'Ver la foto sin texto',
@@ -1236,7 +1243,7 @@ class Component extends MPR.C {
       })(),
       cvTxt: L('txt', (c, w, hh, t) => { MTC_LUZ.pinta(c, w, hh, t, st().mt, 'C', matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : vz()); }),
       flujo: (() => { const z = Math.floor(Date.now() / 220) % 7, sy = ['.', '=', '%', '▲', '▼', '?', '×'], u = v.pars.length - 1, o = [], jj = (q, k, rot) => ({ esJ: true, rot, jo: sel === k ? 1 : 0, simb: sel === k ? sy[z] : '▲' }); v.pars.forEach((p, i) => { if (i === u) o.push(jj(GU.cie, 2, 'CIERRE')); if (me.xpal && i !== u) { let a = 0; for (let n = 0; n < i; n++) a += GU.ps[n].split(' ').length; const b = a + GU.ps[i].split(' ').length - 1, kk = GU.t.reduce((q, x, n) => x <= s.t + .04 ? n : q, -1); p = Object.assign({ ws: kk >= a && kk <= b ? me.xpal(a, b) : [{ w: GU.ps[i], c: kk > b ? me.xya : me.xaun, b: 'transparent', s: 'none', wr: 'normal' }] }, p); } o.push(Object.assign({}, p, i === u ? { esC: true } : { esT: true })); if (i === 0) o.push(jj(GU.jin, 1, 'JINGLE')); }); return o; })(), selloC: bl ? 'rgba(255,255,255,.62)' : 'rgba(10,10,10,.6)', selloB: m === 'portada' ? 'radial-gradient(closest-side, rgba(255,255,255,.92) 40%, rgba(255,255,255,0) 100%)' : 'none', simb: ['.', '=', '%', '▲', '▼', '?', '×'][Math.floor(Date.now() / 220) % 7],
-      tO: s.limpia || s.ent || s.carga === 2 ? 0 : 1, tT: me.tocoV ? 'opacity .4s ease' : 'opacity 1.4s ease .9s', tO2: sel ? 0 : 1, verFu: s.t >= GU.col && !s.limpia && (m === 'portada' || m === 'texto'), hayAlt: M.hayAlt(), sale: () => M.cierra(), aMenuG: () => M.alMenu(), lT1: M.esc ? '18px' : '62px', lT2: M.esc ? (M.P.ancha ? '18px' : '98px') : '142px', lT3: M.esc ? (M.P.ancha ? '86px' : '158px') : '202px', lL2: M.esc && M.P.ancha ? 'calc(50% + 16px)' : '20px', aFuentes: () => { me.toco(); if (s.suena) me.r.alterna(); M.fuentes(s.mt); }, tR: s.fu ? '#5B6070' : '#0A0A0A', tRb: s.fu ? 'transparent' : '#0A0A0A', tE: s.fu ? '#0A0A0A' : '#5B6070', tEb: s.fu ? '#0A0A0A' : 'transparent', fu: !!s.fu, noFu: !s.fu, min: g, comp: s.comp, toco: this.toco, verMenu: v.esMenu || this.fondoDe === 'menu', verFicha: v.esFicha || this.fondoDe === 'ficha', dock: false, aviso2: s.aviso2, busca: s.busca, noBusca: !s.busca, rej: s.rej, abreB: () => { me.toco(); me.setState({ busca: true }); }, cierraB: () => { me.toco(); me.setState({ busca: false }); }, clus2: v.clus.map((c, i) => Object.assign({ cod: 'C0' + (i + 1) }, c)), rtA: v.pausa ? 'rot 9s ease infinite' : 'none', actv: act, dkS: act ? v.ya + ' / ' + v.total : '30 EPISODIOS · 2 H', pcA: act ? v.pctw : '0%',
+      tO: s.limpia || s.ent || s.carga === 2 ? 0 : 1, tT: me.tocoV ? 'opacity .4s ease' : 'opacity 1.4s ease .9s', tO2: sel ? 0 : 1, verFu: s.t >= GU.col && !s.limpia && (m === 'portada' || m === 'texto'), hayAlt: M.hayAlt(), sale: () => M.cierra(), aMenuG: () => M.alMenu(), lT1: M.esc ? '18px' : '62px', lT2: M.esc ? (M.P.ac ? '2px' : M.P.ancha ? '18px' : '98px') : '142px', lT3: M.esc ? (M.P.ac ? '56px' : M.P.ancha ? '86px' : '158px') : '202px', lL2: M.esc && M.P.ancha ? 'calc(50% + 16px)' : '20px', aFuentes: () => { me.toco(); if (s.suena) me.r.alterna(); M.fuentes(s.mt); }, tR: s.fu ? '#5B6070' : '#0A0A0A', tRb: s.fu ? 'transparent' : '#0A0A0A', tE: s.fu ? '#0A0A0A' : '#5B6070', tEb: s.fu ? '#0A0A0A' : 'transparent', fu: !!s.fu, noFu: !s.fu, min: g, comp: s.comp, toco: this.toco, verMenu: v.esMenu || this.fondoDe === 'menu', verFicha: v.esFicha || this.fondoDe === 'ficha', dock: false, aviso2: s.aviso2, busca: s.busca, noBusca: !s.busca, rej: s.rej, abreB: () => { me.toco(); me.setState({ busca: true }); }, cierraB: () => { me.toco(); me.setState({ busca: false }); }, clus2: v.clus.map((c, i) => Object.assign({ cod: 'C0' + (i + 1) }, c)), rtA: v.pausa ? 'rot 9s ease infinite' : 'none', actv: act, dkS: act ? v.ya + ' / ' + v.total : '30 EPISODIOS · 2 H', pcA: act ? v.pctw : '0%',
       cW: act ? '88px' : 'calc(50% - 6px)', cD: act ? 'column' : 'row', cG: act ? '5px' : '12px', cF: act ? '12px' : '16px', cT: act ? 'Instalar' : 'Instalar la app', instala: () => { me.toco(); clearTimeout(me.ti); me.setState({ aviso2: true }); me.ti = setTimeout(() => me.setState({ aviso2: false }), 2600); },
       abreDock: abre, abreAria: act ? 'Abrir el reproductor' : 'Escuchar las 30 megatendencias', abreF: act ? abre : entra, abreFAria: act ? 'Abrir el reproductor' : 'Escucha esta megatendencia',
       mengua: () => { me.setState({ min: true }); }, crece: () => { me.toco(); me.setState({ min: false }); },
@@ -1262,7 +1269,7 @@ class Component extends MPR.C {
       cvCap: L('cap', (c, w, h, t) => { const r = h / 2 - .5, on = me.r.activo, m = w - h, l = on && st().suena ? m * (.25 + .75 * me.r.voz()) : m * (.42 + .3 * Math.sin(t * .8)); me.lc = (me.lc == null ? l : me.lc + (l - me.lc) * .16); Q.capsula(c, h / 2, h / 2, h / 2 + me.lc, h / 2, r, t * .05, .34, Q.fino(on ? st().mt : 0)); }),
       cvLin: L('lin', (c, w, h, t) => { const r = h / 2, on = me.r.activo, f = on ? Math.max(.02, pct()) : 1; if (on) { c.fillStyle = '#CFCFCF'; c.beginPath(); c.roundRect ? c.roundRect(0, 0, w, h, r) : c.rect(0, 0, w, h); c.fill(); } Q.capsula(c, r, r, r + (w - h) * f, r, r, t * .06, .8, Q.fino(on ? st().mt : 0)); }),
       mqA: v.nombre.length > 17 && act ? 'pasea 11s ease-in-out infinite' : 'none', mqM: v.nombre.length > 17 && act ? 'linear-gradient(90deg, #000 86%, transparent)' : 'none', mqW: Math.round(((M.ancho || 390) - 48) / 2 - 32) + 'px',
-      cvDatos: L('datos', (c, w, hh, tt) => { const z = st(), n = performance.now(), d = Math.min(.1, (n - (me.dn || n)) / 1000); me.dn = n; const ob = z.t + (z.suena ? Math.min(.4, (Date.now() - (me.r.ult || Date.now())) / 1000 * z.vel) : 0); if (me.dm !== z.mt || me.tv == null || Math.abs(ob - me.tv) > .6 || !z.suena) me.tv = ob; else me.tv += d * z.vel + (ob - me.tv) * .08; me.dm = z.mt; const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches; const S = MTC_DATO.vista(c, M.esc && M.P.ancha ? 'D' : 'B', z.mt, w, quieto ? Math.floor(me.tv) + .99 : me.tv, M.guion(z.mt), z.suena && !quieto ? vz() : 0), k = S.zonas.map((q) => q.t + ':' + Math.round(q.y / 8) + q.X).join(); if (k !== me.zk) { me.zk = k; me.zo = S.zonas; clearTimeout(me.zt); me.zt = setTimeout(() => me.forceUpdate(), 0); } }),
+      cvDatos: L('datos', (c, w, hh, tt) => { const z = st(), n = performance.now(), d = Math.min(.1, (n - (me.dn || n)) / 1000); me.dn = n; const ob = z.t + (z.suena ? Math.min(.4, (Date.now() - (me.r.ult || Date.now())) / 1000 * z.vel) : 0); if (me.dm !== z.mt || me.tv == null || Math.abs(ob - me.tv) > .6 || !z.suena) me.tv = ob; else me.tv += d * z.vel + (ob - me.tv) * .08; me.dm = z.mt; const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches; const S = MTC_DATO.vista(c, M.esc && M.P.ancha ? 'D' : M.esc && M.P.ac ? 'E' : 'B', z.mt, w, quieto ? Math.floor(me.tv) + .99 : me.tv, M.guion(z.mt), z.suena && !quieto ? vz() : 0), k = S.zonas.map((q) => q.t + ':' + Math.round(q.y / 8) + q.X).join(); if (k !== me.zk) { me.zk = k; me.zo = S.zonas; clearTimeout(me.zt); me.zt = setTimeout(() => me.forceUpdate(), 0); } }),
       ...(() => { const V = 'B', on = m === 'color' && hayD, cie = GU.cie && s.t >= GU.cie[0], T = hayD ? MTC_DATO.TI[s.mt] : null; return { dSin: m === 'color' && !hayD, dJin: on && sel === 1, dCie: on && cie && !M.esc, dCieY: MTC_DATO.yCierre[V] + 'px', dVoz: on && !M.esc && s.carga !== 2 && sel !== 1 && !cie && !(s.t >= T.q && s.t < GU.finQ(T.q)), dVozY: MTC_DATO.yCierre.C + 'px', dZonas: on ? (me.zo || []).map((z) => ({ n: 'Ir a ' + z.n, X: z.X + 'px', y: z.y + 'px', w: z.w + 'px', al: z.al + 'px', ir: () => { if (Date.now() - (me.desliza || 0) < 400) return; me.toco(); me.r.busca(Math.max(0, z.t - .3)); } })) : [], dAria: hayD ? MTC_DATO.MT[s.mt].x.map((d) => d.w + ': ' + d.v + ' ' + d.l).join('. ') + '. ' + MTC_DATO.MT[s.mt].q : v.nombre, compTar: () => { me.toco(); me.setState({ comp: true, aviso: '', tar: true, parte: false }); } }; })(),
       cvColor: L('color', (c, w, h, t) => { const mt = st().mt; if (me.cm !== mt || t - (me.cu || 0) > 1.2) { me.cm = mt; me.c0 = t; } me.cu = t; me.gM = M.concepto(c, w, 664, t === 7 ? 6.5 : t - me.c0 + 1.4, mt, { v: vz() }); const g = c.createLinearGradient(0, 0, 0, 74); const q = 1 - .85 * me.gM; g.addColorStop(0, 'rgba(242,242,242,' + .9 * q + ')'); g.addColorStop(.55, 'rgba(242,242,242,' + .55 * q + ')'); g.addColorStop(1, 'rgba(242,242,242,0)'); c.fillStyle = g; c.fillRect(0, 0, w, 74); }),
       cvRail: L('rail', (c, w, h, t) => Q.color(c, w, h, t, st().mt, {})), cvComp: L('comp', (c, w, hh) => { const n = st().mt; if (me.fn !== n) { me.fn = n; me.fo = new Image(); me.fo.src = M.D.img[n - 1]; } const f = me.fo; if (!f.naturalWidth) return; const k = Math.max(w / f.naturalWidth, hh / f.naturalHeight); c.fillStyle = '#F2F2F2'; c.fillRect(0, 0, w, hh); c.globalCompositeOperation = 'multiply'; c.drawImage(f, (w - f.naturalWidth * k) / 2, (hh - f.naturalHeight * k) / 2, f.naturalWidth * k, f.naturalHeight * k); c.globalCompositeOperation = 'source-over'; }),
@@ -1317,10 +1324,16 @@ MTC.plan = function () {
   var M = MTC, s = M.app ? M.app.state : {}, W = innerWidth, H = innerHeight, R = Math.round, lim = function (a, x, b) { return Math.max(a, Math.min(b, x)); };
   var lado = W > H * 1.02 || W >= 760 && H < 900, P = M.P = { W: W, H: H, lado: lado, hoja: !!(s.comp || s.alt), lista: s.pan === 'lista' };
   /* donde caben la foto y el panel a la vez; si no, la pantalla del teléfono */
-  P.esc = M.esc = lado ? W >= 760 && H >= 480 : W >= 600 && H >= 900; if (!P.esc) return P;
-  var modo = P.modo = P.lista ? 'lista' : s.modo === 'portada' ? 'color' : s.modo, gr = W >= 900 && H >= 900, bh, fin = M.app && s.t >= M.guion(s.mt).col && !s.paso, x0 = P.x0 = W < 700 ? 24 : 32;
+  /* celular acostado: lado a lado, compacto */
+  P.ac = lado && W >= 560 && H >= 300 && H <= 500 && matchMedia('(pointer:coarse)').matches; document.getElementById('mtc-mp').classList.toggle('mp-acos', P.ac);
+  P.esc = M.esc = P.ac || (lado ? W >= 760 && H >= 480 : W >= 600 && H >= 900); if (!P.esc) return P;
+  var modo = P.modo = P.lista ? 'lista' : s.modo === 'portada' ? 'color' : s.modo, gr = W >= 900 && H >= 900, bh, fin = M.app && s.t >= M.guion(s.mt).col && !s.paso, x0 = P.x0 = P.ac ? 16 : W < 700 ? 24 : 32;
   P.toda = P.hoja && !lado; P.oscuro = modo === 'texto' && !(P.hoja && lado);
-  if (lado) {
+  if (P.ac) {
+    /* el panel de color es una ficha con aire alrededor: así los laterales del iPhone, que Safari pinta de un solo color, siguen blancos */
+    var aw = R(lim(308, W * .445, 384)), ca = P.ca = !P.hoja && modo !== 'color' ? 8 : 0; bh = 58;
+    P.foto = { x: 0, y: 0, w: W - aw, h: H - bh }; P.panel = { x: W - aw, y: 48, w: aw - ca, h: H - bh - 48 - ca }; P.tabs = { x: W - aw + 4, y: ca / 2, w: aw - 56, h: 44 };
+  } else if (lado) {
     var pw = R(lim(360, W * .4, 680)); if (W >= 1050) pw = Math.max(420, pw); bh = H < 600 ? 76 : 88;
     P.foto = { x: 0, y: 0, w: W - pw, h: H - bh }; P.panel = { x: W - pw, y: 64, w: pw, h: H - bh - 64 }; P.tabs = { x: W - pw + 8, y: 0, w: pw - 70, h: 64 };
   } else {
@@ -1329,17 +1342,23 @@ MTC.plan = function () {
   P.bar = { x: 0, y: H - bh, w: W, h: bh };
   /* subtítulo: dos renglones, o la nota y los botones al terminar */
   P.gr = gr && P.foto.w >= 700; P.fz = P.gr ? 34 : P.foto.w < 520 ? 23 : P.foto.w < 690 ? 26 : 28; P.lh = P.gr ? 46 : P.foto.w < 520 ? 32 : P.foto.w < 690 ? 36 : 38; P.sub = (P.foto.w < 620 ? 3 : 2) * P.lh + (lado ? 34 : 28);
-  if (fin) P.sub = Math.max(P.sub, P.foto.w < 480 ? 196 : P.foto.w < 720 ? 158 : 128);
+  if (P.ac) { P.gr = false; var ch = H < 360 || P.foto.w < 430; P.fz = ch ? 17 : 19; P.lh = ch ? 23 : 26; P.sub = (P.foto.w < 430 ? 3 : 2) * P.lh + 12; if (fin) P.sub = P.foto.w < 440 ? 116 : 102; }
+  else if (fin) P.sub = Math.max(P.sub, P.foto.w < 480 ? 196 : P.foto.w < 720 ? 158 : 128);
   /* escala del panel: la letra pequeña nunca por debajo de la del teléfono cuando el alto lo permite */
   var p = P.p = P.panel, e; P.ancha = !lado; P.arr = 46;
-  if (P.toda) { P.p = { x: 0, y: 0, w: W, h: H }; P.arr = 0; e = Math.min(H / 560, W / 390, gr ? 1.35 : 1.15); }
+  if (P.ac) {
+    if (P.hoja) { P.arr = 0; e = Math.min(p.h / (s.alt ? 272 : 232), p.w / 390, 1.1); }
+    else if (P.lista) { P.arr = 0; e = lim(.84, p.w / 400, 1); }
+    else if (modo === 'color') { P.arr = 58; e = 1; while (e > .72 && (p.w / e < 320 || MTC_DATO.cabeE(s.paso ? s.pasoN : s.mt, p.w / e).al * e > p.h)) e -= .01; }
+    else e = modo === 'texto' ? p.w < 320 ? .7 : .78 : .72;
+  } else if (P.toda) { P.p = { x: 0, y: 0, w: W, h: H }; P.arr = 0; e = Math.min(H / 560, W / 390, gr ? 1.35 : 1.15); }
   else if (P.hoja) { P.p = { x: p.x, y: 0, w: p.w, h: p.y + p.h }; P.arr = 0; e = Math.min(P.p.h / 500, p.w / 390, 1.4); }
   else if (P.lista) { P.arr = 0; e = lim(1, p.w / (lado ? 440 : 760), 1.15); }
   else if (modo === 'color') { P.arr = 58; e = Math.min(p.h / (lado ? 514 : 372), lado ? p.w / 392 : p.w / 620, 1.5); }
   else if (modo === 'texto') { e = lado ? lim(.95, p.h / 616, 1.5) : lim(1, p.h / 300, 1.45); e = Math.min(e, p.w / 380); }
   else e = Math.min(lim(.95, p.h / (lado ? 616 : 340), 1.4), p.w / (lado ? 370 : 560));
   P.e = e; var alto = P.p.h / e; P.w = R((P.p.w - (lado || P.toda ? 0 : 2 * (x0 - 20 * e))) / e); P.alto = P.lista || P.hoja ? alto : 755;
-  P.txT = P.arr + R(lado ? lim(24, alto - 330, 106) : lim(14, (alto - 200) / 2, 40)); P.palT = P.arr + 8; P.palH = R(lim(120, alto - 28, 576)); P.filas = Math.max(2, Math.min(6, Math.floor((P.palH + 8) / 68)));
+  P.txT = P.arr + R(lado ? lim(24, alto - 330, 106) : lim(14, (alto - 200) / 2, 40)); P.palT = P.arr + 8; P.palH = R(lim(120, alto - 28, 576)); if (P.ac) P.txT = P.arr + R(Math.max(10, (alto - (p.w < 320 ? 290 : H < 360 ? 190 : 230)) / 2)); P.filas = Math.max(2, Math.min(6, Math.floor((P.palH + 8) / 68)));
   M.ancho = P.w;
   /* antes de dibujar, para que la lista mida bien dónde está la carta que suena */
   document.getElementById('mtc-mp').classList.toggle('mp-ancho', P.ancha && P.lista); document.getElementById('mp-marco').style.setProperty('--mh', P.alto.toFixed(1) + 'px'); return P;
@@ -1356,7 +1375,7 @@ MTC.escena = (function () {
     if (!base) { base = document.createElement('div'); base.id = 'mp-base'; host.insertBefore(base, host.firstChild); } base.replaceChildren();
     G = { foto: el('div', 'mp-e-foto', '', base), fT: el('div', 'mp-e-ft', '', base), sub: el('div', 'mp-e-sub'), marca: el('div', 'mp-e-marca', 'MEGATRENDS CARDS'), tabs: el('div', 'mp-e-tabs'), ra: el('div', 'mp-e-ra'), bar: el('div', 'mp-e-bar'), t: {} };
     [['color', 'Datos'], ['texto', 'Texto'], ['palabras', 'Palabras'], ['lista', 'Las 30']].forEach(function (x) { G.t[x[0]] = b(G.tabs, '', MP_T(x[1]), function () { app.toco(); if (x[0] === 'lista') app.setState({ pan: 'lista', alt: false, comp: false }); else app.setState({ pan: 'player', modo: x[0], alt: false, comp: false }); }); });
-    G.sale = b(caja, 'Cerrar el reproductor', '<svg width="18" height="10" viewBox="0 0 18 11" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round"><path d="M1.500 1.500L9 9l7.500-7.500"/></svg>', function () { M.cierra(); }, 'mp-e-x');
+    G.sale = b(caja, 'Cerrar el reproductor', '<svg width="18" height="10" viewBox="0 0 18 11" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round"><path d="M1.500 1.500L9 9l7.500-7.500"/></svg>', function () { if (M.P.ac && M.P.hoja) app.setState({ comp: false, alt: false }); else M.cierra(); }, 'mp-e-x');
     var li = el('div', 'mp-e-lin', '<canvas></canvas>', G.bar); G.rg = el('input', '', '', G.bar); G.rg.type = 'range'; G.rg.max = 1000; G.rg.setAttribute('aria-label', MP_T('Avance del episodio')); G.rg.oninput = hazlo('mueve');
     var f = el('div', 'mp-e-fila', '', G.bar); G.fila = f; G.play = b(f, 'Reproducir', '', hazlo('play'), 'mp-e-play'); var ti = el('div', 'mp-e-tit', '<b></b><span role="status"></span>', f); G.n = ti.firstChild; G.h = ti.lastChild;
     b(f, 'Retroceder 15 segundos', '−15', hazlo('menos15')); b(f, 'Avanzar 15 segundos', '+15', hazlo('mas15')); b(f, 'Siguiente', PATH.sig, function () { app.r.avanza(1); }); el('span', '', '', f).style.width = '28px';
@@ -1368,8 +1387,8 @@ MTC.escena = (function () {
   /* la foto entera, lo más grande que cabe. Desigualdad va de borde a borde, porque sus cables salen de la imagen;
      si el alto no alcanza, va centrada y sus dos lados se funden, como en su ficha */
   function cuadro(mt, P) {
-    var f = P.foto, y0 = 64, y1 = f.h - P.sub - 14, lat = f.w < 620 ? 28 : 56, q, fu = false;
-    if (mt === 23) { y0 = 20; var k = (y1 - y0) / .774; fu = k < f.w * .96; if (!fu) k = f.w; q = { s: k, x: (f.w - k) / 2, y: (y0 + y1 - k) / 2 }; } else q = M.r3.encuadre(mt, f.w - 2 * lat, y1 - y0, f.w / 2, (y0 + y1) / 2);
+    var f = P.foto, y0 = P.ac ? 42 : 64, y1 = f.h - P.sub - (P.ac ? 8 : 14), lat = P.ac ? 16 : f.w < 620 ? 28 : 56, q, fu = false;
+    if (mt === 23) { y0 = P.ac ? 8 : 20; var k = (y1 - y0) / .774; fu = k < f.w * .96; if (!fu) k = f.w; q = { s: k, x: (f.w - k) / 2, y: (y0 + y1 - k) / 2 }; } else q = M.r3.encuadre(mt, f.w - 2 * lat, y1 - y0, f.w / 2, (y0 + y1) / 2);
     return { t: 'translate(' + Math.round(q.x) + 'px,' + Math.round(q.y) + 'px) scale(' + (q.s / 640).toFixed(4) + ')', m: fu ? 'linear-gradient(90deg,transparent 0,#000 18%,#000 82%,transparent 100%)' : mt === 6 && f.w < 620 ? 'linear-gradient(180deg,transparent 0,#000 ' + Math.round(640 * 50 / q.s) + 'px)' : '' };
   }
   function coloca(el, mt, P) { var q = cuadro(mt, P); el.style.transform = q.t; el.style.webkitMaskImage = el.style.maskImage = q.m; }
@@ -1388,10 +1407,10 @@ MTC.escena = (function () {
     /* panel; mientras pasa a otra carta se apaga, para no mostrar cifras de la anterior */
     var fo = fondo(s, P), p = P.p; hueco.style.cssText = 'left:' + p.x + 'px;top:' + p.y + 'px;width:' + p.w + 'px;height:' + p.h + 'px;right:auto;bottom:auto;background:' + (P.toda ? 'none;z-index:5' : fo);
     marco.style.width = P.w + 'px'; marco.style.transform = 'translate(' + Math.round((p.w - P.w * P.e) / 2) + 'px,' + Math.round(-P.arr * P.e) + 'px) scale(' + P.e.toFixed(4) + ')'; marco.style.opacity = s.paso && s.pan === 'player' ? 0 : '';
-    px(G.fT, P.lado ? { x: P.panel.x, y: 0, w: P.panel.w, h: 65 } : { x: 0, y: P.foto.h, w: P.W, h: 57 }); G.fT.style.background = fo;
-    var tap = P.hoja && P.lado, cl = P.oscuro ? '#FFF' : '#0A0A0A'; px(G.tabs, P.tabs); G.tabs.style.color = cl; G.tabs.style.display = tap ? 'none' : ''; G.sale.hidden = tap; G.sale.style.color = P.lado ? cl : '#0A0A0A';
+    host.classList.toggle('mp-ficha', !!(P.ac && P.ca)); px(G.fT, P.ac ? { x: P.panel.x, y: P.ca, w: P.panel.w, h: P.panel.y - P.ca + 1 } : P.lado ? { x: P.panel.x, y: 0, w: P.panel.w, h: 65 } : { x: 0, y: P.foto.h, w: P.W, h: 57 }); G.fT.style.background = fo;
+    var tap = P.hoja && P.lado && !P.ac, cl = P.oscuro ? '#FFF' : '#0A0A0A'; px(G.tabs, P.tabs); G.tabs.style.color = cl; G.tabs.style.display = tap ? 'none' : ''; G.sale.hidden = tap; G.sale.style.color = P.lado ? cl : '#0A0A0A';
     G.ra.style.cssText = fo !== '#FFFFFF' ? 'display:none' : P.lado ? 'top:0;width:1px;height:' + P.foto.h + 'px;left:' + P.foto.w + 'px' : 'left:' + P.x0 + 'px;right:' + P.x0 + 'px;height:1px;top:' + P.foto.h + 'px';
-    for (var q in G.t) G.t[q].setAttribute('aria-pressed', q === P.modo); G.marca.style.left = P.x0 + 'px';
+    for (var q in G.t) G.t[q].setAttribute('aria-pressed', q === P.modo && !(P.ac && P.hoja)); G.marca.style.left = P.x0 + 'px';
     /* subtítulos */
     var g = M.guion(s.mt), jin = g.jin && s.t >= g.jin[0] && s.t < g.jin[1], cie = g.cie && s.t >= g.cie[0] && s.t < g.cie[1], fin = s.t >= g.col, W = pal(s.mt, s.t), ks, ht;
     if (s.paso) { ks = 'p' + mt; ht = '<small>' + MP_T(v.pasoT) + '</small><i>' + v.pasoNum + '</i>' + M.D.es[mt - 1]; }
@@ -1403,7 +1422,7 @@ MTC.escena = (function () {
     if (ks !== kSub) { kSub = ks; G.sub.innerHTML = ht; var bs = G.sub.querySelectorAll('button'); if (s.carga === 2) { if (bs[0]) bs[0].onclick = function () { app.reintenta(); }; } else if (fin && bs.length) { bs[0].onclick = hazlo('aFuentes'); bs[1].onclick = hazlo('comparte'); } }
     G.sub.style.left = P.x0 + 'px'; G.sub.style.width = Math.min(P.gr ? 920 : 760, P.foto.w - 2 * P.x0) + 'px'; G.sub.style.top = P.foto.h - P.sub + 'px'; G.sub.style.fontSize = P.fz + 'px'; G.sub.style.lineHeight = P.lh + 'px';
     /* barra */
-    px(G.bar, P.bar); G.fila.style.left = P.x0 + 'px'; G.fila.style.top = P.bar.h < 88 ? '13px' : '19px'; G.n.textContent = v.bNom; G.h.textContent = MP_T(v.bT);
+    px(G.bar, P.bar); G.fila.style.left = P.x0 + 'px'; G.fila.style.top = P.ac ? '4px' : P.bar.h < 88 ? '13px' : '19px'; G.n.textContent = v.bNom; G.h.textContent = MP_T(v.bT);
     if (!!G.cg !== (s.carga === 1)) { if (G.cg) { G.cg(); G.cg = null; G.h.style.opacity = ''; } else { var ln = el('div', 'mc-linea', '', lin.parentNode), av = el('span', 'mp-e-av', '', G.h.parentNode), qa = M.aviso(av); ln.style.cssText = av.style.position = 'absolute'; ln.style.inset = '0'; ln.setAttribute('aria-hidden', 'true'); av.setAttribute('aria-hidden', 'true'); av.style.cssText = 'position:absolute;left:0;top:23px;height:20px;margin:0;opacity:1'; if (window.MTCCarga) G.h.style.opacity = 0; G.cg = function () { qa(); ln.remove(); av.remove(); }; } } G.rg.value = v.rango; var ic = s.carga === 2 ? 'otra' : v.icoS ? 'pausa' : 'play', kp = ic + (s.carga === 1); if (G.kp !== kp) { G.kp = kp; G.play.innerHTML = PATH[ic]; G.play.setAttribute('aria-label', MP_T(v.bAria)); }
     if (G.kc !== v.gKey) { G.kc = v.gKey; G.cor.setAttribute('aria-label', MP_T(v.gAria)); G.cor.setAttribute('aria-pressed', v.gSi); G.cor.innerHTML = '<svg width="19" height="18" viewBox="0 0 19 18" fill="' + (v.gSi ? 'currentColor' : 'none') + '" stroke="currentColor" stroke-width="1.600" stroke-linejoin="round"><path d="M9.500 16.300C3.600 12.300 1.300 9.400 1.300 6.100 1.300 3.500 3.200 1.500 5.600 1.500c1.600 0 3 .9 3.900 2.300.900-1.400 2.300-2.300 3.900-2.300 2.400 0 4.300 2 4.300 4.600 0 3.300-2.300 6.200-8.200 10.200z"/></svg>'; }
     if (!lin.__mtc) v.cvBarra(lin);
