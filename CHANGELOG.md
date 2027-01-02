@@ -7,6 +7,10 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ---
 
+## 01-01-2027 (noche) · sin bandas blancas con el iPhone acostado
+
+- `hotfix` En Inicio y en las demás pantallas oscuras, los laterales del iPhone acostado toman el color oscuro de la página. Antes salían blancos.
+
 ## 01-01-2027 (noche) · Inicio con el celular acostado y cinco detalles
 
 - `design` Con el celular acostado, la tarjeta de Inicio cabe entera y conserva su proporción, y la barra pasa a la esquina inferior derecha.

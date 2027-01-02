@@ -3835,6 +3835,8 @@ html body #m-light#m-light#m-light{display:none!important}
 /* en celulares pequeños el título y la cifra bajan lo justo para que quepan */
 #hv-A.d3.home-d3[data-mode=pila] .c3h{font-size:min(30px,calc((var(--cw) - 32px)/7.35))}
 #hv-A.d3.home-d3[data-mode=pila] .c3n .v{font-size:min(40px,calc((var(--cw) - 32px)*.2))}
+/* iPhone acostado: Safari pinta los laterales con el fondo de body por encima del de html; en Inicio body queda transparente y manda el color que pone tcSet; en las otras pantallas oscuras lleva el tono de arriba del degradado */
+html body.on-home{background-color:transparent}html body.pg-dk{background-color:rgb(39,41,45)}
 /* celular acostado: Inicio mide la pantalla, la tarjeta usa todo el alto a escala y la barra pasa a la esquina */
 @media(max-height:500px) and (min-width:560px){
 #hv-A.d3.home-d3[data-mode=pila]{min-height:300px}
