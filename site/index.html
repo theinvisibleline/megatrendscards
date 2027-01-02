@@ -3825,6 +3825,8 @@ html body #fk-grid#fk-grid{background:radial-gradient(50% 70% at 50% 40%,rgb(90,
 html body.pg-dk #v-lab,html body.pg-dk #v-mezclar,html body.pg-dk #v-jugar,html body.pg-dk #v-duelo{background:radial-gradient(50% 70% at 50% 40%,rgb(90,92,97) 0%,rgb(58,60,64) 30%,rgb(36,37,42) 62%,rgb(20,21,23) 100%) fixed!important}
 html body.pg-dk .top:not(.xcov)::before{background:linear-gradient(180deg,rgb(20,21,23) 62%,rgba(20,21,23,0))}
 html body:where(:has(#v-about:not([hidden]))){background-color:color-mix(in srgb,var(--ink) 5%,var(--bg))}body:has(#v-about:not([hidden])):not(.sym-off) .top:not(.xcov){background:color-mix(in srgb,var(--ink) 5%,var(--bg))}
+/* al llegar al footer, la página y los laterales pasan juntos a blanco: los laterales solo admiten un color */
+body:has(#v-about:not([hidden])),#v-about[data-ab="a"]:not(.xcov){transition:background-color .25s}html body.pie-ve:has(#v-about:not([hidden])){background-color:var(--bg)}body.pie-ve #v-about[data-ab="a"]:not(.xcov){background:var(--bg)}
 html body:has(#menu.open){background-color:transparent}
 html body:has(#mtc-mp:not([hidden])){background-color:rgb(255,255,255)}
 }
@@ -4357,6 +4359,8 @@ html[data-ft=C] .foot .ft-more{order:2;display:inline-block;border:0;background:
 .ft-cr{display:block}.ft-fin .ft-cr{grid-column:1/-1;margin-top:24px}.ft-fin :is(.ft-cr,.ft-cr span):not(#_):not(#_){color:var(--g)!important}.ft-fin .ft-cr a:not(#_):not(#_){color:var(--t)!important}
 .ft-cr span{display:inline-block;white-space:nowrap}
 @media(max-width:345px){.ft2 .ft-top:not(#_):not(#_){column-gap:14px!important}.ft-fin .ft-lan :is(a,button):not(#_):not(#_){padding:10px 14px}}
+/* al final de la página, si la línea de la suscripción queda bajo la cabecera, la cabecera se aparta mientras dure */
+body.cab-off .top:not(:focus-within){opacity:0;transition:opacity .15s}body.cab-off .top:not(:focus-within),body.cab-off .top:not(:focus-within) .burger{pointer-events:none}.ft-nov input{scroll-margin-top:110px}
 /* avisos de la suscripción: en celular y iPad ocupan el sitio del título, y en computador van junto al botón. Nada se mueve */
 .ft2{--av:rgb(184,50,0)}.ft-nov .ft-av{position:absolute;left:0;right:0;bottom:calc(100% - 17px);font:400 13px/18px "MA Geist",system-ui,sans-serif}.ft-nov .ft-av:not(#_):not(#_){color:var(--t)!important}.ft-nov:is([data-e=mal],[data-e=fallo]) .ft-av:not(#_):not(#_){color:var(--av)!important}
 .ft-nov[data-e=va] .ft-av,.ft-nov .ft-no:not(#_):not(#_):not(#_){position:absolute;right:auto;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
@@ -4374,6 +4378,8 @@ html[data-ft=C] .foot .ft-more{order:2;display:inline-block;border:0;background:
 /* Inicio y las actividades: el mismo footer sobre oscuro */
 :is(#v-inicio,#v-cluster.cv-b,.qz-dark) .foot{background:none;box-shadow:none;clip-path:none}
 :is(#v-inicio,#v-cluster.cv-b,.qz-dark) .ft2{--t:#FFFFFF;--g:#A8ABB2;--r:rgba(255,255,255,.55);--r2:rgba(255,255,255,.16);--p:rgba(255,255,255,.08);--b:#16171A;--a:rgba(255,255,255,.34);--av:rgb(255,160,120)}
+/* en las actividades el fondo tiene una luz más clara: gris y aviso se aclaran para que se lean */
+.qz-dark .ft2:not(#_):not(#_){--g:#D6D9DE;--av:rgb(255,206,184)}.qz-dark .ft2 .beta:not(#_):not(#_):not(#_){color:var(--g)!important;border-color:rgba(255,255,255,.34)!important}
 :is(#v-inicio,#v-cluster.cv-b,.qz-dark) .ft2 .ft-nm:not(#_):not(#_){color:#FFFFFF!important}
 /* Inicio en computador: la barra «Ver todas / en el mundo» no tapa los créditos, como ya pasa en pantallas menores */
 @media(min-width:1180px){#v-inicio .wrap.foot:not(.xcov){padding-bottom:112px!important}}
@@ -4382,7 +4388,11 @@ html[data-ft=C] .foot .ft-more{order:2;display:inline-block;border:0;background:
 #m-h .mnu-idi{display:flex;align-items:center;justify-content:space-between;padding-top:12px;font-size:13px;line-height:20px;color:rgb(92,92,97)}#menu.searching #m-h .mnu-idi{display:none}
 #menu.mesa-on #m-h .mnu-pie{position:static;background:transparent}
 @media(min-width:900px){#m-h .mnu-idi{justify-content:flex-start;gap:28px}}
-@media(max-height:500px){#m-h .mnu-pie{position:static}#m-h .mnu-pie .mnu-t{position:sticky}}
+/* créditos, solo en Proyecto: en computador van en la línea del idioma; en celular y iPad el bloque de abajo no es fijo en esa pestaña, para no tapar la lista ni los créditos */
+#m-h .mnu-cr{display:none;margin:0;padding-top:24px}#m-h[data-t=pro] .mnu-cr{display:block}#menu.searching #m-h .mnu-cr{display:none}
+@media(max-width:899px){#m-h[data-t=pro] .mnu-pie{position:static}}
+@media(min-width:900px){#m-h .mnu-pie{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:40px;align-items:center}#m-h .mnu-pie .mnu-cr{grid-column:2;grid-row:1;padding-top:12px;text-align:right}#m-h .mnu-pie .mnu-t{grid-column:1/-1}}
+@media(max-height:500px){#m-h .mnu-pie{position:static}}
 </style>
 <section class="xcov" id="f-cover" hidden></section>
 <div class="wrap">
@@ -8128,14 +8138,14 @@ const MH_X='<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="
 function mnH(cur){const P=document.querySelector('#menu .mpanel');if(!P)return;let w=$('m-h');
   if(!w){w=document.createElement('div');w.id='m-h';w.innerHTML=`<div class="mnu-top"><a href="#inicio" class="mnu-w" aria-label="Megatrends Cards, ${L2('inicio','home')}">MEGATRENDS CARDS</a><span><button type="button" class="mnu-x" data-mhx aria-label="${L2('Cerrar el menú','Close the menu')}">${MH_X}</button></span></div>
     <div class="mnu-row"><div class="mnu-tabs" role="tablist" aria-label="${L2('Secciones del menú','Menu sections')}"></div><button type="button" class="mnu-ib" data-mhq="1" aria-label="${L2('Buscar','Search')}">${MH_L}</button></div>
-    <div class="mnu-q">${MH_L}<button type="button" class="mnu-ib" data-mhq="0" aria-label="${L2('Cerrar la búsqueda','Close the search')}">${MH_X.replace(/"16"/g,'"12"').replace('viewBox="0 0 12 12"','viewBox="0 0 16 16"')}</button></div><div class="mnu-b" id="mnu-b" role="tabpanel"></div><div class="mnu-pie"><div class="mnu-idi"><span>${L2('Idioma','Language')}</span>${ftLang()}</div><div class="mnu-t"></div></div>`;P.appendChild(w);
+    <div class="mnu-q">${MH_L}<button type="button" class="mnu-ib" data-mhq="0" aria-label="${L2('Cerrar la búsqueda','Close the search')}">${MH_X.replace(/"16"/g,'"12"').replace('viewBox="0 0 12 12"','viewBox="0 0 16 16"')}</button></div><div class="mnu-b" id="mnu-b" role="tabpanel"></div><div class="mnu-pie"><p class="mnu-cr">${ftCred()}${L2('Versión Atlas 1 · en desarrollo · datos abiertos','Atlas 1 edition · in development · open data')}</p><div class="mnu-idi"><span>${L2('Idioma','Language')}</span>${ftLang()}</div><div class="mnu-t"></div></div>`;P.appendChild(w);
     const q=$('m-q');q.placeholder=L2('Número, tema o país','Number, topic or country');q.setAttribute('aria-label',L2('Buscar por número, tema o país','Search by number, topic or country'));w.querySelector('.mnu-q svg').after(q);w.querySelector('.mnu-q').after($('m-res'))}
-  const c0=String(cur||'inicio').split('/')[0];if(!MNTAB)MNTAB=mnTabOf(c0);
+  const c0=String(cur||'inicio').split('/')[0];if(!MNTAB)MNTAB=mnTabOf(c0);w.dataset.t=MNTAB;
   const on=h=>h===c0||(h==='inicio'&&!c0)||(h==='metodos'&&['methods','research','investigacion'].includes(c0)),ac=h=>` aria-current="${on(h)?'page':'false'}"`;
   w.querySelector('.mnu-tabs').innerHTML=[['exp',L2('Explorar','Explore')],['pro',L2('Proyecto','Project')],['pla',L2('Actividades','Activities')]].map(([k,n])=>`<button type="button" role="tab" aria-controls="mnu-b" aria-selected="${MNTAB===k}" data-mtab="${k}">${n}</button>`).join('');
   const big=(h,n)=>`<a href="#${h}"${ac(h)}>${n}</a>`,row=(h,n,d,x='')=>`<a href="${h[0]==='/'?h:'#'+h}"${ac(h)}${x}><b>${n}</b><span>${d}</span></a>`,B='<sup class="mnu-be">beta</sup>';
   w.querySelector('.mnu-b').innerHTML=MNTAB==='exp'?`<nav class="mnu-big">${big('inicio',L2('Inicio','Home'))}${big('megatendencias',L2('Megatendencias','Megatrends'))}${big('capas',L2('Cruces','Crossings'))}${big('pais',L2('Países','Countries'))}</nav><div class="mnu-cl"><div class="mnu-h"><span>${L2('Clústeres','Clusters')} · 6</span><a href="#clusters">${L2('Ver todos','See all')}</a></div><nav aria-label="${L2('Clústeres','Clusters')}">${CLS.map(([id,n,c])=>`<a href="#cluster-${id.toLowerCase()}"${ac('cluster-'+id.toLowerCase())}><i style="background:${c}" aria-hidden="true"></i><span>${esc(T(n))}</span><em>${id}</em></a>`).join('')}</nav></div>`
-   :MNTAB==='pro'?`<nav class="mnu-rows">${row('como-funciona',L2('Cómo funciona','How it works'),L2('Las cartas, los datos y las vistas','The cards, the data and the views'))}${row('metodos',L2('Métodos de investigación','Research methods'),L2('De 1.764 artículos a 107 afirmaciones','From 1,764 papers to 107 claims'))}${row(__AC(),L2('Acerca del proyecto','About the project'),L2('Qué es y quién lo hace','What it is and who makes it'))}${row('glosario',L2('Glosario','Glossary'),L2('Las palabras de la prospectiva','The words of foresight'))}${row('mtc-player','MTC Player',L2('Escucha las cartas','Listen to the cards'),' data-mtcp')}</nav><p class="mnu-cr">${ftCred()}${L2('Versión Atlas 1 · en desarrollo · datos abiertos','Atlas 1 edition · in development · open data')}</p>`
+   :MNTAB==='pro'?`<nav class="mnu-rows">${row('como-funciona',L2('Cómo funciona','How it works'),L2('Las cartas, los datos y las vistas','The cards, the data and the views'))}${row('metodos',L2('Métodos de investigación','Research methods'),L2('De 1.764 artículos a 107 afirmaciones','From 1,764 papers to 107 claims'))}${row(__AC(),L2('Acerca del proyecto','About the project'),L2('Qué es y quién lo hace','What it is and who makes it'))}${row('glosario',L2('Glosario','Glossary'),L2('Las palabras de la prospectiva','The words of foresight'))}${row('mtc-player','MTC Player',L2('Escucha las cartas','Listen to the cards'),' data-mtcp')}</nav>`
    :`<nav class="mnu-rows">${row('play',L2('Todas las actividades','All activities'),L2('Mixer, Quiz y Una vida en 2035','Mixer, Quiz and A life in 2035'))}${row('mezclar','MT Mixer<sup class="tm">™</sup>'+B,L2('Combina megatendencias y mira su impacto','Combine megatrends and see their impact'))}${row('jugar',L2('Una vida en 2035','A life in 2035')+B,L2('Un lugar, un personaje, tres cartas','A place, a character, three cards'))}${row('duelo','MT Quiz'+B,L2('Trivia diaria: ¿cuál es más alto?','Daily quiz: which is higher?'))}</nav>`;
   const t=w.querySelector('.mnu-t'),ins=pwaShowMenu();if(t.dataset.k!==String(ins)){t.dataset.k=String(ins);
     t.innerHTML=(ins?`<button type="button" class="mnu-ins" data-pwaopen><svg width="16.7" height="23" viewBox="0 0 16 22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="1" y="1" width="14" height="20" rx="3"/><path d="M8 6v8M4.8 11L8 14.2 11.2 11"/></svg><span><b>${L2('Instalar la app','Install the app')}</b><small>${L2('En tu pantalla','On your screen')}</small></span></button>`:'')+`<div class="mnu-ply"><canvas aria-hidden="true"></canvas><button type="button" class="mnu-op" data-mtcp aria-label="${L2('Escuchar las 30 megatendencias','Listen to the 30 megatrends')}"><span><b><u></u></b><small></small></span></button><button type="button" class="mnu-pp" aria-label="${L2('Reproducir','Play')}"><i>${MP_PLAY}</i></button></div>`;try{mpPinta()}catch(e){}}}
@@ -9113,9 +9123,10 @@ function introReplay(){const I=$('intro');if(!I||matchMedia('(prefers-reduced-mo
 function homeDk(){const h=$('hv-A'),home=document.body.classList.contains('on-home');document.body.classList.toggle('home-dk',!!home);document.body.classList.toggle('home-sc',home&&scrollY>8)}
 addEventListener('scroll',homeDk,{passive:true});
 /* el símbolo de arriba se retira al bajar y vuelve al subir; nunca convive con el del footer */
-(()=>{let ly=scrollY,raf=0;const upd=()=>{raf=0;const y=scrollY,dn=y>ly+2,up=y<ly-2;const f=[...document.querySelectorAll('main:not([hidden]) .foot')].some(el=>{const r=el.getBoundingClientRect();return r.top<innerHeight*.9});
+(()=>{let ly=scrollY,raf=0;const upd=()=>{raf=0;const y=scrollY,dn=y>ly+2,up=y<ly-2;const pie=document.querySelector('main:not([hidden]) .foot'),pt=pie?pie.getBoundingClientRect().top:1e9,f=pt<innerHeight*.9,nv=pie&&pie.querySelector('.ft-nov').getBoundingClientRect();
+  document.body.classList.toggle('pie-ve',pt<innerHeight);document.body.classList.toggle('cab-off',!!nv&&nv.top<64&&nv.bottom>12);
   if(y<60)document.body.classList.remove('sym-off');else if(dn||f)document.body.classList.add('sym-off');else if(up&&!f)document.body.classList.remove('sym-off');ly=y};
-  addEventListener('scroll',()=>{if(!raf)raf=requestAnimationFrame(upd)},{passive:true})})();
+  const pide=()=>{if(!raf)raf=requestAnimationFrame(upd)};addEventListener('scroll',pide,{passive:true});addEventListener('resize',pide)})();
 /* logo → inicio: siempre responde, y el símbolo se abre en la palabra */
 function mtaReveal(){if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;const b=document.body;b.classList.remove('mta-rev');void b.offsetWidth;b.classList.add('mta-rev');clearTimeout(mtaReveal.t);mtaReveal.t=setTimeout(()=>b.classList.remove('mta-rev'),1100)}
 document.addEventListener('click',e=>{const a=e.target.closest('a.word');if(!a||e.metaKey||e.ctrlKey||e.shiftKey)return;e.preventDefault();

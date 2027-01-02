@@ -52,7 +52,7 @@ def marco(l, titulo, desc, ruta, alt, img, cuerpo, ld, color='#0a0a0a', tipo='ar
     o = 'en' if l == 'es' else 'es'; en = alt['en']; es = alt['es']
     # Acerca trae su propia cabecera, menú y pie, los de la web (acerca.py)
     tema = ' data-theme="dia" data-font="a" data-card="a" data-ft="A"' if acerca_ else ''   # los de la web, que usa su hoja de estilo
-    hoja = 'acerca.css?v=4' if acerca_ else 'paginas.css?v=2'
+    hoja = 'acerca.css?v=5' if acerca_ else 'paginas.css?v=2'
     centro = '<body>\n' + cuerpo if acerca_ else f'''<body style="--c:{color}">
 <header><div class="w"><a class="lg" href="/" aria-label="Megatrends Cards">{LOGO}<span>MEGATRENDS CARDS</span></a><a class="px lan" href="{alt[o]}" hreflang="{o}" lang="{o}">{TX[l]['otra']}</a></div></header>
 <main class="w">

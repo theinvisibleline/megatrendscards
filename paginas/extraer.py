@@ -20,7 +20,7 @@ try:
             w[l] = g.evaluate('''()=>{const G=window.__G,$=i=>document.getElementById(i),q=s=>document.querySelector(s),menu={};
               for(const k of ['exp','pro']){q(`#m-h [data-mtab="${k}"]`).click();menu[k]=q('#mnu-b').innerHTML}
               const pie=q('#v-about .foot').cloneNode(true);pie.querySelectorAll('.ft-note').forEach(x=>x.remove());
-              return {cabecera:q('header.top').outerHTML,menu,pie:pie.innerHTML,capas:G.L.length,paises:Object.keys(G.N).length,fuentes:[...new Set(G.L.map(l=>l.src))],
+              return {cabecera:q('header.top').outerHTML,menu,credito:q('#m-h .mnu-cr').innerHTML,pie:pie.innerHTML,capas:G.L.length,paises:Object.keys(G.N).length,fuentes:[...new Set(G.L.map(l=>l.src))],
                 hilos:G.ffSeries().map(s=>({id:s.m.id,n:s.m.n,cl:s.m.cl,c:s.c,v:s.n.map(x=>+x.toFixed(3)),o:s.off,d:`${G.ARW(s.o.dir)} ${G.fmtD(s.o).replace(/<[^>]+>/g,'')} ${G.D10(s.o)}`}))}}''')
         b.close()
     assert all(len(o[l]) == 30 for l in o)

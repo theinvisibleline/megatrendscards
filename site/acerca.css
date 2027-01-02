@@ -471,7 +471,9 @@ html:not(.js) .abm-tr{flex-wrap:wrap}
 @media(min-width:700px){#v-about[data-ab="a"] :is(.ab-met,.ab-orgs.g){column-gap:36px}}
 @media print{.js .abg{display:block!important}.top,.menu,.abt,.ab-next{display:none!important}}
 /* iPhone acostado: Safari pinta los laterales con el fondo de body; aquí, el mismo gris de la página, también en la barra de arriba */
-@media(max-height:500px) and (orientation:landscape) and (pointer:coarse){html body{background-color:color-mix(in srgb,var(--ink) 5%,var(--bg))}body:not(.sym-off) .top:not(.xcov){background:color-mix(in srgb,var(--ink) 5%,var(--bg))}}
+@media(max-height:500px) and (orientation:landscape) and (pointer:coarse){html body{background-color:color-mix(in srgb,var(--ink) 5%,var(--bg))}body:not(.sym-off) .top:not(.xcov){background:color-mix(in srgb,var(--ink) 5%,var(--bg))}
+/* al llegar al footer, la página y los laterales pasan juntos a blanco: los laterales solo admiten un color */
+body,#v-about[data-ab="a"]:not(.xcov){transition:background-color .25s}html body.pie-ve{background-color:var(--bg)}body.pie-ve #v-about[data-ab="a"]:not(.xcov){background:var(--bg)}}
 /* ===== footer final: una raya para las novedades, el idioma en botón doble con el inglés primero y los créditos en una frase (02-01-2027) ===== */
 .ft2{--t:#0D1015;--g:#5F6875;--r:#0D1015;--r2:#DEE1E5;--p:#F3F3F3;--b:#FFFFFF;--a:#D6DADF}
 .wrap.foot{background:#FFFFFF;box-shadow:0 0 0 100vmax #FFFFFF;clip-path:inset(0 -100vmax);padding-top:48px!important;padding-bottom:40px!important}
@@ -496,6 +498,8 @@ html:not(.js) .abm-tr{flex-wrap:wrap}
 .ft-cr{display:block}.ft-fin .ft-cr{grid-column:1/-1;margin-top:24px}.ft-fin :is(.ft-cr,.ft-cr span):not(#_):not(#_){color:var(--g)!important}.ft-fin .ft-cr a:not(#_):not(#_){color:var(--t)!important}
 .ft-cr span{display:inline-block;white-space:nowrap}
 @media(max-width:345px){.ft2 .ft-top:not(#_):not(#_){column-gap:14px!important}.ft-fin .ft-lan :is(a,button):not(#_):not(#_){padding:10px 14px}}
+/* al final de la página, si la línea de la suscripción queda bajo la cabecera, la cabecera se aparta mientras dure */
+body.cab-off .top:not(:focus-within){opacity:0;transition:opacity .15s}body.cab-off .top:not(:focus-within),body.cab-off .top:not(:focus-within) .burger{pointer-events:none}.ft-nov input{scroll-margin-top:110px}
 /* avisos de la suscripción: en celular y iPad ocupan el sitio del título, y en computador van junto al botón. Nada se mueve */
 .ft2{--av:rgb(184,50,0)}.ft-nov .ft-av{position:absolute;left:0;right:0;bottom:calc(100% - 17px);font:400 13px/18px "MA Geist",system-ui,sans-serif}.ft-nov .ft-av:not(#_):not(#_){color:var(--t)!important}.ft-nov:is([data-e=mal],[data-e=fallo]) .ft-av:not(#_):not(#_){color:var(--av)!important}
 .ft-nov[data-e=va] .ft-av,.ft-nov .ft-no:not(#_):not(#_):not(#_){position:absolute;right:auto;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
@@ -515,4 +519,11 @@ html:not(.js) .abm-tr{flex-wrap:wrap}
 #m-h .mnu-idi{display:flex;align-items:center;justify-content:space-between;padding-top:12px;font-size:13px;line-height:20px;color:rgb(92,92,97)}#menu.searching #m-h .mnu-idi{display:none}
 #menu.mesa-on #m-h .mnu-pie{position:static;background:transparent}
 @media(min-width:900px){#m-h .mnu-idi{justify-content:flex-start;gap:28px}}
-@media(max-height:500px){#m-h .mnu-pie{position:static}#m-h .mnu-pie .mnu-t{position:sticky}}
+/* créditos, solo en Proyecto: en computador van en la línea del idioma; en celular y iPad el bloque de abajo no es fijo en esa pestaña, para no tapar la lista ni los créditos */
+#m-h .mnu-cr{display:none;margin:0;padding-top:24px}#m-h[data-t=pro] .mnu-cr{display:block}#menu.searching #m-h .mnu-cr{display:none}
+@media(max-width:899px){#m-h[data-t=pro] .mnu-pie{position:static}}
+@media(min-width:900px){#m-h .mnu-pie{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:40px;align-items:center}#m-h .mnu-pie .mnu-cr{grid-column:2;grid-row:1;padding-top:12px;text-align:right}#m-h .mnu-pie .mnu-t{grid-column:1/-1}}
+@media(max-height:500px){#m-h .mnu-pie{position:static}}
+/* aquí el menú no lleva «Instalar la app» ni «Escuchar»: el idioma guarda su propio margen abajo */
+#m-h .mnu-pie{padding-bottom:calc(20px + env(safe-area-inset-bottom,0px))}
+@media(min-width:900px){#m-h .mnu-pie{padding-bottom:32px}}

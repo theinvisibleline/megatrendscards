@@ -21,16 +21,18 @@ const menu=$('menu'),bg=$('burger');
 function abre(o){menu.classList.toggle('open',o);D.body.classList.toggle('locked',o);bg.setAttribute('aria-expanded',o);(o?menu.querySelector('.mnu-x'):bg).focus({preventScroll:true})}
 bg.addEventListener('click',()=>abre(!menu.classList.contains('open')));
 menu.addEventListener('click',e=>{const t=e.target.closest('[data-mtab]');
-  if(t){menu.querySelectorAll('[data-mtab]').forEach(x=>x.setAttribute('aria-selected',x===t));menu.querySelectorAll('.mnu-b').forEach(x=>x.hidden=x.id!=='mp-'+t.dataset.mtab);return}
+  if(t){menu.querySelectorAll('[data-mtab]').forEach(x=>x.setAttribute('aria-selected',x===t));$('m-h').dataset.t=t.dataset.mtab;menu.querySelectorAll('.mnu-b').forEach(x=>x.hidden=x.id!=='mp-'+t.dataset.mtab);return}
   if(e.target===menu||e.target.closest('[data-mhx]')){abre(false);return}
   const a=e.target.closest('a');if(a&&a.pathname===location.pathname&&!a.hash){e.preventDefault();abre(false);scrollTo(0,0)}});
 addEventListener('keydown',e=>{if(!menu.classList.contains('open'))return;if(e.key==='Escape'){abre(false);return}
   if(e.key==='Tab'){const f=[...menu.querySelectorAll('a,button')].filter(x=>x.offsetParent),a=f[0],z=f[f.length-1];if(e.shiftKey&&D.activeElement===a){e.preventDefault();z.focus()}else if(!e.shiftKey&&D.activeElement===z){e.preventDefault();a.focus()}}});
 addEventListener('pageshow',e=>{if(e.persisted&&menu.classList.contains('open'))abre(false)});
 /* el símbolo de arriba se retira al bajar y vuelve al subir, como en la web */
-{let ly=scrollY,r=0;const pie=D.querySelector('.foot');addEventListener('scroll',()=>{if(!r)r=requestAnimationFrame(()=>{r=0;const y=scrollY,c=D.body.classList,f=pie.getBoundingClientRect().top<innerHeight*.9;if(y<60)c.remove('sym-off');else if(y>ly+2||f)c.add('sym-off');else if(y<ly-2)c.remove('sym-off');ly=y})},{passive:true})}
+{let ly=scrollY,r=0;const pie=D.querySelector('.foot'),pide=()=>{if(!r)r=requestAnimationFrame(()=>{r=0;const y=scrollY,c=D.body.classList,pt=pie.getBoundingClientRect().top,f=pt<innerHeight*.9,nv=pie.querySelector('.ft-nov').getBoundingClientRect();c.toggle('pie-ve',pt<innerHeight);c.toggle('cab-off',nv.top<64&&nv.bottom>12);if(y<60)c.remove('sym-off');else if(y>ly+2||f)c.add('sym-off');else if(y<ly-2)c.remove('sym-off');ly=y})};addEventListener('scroll',pide,{passive:true});addEventListener('resize',pide)}
 /* ---- idioma: la otra página se abre en el mismo capítulo ---- */
-D.addEventListener('click',e=>{const a=e.target.closest('a[data-otra]');if(!a)return;try{localStorage.setItem('ma-lang',a.lang)}catch(x){}const g=D.querySelector('.abg.ver');a.hash=g&&g!==G[0]?'#'+g.id:''},true);
+D.addEventListener('click',e=>{const a=e.target.closest('a[data-otra]');if(!a)return;try{localStorage.setItem('ma-lang',a.lang)}catch(x){}const g=D.querySelector('.abg.ver');let s=null;try{s=$(location.hash.slice(1))}catch(x){}
+  /* si se llegó a una sección del capítulo, también se conserva */
+  a.hash=s&&g&&s!==g&&g.contains(s)?'#'+s.id:g&&g!==G[0]?'#'+g.id:''},true);
 /* ---- evaluadores por causa ---- */
 const ev=D.querySelector('.ev');ev.addEventListener('click',e=>{const b=e.target.closest('[data-evf]');if(!b)return;const k=b.dataset.evf;ev.querySelectorAll('[data-evf]').forEach(x=>x.setAttribute('aria-pressed',x===b));ev.querySelectorAll('[data-c]').forEach(c=>c.classList.toggle('off',k!=='all'&&c.dataset.c!==k))});
 /* ---- tarjetas de usos ---- */

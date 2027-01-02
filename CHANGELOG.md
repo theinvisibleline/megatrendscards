@@ -7,6 +7,14 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ---
 
+## 02-01-2027 · arreglos del repaso
+
+- `fix` El menú ya no tapa los créditos en Proyecto, y en Acerca el idioma no toca el borde de abajo.
+- `fix` Con el celular acostado, el footer de Acerca y Métodos es blanco de lado a lado.
+- `fix` Al final de la página, la cabecera se aparta de «Suscribirme» en celulares altos.
+- `design` El footer de las actividades se lee mejor sobre el fondo oscuro.
+- `fix` En Acerca, cambiar de idioma conserva la sección.
+
 ## 02-01-2027 · la suscripción del footer se guarda sola
 
 - `code` «Suscribirme», en el footer de toda la web y de Acerca, guarda el correo en la lista sin abrir la app de correo, y avisa si salió bien o no. El contador «suscribir» cuenta solo lo guardado.
