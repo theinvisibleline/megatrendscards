@@ -7,6 +7,12 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ---
 
+## 01-01-2027 (noche) · Inicio con el celular acostado y cinco detalles
+
+- `design` Con el celular acostado, la tarjeta de Inicio cabe entera y conserva su proporción, y la barra pasa a la esquina inferior derecha.
+- `design` En Inicio, el título y la cifra bajan lo justo en celulares pequeños para que no se corte ninguna palabra ni caiga texto sobre la foto. Las asas de la bolsa de Biodiversidad ya no asoman detrás de otra tarjeta.
+- `design` En la ficha en inglés, las cinco pestañas caben en más celulares. En iPad vertical de 13 pulgadas, el botón redondo ya no pisa la foto.
+
 ## 01-01-2027 (noche) · la tarjeta de Inicio conserva su proporción en ventanas bajas
 
 - `design` En Inicio, en ventanas de menos de 820 px de alto, la tarjeta se reduce entera, con foto y letra a la vez, y conserva siempre la misma proporción. En el celular vertical no cambia.
