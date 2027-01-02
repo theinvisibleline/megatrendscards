@@ -7,6 +7,10 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ---
 
+## 01-01-2027 (noche) · Inicio de borde a borde con el iPhone acostado
+
+- `design` En Inicio, con el iPhone acostado, el fondo llega hasta los bordes de la pantalla. El menú, la barra, las cartas y el pie quedan fuera de la zona de la cámara. Al abrir el menú, el player u otra pantalla, los laterales vuelven a un solo tono.
+
 ## 01-01-2027 (noche) · sin bandas blancas con el iPhone acostado
 
 - `hotfix` En Inicio y en las demás pantallas oscuras, los laterales del iPhone acostado toman el color oscuro de la página. Antes salían blancos.
