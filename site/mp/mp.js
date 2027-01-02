@@ -1370,7 +1370,7 @@ MTC.escena = (function () {
   function cuadro(mt, P) {
     var f = P.foto, y0 = 64, y1 = f.h - P.sub - 14, lat = f.w < 620 ? 28 : 56, q, fu = false;
     if (mt === 23) { y0 = 20; var k = (y1 - y0) / .774; fu = k < f.w * .96; if (!fu) k = f.w; q = { s: k, x: (f.w - k) / 2, y: (y0 + y1 - k) / 2 }; } else q = M.r3.encuadre(mt, f.w - 2 * lat, y1 - y0, f.w / 2, (y0 + y1) / 2);
-    return { t: 'translate(' + Math.round(q.x) + 'px,' + Math.round(q.y) + 'px) scale(' + (q.s / 640).toFixed(4) + ')', m: fu ? 'linear-gradient(90deg,transparent 0,#000 18%,#000 82%,transparent 100%)' : '' };
+    return { t: 'translate(' + Math.round(q.x) + 'px,' + Math.round(q.y) + 'px) scale(' + (q.s / 640).toFixed(4) + ')', m: fu ? 'linear-gradient(90deg,transparent 0,#000 18%,#000 82%,transparent 100%)' : mt === 6 && f.w < 620 ? 'linear-gradient(180deg,transparent 0,#000 ' + Math.round(640 * 50 / q.s) + 'px)' : '' };
   }
   function coloca(el, mt, P) { var q = cuadro(mt, P); el.style.transform = q.t; el.style.webkitMaskImage = el.style.maskImage = q.m; }
   function pinta(a) {

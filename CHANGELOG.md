@@ -7,6 +7,12 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ---
 
+## 01-01-2027 (noche) · los textos ya no caen sobre las fotos en pantallas pequeñas
+
+- `design` En la ficha, por debajo de 1000 px, la foto de «La imagen» se ve siempre entera bajo el título. Si falta alto, el texto baja hasta 12,5 px. En celulares pequeños, el título no pisa la etiqueta del clúster y la frase deja sitio al icono de las tarjetas.
+- `design` En Cooperación internacional, el tubo del suero se desvanece antes de la frase, en la ficha y en Inicio. En el player, el asa de la bolsa de Biodiversidad ya no pasa detrás del logo.
+- `design` En el celular, las cinco pestañas caben también en inglés desde 375 px. En iPad y computador, dos rótulos más suben a 11 px.
+
 ## 01-01-2027 (noche) · los nombres largos caben en el escenario de MT Mixer
 
 - `design` Mientras se escribe el escenario, los nombres largos van en dos líneas y salen siempre los dos. Antes, si uno no cabía, quedaban solo los iconos. Se ve dentro de Claude: la web pública no escribe escenarios.
