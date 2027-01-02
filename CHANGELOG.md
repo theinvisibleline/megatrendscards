@@ -7,6 +7,10 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ---
 
+## 02-01-2027 · línea de avance del player al girar el celular
+
+- `fix` La línea de avance del player sigue la voz al girar el celular.
+
 ## 02-01-2027 · las demás pantallas con el celular acostado
 
 - `fix` Con el celular acostado, las vistas Fila, Todas y Tablero, «Todas las tarjetas», el player y las actividades se componen para ese alto.
