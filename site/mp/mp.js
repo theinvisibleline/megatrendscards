@@ -1322,7 +1322,7 @@ return Component; })();
    MTC.plan() decide las zonas ANTES de dibujar: así nada queda del tamaño anterior al girar el iPad o cambiar la ventana. */
 MTC.ipad = /iPad/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
 MTC.plan = function () {
-  var M = MTC, s = M.app ? M.app.state : {}, W = innerWidth, H = innerHeight, R = Math.round, lim = function (a, x, b) { return Math.max(a, Math.min(b, x)); };
+  var M = MTC, s = M.app ? M.app.state : {}, W = innerWidth, H = window.altoVis ? altoVis() : innerHeight, R = Math.round, lim = function (a, x, b) { return Math.max(a, Math.min(b, x)); };
   var lado = W > H * 1.02 || W >= 760 && H < 900, P = M.P = { W: W, H: H, lado: lado, hoja: !!(s.comp || s.alt), lista: s.pan === 'lista' };
   /* donde caben la foto y el panel a la vez; si no, la pantalla del teléfono */
   /* celular acostado: lado a lado, compacto */

@@ -611,9 +611,11 @@ body.sym-off.pg-dk .top .burger:not(.xcov),body.sym-off.hd-osc:not(.on-home) .to
 .top .burger{gap:6px!important}.top .burger span{width:22px!important}
 #hv-A.d3 .stg{top:46px!important;bottom:124px!important}
 /* fondo con luz: no un negro total */
-#v-inicio:not(.xcov){background:#141517}
-#hv-A.d3:not(.xcov){background:radial-gradient(110% 70% at 50% 40%,#5A5C61 0%,#3A3C40 30%,#24252A 62%,#141517 100%)}
-#hv-A.d3::before{background:radial-gradient(closest-side,color-mix(in srgb,var(--glow,var(--kFFFFFF)) 26%,rgba(var(--kFFFFFF-rgb),.16)),rgba(var(--kFFFFFF-rgb),.05) 58%,transparent 82%)!important}
+/* Inicio: un solo tono y una luz blanca suave detrás de las tarjetas, sin el color del clúster. --luz es la intensidad (David, 2-1-2027) */
+#v-inicio{--luz:.16}
+#v-inicio:not(.xcov){background:rgb(28,29,33)}
+#hv-A.d3:not(.xcov){background:rgb(28,29,33)}
+#hv-A.d3::before{background:radial-gradient(closest-side,rgba(255,255,255,var(--luz)) 0%,rgba(255,255,255,calc(var(--luz)*.92)) 20%,rgba(255,255,255,calc(var(--luz)*.7)) 40%,rgba(255,255,255,calc(var(--luz)*.38)) 60%,rgba(255,255,255,calc(var(--luz)*.13)) 80%,rgba(255,255,255,0) 100%)!important}
 #hv-A.d3:not(.xcov) .c3{box-shadow:0 1px 2px rgba(0,0,0,.25),0 14px 28px rgba(0,0,0,.32),0 46px 90px rgba(0,0,0,.45)!important}
 
 /* ===== ojo y maneras de ver ===== */
@@ -3805,6 +3807,10 @@ html body #m-light#m-light#m-light{display:none!important}
 #f-cover.xcov .fk .fk-n{font-size:clamp(88px,8vw,104px);flex-wrap:wrap;row-gap:0}
 #f-cover.xcov .fk .fk-m,#f-cover.xcov .fk[data-v] .fk-m{position:sticky;top:0;height:100vh;height:100svh}
 #f-cover.xcov .fk .fk-all{position:sticky!important;top:calc(100svh - 64px)!important;right:auto!important;transform:none!important;grid-column:2;grid-row:1;justify-self:end;margin-top:calc(100svh - 64px)}/* abajo a la derecha, fuera de la foto */
+/* la foto acaba con su sección y no tapa el Resumen; el botón deja sitio a su sombra y la aguja de MT27 se desvanece antes del corte (2-1-2027) */
+#f-cover.xcov.fkdeck{overflow:clip}
+#f-cover.xcov .fk .fk-all{margin-bottom:22px}
+#f-cover.xcov .anv[data-an="MT27"]{-webkit-mask-image:linear-gradient(to bottom,transparent 9%,black 15%,black 56%,transparent 65%);mask-image:linear-gradient(to bottom,transparent 9%,black 15%,black 56%,transparent 65%)}
 #f-cover.xcov .fk .fk-n{margin-left:-.04em}#f-cover.xcov .fk .fk-n[data-d1="1"]{margin-left:-.095em}/* la cifra arranca donde el título y el texto */
 }
 
@@ -3878,13 +3884,20 @@ body.on-home:has(#hv-A.acos:is([data-mode=plano],[data-mode=tablero])) .top .bur
 #v-duelo .tvq .tvq-h{margin-top:6px}#v-duelo .tvq-h span{font-size:17px}#v-duelo .tvq-h b{font-size:23px;text-wrap:balance}#v-duelo .tvq-s{margin-top:9px!important;justify-self:start}#v-duelo .tvq-hint{margin-top:9px;font-size:13px}
 html #v-jugar .vd-h{padding-top:0!important;display:grid;grid-template-columns:auto 1fr;align-items:center}#v-jugar .vd-h .vd-k1{grid-column:1/-1}html #v-jugar .vd-h h1.vd-t{font-size:33px!important;margin:0!important}html #v-jugar .vd-h .vd-hz{margin:0!important;justify-self:end}#v-jugar .vd-hz button{white-space:nowrap}html #v-jugar .vd-st{margin-top:14px!important}#v-jugar .vd-sh{margin-top:16px}#v-jugar .vd-pc{margin-top:12px}
 }
+/* iPad: las pantallas de alto fijo miden lo que se ve (--vis, ver altoVis) */
+html.vis #hv-A.d3.home-d3:is([data-mode=pila],[data-mode=fila]){height:var(--vis)}
+html.vis #hv-A.d3:is([data-mode=plano],[data-mode=tablero])>.hsent{bottom:calc(100% - var(--vis) + 18px)!important}
+html.vis #hv-A.d3:is([data-mode=plano],[data-mode=tablero])>.hvpop{bottom:calc(100% - var(--vis) + 96px)!important}
+html.vis #fk-grid .d3[data-mode=pila]{bottom:auto;height:var(--vis)}
+html.vis #fk-grid .d3[data-mode=plano] .hud{bottom:calc(100% - var(--vis) + 14px)!important}
+@media(min-width:1000px){html.vis #f-cover.xcov .fk .fk-m,html.vis #f-cover.xcov .fk[data-v] .fk-m{height:var(--vis)}html.vis #f-cover.xcov .fk .fk-all{top:calc(var(--vis) - 64px)!important;margin-top:calc(var(--vis) - 64px)}}
 /* celular acostado: Inicio mide la pantalla, la tarjeta usa todo el alto a escala y la barra pasa a la esquina */
 @media(max-height:500px) and (min-width:560px){
 /* un solo fondo de lado a lado: laterales, portada y pie comparten color, y la luz se apaga antes de llegar a los bordes */
 #v-inicio:not(.xcov),#hv-A.d3.home-d3:not(.xcov){background:rgb(28,29,33)}
 #hv-A.d3.home-d3[data-mode=pila],#hv-A.d3.home-d3[data-mode=fila]{height:100svh;height:100dvh}
 #hv-A.d3.home-d3[data-mode=pila]{overflow:hidden;overflow-x:clip;overflow-y:visible}
-#hv-A.d3.home-d3::before{top:50%!important;width:min(620px,84%)!important;height:100%!important;background:radial-gradient(closest-side,color-mix(in srgb,var(--glow,white) 34%,rgb(28,29,33)) 0%,color-mix(in srgb,var(--glow,white) 24%,rgb(28,29,33)) 30%,color-mix(in srgb,var(--glow,white) 11%,rgb(28,29,33)) 58%,color-mix(in srgb,var(--glow,white) 3%,rgb(28,29,33)) 82%,rgb(28,29,33) 100%)!important}
+#hv-A.d3.home-d3::before{top:50%!important;width:min(620px,84%)!important;height:100%!important}
 #hv-A.d3.home-d3[data-mode=pila]{min-height:300px}
 #hv-A.d3.home-d3.bajo[data-mode=pila] .stg{top:12px!important;bottom:12px!important}
 #hv-A.d3.home-d3[data-mode=pila]>.hsent{left:auto!important;right:max(16px,env(safe-area-inset-right))!important;bottom:max(14px,env(safe-area-inset-bottom))!important;transform:none!important;width:172px;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:10px}
@@ -4118,6 +4131,8 @@ body.tour-on .hvpop,body.tour-on .hsheet{z-index:2147483001!important}
 /* lo mismo en las tarjetas de Inicio; y en MT06 la etiqueta lleva fondo, para que la correa pase por detrás */
 .d3 .c3m .anv[data-an="MT27"]{-webkit-mask-image:linear-gradient(to bottom,transparent 9%,black 15%,black 57%,transparent 63%);mask-image:linear-gradient(to bottom,transparent 9%,black 15%,black 57%,transparent 63%)}
 .d3 .c3:has([data-an="MT27"]) .c3f::before,.d3 .c3:has([data-an="MT27"]) .c3f::after,.d3 .c3:has([data-an="MT27"]) .c3g::before{display:none!important}
+/* MT06: las asas se desvanecen debajo de la etiqueta; ningún texto sobre la foto (2-1-2027) */
+.d3 .c3m .anv[data-an="MT06"],.d3:not([data-mode=tablero]) .c3m[data-an3="MT06"]{-webkit-mask-image:linear-gradient(to bottom,transparent 5%,black 12%);mask-image:linear-gradient(to bottom,transparent 5%,black 12%)}
 @media(min-width:600px){
 .d3 .c3:has([data-an="MT06"]) .c3k .pl{background:#FFFFFF!important}
 }
@@ -7363,7 +7378,7 @@ function c3HTML(m,i,pl){const ph=(()=>{try{return STILL[m.id]}catch{return null}
   else if(o.nodata)n=`<div class="c3n"><span class="dl"><em>${L2('Sin dato para','No data for')} ${esc(N[pl]||pl)}</em></span></div>`;
   else n=`<div class="c3n"><span class="dl">${ARW(o.dir)} ${dirW(o.dir)}</span></div>`;
   const sz=[0,2,0,0,3,0,2,0,0,0,2,0,3,0,0,2,0,0,0,3,0,2,0,0,2,0,0,3,0,0][i%30];
-  return `<div class="c3 c3z${sz===2?' s2':sz===3?' s3':''}" data-i="${i}" style="--k:${i};--c:${COL[m.cl]}${ph?`;--img:url(${ph.f}.jpg);--msk:url(${ph.f}m.png);--blr:url(${ph.f}b.jpg)`:''}"><a class="c3l" draggable="false" href="#ficha-${m.id.toLowerCase()}" aria-label="${m.id} ${esc(m.n)}"></a><div class="c3m"${ph&&AN[m.id]?` data-an3="${m.id}"`:''}></div><div class="c3f" aria-hidden="true"></div><div class="c3g" aria-hidden="true"></div><div class="c3k"><span class="pl"><i></i>${m.id} · ${esc(CLN[m.cl])}</span><button type="button" class="c3s" data-share="${m.id}" aria-label="${L2('Compartir','Share')} ${esc(m.n)}">${shrIco()}</button></div><div class="c3b"><b class="c3h">${esc(m.n)}</b><div>${n}${ch}</div></div></div>`}
+  return `<div class="c3 c3z${sz===2?' s2':sz===3?' s3':''}" data-i="${i}"${ph?` data-foto="${ph.f}"`:''} style="--k:${i};--c:${COL[m.cl]}${ph?`;--img:url(${ph.f}.jpg);--msk:url(${ph.f}m.png);--blr:url(${ph.f}b.jpg)`:''}"><a class="c3l" draggable="false" href="#ficha-${m.id.toLowerCase()}" aria-label="${m.id} ${esc(m.n)}"></a><div class="c3m"${ph&&AN[m.id]?` data-an3="${m.id}"`:''}></div><div class="c3f" aria-hidden="true"></div><div class="c3g" aria-hidden="true"></div><div class="c3k"><span class="pl"><i></i>${m.id} · ${esc(CLN[m.cl])}</span><button type="button" class="c3s" data-share="${m.id}" aria-label="${L2('Compartir','Share')} ${esc(m.n)}">${shrIco()}</button></div><div class="c3b"><b class="c3h">${esc(m.n)}</b><div>${n}${ch}</div></div></div>`}
 function d3Mount(el,list,start,wheel){el.classList.add('d3');el.dataset.mode=el._mode||(el._flat?'plano':(innerWidth>=1000?d3M():'pila'));let ord=list;
   try{const o=JSON.parse(localStorage.getItem('ma-board')||'null');if(o&&el.dataset.mode==='tablero'){const r=o.map(id=>list.find(m=>m.id===id)).filter(Boolean);ord=r.concat(list.filter(m=>!o.includes(m.id)))}}catch{}
   el._list=ord;
@@ -7412,6 +7427,7 @@ function d3Bind(el,wheel){let x0=null,y0=0,f=0,moved=false,ax=null;
     if(el._pl&&el._pl!=='world'){try{fcmp=el._pl}catch{}}setTimeout(()=>{fkGrid(false);document.body.classList.add('fade-in');location.hash=h.slice(1);setTimeout(()=>document.body.classList.remove('fade-in'),600)},red?0:170)},true);
   if(true){let acc=0,lock=0;el.addEventListener('wheel',e=>{if(el.dataset.mode!=='pila'||(!wheel&&!e.ctrlKey&&false))return;if(!wheel)return;e.preventDefault();acc+=e.deltaY;const now=Date.now();if(Math.abs(acc)>40&&now-lock>180){d3Go(el,acc>0?1:-1);acc=0;lock=now}},{passive:false})}
   addEventListener('resize',()=>{if(el.offsetParent)d3Lay(el)});
+  /* Safari puede cambiar el alto de la página después de avisar: la pila se ajusta a su caja real */if('ResizeObserver' in window)new ResizeObserver(()=>{if(el.dataset.mode==='pila'&&el.offsetParent&&!el.classList.contains('drag'))d3Lay(el)}).observe(el);
   el.addEventListener('keydown',e=>{if(e.key==='Escape'){d3List(el,false);return}if(el.dataset.mode!=='pila')return;if(e.key==='ArrowRight'||e.key==='ArrowUp'){e.preventDefault();d3Go(el,1)}else if(e.key==='ArrowLeft'||e.key==='ArrowDown'){e.preventDefault();d3Go(el,-1)}})}
 function d3Board(el){let src=null;
   el.addEventListener('dragstart',e=>{const c=e.target.closest('.c3');if(!c||el.dataset.mode!=='tablero')return;src=c;c.classList.add('dragging');e.dataTransfer.effectAllowed='move';try{e.dataTransfer.setData('text/plain',c.dataset.i)}catch{}});
@@ -7699,7 +7715,7 @@ window.MTC_SITIO={au:mpAu,archivo:mpFile,suena:()=>!MPL.mudo,
 /* carga el player una sola vez */
 function mpCarga(){if(MPL.p)return MPL.p;const js=u=>new Promise((ok,no)=>{const s=document.createElement('script');s.src=u;s.async=false;s.onload=ok;s.onerror=()=>{s.remove();no(u)};document.head.appendChild(s)});
   const cs=new Promise((ok,no)=>{const l=document.createElement('link');l.rel='stylesheet';l.href='mp/mp.css?v=15';l.onload=ok;l.onerror=()=>{l.remove();no('css')};document.head.appendChild(l)});
-  MPL.p=Promise.all([cs,js('mp/mp-'+mpL()+'.js?v=16').then(()=>js('mp/mp.js?v=19'))]).then(()=>{MPL.ok=true;const F=[['400','20px Geist'],['500','20px Geist'],['600','20px Geist'],['400','12px GeistPixel'],['400','12px RF']];F.forEach(x=>{try{document.fonts.load(x[0]+' '+x[1])}catch(e){}});mpPinta()}).catch(e=>{MPL.p=null;throw e});return MPL.p}
+  MPL.p=Promise.all([cs,js('mp/mp-'+mpL()+'.js?v=16').then(()=>js('mp/mp.js?v=20'))]).then(()=>{MPL.ok=true;const F=[['400','20px Geist'],['500','20px Geist'],['600','20px Geist'],['400','12px GeistPixel'],['400','12px RF']];F.forEach(x=>{try{document.fonts.load(x[0]+' '+x[1])}catch(e){}});mpPinta()}).catch(e=>{MPL.p=null;throw e});return MPL.p}
 /* si el player aún no ha llegado, el audio arranca ya con el toque (el iPhone lo exige) y la pantalla lo alcanza */
 function mpVe(f,n){if(MPL.ok){f();return}if(n&&!MPL.mudo){const a=mpAu();a.__f=mpFile(n);a.src=a.__f;const p=a.play();if(p)p.catch(()=>{})}
   mpCarga().then(f,()=>{if(MPL.au)MPL.au.pause();const d=document.querySelector('.lsn-t');if(d)d.textContent=L2('Sin conexión','No connection')})}
@@ -8232,7 +8248,7 @@ function subjFit(el,b,T,B,o){const w=el.clientWidth,h=el.clientHeight;if(!w||!h|
   const X0=ix+(b.x+b.w/2)*iw,Y0=iy+(b.y+b.h/2)*ih,H0=b.h*ih,W0=b.w*iw;
   let s=Math.min((B-T)*o.fill/H0,w*o.maxW/W0)*(o.k||1);s=Math.max(o.min||.5,Math.min(s,2.4));
   el.style.setProperty(o.v||'--sf',`translate(${(w/2-s*X0).toFixed(1)}px,${((T+B)/2-s*Y0).toFixed(1)}px) scale(${s.toFixed(3)})`);return true}
-const DKFIT={'img/p23':{maxW:1,fill:9}};
+const DKFIT={'img/p23':{maxW:1,fill:9},'img/p06':{b:{x:.093,y:.05,w:.793,h:.62}}};/* b: otra caja del objeto, solo en las cartas: en MT06 cuenta también las asas, para que empiecen debajo de la etiqueta */
 const FKCUB={'img/p23':{maxW:1.04},'img/p12':{k:.9},'img/p06':{k:.9,maxW:.8},'img/p27':{k:.98}};
 const FKFIT={'img/p23':{maxW:1},'img/p12':{k:.84},'img/p05':{k:.88},'img/x07':{k:.88},'img/p06':{k:.82}};
 function fkPlace(){const fk=document.querySelector('#f-cover .fk'),st=fk&&typeof fid!=='undefined'&&STILL[fid];if(!st)return;
@@ -8248,9 +8264,21 @@ function fkPlace(){const fk=document.querySelector('#f-cover .fk'),st=fk&&typeof
     const si=im;let BB=Bp-22,ch=0;if(si){const tp=top(si.querySelector('.fk-k'),si);ch=tp-T<190;BB=Math.min(BB,tp-(ch?10:18));fk.style.setProperty('--blf',Math.max(4,Math.min(24,4+(tp-T-190)*.2)).toFixed(1)+'%');fk.style.setProperty('--imb',Math.max(10,Math.min(60,(r.height-tp+16)/r.height*100)).toFixed(1)+'%')}
     const q=ult.querySelector('.fk-q'),cub=i===0||(q&&i===ss.length-1);
     if(cub)subjFit(m,b,T+14,(i?top(q,ult):Bp)-20,Object.assign({py:.62,fill:1,maxW:.86},FKCUB[st.f]||{}));else subjFit(m,b,T+(ch?10:18),BB,ch?Object.assign(FO,{fill:1,min:.25}):FO)})}
-function c3Place(force){document.querySelectorAll('.d3 .c3:not(.c3z)[style*="--img"]').forEach(c=>{if(!force&&c.dataset.sp)return;const mm=c.querySelector('.c3m'),k=c.querySelector('.c3k'),bb=c.querySelector('.c3b'),f=(c.getAttribute('style').match(/--img:\s*url\(["']?([^)"']+)\.jpg/)||[])[1];if(!mm||!k||!bb||!f)return;
+function c3Place(force){document.querySelectorAll('.d3 .c3:not(.c3z)[style*="--img"]').forEach(c=>{if(!force&&c.dataset.sp)return;const mm=c.querySelector('.c3m'),k=c.querySelector('.c3k'),bb=c.querySelector('.c3b'),f=c.dataset.foto;/* no se lee del atributo style: Safari lo reescribe como img\/p05\.jpg y la foto se quedaba sin colocar (2-1-2027) */if(!mm||!k||!bb||!f)return;if(c3RO&&!c._ro){c._ro=1;c3RO.observe(mm);c3RO.observe(bb)}
   subjBox(f).then(b=>{const T=k.offsetTop+k.offsetHeight+14,B=bb.offsetTop+(bb.querySelector('.c3h')||bb).offsetTop-10;
-    if(subjFit(mm,b,T,B,Object.assign(mm.querySelector('.anv')?{py:.5,fill:.92,maxW:.8}:{cover:1,py:.4,fill:.92,maxW:.8},DKFIT[f]||{},c.closest('.home-d3[data-mode=pila]')?{min:.2}:{})))c.dataset.sp=1})})}
+    if(subjFit(mm,(DKFIT[f]||{}).b||b,T,B,Object.assign(mm.querySelector('.anv')?{py:.5,fill:.92,maxW:.8}:{cover:1,py:.4,fill:.92,maxW:.8},DKFIT[f]||{},c.closest('.home-d3[data-mode=pila]')?{min:.2}:{})))c.dataset.sp=1})})}
+/* iPad: el alto que de verdad se ve. Al cargar, Chrome puede dar en svh el alto de toda la pantalla, sin descontar sus barras, y corregirlo después sin avisar. Se toma la medida menor; si todas dan la pantalla entera, se descuentan las barras (2-1-2027) */
+const IPAD=/iPad/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1),VIS={h:0,w:0,p:null};
+function altoVis(){if(!IPAD)return innerHeight;const v=window.visualViewport;if(v&&Math.abs(v.scale-1)>.02&&VIS.h)return VIS.h;
+  if(!VIS.p){VIS.p=document.createElement('div');VIS.p.setAttribute('aria-hidden','true');VIS.p.style.cssText='position:absolute;left:0;top:0;width:0;visibility:hidden;pointer-events:none';VIS.p.innerHTML='<i style="position:absolute;width:0;height:100svh"></i><i style="position:absolute;width:0;height:100dvh"></i>';document.body.append(VIS.p)}
+  const a=[innerHeight,...[...VIS.p.children].map(e=>e.offsetHeight)];if(v&&!/^(INPUT|TEXTAREA)$/.test((document.activeElement||{}).tagName))a.push(v.height);
+  const h=Math.min(...a.filter(x=>x>200)),sc=window.screen,s=innerWidth>innerHeight?Math.min(sc.width,sc.height):Math.max(sc.width,sc.height),sola=navigator.standalone||matchMedia('(display-mode:standalone),(display-mode:fullscreen)').matches;
+  return Math.round(!sola&&h>s-40?s-130:h)}
+function visPon(){const d=document.documentElement,on=innerWidth>=700&&innerHeight>500;d.classList.toggle('vis',on);if(!on){VIS.h=0;return}
+  const h=altoVis();if(h===VIS.h&&VIS.w===innerWidth||h>VIS.h&&VIS.w===innerWidth&&scrollY>2)return;VIS.h=h;VIS.w=innerWidth;d.style.setProperty('--vis',h+'px');fkPlace()}
+if(IPAD){visPon();['resize','orientationchange','pageshow','load'].forEach(e=>addEventListener(e,visPon));if(window.visualViewport)visualViewport.addEventListener('resize',visPon);[200,600,1500,3000].forEach(t=>setTimeout(visPon,t));if('ResizeObserver' in window&&VIS.p)for(const e of VIS.p.children)new ResizeObserver(visPon).observe(e)}
+/* la foto se vuelve a colocar siempre que cambia el tamaño de la tarjeta o de su texto: también si la ventana cambió, o se giró el iPad, con Inicio oculto (2-1-2027) */
+const c3RO='ResizeObserver' in window?new ResizeObserver(es=>{for(const e of es){const c=e.target.closest('.c3');if(c&&e.contentRect.width)delete c.dataset.sp}cancelAnimationFrame(c3RO.t);c3RO.t=requestAnimationFrame(()=>c3Place())}):null;
 let fitT=0;new MutationObserver(rs=>{if(fitT||rs.every(r=>r.target.closest&&r.target.closest('.mc-e')))return;fitT=setTimeout(()=>{fitT=0;c3Place()},250)}).observe(document.body,{childList:true,subtree:true});
 window.addEventListener('resize',()=>{clearTimeout(window.__fitR);window.__fitR=setTimeout(()=>{fkPlace();c3Place(1)},200)});
 if(document.fonts)document.fonts.ready.then(()=>{fkPlace();c3Place(1)});

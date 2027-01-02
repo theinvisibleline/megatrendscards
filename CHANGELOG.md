@@ -7,6 +7,13 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ---
 
+## 02-01-2027 · iPad, luz de Inicio y Resumen
+
+- `fix` iPad: la foto de cada tarjeta se coloca bien y ya no queda debajo del texto. Inicio y el reproductor miden la pantalla que de verdad se ve, y la tarjeta no sale cortada.
+- `design` Inicio: un solo tono de fondo y una luz blanca suave detrás de las tarjetas, sin el color del clúster, en todos los aparatos.
+- `design` Biodiversidad: en las tarjetas, las asas de la bolsa se desvanecen debajo de la etiqueta.
+- `fix` Computador: al bajar en una megatendencia, la foto grande ya no tapa el Resumen.
+
 ## 02-01-2027 · Pobreza en el reproductor
 
 - `text` El texto de 2030 es más corto, en español e inglés, y ya no pisa la raya de abajo.
