@@ -113,6 +113,25 @@
       };
     return `M${n(x0 + a)} ${n(yc - yi(x0 + a))}L${n(x1 - b)} ${n(yc - yi(x1 - b))}Q${n(x1)} ${n(yc - yi(x1))} ${n(x1)} ${n(yc - yi(x1) + Math.min(r1, w / 2))}V${n(yc + yi(x1) - Math.min(r1, w / 2))}Q${n(x1)} ${n(yc + yi(x1))} ${n(x1 - b)} ${n(yc + yi(x1 - b))}L${n(x0 + a)} ${n(yc + yi(x0 + a))}Q${n(x0)} ${n(yc + yi(x0))} ${n(x0)} ${n(yc + yi(x0) - Math.min(r0, w / 2))}V${n(yc - yi(x0) + Math.min(r0, w / 2))}Q${n(x0)} ${n(yc - yi(x0))} ${n(x0 + a)} ${n(yc - yi(x0 + a))}Z`;
   };
+  /* un nombre de más de 150 px va en dos líneas: las más parejas que se pueda, sin dejar «y», «de» o «el» al final de la primera, y mejor si la segunda empieza con ese enlace. Así nunca chocan los dos nombres, que están a 158 px */
+  const ENL = /^(y|e|o|u|de|del|el|la|los|las|en|a|al|con|and|or|of|the|in|to|for|&)$/i;
+  const renglones = (s) => {
+    if (!s) return [];
+    if (anc(s) <= 150) return [s];
+    const P = s.split(' ');
+    let B = [s],
+      m = 1e9;
+    for (let i = 1; i < P.length; i++) {
+      if (ENL.test(P[i - 1])) continue;
+      const R = [P.slice(0, i).join(' '), P.slice(i).join(' ')],
+        w = Math.max(...R.map((x) => anc(x))) + (ENL.test(P[i]) ? 0 : 15);
+      if (w < m) {
+        m = w;
+        B = R;
+      }
+    }
+    return B;
+  };
   /* la apertura corre una vez; después el escenario se queda con la luz pasando hasta que se quita */
   pieza('escenario', {
     texto: 'Escribiendo el escenario',
@@ -183,20 +202,25 @@
       const su = ies(e(u, 3.45, 4.25)) * (1 - es);
       if (su > 0)
         ink += `<path d="M${n(X - 138 * su)} 112H${n(X + 138 * su)}" stroke="currentColor" stroke-width="${GL}" stroke-linecap="round"/>`;
-      (c.datos || EJ).slice(0, 2).forEach((fz, j) => {
+      const PAR = (c.datos || EJ).slice(0, 2),
+        RN = PAR.map((f) => renglones(f.nombre)),
+        ba = RN.some((R) => R.length > 1) ? 11 : 0;
+      PAR.forEach((fz, j) => {
         const x = [86, 244][j],
-          a = [4.1, 4.5][j],
-          nm = fz.nombre;
+          a = [4.1, 4.5][j];
         const p = reb(e(u, a, a + 0.75)) * (1 - es),
           o = e(u, a, a + 0.15) * (1 - es),
           no = sal(e(u, a + 0.55, a + 1)) * (1 - es);
         if (o > 0)
           ink += `<g transform="translate(${x} 111.2) scale(1.75 ${n(1.75 * Math.max(0.01, p))}) translate(-24 -42)" opacity="${n(o)}" fill="none" stroke="currentColor" stroke-width="${n(GL / 1.75)}" stroke-linecap="round" stroke-linejoin="round">${fz.flota ? `<g transform="translate(0 ${n(3.2 + Math.sin((u / RE) * Math.PI) * 0.8)})">${fz.icono}</g>` : Math.abs(alza(fz)) > 0.05 ? `<g transform="translate(0 ${n(alza(fz))})">${fz.icono}</g>` : fz.icono}</g>`;
-        if (no > 0) ink += tx(nm, x, 134, TL, { a: 'middle', o: no });
+        if (no > 0)
+          RN[j].forEach((R, i) => {
+            ink += tx(R, x, 134 + i * 16, TL, { a: 'middle', o: no });
+          });
       });
       [
-        [27, 158, 214, 5.4, 0.9],
-        [27, 173, 150, 6.2, 0.7],
+        [27, 158 + ba, 214, 5.4, 0.9],
+        [27, 173 + ba, 150, 6.2, 0.7],
       ].forEach(([x, y, l, a, d]) => {
         const v = sal(e(u, a, a + d)) * (1 - es);
         if (v > 0) ink += `<rect x="${x}" y="${y}" width="${n(Math.max(6, l * v))}" height="6" rx="3" fill="currentColor" opacity=".5"/>`;

@@ -7,6 +7,10 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ---
 
+## 01-01-2027 (noche) · los nombres largos caben en el escenario de MT Mixer
+
+- `design` Mientras se escribe el escenario, los nombres largos van en dos líneas y salen siempre los dos. Antes, si uno no cabía, quedaban solo los iconos. Se ve dentro de Claude: la web pública no escribe escenarios.
+
 ## 01-01-2027 (noche) · tres detalles de la ficha y el título de Actividades
 
 - `design` En computador, la cifra de las portadas baja a entre 88 y 104 px, para que la unidad no tape la imagen, como pasaba en Guerra de última generación.

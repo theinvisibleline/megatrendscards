@@ -6977,7 +6977,7 @@ $('mix-cross').addEventListener('click',()=>{const lay=mix.map(x=>MT[x].layer).f
 /* ================= ESPERAS: las piezas de mtc-iconos (1-1-2027) ================= */
 /* espera(caja,pieza,texto,opciones) pone la pieza en la caja y devuelve quita(). Lo que haya en la caja se ve hasta que la pieza está lista. «cargar» y «escenario» viven en un archivo aparte, que se pide la primera vez; si no llega, se queda lo que había. corto: el texto si el largo no cabe. an: el ancho que hay; si tampoco cabe el corto, va la carta sola. voz: el texto para lectores de pantalla va en la caja, que ya está en una región viva; si no, en #cg-voz */
 let CGW=null;
-function cgWeb(){return CGW||(CGW=new Promise((ok,no)=>{const s=document.createElement('script');s.src='mtc-carga-web.js?v=1';s.onload=ok;s.onerror=()=>{s.remove();CGW=null;no(new Error('carga'))};document.head.appendChild(s)}))}
+function cgWeb(){return CGW||(CGW=new Promise((ok,no)=>{const s=document.createElement('script');s.src='mtc-carga-web.js?v=2';s.onload=ok;s.onerror=()=>{s.remove();CGW=null;no(new Error('carga'))};document.head.appendChild(s)}))}
 function espera(caja,k,texto,o={}){const C=window.MTCCarga;let p=null,viva=true;const G=$('cg-voz');if(!o.voz&&G)G.textContent=texto;
   const pon=()=>{if(!viva||p||!caja.isConnected)return;const d=document.createElement('div');d.className='mc-caja';caja.textContent='';if(o.voz){const v=document.createElement('span');v.className='solo-lector';v.textContent=texto;caja.append(v)}caja.append(d);
     const an=o.an||d.clientWidth-(parseFloat(getComputedStyle(d).paddingLeft)||0),no=t=>an&&C.u.filaW(t)>an,t=o.corto&&no(texto)?o.corto:texto;p=C.pon(d,k,{texto:t,solo:!!o.an&&no(t),oscuro:!!o.oscuro,fondo:o.fondo,datos:o.datos});p.el.removeAttribute('role');p.el.setAttribute('aria-hidden','true');if(o.al)o.al()};
@@ -8967,9 +8967,9 @@ function fallbackScn(){
 /* la espera del escenario: una sola vez aunque la vista se repinte. La pieza mide 330 px; donde no cabe va «pensando» */
 const SCE={fin:null,foco:false};
 function scnFin(){if(SCE.fin){SCE.fin();SCE.fin=null;SCE.foco=SCE.foco&&document.activeElement===document.body}}
-/* cada nombre va en una línea de 156 px como mucho, y entre los dos quedan 8: si no caben, van los iconos sin nombre */
-function scnEspera(body,go){if(SCE.fin&&body.querySelector('.wait-es'))return;scnFin();SCE.foco=document.activeElement===go;body.innerHTML=`<div class="wait-es">${L2('Escribiendo el escenario…','Writing the scenario…')}</div>`;const el=body.firstChild,C=window.MTCCarga,
-    F=mix.slice(0,2).map(id=>({nombre:MT[id].n,flota:id==='MT03',icono:(ICO[id]||'').replace(/__C__/g,'es'+(++icN))}));if(C){const w=F.map(f=>C.u.anc(f.nombre));if(Math.max(...w)>156||(w[0]+w[1])/2>150)F.forEach(f=>{f.nombre=''})}
+/* los nombres de más de 150 px los parte en dos líneas la propia pieza */
+function scnEspera(body,go){if(SCE.fin&&body.querySelector('.wait-es'))return;scnFin();SCE.foco=document.activeElement===go;body.innerHTML=`<div class="wait-es">${L2('Escribiendo el escenario…','Writing the scenario…')}</div>`;const el=body.firstChild,
+    F=mix.slice(0,2).map(id=>({nombre:MT[id].n,flota:id==='MT03',icono:(ICO[id]||'').replace(/__C__/g,'es'+(++icN))}));
   const esc=el.clientWidth>=330;if(!esc)el.classList.add('es-p');SCE.fin=espera(el,esc?'escenario':'pensando',L2('Escribiendo el escenario','Writing the scenario'),{oscuro:true,fondo:'#141619',datos:esc?F:null})}
 function renderScn(){
   document.querySelectorAll('[data-sh]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.sh===mixHz));
