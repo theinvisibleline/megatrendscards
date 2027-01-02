@@ -4,10 +4,10 @@
    El correo va a /api/lista (carpeta lista/). El dibujo es fijo; solo se mueven la mesa, los círculos y el campo. */
 (function(){
   const T={
-    en:{tab:'Activities',h:'Throughout 2027 we’ll be publishing several activities.',s:'If you’d like to keep up, subscribe to our newsletter.',
+    en:{tab:'Activities',h:'Six activities are on their way',s:'If you’d like to keep up, subscribe to our newsletter.',
       ph:'you@email.com',lab:'Your email',go:'Subscribe',va:'Sending…',ok:'Done',n:'Unsubscribe any time. <a href="#privacidad">Privacy</a>',
       vacio:'Write your email first.',mal:'That email looks incomplete.',fallo:'It wasn’t saved. Please try again.',freno:'Too many tries. Wait a minute and try again.',si:'We’ll write to you when there’s something new.'},
-    es:{tab:'Actividades',h:'A lo largo de 2027 iremos publicando varias actividades.',s:'Si quieres estar al tanto, suscríbete a nuestro newsletter.',
+    es:{tab:'Actividades',h:'Seis actividades vienen en camino',s:'Si quieres estar al tanto, suscríbete a nuestro newsletter.',
       ph:'tu@correo.com',lab:'Tu correo',go:'Suscribirme',va:'Enviando…',ok:'Hecho',n:'Te das de baja cuando quieras. <a href="#privacidad">Privacidad</a>',
       vacio:'Escribe primero tu correo.',mal:'Ese correo parece incompleto.',fallo:'No se guardó. Inténtalo de nuevo.',freno:'Demasiados intentos. Espera un minuto y prueba de nuevo.',si:'Te escribiremos cuando haya novedades.'}};
   const SV='width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"';

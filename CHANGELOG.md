@@ -7,6 +7,13 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ---
 
+## 01-01-2027 (noche) · tres detalles de la ficha y el título de Actividades
+
+- `design` En computador, la cifra de las portadas baja a entre 88 y 104 px, para que la unidad no tape la imagen, como pasaba en Guerra de última generación.
+- `design` `code` En el celular caben las cinco pestañas de la ficha desde 375 px. En todos los tamaños, la pestaña marcada es la de la sección que se lee y, tras un toque, la tocada.
+- `design` En iPad y computador, los rótulos de la ficha, las fuentes y el pie suben a 11 px.
+- `text` La pantalla de Actividades dice «Seis actividades vienen en camino». Antes: «A lo largo de 2027 iremos publicando varias actividades.»
+
 ## 01-01-2027 (noche) · iconos de espera propios
 
 - `design` Cuando algo tarda, la web lo dice con la carta del logo en movimiento: al preparar un PDF, si la web no carga y si el audio del MTC Player tarda. Dentro de Claude, también mientras MT Mixer piensa o escribe el escenario. Con «reducir movimiento», el dibujo queda fijo.
