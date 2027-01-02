@@ -7699,7 +7699,7 @@ window.MTC_SITIO={au:mpAu,archivo:mpFile,suena:()=>!MPL.mudo,
 /* carga el player una sola vez */
 function mpCarga(){if(MPL.p)return MPL.p;const js=u=>new Promise((ok,no)=>{const s=document.createElement('script');s.src=u;s.async=false;s.onload=ok;s.onerror=()=>{s.remove();no(u)};document.head.appendChild(s)});
   const cs=new Promise((ok,no)=>{const l=document.createElement('link');l.rel='stylesheet';l.href='mp/mp.css?v=15';l.onload=ok;l.onerror=()=>{l.remove();no('css')};document.head.appendChild(l)});
-  MPL.p=Promise.all([cs,js('mp/mp-'+mpL()+'.js?v=15').then(()=>js('mp/mp.js?v=18'))]).then(()=>{MPL.ok=true;const F=[['400','20px Geist'],['500','20px Geist'],['600','20px Geist'],['400','12px GeistPixel'],['400','12px RF']];F.forEach(x=>{try{document.fonts.load(x[0]+' '+x[1])}catch(e){}});mpPinta()}).catch(e=>{MPL.p=null;throw e});return MPL.p}
+  MPL.p=Promise.all([cs,js('mp/mp-'+mpL()+'.js?v=16').then(()=>js('mp/mp.js?v=19'))]).then(()=>{MPL.ok=true;const F=[['400','20px Geist'],['500','20px Geist'],['600','20px Geist'],['400','12px GeistPixel'],['400','12px RF']];F.forEach(x=>{try{document.fonts.load(x[0]+' '+x[1])}catch(e){}});mpPinta()}).catch(e=>{MPL.p=null;throw e});return MPL.p}
 /* si el player aún no ha llegado, el audio arranca ya con el toque (el iPhone lo exige) y la pantalla lo alcanza */
 function mpVe(f,n){if(MPL.ok){f();return}if(n&&!MPL.mudo){const a=mpAu();a.__f=mpFile(n);a.src=a.__f;const p=a.play();if(p)p.catch(()=>{})}
   mpCarga().then(f,()=>{if(MPL.au)MPL.au.pause();const d=document.querySelector('.lsn-t');if(d)d.textContent=L2('Sin conexión','No connection')})}

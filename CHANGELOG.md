@@ -7,6 +7,10 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ---
 
+## 02-01-2027 · Pobreza en el reproductor
+
+- `text` El texto de 2030 es más corto, en español e inglés, y ya no pisa la raya de abajo.
+
 ## 02-01-2027 · hacia dónde va cada megatendencia
 
 - `design` La gráfica principal de las 30 cartas sigue hacia el futuro. Con proyección publicada, la línea continúa a trazos, o en puntos sueltos si la fuente no da un valor cada año. Si la proyección mide otra cosa, la cifra se escribe al lado, sin unirla. Nunca une dos fuentes.
