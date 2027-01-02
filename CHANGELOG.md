@@ -7,6 +7,10 @@ Tags: `text` · `data` · `design` · `code` · `audio` · `PDF` · `hotfix`
 
 ---
 
+## 02-01-2027 · los cables de Desigualdad
+
+- `fix` MT23 Desigualdad: en el celular y en pantallas de menos de 1000 px de ancho, los cables de la foto se desvanecen en el borde en vez de cortarse en línea recta.
+
 ## 02-01-2027 · la ficha en el iPad vertical
 
 - `design` Con el iPad en vertical, la portada de cada ficha pone el texto a la izquierda y la foto fija y nítida a la derecha, en los cinco pasos. Antes el texto iba sobre la foto desenfocada.

@@ -4176,6 +4176,9 @@ body.tour-on .hvpop,body.tour-on .hsheet{z-index:2147483001!important}
 .xcov .fk.fk .fk-s .fk-dsc{margin-left:0}
 .xcov .fk.fk .fk-bars{left:40px;right:76px}.xcov .fk.fk .fk-ps{right:26px}
 }
+/* MT23: los cables llegan al borde de la foto. Donde la foto no toca el borde de la pantalla, se desvanecen en vez de cortarse en línea recta */
+@media(max-width:759px){.xcov.fkdeck .fk[data-mt=MT23]:not([data-s="0"]) .fk-m .anv{-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 9%,#000 84%,transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 9%,#000 84%,transparent 100%)}}
+@media(min-width:760px) and (max-width:999px){.xcov.fkdeck .fk[data-mt=MT23] .fk-m .anv{-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 9%,#000 84%,transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 9%,#000 84%,transparent 100%)}}
 
 #f-cover .fk[data-mt="MT06"] .fk-m{-webkit-mask-image:linear-gradient(to bottom,transparent 4%,black 17%);mask-image:linear-gradient(to bottom,transparent 4%,black 17%)}
 
